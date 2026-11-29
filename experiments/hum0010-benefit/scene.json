@@ -1,0 +1,135 @@
+{
+  "schema": "hcu-benefit-comparison.v1",
+  "status": "experimental",
+  "story_id": "HUM-0010",
+  "data_kind": "synthetic_fiction",
+  "source": {
+    "commit": "ad1bd397cf11e29e5c861711c04408c551156d4c",
+    "meta_blob_sha": "e68ea1546d30d299c1552199e3acef3370e82112",
+    "story_tr_blob_sha": "4eca8e54d7a944091b58f3d4db1b802d3a08c70b"
+  },
+  "title": {
+    "tr": "Hızlandık. Kimin hayatı kolaylaştı?",
+    "en": "We became faster. Whose life became easier?"
+  },
+  "opening": {
+    "tr": "FIRST VIBRATION'ın on iki sütunu arasında iki çalışma planını açıyorum. Birinde kurul daha az zaman harcıyor; diğerinde Cemal bakım sorumluluğunu sürdürerek ücretli işe katılabiliyor. Ortalama hıza bakmak yerine her insanın kazancını, yükünü ve henüz bilmediğimi ayrı inceliyorum.",
+    "en": "Between the twelve pillars of FIRST VIBRATION, I open two work plans. One needs less council time; in the other, Cemal can do paid work while maintaining his caregiving responsibilities. Instead of looking at average speed, I examine each person's gains, burdens and what I do not yet know."
+  },
+  "units": {
+    "wait_hours": "hours until a response",
+    "unpaid_hours": "unpaid participation hours per trial",
+    "offered_pay": "fictional credits per trial",
+    "reviewer_minutes": "total specialist review minutes per case"
+  },
+  "baseline": {
+    "reviewer_minutes": 90,
+    "people": [
+      {
+        "id": "cemal",
+        "access": false,
+        "wait_hours": 168,
+        "unpaid_hours": 8,
+        "offered_pay": 0,
+        "privacy_choice": true,
+        "person_confirmed": true
+      },
+      {
+        "id": "participant_b",
+        "access": true,
+        "wait_hours": 96,
+        "unpaid_hours": 4,
+        "offered_pay": 100,
+        "privacy_choice": true,
+        "person_confirmed": true
+      }
+    ]
+  },
+  "plans": [
+    {
+      "id": "fast",
+      "title": {
+        "tr": "Yalnız işlem hızını artırıyorum",
+        "en": "I optimize processing speed alone"
+      },
+      "reviewer_minutes": 10,
+      "people": [
+        {
+          "id": "cemal",
+          "access": false,
+          "wait_hours": 24,
+          "unpaid_hours": 8,
+          "offered_pay": 0,
+          "privacy_choice": true,
+          "person_confirmed": true
+        },
+        {
+          "id": "participant_b",
+          "access": true,
+          "wait_hours": 6,
+          "unpaid_hours": 10,
+          "offered_pay": 120,
+          "privacy_choice": null,
+          "person_confirmed": false
+        }
+      ]
+    },
+    {
+      "id": "assisted",
+      "title": {
+        "tr": "Yapay zekâ ile uzman incelemesini destekliyorum",
+        "en": "I support expert review with AI"
+      },
+      "reviewer_minutes": 30,
+      "people": [
+        {
+          "id": "cemal",
+          "access": true,
+          "wait_hours": 48,
+          "unpaid_hours": 3,
+          "offered_pay": 120,
+          "privacy_choice": true,
+          "person_confirmed": true
+        },
+        {
+          "id": "participant_b",
+          "access": true,
+          "wait_hours": 24,
+          "unpaid_hours": 2,
+          "offered_pay": null,
+          "privacy_choice": true,
+          "person_confirmed": false
+        }
+      ]
+    }
+  ],
+  "choice_source": "stories/human/HUM-0010/meta.json#observer_choices",
+  "choice_rule": "Plans are design alternatives, not center choices. Existing choice keys/effects are only previewed; no observer record is written.",
+  "spatial_brief": {
+    "pillars": 12,
+    "new_assets": 0,
+    "panels": [
+      "reviewer time",
+      "person-by-person changes",
+      "unknowns and objections"
+    ],
+    "camera": "fixed eye level",
+    "fallback": "All comparisons are available as text; no WebGL, sound, motion or color is required.",
+    "meaning": "Three data panels do not create a fourth narrative center."
+  },
+  "epistemic_layers": {
+    "established_science": "No consciousness or quantum mechanism is established. Synthetic differences are not causal evidence of real human benefit.",
+    "real_engineering": "A deterministic comparison can keep units separate, propagate missing values, expose individual burdens and reuse existing observer normalization. It is not a validated impact instrument or an autonomous decision system.",
+    "interpretation": "Reduced reviewer time may coexist with exclusion or shifted unpaid work; the fictional fixture explores that tradeoff.",
+    "philosophy": "A short human life makes delay consequential, but speed and human worth cannot be reduced to one number.",
+    "belief_cultural_meaning": "The Göbekli Tepe-inspired pillars are fictional. Care, dignity and wellbeing may be understood differently; affected people define and contest relevant outcomes.",
+    "science_fiction": "Maran, FIRST VIBRATION and quantum thought links remain story devices. No linked biological brains or quantum cognition are implemented."
+  },
+  "editorial_status": {
+    "human_reviewed": false,
+    "status": "ai_draft",
+    "source_language": "tr",
+    "translation": "English AI translation from Turkish; review pending"
+  },
+  "license": "CC-BY-SA-4.0"
+}
