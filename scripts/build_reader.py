@@ -23,6 +23,10 @@ shutil.copyfile(AUTHORITY_DIR / "flow.js", SITE / "assets" / "hum0011-flow.v1.js
 def git_blob_sha(path):
     data = path.read_bytes()
     return hashlib.sha1(b"blob " + str(len(data)).encode() + b"\0" + data).hexdigest()
+benefit_dest = SITE / "experiments" / "hum0010-benefit"
+benefit_dest.mkdir(parents=True, exist_ok=True)
+for name in ("index.html", "browser.js", "compare.js", "scene.json"):
+    shutil.copyfile(ROOT / "experiments" / "hum0010-benefit" / name, benefit_dest / name)
 (SITE / ".nojekyll").write_text("", encoding="utf-8")
 
 universe_map = json.loads(MAP_PATH.read_text(encoding="utf-8")) if MAP_PATH.exists() else {}

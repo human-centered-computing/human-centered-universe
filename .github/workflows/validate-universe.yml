@@ -57,6 +57,9 @@ jobs:
       - name: Test HUM-0011 authority scene
         run: node --test experiments/hum0011-authority/test.cjs scripts/test_authority_reader.cjs
 
+      - name: Test HUM-0010 human benefit comparison
+        run: node --test experiments/hum0010-benefit/test.cjs
+
       - name: Test reader artifact verifier failure cases
         run: python scripts/test_verify_reader_build.py
 
