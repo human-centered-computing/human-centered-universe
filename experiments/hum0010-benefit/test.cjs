@@ -2,6 +2,11 @@
 const test=require("node:test"),assert=require("node:assert/strict"),fs=require("node:fs"),path=require("node:path"),crypto=require("node:crypto");
 const {compare}=require("./compare.cjs"),scene=require("./scene.json");
 const clone=x=>JSON.parse(JSON.stringify(x));
+test("browser and terminal share the same comparison results",()=>{
+  const vm=require("node:vm"),context=vm.createContext({});
+  vm.runInContext(fs.readFileSync(path.join(__dirname,"compare.js"),"utf8"),context);
+  for(const p of scene.plans)assert.deepEqual(JSON.parse(JSON.stringify(context.HCUBenefit.compare(scene.baseline,p))),compare(scene.baseline,p));
+});
 test("faster review never conceals the excluded person or transferred unpaid burden",()=>{
   const result=compare(scene.baseline,scene.plans[0]);
   assert.equal(result.reviewer_minutes_delta,-80);

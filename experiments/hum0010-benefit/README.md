@@ -61,3 +61,7 @@ Sabit göz hizası; mevcut FIRST VIBRATION mekânında kurul zamanı, kişi baz�
 - Testler ve terminal örneği geçer; kod GitHub'da incelenebilir olur.
 
 AI-assisted Turkish draft and English AI translation; human review pending. License: CC-BY-SA-4.0.
+
+## Tarayıcı sürümü — 30 Kasım 2026
+
+Bu PR ile deney `experiments/hum0010-benefit/` adresine dağıtılır. Sayfada plan seçimi, kişi bazında tablo, açık kalan bilgiler ve kayıt yazmayan üç merkez önizlemesi vardır. Terminal ve tarayıcı aynı karşılaştırma çekirdeğini kullanır. Sayfa Türkçedir; kaynak sahnede TR/EN açılış bulunur. Bu ayrı bir deney sayfasıdır; ana okuyucunun hikâye sonu akışına eklenmemiştir. Gerçek katılımcı verisi veya gözlemci kaydı saklanmaz.
