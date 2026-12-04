@@ -4,9 +4,9 @@
   <strong>Languages:</strong>
   <a href="../README.md">English</a> ·
   <a href="../README.tr.md">Türkçe</a> ·
-  <a href="README.de.md">Deutsch</a> ·
+  <a href="../README.de.md">Deutsch</a> ·
   <a href="README.ku.md">Kurmancî</a> ·
-  <a href="README.ar.md">العربية</a> ·
+  <a href="../README.ar.md">العربية</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.ja.md">日本語</a>
@@ -17,6 +17,20 @@
 <p align="center">
   <img src="assets/hcu-three-centers-triangle.png" alt="HCU 三中心モデル" width="900">
 </p>
+
+## NextLife Framework および NextRoadmap との関係
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) は共通アーキテクチャと [NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) モジュールの仕様を定義します。[NextAgora](https://github.com/human-centered-computing/nextagora) は議論、アイデア、研究、プロジェクト提案を独立して管理する作業空間です。**HCU は独立した公開の創作・研究プロジェクトであり、Framework のアプリケーションモジュールではありません。** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) は分析と計画の正規情報源です。[NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) と [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) に課題、依存関係、受入基準案が記録されています。
+
+## NextAgora ↔ HCU：議論、想像、検証
+
+1. NextAgora で人間のニーズ、仮説、証拠、異なる意見、不確実性を記録します。
+2. 適切な場合、HCU のストーリーノードや Observer の選択肢を通じて問いを探索し、機密性のない出典へのリンクを残します。
+3. ストーリーから得た洞察、リスク、批判を NextAgora に戻します。フィクションや HUMAN / LIGHT / DARK のスコアは実証的な証拠ではありません。
+4. 研究と人によるレビューの後、範囲を明確にした計画を NextRoadmap に記録します。実施には別途承認が必要です。[NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) は実際の成果と人への影響を証拠に基づいて評価する役割を担います。
+5. 研究結果を踏まえて元の問いを見直し、必要に応じて新しいストーリーを作成します。
+
+NextAgora の議題 ID、HCU のストーリー ID、仮説、証拠、意思決定、評価結果の関連を保持します。[NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md)、[NextAudit](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.md)、NextResult は貢献の帰属、検証、評価に関する計画上の依存先です。**これは人が主導するプロセスであり、検証済みの自動連携ではありません。** 非公開の資料を HCU で公開する前に、同意、プライバシー、権利を確認してください。物語内の座標や Observer 状態は、人間のウェルビーイングを実証済みの方法で測定する指標ではありません。
 
 ## 三中心モデル
 
