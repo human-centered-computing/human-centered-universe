@@ -4,9 +4,9 @@
   <strong>Languages:</strong>
   <a href="../README.md">English</a> ·
   <a href="../README.tr.md">Türkçe</a> ·
-  <a href="README.de.md">Deutsch</a> ·
+  <a href="../README.de.md">Deutsch</a> ·
   <a href="README.ku.md">Kurmancî</a> ·
-  <a href="README.ar.md">العربية</a> ·
+  <a href="../README.ar.md">العربية</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.ja.md">日本語</a>
@@ -17,6 +17,20 @@
 <p align="center">
   <img src="assets/hcu-three-centers-triangle.png" alt="HCU 三中心模型" width="900">
 </p>
+
+## 与 NextLife Framework 和 NextRoadmap 的关系
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) 定义共享架构及 [NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) 模块规范。[NextAgora](https://github.com/human-centered-computing/nextagora) 是独立维护的讨论、创意、研究和项目提案工作空间。**HCU 是独立的公开创作与研究项目，并非 Framework 的应用模块。** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) 是规范的分析与规划来源：[NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) 和 [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) 记录差距、依赖项及拟定的验收标准。
+
+## NextAgora ↔ HCU：讨论、想象与验证
+
+1. 在 NextAgora 中记录人的需求、假设、证据、不同观点和不确定性。
+2. 在适当情况下，通过 HCU 故事节点和 Observer 选择探索问题，并保留非敏感来源链接。
+3. 将故事产生的见解、风险和批判性意见反馈至 NextAgora。虚构情节和 HUMAN / LIGHT / DARK 评分不是实证证据。
+4. 经研究和人工审查后，在 NextRoadmap 中记录明确范围的计划；实施须另行授权。[NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) 负责以证据评估实际结果及其对人的影响。
+5. 根据研究结果修订原始问题，必要时创作新的故事。
+
+保留 NextAgora 议题 ID、HCU 故事 ID、假设、证据、决策及结果之间的关联。[NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md)、[NextAudit](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.md) 和 NextResult 是归属记录、核验与评估方面的规划依赖。**这是由人引导的流程，并非已验证的自动集成。** 向公开的 HCU 发布私密资料之前，必须审查同意、隐私和相关权利。叙事坐标与 Observer 状态不是经过验证的人类福祉指标。
 
 ## 三中心模型
 
