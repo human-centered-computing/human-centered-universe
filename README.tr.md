@@ -20,6 +20,12 @@
   <img src="README/assets/hcu-three-centers-triangle.png" alt="Human-Centered Universe Üç Merkezli Anlatı Modeli" width="900">
 </p>
 
+## NextLife Framework ve NextRoadmap ile mimari ilişki
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) ortak platform mimarisini ve [NextAgora modül tanımını](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.tr.md) içerir. [NextAgora](https://github.com/human-centered-computing/nextagora) tartışmaları, fikirleri, makaleleri ve proje taslaklarını bağımsız depoda yönetir. **HCU ilişkili, kamuya açık, bağımsız bir yaratıcı araştırma projesidir; Framework'ün uygulama modüllerinden biri değildir.** Analizlerin esas kaynağı [NextRoadmap](https://github.com/human-centered-computing/nextroadmap): [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) ve [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md).
+
+İşleyiş: **NextAgora'da soru → isteğe bağlı HCU hikâye deneyi → çıkarımların NextAgora'da yeniden tartışılması → NextRoadmap'te plan → ayrıca onaylanmış uygulama → gerçek insan etkisinin değerlendirilmesi**. HCU yol haritası NextContribution, NextAudit ve NextResult ile katkı, doğrulama ve sonuç değerlendirme ilişkilerini de tarif eder; **bunlar çalışır entegrasyon iddiası değildir**. Hikâye puanları ve gözlemci seçimleri insan faydasını bilimsel olarak ölçmez. Gizli veriler kamusal evrene izinsiz taşınmaz.
+
 ## Üç Merkezli Anlatı Modeli
 
 **Human-Centered Universe (HCU)**; birbirine bağlı hikâye düğümleri, gözlemci seçimleri, üç merkezle kurulan yüzdelik ilişkiler ve zaman içinde değişen anlamlardan oluşan açık, yaşayan ve sınırlandırılmamış bir anlatı evrenidir.
