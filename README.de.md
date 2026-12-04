@@ -20,6 +20,12 @@
   <img src="README/assets/hcu-three-centers-triangle.png" alt="HCU Drei-Zentren-Modell" width="900">
 </p>
 
+## Einordnung in das NextLife-Ökosystem
+
+Das [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) definiert die gemeinsame Architektur und das [NextAgora-Modul](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md). [NextAgora](https://github.com/human-centered-computing/nextagora) führt eigenständig Diskussionen und Forschung. **HCU ist ein verbundenes öffentliches Kreativ- und Forschungsprojekt und kein Framework-Anwendungsmodul.** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) ist die maßgebliche Analysequelle: [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) und [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md).
+
+Geplanter Ablauf: **NextAgora-Frage → optionales HCU-Gedankenexperiment → Rückkehr zur Diskussion → NextRoadmap-Analyse → gesondert genehmigte Umsetzung → Prüfung realer menschlicher Auswirkungen**. NextContribution, NextAudit und NextResult sind laut HCU-Plan relevante künftige Abhängigkeiten, **keine bestätigten automatischen Integrationen**. Narrative Werte sind kein Wirkungsbeweis; geschützte Inhalte dürfen nicht ungeprüft veröffentlicht werden.
+
 ## Drei-Zentren-Modell
 
 **Human-Centered Universe (HCU)** ist ein offenes, lebendiges und unbegrenztes narratives Universum aus verbundenen Story-Knoten, Observer-Entscheidungen und prozentualen Beziehungen zu drei Zentren.
