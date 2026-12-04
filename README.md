@@ -26,6 +26,12 @@
 
 The research loop connects questions in NextAgora to optional narrative experiments here, then returns fresh questions to NextAgora before evidence-based research, separately authorized planning, and (when appropriate) [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) impact evaluation. HCU's planned dependencies include NextContribution, NextAudit and NextResult for attribution, verification and evaluation; **these references do not prove working integrations**. Fiction, story scores and observer profiles are not validated human-benefit metrics. Any transfer from private research to public HCU must pass consent, privacy and rights review.
 
+## Place in the NextLife ecosystem
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) defines shared platform architecture and the [NextAgora module](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md). [NextAgora](https://github.com/human-centered-computing/nextagora) is the independent idea, discussion and research workspace. **HCU is a related public creative/research project, not a Framework application module.** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the canonical planning repository. Consult [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) and [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) for risks, research dependencies and proposed acceptance criteria.
+
+The intended cycle is **NextAgora question → optional HCU story experiment → returned critique and insights → NextRoadmap analysis → independently authorized implementation → real-outcome assessment**. The HCU plan identifies NextContribution, NextAudit and NextResult as relevant future dependencies. **No automated integration is claimed**. Story coordinates and observer choices cannot prove real-world benefit; confidential NextAgora materials must not enter this public repository without rights, consent and privacy review.
+
 ## Three-Center Narrative Model
 
 Human-Centered Universe (HCU) is an open, living, and unbounded narrative universe built from interconnected story nodes, observer choices, center relationships, and changing meanings.
