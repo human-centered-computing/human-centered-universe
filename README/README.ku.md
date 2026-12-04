@@ -4,9 +4,9 @@
   <strong>Languages:</strong>
   <a href="../README.md">English</a> ·
   <a href="../README.tr.md">Türkçe</a> ·
-  <a href="README.de.md">Deutsch</a> ·
+  <a href="../README.de.md">Deutsch</a> ·
   <a href="README.ku.md">Kurmancî</a> ·
-  <a href="README.ar.md">العربية</a> ·
+  <a href="../README.ar.md">العربية</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.ja.md">日本語</a>
@@ -17,6 +17,20 @@
 <p align="center">
   <img src="assets/hcu-three-centers-triangle.png" alt="Modela Sê Navendan a HCU" width="900">
 </p>
+
+## Têkiliya bi NextLife Framework û NextRoadmap re
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) mîmariya hevpar û taybetmendiyên modulê [NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md) diyar dike. [NextAgora](https://github.com/human-centered-computing/nextagora) cihê karê serbixwe ji bo nîqaş, raman, lêkolîn û pêşniyarên projeyan e. **HCU projeyek serbixwe, giştî û afirîner e; ne modulek sepanê ya Framework e.** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) çavkaniya bingehîn a analîz û plansaziyê ye: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) û [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) valahî, girêdayîbûn û şertên pejirandinê yên pêşniyarkirî nîşan didin.
+
+## NextAgora ↔ HCU: nîqaş, xeyal û piştrastkirin
+
+1. Li NextAgora pirsa mirovî, hîpotez, delîl, nêrînên cuda û nediyariyan tomar bikin.
+2. Ger guncaw be, li HCU pirsa xwe bi çîrokek an hilbijartinên Observer re vekolin; girêdana çavkaniyeke nehesas biparêzin.
+3. Têgihiştin, xeter û rexneyan vegerînin nîqaşa NextAgora. Çîrok û puanên HUMAN / LIGHT / DARK delîlên ezmûnî nînin.
+4. Piştî lêkolîn û nirxandina mirovî, plana sînorkirî li NextRoadmap tomar bikin. Pêkanîn destûreke cuda dixwaze. [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) ji bo nirxandina encamên rastîn û bandora wan li ser mirov bi delîlan e.
+5. Encamên lêkolînê dikarin pirsên nû û çîrokên nû biafirînin.
+
+Girêdana nasnameya mijara NextAgora, nasnameya çîroka HCU, hîpotez, delîl, biryar û encam biparêzin. [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md), [NextAudit](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.md) û NextResult ji bo tomarkirina beşdariyê, piştrastkirin û nirxandinê girêdayîbûnên di plansaziyê de ne. **Ev pêvajoyek bi rêberiya mirov e, ne entegrasyoneke otomatîk a piştrastkirî.** Daneyên taybet an hesas bê kontrola razîbûn, veşartîbûn û mafan li HCU ya giştî neweşînin. Puanên çîrokan ne pîvanên piştrastkirî yên başiya mirov in.
 
 ## Modela Sê Navendan
 
