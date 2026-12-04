@@ -4,9 +4,9 @@
   <strong>Languages:</strong>
   <a href="../README.md">English</a> ·
   <a href="../README.tr.md">Türkçe</a> ·
-  <a href="README.de.md">Deutsch</a> ·
+  <a href="../README.de.md">Deutsch</a> ·
   <a href="README.ku.md">Kurmancî</a> ·
-  <a href="README.ar.md">العربية</a> ·
+  <a href="../README.ar.md">العربية</a> ·
   <a href="README.es.md">Español</a> ·
   <a href="README.zh-CN.md">简体中文</a> ·
   <a href="README.ja.md">日本語</a>
@@ -17,6 +17,20 @@
 <p align="center">
   <img src="assets/hcu-three-centers-triangle.png" alt="Modelo de tres centros de HCU" width="900">
 </p>
+
+## Relación con NextLife Framework y NextRoadmap
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) define la arquitectura compartida y la especificación del módulo [NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md). [NextAgora](https://github.com/human-centered-computing/nextagora) es el espacio independiente de discusión, ideas, investigación y propuestas de proyectos. **HCU es un proyecto creativo y de investigación público e independiente, no un módulo de aplicación del Framework.** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) es la fuente canónica de análisis y planificación: [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) y [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) documentan brechas, dependencias y criterios de aceptación propuestos.
+
+## NextAgora ↔ HCU: debatir, imaginar y verificar
+
+1. Documentar en NextAgora la necesidad humana, hipótesis, evidencia, perspectivas contrapuestas e incertidumbre.
+2. Cuando proceda, explorar la pregunta mediante una historia y elecciones del Observer en HCU; conservar el enlace a una fuente no sensible.
+3. Devolver a NextAgora las ideas, riesgos y críticas surgidos de la historia. La ficción y las puntuaciones HUMAN / LIGHT / DARK no constituyen evidencia empírica.
+4. Tras la investigación y revisión humana, registrar el plan delimitado en NextRoadmap. La ejecución requiere autorización independiente. [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) tiene la responsabilidad de evaluar los resultados reales y el impacto humano con evidencia.
+5. Utilizar los hallazgos para revisar la pregunta inicial y, si procede, crear nuevas historias.
+
+Conservar las referencias entre los identificadores del tema de NextAgora y de la historia HCU, las hipótesis, evidencia, decisiones y resultados. [NextContribution](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextContribution/README.md), [NextAudit](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAudit/README.md) y NextResult son dependencias previstas para atribución, verificación y evaluación. **Es un proceso guiado por personas, no una integración automática verificada.** Antes de publicar material privado en HCU, revisar consentimiento, privacidad y derechos. Las coordenadas narrativas y los perfiles del Observer no son medidas validadas del bienestar humano.
 
 ## Modelo de tres centros
 
