@@ -1,3 +1,5 @@
+**[Human-Centered Universe'ü keşfet](https://human-centered-computing.github.io/human-centered-universe/)**
+
 # Human-Centered Universe
 
 <p align="center">
@@ -73,6 +75,20 @@ Human-Centered Universe aynı anda:
 Amaç; düşüncelerin teknolojiye, kuruma, hukuka, eğitim modeline, kültüre, toplumsal sisteme veya yaşanmış gerçekliğe dönüşmeden önce özgürce sınanabileceği ortak bir kurgu alanı oluşturmaktır.
 
 ---
+
+## NextAgora ↔ Human-Centered Universe: tartış, hayal et, doğrula
+
+[**NextAgora**](https://github.com/human-centered-computing/nextagora), NextLife'ın yapılandırılmış tartışma, etik değerlendirme, araştırma, makale ve proje önerisi alanıdır. **HCU ise ayrı ve kamuya açık bir hikâye temelli düşünce laboratuvarıdır.**
+
+1. **Soruyu NextAgora'da tanımla:** İnsan ihtiyacını, karşıt görüşleri, kanıtları, varsayımları, belirsizliği ve hak risklerini kaydet.
+2. **HCU'da düşünce deneyi yap:** Uygun soruyu bağlantılı bir hikâyeye, gözlemci seçimlerine ve HUMAN / LIGHT / DARK anlatı modeline taşı; güvenli kaynak referansını koru.
+3. **Tartışmaya geri dön:** Hikâyenin görünür kıldığı yeni olasılıkları, olası zararları ve çelişkileri NextAgora'da yeniden değerlendir. **Kurgu, bilimsel kanıt değildir.**
+4. **Araştır ve uygula:** Bulguları test, kaynak ve insan incelemesiyle doğrula; planlama ve analizleri [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) içinde tut. NextLife tasarımındaki [NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult), gerçek insan etkisini anonimleştirilmiş ve gerekçelendirilmiş sonuçlarla açıklamayı hedefler.
+5. **Yeniden geliştir:** Yeni kanıtlar veya beklenmeyen etkiler hem tartışmayı hem yeni hikâye olasılıklarını besler.
+
+**İzlenebilirlik:** NextAgora fikir/tartışma kimliğini, HCU hikâye kimliğini, hipotez ve belirsizlikleri, inceleme durumunu ve ilgili araştırma/proje bağlantılarını ayrı ayrı koru. Kişisel ya da kurumsal gizli bilgileri, hak ve izin kontrolü olmadan kamuya açık hikâyeye aktarma.
+
+**Durum:** Bu, otomatik entegrasyon değil, önerilen insan gözetimli yöntemdir. HUMAN / LIGHT / DARK yüzdeleri **gerçek insan faydasını, bilişi veya bilinci ölçen bilimsel değerler değildir**.
 
 ## Bağımsız düşünceler ve ortak bilinç
 
