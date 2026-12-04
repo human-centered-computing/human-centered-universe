@@ -50,6 +50,12 @@ Jede Geschichte kann als eigenständiger Gedanke bestehen bleiben. Durch Beziehu
 
 **Stand:** Geplanter menschlich begleiteter Arbeitsablauf; **keine automatische Integration**. HUMAN / LIGHT / DARK sind narrative Koordinaten und **keine wissenschaftlich validierte Messung menschlichen Nutzens oder Bewusstseins**.
 
+## Beziehung zu NextLife Framework und NextRoadmap
+
+Das [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) definiert die gemeinsame Architektur und das [NextAgora-Modul](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.de.md). [NextAgora](https://github.com/human-centered-computing/nextagora) führt Debatten, Ideen und Forschungsunterlagen im eigenen Repository. **HCU ist ein eigenständiges öffentliches Kreativ- und Forschungsprojekt, kein Framework-Anwendungsmodul.** Die maßgeblichen Planungsunterlagen liegen in [NextRoadmap](https://github.com/human-centered-computing/nextroadmap): [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) und [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md).
+
+Der vorgeschlagene Ablauf: **NextAgora-Frage → optionales HCU-Gedankenexperiment → Rückkehr zur Debatte → NextRoadmap-Analyse → gesondert genehmigte Umsetzung → evidenzbasierte Wirkungsbewertung**. NextContribution, NextAudit und NextResult werden in der HCU-Analyse als geplante Abhängigkeiten genannt; **laufende Integrationen sind damit nicht belegt**. Narrativwerte sind keine wissenschaftliche Messung menschlichen Nutzens. Private Informationen dürfen nicht ungeprüft öffentlich übertragen werden.
+
 ## Observer-Modell
 
 **Live-Universum:** [https://human-centered-computing.github.io/human-centered-universe/](https://human-centered-computing.github.io/human-centered-universe/)
