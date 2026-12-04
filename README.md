@@ -20,6 +20,12 @@
   <img src="README/assets/hcu-three-centers-triangle.png" alt="Human-Centered Universe Three-Center Narrative Model" width="900">
 </p>
 
+## NextLife architecture and roadmap context
+
+[NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) owns the shared platform architecture and the [NextAgora module specification](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.md). [NextAgora](https://github.com/human-centered-computing/nextagora) independently maintains the discussions, ideas, articles and project briefs. **HCU is a related independent public creative/research project, not a listed NextLife Framework application module.** [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) is the canonical analysis workspace: see [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) and [NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md) for assessed gaps, dependencies and proposed future acceptance criteria.
+
+The research loop connects questions in NextAgora to optional narrative experiments here, then returns fresh questions to NextAgora before evidence-based research, separately authorized planning, and (when appropriate) [NextResult](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextResult/README.md) impact evaluation. HCU's planned dependencies include NextContribution, NextAudit and NextResult for attribution, verification and evaluation; **these references do not prove working integrations**. Fiction, story scores and observer profiles are not validated human-benefit metrics. Any transfer from private research to public HCU must pass consent, privacy and rights review.
+
 ## Three-Center Narrative Model
 
 Human-Centered Universe (HCU) is an open, living, and unbounded narrative universe built from interconnected story nodes, observer choices, center relationships, and changing meanings.
