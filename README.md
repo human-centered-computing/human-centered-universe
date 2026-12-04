@@ -99,6 +99,20 @@ Creative freedom, however, does not remove responsibility for consequences.
 
 ---
 
+## NextAgora ↔ Human-Centered Universe: inquiry, imagination, verification
+
+[**NextAgora**](https://github.com/human-centered-computing/nextagora) is the NextLife workspace for structured discussion, ethical questions, research, articles, and project proposals. **HCU is a separate, public narrative thought laboratory.** They complement one another without confusing creative exploration with validated knowledge.
+
+1. **Question in NextAgora:** Document the human need, competing views, hypotheses, available evidence, uncertainty, and rights considerations.
+2. **Thought experiment in HCU:** Where appropriate, turn a question into an original or adapted story node. Explore possible outcomes through observer choices and the HUMAN / LIGHT / DARK narrative model; link the node to a non-sensitive source question.
+3. **Return and critique:** Bring story insights, overlooked risks, and alternative interpretations back to the relevant NextAgora discussion. A reader's path is not an experiment on real people, and fictional outcomes are not proof.
+4. **Research and action:** Evaluate relevant proposals using research, testing, and human review. Record scoped implementation planning in [NextRoadmap](https://github.com/human-centered-computing/nextroadmap); where work is undertaken, assess observed human benefits and harms with evidence rather than narrative scores. In the broader NextLife design, [NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult) is intended for anonymized, explained impact reporting.
+5. **Iterate:** Evidence or unintended consequences can revise the original discussion and inspire a new HCU story, without rewriting the provenance of earlier work.
+
+**Linking convention:** Where available, preserve the NextAgora topic or idea ID, HCU story ID, hypothesis, assumptions, competing perspectives, review status, and research/project/evaluation links. The source discussion, story, and evidence retain separate identities.
+
+**Safety and status:** NextAgora may contain private institutional or personal material, while HCU is publicly published. Do not transfer protected information, identifying feedback, copyrighted third-party content, or sensitive details into a story without appropriate review, rights, and consent. This is a documented **human-guided process**, **not an implemented automatic integration**. The observer's HUMAN / LIGHT / DARK values are narrative coordinates, **not validated measures of real-world well-being, cognition, or consciousness**.
+
 ## A universe of independent thoughts and shared consciousness
 
 Each story node can stand on its own.
