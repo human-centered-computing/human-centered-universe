@@ -20,6 +20,12 @@
   <img src="README/assets/hcu-three-centers-triangle.png" alt="نموذج المراكز الثلاثة في HCU" width="900">
 </p>
 
+## الموقع ضمن منظومة NextLife
+
+يحدد [NextLife Framework](https://github.com/human-centered-computing/nextlife-framework) بنية المنصة المشتركة و[وحدة NextAgora](https://github.com/human-centered-computing/nextlife-framework/blob/main/NextAgora/README.ar.md). وتدير [NextAgora](https://github.com/human-centered-computing/nextagora) النقاشات والأبحاث بصورة مستقلة. **HCU مشروع إبداعي وبحثي عام مستقل مرتبط بالمنظومة وليس وحدة تطبيق في Framework**. [NextRoadmap](https://github.com/human-centered-computing/nextroadmap) هو مرجع التحليل: [HCU-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/Human-Centered-Universe/ANALYSIS.md) و[NAG-A01](https://github.com/human-centered-computing/nextroadmap/blob/main/NextAgora/ANALYSIS.md).
+
+المسار المقترح: **سؤال في NextAgora ← تجربة سردية اختيارية في HCU ← العودة إلى النقاش ← تحليل NextRoadmap ← تنفيذ بموافقة منفصلة ← تقييم الأثر الإنساني بالأدلة**. تشير خطة HCU إلى NextContribution وNextAudit وNextResult بوصفها علاقات مستقبلية، **لا تكاملاً آلياً مثبتاً**. درجات القصص ليست دليلاً على المنفعة البشرية، ولا يجوز نقل البيانات الخاصة إلى هذا المشروع العام دون مراجعة الحقوق والخصوصية.
+
 ## نموذج المراكز الثلاثة
 
 **Human-Centered Universe (HCU)** كون سردي مفتوح، حي، وغير محدود، يتكوّن من عقد قصصية مترابطة واختيارات Observer وعلاقات نسبية مع ثلاثة مراكز:
