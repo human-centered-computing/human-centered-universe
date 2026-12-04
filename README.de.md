@@ -1,3 +1,5 @@
+**[Human-Centered Universe erkunden](https://human-centered-computing.github.io/human-centered-universe/)**
+
 # Human-Centered Universe
 
 <p align="center">
@@ -15,7 +17,7 @@
 > Englisch ist die kanonische Dokumentationssprache. Dies ist eine deutschsprachige Übersicht; eine vollständige Übersetzung und menschliche Prüfung stehen noch aus. Die englische README bleibt maßgeblich.
 
 <p align="center">
-  <img src="assets/hcu-three-centers-triangle.png" alt="HCU Drei-Zentren-Modell" width="900">
+  <img src="README/assets/hcu-three-centers-triangle.png" alt="HCU Drei-Zentren-Modell" width="900">
 </p>
 
 ## Drei-Zentren-Modell
@@ -33,6 +35,20 @@ HUMAN + LIGHT + DARK = 100
 Jede Geschichte kann als eigenständiger Gedanke bestehen bleiben. Durch Beziehungen zu anderen Geschichten entsteht jedoch ein größeres Bewusstseinsfeld.
 
 > **Jede Geschichte ist ein eigener Gedanke. Verbindungen zwischen Geschichten erzeugen ein größeres Bewusstsein.**
+
+## NextAgora ↔ Human-Centered Universe: diskutieren, imaginieren, überprüfen
+
+[**NextAgora**](https://github.com/human-centered-computing/nextagora) ist der Forschungs- und Diskussionsraum von NextLife; **HCU ist ein eigenständiges, öffentliches narratives Gedankenlabor**.
+
+1. **Frage diskutieren:** In NextAgora Bedürfnisse, gegensätzliche Positionen, Belege, Annahmen, Unsicherheit und Rechte dokumentieren.
+2. **Geschichte erkunden:** Geeignete Fragen in HCU als verknüpfte Story-Knoten mit Observer-Entscheidungen und HUMAN / LIGHT / DARK untersuchen.
+3. **Zurückkehren:** Mögliche Folgen und übersehene Risiken in NextAgora erneut diskutieren. **Fiktion ist kein empirischer Nachweis.**
+4. **Überprüfen und handeln:** Forschung, Tests und menschliche Prüfung von narrativen Hypothesen trennen. Planungen gehören nach [NextRoadmap](https://github.com/human-centered-computing/nextroadmap); [NextResult](https://github.com/human-centered-computing/nextlife-framework/tree/main/NextResult) soll im NextLife-Konzept anonymisierte und nachvollziehbare Wirkungsergebnisse darstellen.
+5. **Iterieren:** Neue Belege können sowohl die Diskussion als auch künftige Geschichten verändern.
+
+**Nachvollziehbarkeit:** Themen-/Ideen-ID aus NextAgora, HCU-Story-ID, Hypothese, Unsicherheit, Prüfung und Forschung/Projekt getrennt verlinken. Keine privaten oder rechtlich geschützten Informationen ohne Prüfung, Rechte und Einwilligung in öffentliche Geschichten übernehmen.
+
+**Stand:** Geplanter menschlich begleiteter Arbeitsablauf; **keine automatische Integration**. HUMAN / LIGHT / DARK sind narrative Koordinaten und **keine wissenschaftlich validierte Messung menschlichen Nutzens oder Bewusstseins**.
 
 ## Observer-Modell
 
