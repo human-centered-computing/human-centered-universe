@@ -1,5 +1,6 @@
 from pathlib import Path
 import json, sys, math, re
+from project_catalog import load_catalog, story_projects
 
 ROOT = Path(__file__).resolve().parents[1]
 STORIES = ROOT / "stories"
@@ -206,6 +207,13 @@ if not mapped_ids.issubset(live_ids):
 orders = [n.get("observation_order") for n in mapped.values()]
 if sorted(orders) != list(range(1, len(orders) + 1)):
     errors.append("observation_order must be a continuous 1..N sequence")
+
+try:
+    catalog = load_catalog(ROOT, set(all_ids))
+    for sid, (mp, meta) in all_ids.items():
+        validate_story_projects(story_projects(meta, catalog), f"{mp} (resolved catalogue)")
+except (ValueError, KeyError, TypeError, OSError) as exc:
+    errors.append(f"project catalogue: {exc}")
 
 if errors:
     print("VALIDATION FAILED")

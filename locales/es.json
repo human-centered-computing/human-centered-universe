@@ -132,6 +132,6 @@
   "import_too_large": "El archivo del recorrido debe ocupar 1 MB o menos.",
   "import_replace_warning": "Al confirmar, se sustituyen los datos del recorrido actual en este dispositivo.",
   "story_projects_heading": "Proyectos de software relacionados",
-  "story_projects_description": "Explora el software de código abierto vinculado a esta historia.",
+  "story_projects_description": "Explora los proyectos informáticos relacionados con esta historia. Los repositorios privados requieren acceso.",
   "open_github_project": "Abrir en GitHub"
 }

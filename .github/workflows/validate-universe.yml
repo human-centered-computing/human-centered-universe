@@ -38,6 +38,8 @@ jobs:
 
       - name: Test story GitHub project links
         run: node scripts/test_story_projects.cjs
+      - name: Test central project catalogue
+        run: python scripts/test_project_catalog.py
 
       - name: Test multilingual coverage
         run: node scripts/test_translation_coverage.mjs

@@ -55,6 +55,13 @@ def verify(root):
     actual = {story["id"]: story for story in stories}
     require(len(actual) == len(stories), "duplicate built story")
     require(set(actual) == set(expected), "built/source story set mismatch")
+    if (root / "universe/project-catalog.json").is_file():
+        from project_catalog import load_catalog, story_projects
+        catalog = load_catalog(root)
+        for sid, meta in expected.items():
+            resolved = story_projects(meta, catalog)
+            require(bool(resolved) and actual[sid].get("projects") == resolved,
+                    "built project links differ from catalogue: " + sid)
     require(set(payload.get("centers", [])) == CENTERS, "center set mismatch")
     require(payload.get("origin_node") == "BRG-0002" and "BRG-0002" in actual, "missing FIRST VIBRATION origin")
     for story in stories:

@@ -132,6 +132,6 @@
   "import_too_large": "Il file del percorso deve essere di 1 MB o meno.",
   "import_replace_warning": "La conferma sostituisce i dati del percorso corrente su questo dispositivo.",
   "story_projects_heading": "Progetti software correlati",
-  "story_projects_description": "Esplora il software open source collegato a questa storia.",
+  "story_projects_description": "Esplora i progetti informatici collegati a questa storia. I repository privati richiedono accesso.",
   "open_github_project": "Apri su GitHub"
 }

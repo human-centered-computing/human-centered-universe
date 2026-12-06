@@ -1,0 +1,1221 @@
+{
+  "schema": "hcu-project-catalog.v1",
+  "inventory_date": "2026-12-06",
+  "organization": "human-centered-computing",
+  "projects": [
+    {
+      "id": ".github",
+      "name": "HCC Community",
+      "github_url": "https://github.com/human-centered-computing/.github",
+      "visibility": "public",
+      "description": {
+        "en": "Community governance and shared engineering standards.",
+        "tr": "Topluluk kuralları ve ortak geliştirme standartları.",
+        "de": "Gemeinschaftsregeln und gemeinsame Entwicklungsstandards.",
+        "ar": "حوكمة المجتمع ومعايير التطوير المشتركة."
+      }
+    },
+    {
+      "id": "human-centered-review-council",
+      "name": "Human-Centered Review Council",
+      "github_url": "https://github.com/human-centered-computing/human-centered-review-council",
+      "visibility": "private",
+      "description": {
+        "en": "Proposed independent human oversight of benefit, rights and risks.",
+        "tr": "İnsan yararı, haklar ve riskler için bağımsız insan denetimi modeli.",
+        "de": "Vorgeschlagene unabhängige menschliche Aufsicht über Nutzen, Rechte und Risiken.",
+        "ar": "نموذج مقترح للرقابة البشرية المستقلة على المنفعة والحقوق والمخاطر."
+      }
+    },
+    {
+      "id": "human-centered-universe",
+      "name": "Human-Centered Universe",
+      "github_url": "https://github.com/human-centered-computing/human-centered-universe",
+      "visibility": "public",
+      "description": {
+        "en": "Interactive human-centered story universe and thought laboratory.",
+        "tr": "İnsan merkezli etkileşimli hikâye evreni ve düşünce laboratuvarı.",
+        "de": "Interaktives menschenzentriertes Geschichtenuniversum und Denklabor.",
+        "ar": "عالم قصصي تفاعلي ومختبر فكري متمحور حول الإنسان."
+      }
+    },
+    {
+      "id": "nexthumancenteredtransformationarchitect",
+      "name": "Next Human-Centered Transformation Architect",
+      "github_url": "https://github.com/human-centered-computing/nexthumancenteredtransformationarchitect",
+      "visibility": "private",
+      "description": {
+        "en": "Human needs, transformation alternatives and measurable benefit design.",
+        "tr": "İnsan ihtiyaçları, dönüşüm seçenekleri ve ölçülebilir fayda tasarımı.",
+        "de": "Menschliche Bedürfnisse, Transformationsalternativen und messbarer Nutzen.",
+        "ar": "احتياجات الإنسان وبدائل التحول وتصميم المنفعة القابلة للقياس."
+      }
+    },
+    {
+      "id": "nextagora",
+      "name": "NextAgora",
+      "github_url": "https://github.com/human-centered-computing/nextagora",
+      "visibility": "private",
+      "description": {
+        "en": "Workspace for ideas, discussion, research and collaborative solutions.",
+        "tr": "Fikir, tartışma, araştırma ve ortak çözüm geliştirme alanı.",
+        "de": "Arbeitsraum für Ideen, Diskussion, Forschung und gemeinsame Lösungen.",
+        "ar": "مساحة للأفكار والنقاش والبحث وتطوير الحلول المشتركة."
+      }
+    },
+    {
+      "id": "nextagro",
+      "name": "NextAgro",
+      "github_url": "https://github.com/human-centered-computing/nextagro",
+      "visibility": "private",
+      "description": {
+        "en": "University-farmer collaboration, precision agriculture and agricultural support.",
+        "tr": "Üniversite ve çiftçi iş birliği, hassas tarım ve tarımsal destek.",
+        "de": "Zusammenarbeit zwischen Hochschulen und Landwirten, Präzisionslandwirtschaft und Beratung.",
+        "ar": "التعاون بين الجامعات والمزارعين والزراعة الدقيقة والدعم الزراعي."
+      }
+    },
+    {
+      "id": "nextai",
+      "name": "NextAI",
+      "github_url": "https://github.com/human-centered-computing/nextai",
+      "visibility": "private",
+      "description": {
+        "en": "AI services, model access and human-supervised workflows.",
+        "tr": "Yapay zekâ hizmetleri, model erişimi ve insan denetimli iş akışları.",
+        "de": "KI-Dienste, Modellzugriff und menschlich beaufsichtigte Abläufe.",
+        "ar": "خدمات الذكاء الاصطناعي والوصول للنماذج وسير العمل بإشراف بشري."
+      }
+    },
+    {
+      "id": "nextapproval",
+      "name": "NextApproval",
+      "github_url": "https://github.com/human-centered-computing/nextapproval",
+      "visibility": "private",
+      "description": {
+        "en": "Traceable approval authority, rationale and decision history.",
+        "tr": "Onay yetkisi, gerekçesi ve karar geçmişinin izlenmesi.",
+        "de": "Nachvollziehbare Genehmigungsbefugnis, Begründung und Entscheidungshistorie.",
+        "ar": "تتبع صلاحيات الموافقة وأسبابها وتاريخ القرارات."
+      }
+    },
+    {
+      "id": "nextarchitecture",
+      "name": "NextArchitecture",
+      "github_url": "https://github.com/human-centered-computing/nextarchitecture",
+      "visibility": "private",
+      "description": {
+        "en": "Technical architecture, design decisions and system boundaries.",
+        "tr": "Teknik mimari, tasarım kararları ve sistem sınırları.",
+        "de": "Technische Architektur, Entwurfsentscheidungen und Systemgrenzen.",
+        "ar": "المعمارية التقنية وقرارات التصميم وحدود الأنظمة."
+      }
+    },
+    {
+      "id": "nextarchive",
+      "name": "NextArchive",
+      "github_url": "https://github.com/human-centered-computing/nextarchive",
+      "visibility": "private",
+      "description": {
+        "en": "Record retention, retrieval and lifecycle management.",
+        "tr": "Kayıtların saklanması, geri erişimi ve yaşam döngüsü.",
+        "de": "Aufbewahrung, Abruf und Lebenszyklus von Aufzeichnungen.",
+        "ar": "حفظ السجلات واسترجاعها وإدارة دورة حياتها."
+      }
+    },
+    {
+      "id": "nextarticle",
+      "name": "NextArticle",
+      "github_url": "https://github.com/human-centered-computing/nextarticle",
+      "visibility": "private",
+      "description": {
+        "en": "Evidence-based academic manuscript drafting and review.",
+        "tr": "Kanıta dayalı bilimsel makale hazırlama ve değerlendirme.",
+        "de": "Evidenzbasierte Erstellung und Begutachtung wissenschaftlicher Manuskripte.",
+        "ar": "صياغة ومراجعة الأبحاث العلمية القائمة على الأدلة."
+      }
+    },
+    {
+      "id": "nextaudit",
+      "name": "NextAudit",
+      "github_url": "https://github.com/human-centered-computing/nextaudit",
+      "visibility": "private",
+      "description": {
+        "en": "Audit trails for accountability and independent review.",
+        "tr": "Hesap verebilirlik ve bağımsız inceleme için denetim izleri.",
+        "de": "Prüfspuren für Rechenschaftspflicht und unabhängige Kontrolle.",
+        "ar": "مسارات تدقيق للمساءلة والمراجعة المستقلة."
+      }
+    },
+    {
+      "id": "nextcode",
+      "name": "NextCode",
+      "github_url": "https://github.com/human-centered-computing/nextcode",
+      "visibility": "private",
+      "description": {
+        "en": "Source code version management, history and local continuity.",
+        "tr": "Kaynak kod sürüm yönetimi, geçmiş ve yerel süreklilik.",
+        "de": "Quellcode-Versionsverwaltung, Historie und lokale Kontinuität.",
+        "ar": "إدارة إصدارات الشفرة المصدرية وتاريخها والاستمرارية المحلية."
+      }
+    },
+    {
+      "id": "nextcollect",
+      "name": "NextCollect",
+      "github_url": "https://github.com/human-centered-computing/nextcollect",
+      "visibility": "private",
+      "description": {
+        "en": "Scheduled data collection from authorized sources with provenance.",
+        "tr": "Yetkili kaynaklardan zamanlanmış veri toplama ve kaynak geçmişi.",
+        "de": "Zeitgesteuerte Datenerfassung aus autorisierten Quellen mit Herkunftsnachweis.",
+        "ar": "جمع البيانات المجدول من مصادر مصرح بها مع توثيق المصدر."
+      }
+    },
+    {
+      "id": "nextconfig",
+      "name": "NextConfig",
+      "github_url": "https://github.com/human-centered-computing/nextconfig",
+      "visibility": "private",
+      "description": {
+        "en": "Manages institution-specific configuration and deployment settings.",
+        "tr": "Kuruma özel yapılandırma ve dağıtım ayarlarının yönetimi.",
+        "de": "Verwaltet institutionsspezifische Konfiguration und Bereitstellungseinstellungen.",
+        "ar": "إدارة الإعدادات المؤسسية الخاصة وإعدادات النشر."
+      }
+    },
+    {
+      "id": "nextcontribution",
+      "name": "NextContribution",
+      "github_url": "https://github.com/human-centered-computing/nextcontribution",
+      "visibility": "private",
+      "description": {
+        "en": "Evidence-based recording, review and attribution of ideas, effort and creative contributions.",
+        "tr": "Fikir, emek ve yaratıcı katkıların kanıtla kaydı, incelenmesi ve atfedilmesi.",
+        "de": "Beleggestützte Erfassung, Prüfung und Zuordnung von Ideen, Arbeit und kreativen Beiträgen.",
+        "ar": "توثيق الأفكار والجهد والإسهامات الإبداعية بالأدلة ومراجعتها ونسبها لأصحابها."
+      }
+    },
+    {
+      "id": "nextcouncil",
+      "name": "NextCouncil",
+      "github_url": "https://github.com/human-centered-computing/nextcouncil",
+      "visibility": "private",
+      "description": {
+        "en": "Independent human review and reasoned decision processes.",
+        "tr": "Bağımsız insan incelemesi ve gerekçeli karar süreçleri.",
+        "de": "Unabhängige menschliche Prüfung und begründete Entscheidungen.",
+        "ar": "المراجعة البشرية المستقلة وعمليات اتخاذ القرارات المعللة."
+      }
+    },
+    {
+      "id": "nextdata",
+      "name": "NextData",
+      "github_url": "https://github.com/human-centered-computing/nextdata",
+      "visibility": "private",
+      "description": {
+        "en": "Data ownership, schemas, quality, provenance and authorized sharing.",
+        "tr": "Veri sahipliği, şemalar, kalite, köken ve yetkili paylaşım.",
+        "de": "Dateneigentum, Schemata, Qualität, Herkunft und autorisierter Austausch.",
+        "ar": "ملكية البيانات والمخططات والجودة والمصدر والمشاركة المصرح بها."
+      }
+    },
+    {
+      "id": "nextdesign",
+      "name": "NextDesign",
+      "github_url": "https://github.com/human-centered-computing/nextdesign",
+      "visibility": "private",
+      "description": {
+        "en": "Shared, accessible and multilingual human-centered interface design.",
+        "tr": "Ortak, erişilebilir ve çok dilli insan merkezli arayüz tasarımı.",
+        "de": "Gemeinsame, barrierefreie und mehrsprachige menschenzentrierte Oberflächengestaltung.",
+        "ar": "تصميم واجهات مشتركة وقابلة للوصول ومتعددة اللغات تتمحور حول الإنسان."
+      }
+    },
+    {
+      "id": "nextdeveloper",
+      "name": "NextDeveloper",
+      "github_url": "https://github.com/human-centered-computing/nextdeveloper",
+      "visibility": "private",
+      "description": {
+        "en": "Supervised software development involving human and AI roles.",
+        "tr": "İnsan ve yapay zekâ rollerinin denetimli yazılım geliştirme süreçleri.",
+        "de": "Beaufsichtigte Softwareentwicklung mit menschlichen und KI-Rollen.",
+        "ar": "تطوير برمجيات تحت إشراف بأدوار بشرية وذكاء اصطناعي."
+      }
+    },
+    {
+      "id": "nextdevops",
+      "name": "NextDevOps",
+      "github_url": "https://github.com/human-centered-computing/nextdevops",
+      "visibility": "private",
+      "description": {
+        "en": "Reproducible builds, release preparation and operational continuity.",
+        "tr": "Tekrarlanabilir derleme, sürüm hazırlığı ve operasyonel süreklilik.",
+        "de": "Reproduzierbare Builds, Release-Vorbereitung und Betriebskontinuität.",
+        "ar": "بناء البرمجيات القابل للتكرار وإعداد الإصدارات واستمرارية التشغيل."
+      }
+    },
+    {
+      "id": "nextdocs",
+      "name": "NextDocs",
+      "github_url": "https://github.com/human-centered-computing/nextdocs",
+      "visibility": "private",
+      "description": {
+        "en": "Document creation, collaboration and revision history.",
+        "tr": "Belge oluşturma, ortak düzenleme ve sürüm geçmişi.",
+        "de": "Dokumenterstellung, Zusammenarbeit und Versionshistorie.",
+        "ar": "إنشاء الوثائق والتعاون وتاريخ المراجعات."
+      }
+    },
+    {
+      "id": "nextenergy",
+      "name": "NextEnergy",
+      "github_url": "https://github.com/human-centered-computing/nextenergy",
+      "visibility": "private",
+      "description": {
+        "en": "Energy generation, consumption and efficiency for campuses and farms.",
+        "tr": "Kampüs ve tarımda enerji üretimi, tüketimi ve verimlilik.",
+        "de": "Energieerzeugung, Verbrauch und Effizienz auf Campus und Höfen.",
+        "ar": "إنتاج الطاقة واستهلاكها وكفاءتها في الجامعات والمزارع."
+      }
+    },
+    {
+      "id": "nextethics",
+      "name": "NextEthics",
+      "github_url": "https://github.com/human-centered-computing/nextethics",
+      "visibility": "private",
+      "description": {
+        "en": "Translates human decisions into ethical rules and checks implementation.",
+        "tr": "İnsan kararlarının etik kurallara aktarılması ve uygulama denetimi.",
+        "de": "Überträgt menschliche Entscheidungen in ethische Regeln und prüft die Umsetzung.",
+        "ar": "تحويل القرارات البشرية إلى قواعد أخلاقية والتحقق من تنفيذها."
+      }
+    },
+    {
+      "id": "nextflow",
+      "name": "NextFlow",
+      "github_url": "https://github.com/human-centered-computing/nextflow",
+      "visibility": "private",
+      "description": {
+        "en": "Institutional workflows, waiting states and human decision points.",
+        "tr": "Kurumsal iş akışları, bekleme durumları ve insan karar noktaları.",
+        "de": "Institutionelle Arbeitsabläufe, Wartezustände und menschliche Entscheidungspunkte.",
+        "ar": "سير العمل المؤسسي وحالات الانتظار ونقاط القرار البشري."
+      }
+    },
+    {
+      "id": "nextform",
+      "name": "NextForm",
+      "github_url": "https://github.com/human-centered-computing/nextform",
+      "visibility": "private",
+      "description": {
+        "en": "Accessible forms, data validation and structured submissions.",
+        "tr": "Erişilebilir formlar, veri doğrulama ve yapılandırılmış başvurular.",
+        "de": "Barrierefreie Formulare, Datenvalidierung und strukturierte Einreichungen.",
+        "ar": "نماذج قابلة للوصول والتحقق من البيانات والطلبات المنظمة."
+      }
+    },
+    {
+      "id": "nextgeo",
+      "name": "NextGeo",
+      "github_url": "https://github.com/human-centered-computing/nextgeo",
+      "visibility": "private",
+      "description": {
+        "en": "Mapping, location, terrain and geospatial analysis services.",
+        "tr": "Haritalama, konum, arazi ve coğrafi analiz hizmetleri.",
+        "de": "Kartierung, Standort-, Gelände- und Geodatenanalyse.",
+        "ar": "خدمات الخرائط والموقع والتضاريس والتحليل الجغرافي."
+      }
+    },
+    {
+      "id": "nexthuman",
+      "name": "NextHuman",
+      "github_url": "https://github.com/human-centered-computing/nexthuman",
+      "visibility": "private",
+      "description": {
+        "en": "Human-centered AI architecture, benefit and risk assessment.",
+        "tr": "İnsan merkezli yapay zekâ mimarisi, insan yararı ve risk değerlendirmesi.",
+        "de": "Menschenzentrierte KI-Architektur sowie Nutzen- und Risikobewertung.",
+        "ar": "معمارية ذكاء اصطناعي متمحورة حول الإنسان وتقييم المنفعة والمخاطر."
+      }
+    },
+    {
+      "id": "nextid",
+      "name": "NextID",
+      "github_url": "https://github.com/human-centered-computing/nextid",
+      "visibility": "public",
+      "description": {
+        "en": "Shared authentication and secure access foundation.",
+        "tr": "Ortak kimlik doğrulama ve güvenli erişim altyapısı.",
+        "de": "Gemeinsame Authentifizierung und sichere Zugangsgrundlage.",
+        "ar": "بنية مشتركة للمصادقة والوصول الآمن."
+      }
+    },
+    {
+      "id": "nextintegration",
+      "name": "NextIntegration",
+      "github_url": "https://github.com/human-centered-computing/nextintegration",
+      "visibility": "private",
+      "description": {
+        "en": "External connectors and secure interoperable data exchange.",
+        "tr": "Dış sistem bağlantıları ve güvenli, uyumlu veri alışverişi.",
+        "de": "Externe Konnektoren und sicherer interoperabler Datenaustausch.",
+        "ar": "موصلات الأنظمة الخارجية وتبادل البيانات الآمن والقابل للتشغيل البيني."
+      }
+    },
+    {
+      "id": "nextiot",
+      "name": "NextIoT",
+      "github_url": "https://github.com/human-centered-computing/nextiot",
+      "visibility": "private",
+      "description": {
+        "en": "Device, sensor, telemetry and safe automation infrastructure.",
+        "tr": "Cihaz, sensör, telemetri ve güvenli otomasyon altyapısı.",
+        "de": "Infrastruktur für Geräte, Sensoren, Telemetrie und sichere Automatisierung.",
+        "ar": "بنية الأجهزة والمستشعرات والقياس عن بعد والأتمتة الآمنة."
+      }
+    },
+    {
+      "id": "nextknowledge",
+      "name": "NextKnowledge",
+      "github_url": "https://github.com/human-centered-computing/nextknowledge",
+      "visibility": "private",
+      "description": {
+        "en": "Institutional knowledge and guidance with traceable sources and revisions.",
+        "tr": "Kaynakları ve sürümleri izlenebilir kurumsal bilgi ve rehberlik.",
+        "de": "Institutionelles Wissen und Leitlinien mit nachvollziehbaren Quellen und Revisionen.",
+        "ar": "معرفة وإرشادات مؤسسية بمصادر ومراجعات قابلة للتتبع."
+      }
+    },
+    {
+      "id": "nextledger",
+      "name": "NextLedger",
+      "github_url": "https://github.com/human-centered-computing/nextledger",
+      "visibility": "private",
+      "description": {
+        "en": "Cryptographic evidence pilot for record integrity and revision history.",
+        "tr": "Kayıt bütünlüğü ve sürüm geçmişi için kriptografik kanıt pilotu.",
+        "de": "Pilot für kryptografische Nachweise zur Integrität und Versionshistorie von Aufzeichnungen.",
+        "ar": "مشروع تجريبي للأدلة التشفيرية على سلامة السجلات وتاريخ مراجعاتها."
+      }
+    },
+    {
+      "id": "nextlife",
+      "name": "NextLife",
+      "github_url": "https://github.com/human-centered-computing/nextlife",
+      "visibility": "private",
+      "description": {
+        "en": "Unifies human-centered digital services in one platform.",
+        "tr": "İnsan merkezli dijital hizmetleri ortak platformda birleştirir.",
+        "de": "Bündelt menschenzentrierte digitale Dienste auf einer Plattform.",
+        "ar": "يجمع الخدمات الرقمية المتمحورة حول الإنسان في منصة واحدة."
+      }
+    },
+    {
+      "id": "nextlife-framework",
+      "name": "NextLife Framework",
+      "github_url": "https://github.com/human-centered-computing/nextlife-framework",
+      "visibility": "private",
+      "description": {
+        "en": "Module responsibilities, architecture and integration standards.",
+        "tr": "Modüllerin sorumlulukları, mimarisi ve entegrasyon standartları.",
+        "de": "Modulverantwortlichkeiten, Architektur und Integrationsstandards.",
+        "ar": "مسؤوليات الوحدات ومعماريتها ومعايير التكامل."
+      }
+    },
+    {
+      "id": "nextlog",
+      "name": "NextLog",
+      "github_url": "https://github.com/human-centered-computing/nextlog",
+      "visibility": "private",
+      "description": {
+        "en": "Operational event and error logging and investigation.",
+        "tr": "İşlem ve hata kayıtları ile operasyonel olayların incelenmesi.",
+        "de": "Protokollierung und Untersuchung betrieblicher Ereignisse und Fehler.",
+        "ar": "تسجيل أحداث التشغيل والأخطاء والتحقيق فيها."
+      }
+    },
+    {
+      "id": "nextmessage",
+      "name": "NextMessage",
+      "github_url": "https://github.com/human-centered-computing/nextmessage",
+      "visibility": "private",
+      "description": {
+        "en": "Authorized internal messaging and communication.",
+        "tr": "Yetkilendirilmiş kurum içi mesaj ve iletişim süreçleri.",
+        "de": "Autorisierte interne Nachrichten und Kommunikation.",
+        "ar": "المراسلات والاتصالات الداخلية المصرح بها."
+      }
+    },
+    {
+      "id": "nextmonitor",
+      "name": "NextMonitor",
+      "github_url": "https://github.com/human-centered-computing/nextmonitor",
+      "visibility": "private",
+      "description": {
+        "en": "Service health, performance metrics and operational monitoring.",
+        "tr": "Hizmet sağlığı, performans göstergeleri ve operasyonel izleme.",
+        "de": "Dienstzustand, Leistungskennzahlen und Betriebsüberwachung.",
+        "ar": "صحة الخدمات ومؤشرات الأداء والمراقبة التشغيلية."
+      }
+    },
+    {
+      "id": "nextnotify",
+      "name": "NextNotify",
+      "github_url": "https://github.com/human-centered-computing/nextnotify",
+      "visibility": "private",
+      "description": {
+        "en": "Event and process notifications with user preferences.",
+        "tr": "Olay ve süreç bildirimleri ile kullanıcı tercihleri.",
+        "de": "Ereignis- und Prozessbenachrichtigungen mit Nutzereinstellungen.",
+        "ar": "إشعارات الأحداث والعمليات وفق تفضيلات المستخدم."
+      }
+    },
+    {
+      "id": "nextopensource",
+      "name": "NextOpenSource",
+      "github_url": "https://github.com/human-centered-computing/nextopensource",
+      "visibility": "public",
+      "description": {
+        "en": "Open-source components, licensing and reuse assessment.",
+        "tr": "Açık kaynak bileşenleri, lisanslar ve yeniden kullanım değerlendirmesi.",
+        "de": "Open-Source-Komponenten, Lizenzen und Wiederverwendungsbewertung.",
+        "ar": "مكونات المصادر المفتوحة والتراخيص وتقييم إعادة الاستخدام."
+      }
+    },
+    {
+      "id": "nextorg",
+      "name": "NextOrg",
+      "github_url": "https://github.com/human-centered-computing/nextorg",
+      "visibility": "private",
+      "description": {
+        "en": "Organizational structure, units, membership and responsibility relationships.",
+        "tr": "Kurumsal yapı, birimler, üyelik ve sorumluluk ilişkileri.",
+        "de": "Organisationsstruktur, Einheiten, Mitgliedschaften und Verantwortlichkeiten.",
+        "ar": "الهيكل التنظيمي والوحدات والعضوية وعلاقات المسؤولية."
+      }
+    },
+    {
+      "id": "nextperson",
+      "name": "NextPerson",
+      "github_url": "https://github.com/human-centered-computing/nextperson",
+      "visibility": "private",
+      "description": {
+        "en": "Authorized access to person-related information from source systems.",
+        "tr": "Kişiye ilişkin yetkili bilgilerin kaynaklarından sorgulanması.",
+        "de": "Autorisierte Abfrage personenbezogener Informationen aus Quellsystemen.",
+        "ar": "استعلام مصرح به عن معلومات الأشخاص من الأنظمة المصدرية."
+      }
+    },
+    {
+      "id": "nextproject",
+      "name": "NextProject",
+      "github_url": "https://github.com/human-centered-computing/nextproject",
+      "visibility": "private",
+      "description": {
+        "en": "Turns needs into institutional transformation projects and verifiable outcomes.",
+        "tr": "İhtiyaçlardan kurumsal dönüşüm projeleri ve doğrulanabilir sonuçlara ulaşma.",
+        "de": "Überführt Bedürfnisse in institutionelle Transformationsprojekte und überprüfbare Ergebnisse.",
+        "ar": "تحويل الاحتياجات إلى مشاريع تحول مؤسسي ونتائج قابلة للتحقق."
+      }
+    },
+    {
+      "id": "nextreport",
+      "name": "NextReport",
+      "github_url": "https://github.com/human-centered-computing/nextreport",
+      "visibility": "private",
+      "description": {
+        "en": "Reports and analytics with documented sources and limitations.",
+        "tr": "Kaynakları ve sınırları belirli rapor ve analiz çıktıları.",
+        "de": "Berichte und Analysen mit dokumentierten Quellen und Grenzen.",
+        "ar": "تقارير وتحليلات بمصادر وحدود موثقة."
+      }
+    },
+    {
+      "id": "nextresult",
+      "name": "NextResult",
+      "github_url": "https://github.com/human-centered-computing/nextresult",
+      "visibility": "private",
+      "description": {
+        "en": "Measures actual human benefit beyond task completion.",
+        "tr": "İşin tamamlanmasının ötesinde insanlara sağlanan gerçek faydanın ölçümü.",
+        "de": "Misst tatsächlichen menschlichen Nutzen über den Aufgabenabschluss hinaus.",
+        "ar": "قياس المنفعة الفعلية للإنسان بما يتجاوز إنجاز المهمة."
+      }
+    },
+    {
+      "id": "nextroadmap",
+      "name": "NextRoadmap",
+      "github_url": "https://github.com/human-centered-computing/nextroadmap",
+      "visibility": "private",
+      "description": {
+        "en": "Needs analysis, research, solution alternatives and project planning.",
+        "tr": "İhtiyaç analizi, araştırma, çözüm seçenekleri ve proje planlama.",
+        "de": "Bedarfsanalyse, Forschung, Lösungsalternativen und Projektplanung.",
+        "ar": "تحليل الاحتياجات والبحث وبدائل الحلول وتخطيط المشاريع."
+      }
+    },
+    {
+      "id": "nextrole",
+      "name": "NextRole",
+      "github_url": "https://github.com/human-centered-computing/nextrole",
+      "visibility": "private",
+      "description": {
+        "en": "Roles, authorization boundaries and separation of duties.",
+        "tr": "Görev, rol, yetki sınırları ve görev ayrılığı.",
+        "de": "Rollen, Berechtigungsgrenzen und Funktionstrennung.",
+        "ar": "الأدوار وحدود الصلاحيات والفصل بين المهام."
+      }
+    },
+    {
+      "id": "nextsearch",
+      "name": "NextSearch",
+      "github_url": "https://github.com/human-centered-computing/nextsearch",
+      "visibility": "private",
+      "description": {
+        "en": "Permission-aware institutional search and discovery.",
+        "tr": "Yetkilere duyarlı kurumsal arama ve bilgi keşfi.",
+        "de": "Berechtigungsbewusste institutionelle Suche und Recherche.",
+        "ar": "البحث المؤسسي واكتشاف المعلومات وفق الصلاحيات."
+      }
+    },
+    {
+      "id": "nextsecurity",
+      "name": "NextSecurity",
+      "github_url": "https://github.com/human-centered-computing/nextsecurity",
+      "visibility": "private",
+      "description": {
+        "en": "Independent security, functional and accessibility verification.",
+        "tr": "Bağımsız güvenlik, işlevsellik ve erişilebilirlik doğrulaması.",
+        "de": "Unabhängige Sicherheits-, Funktions- und Barrierefreiheitsprüfung.",
+        "ar": "التحقق المستقل من الأمن والوظائف وإمكانية الوصول."
+      }
+    },
+    {
+      "id": "nextshield",
+      "name": "NextShield",
+      "github_url": "https://github.com/human-centered-computing/nextshield",
+      "visibility": "private",
+      "description": {
+        "en": "Local sensitive-text masking pilot before AI sharing; human review required.",
+        "tr": "Yapay zekâya gönderilecek hassas metinlerde yerel maskeleme pilotu; insan kontrolü gerekir.",
+        "de": "Pilot zur lokalen Maskierung sensibler Texte vor KI-Nutzung; menschliche Prüfung erforderlich.",
+        "ar": "مشروع تجريبي لإخفاء النصوص الحساسة محلياً قبل مشاركتها مع الذكاء الاصطناعي؛ يتطلب مراجعة بشرية."
+      }
+    },
+    {
+      "id": "nextstorage",
+      "name": "NextStorage",
+      "github_url": "https://github.com/human-centered-computing/nextstorage",
+      "visibility": "private",
+      "description": {
+        "en": "Secure file and object storage, access and recovery.",
+        "tr": "Güvenli dosya ve nesne saklama, erişim ve kurtarma.",
+        "de": "Sichere Datei- und Objektspeicherung, Zugriff und Wiederherstellung.",
+        "ar": "تخزين آمن للملفات والكائنات والوصول إليها واستعادتها."
+      }
+    },
+    {
+      "id": "nextsupport",
+      "name": "NextSupport",
+      "github_url": "https://github.com/human-centered-computing/nextsupport",
+      "visibility": "private",
+      "description": {
+        "en": "User support and module guidance services.",
+        "tr": "Kullanıcı destek ve modüllere ilişkin rehberlik hizmetleri.",
+        "de": "Nutzerunterstützung und modulbezogene Hilfestellung.",
+        "ar": "خدمات دعم المستخدم والإرشاد بشأن الوحدات."
+      }
+    },
+    {
+      "id": "nexttask",
+      "name": "NextTask",
+      "github_url": "https://github.com/human-centered-computing/nexttask",
+      "visibility": "private",
+      "description": {
+        "en": "Task assignment, deadlines, responsibility and completion evidence.",
+        "tr": "Görev atama, süre, sorumluluk ve tamamlanma kanıtı.",
+        "de": "Aufgabenzuweisung, Fristen, Verantwortung und Abschlussnachweise.",
+        "ar": "إسناد المهام والمواعيد والمسؤولية وأدلة الإنجاز."
+      }
+    },
+    {
+      "id": "nextview",
+      "name": "NextView",
+      "github_url": "https://github.com/human-centered-computing/nextview",
+      "visibility": "private",
+      "description": {
+        "en": "Accessible multilingual interfaces and dashboards.",
+        "tr": "Erişilebilir, çok dilli arayüzler ve bilgi panoları.",
+        "de": "Barrierefreie mehrsprachige Oberflächen und Dashboards.",
+        "ar": "واجهات ولوحات معلومات متعددة اللغات وقابلة للوصول."
+      }
+    },
+    {
+      "id": "nextvision",
+      "name": "NextVision",
+      "github_url": "https://github.com/human-centered-computing/nextvision",
+      "visibility": "private",
+      "description": {
+        "en": "Reusable image enhancement, detection, tracking and video analysis.",
+        "tr": "Yeniden kullanılabilir görüntü iyileştirme, tespit, takip ve video analizi.",
+        "de": "Wiederverwendbare Bildverbesserung, Erkennung, Verfolgung und Videoanalyse.",
+        "ar": "تحسين الصور والكشف والتتبع وتحليل الفيديو القابل لإعادة الاستخدام."
+      }
+    },
+    {
+      "id": "nextvoice",
+      "name": "NextVoice",
+      "github_url": "https://github.com/human-centered-computing/nextvoice",
+      "visibility": "private",
+      "description": {
+        "en": "Makes individual concerns, ideas, objections and lived experience visible.",
+        "tr": "Bireysel sorun, öneri, itiraz ve insan deneyiminin görünür kılınması.",
+        "de": "Macht individuelle Anliegen, Ideen, Einwände und Erfahrungen sichtbar.",
+        "ar": "إظهار المشكلات والأفكار والاعتراضات والتجارب الفردية."
+      }
+    },
+    {
+      "id": "nextvote",
+      "name": "NextVote",
+      "github_url": "https://github.com/human-centered-computing/nextvote",
+      "visibility": "private",
+      "description": {
+        "en": "Group consultation, information gathering and authorized voting design.",
+        "tr": "Grup görüşü toplama, danışma ve yetkili oylama tasarımı.",
+        "de": "Gestaltung von Gruppenbefragung, Informationssammlung und autorisierten Abstimmungen.",
+        "ar": "تصميم المشاورات الجماعية وجمع الآراء والتصويت المصرح به."
+      }
+    },
+    {
+      "id": "nextwater",
+      "name": "NextWater",
+      "github_url": "https://github.com/human-centered-computing/nextwater",
+      "visibility": "private",
+      "description": {
+        "en": "Water resources, quality, consumption and irrigation management.",
+        "tr": "Su kaynakları, kalite, tüketim ve sulama yönetimi.",
+        "de": "Wasserressourcen, Qualität, Verbrauch und Bewässerungsmanagement.",
+        "ar": "إدارة الموارد المائية والجودة والاستهلاك والري."
+      }
+    },
+    {
+      "id": "pii-shield",
+      "name": "PII-Shield",
+      "github_url": "https://github.com/human-centered-computing/pii-shield",
+      "visibility": "public",
+      "description": {
+        "en": "Browser-based personal data masking; excluded from story links for now.",
+        "tr": "Tarayıcıda kişisel veri maskeleme çalışması; hikâyelerde şimdilik kullanılmayacak.",
+        "de": "Personendatenmaskierung im Browser; vorerst nicht mit Geschichten verknüpft.",
+        "ar": "إخفاء البيانات الشخصية في المتصفح؛ مستبعد حالياً من روابط القصص."
+      },
+      "exclude_from_stories": true
+    },
+    {
+      "id": "tapetum-framework",
+      "name": "Tapetum Framework",
+      "github_url": "https://github.com/human-centered-computing/tapetum-framework",
+      "visibility": "public",
+      "description": {
+        "en": "Research on low-light enhancement and inspectable visual processing.",
+        "tr": "Düşük ışıkta görüntü iyileştirme ve açıklanabilir görsel işleme araştırması.",
+        "de": "Forschung zur Schwachlichtverbesserung und nachvollziehbaren Bildverarbeitung.",
+        "ar": "بحث في تحسين الصور منخفضة الإضاءة ومعالجة الصور القابلة للفحص."
+      }
+    },
+    {
+      "id": "tapetum-sentinel",
+      "name": "Tapetum Sentinel",
+      "github_url": "https://github.com/human-centered-computing/tapetum-sentinel",
+      "visibility": "public",
+      "description": {
+        "en": "Drone and field image enhancement, object detection and evidence-based video analysis.",
+        "tr": "Drone ve saha görüntülerini iyileştirme, nesne tespiti ve kanıta dayalı video analizi.",
+        "de": "Verbesserung von Drohnen- und Feldaufnahmen, Objekterkennung und evidenzbasierte Videoanalyse.",
+        "ar": "تحسين صور الطائرات المسيرة والميدان وكشف الأجسام وتحليل الفيديو بالأدلة."
+      }
+    }
+  ],
+  "story_projects": {
+    "BRG-0001": [
+      "tapetum-sentinel",
+      "tapetum-framework",
+      "nextvision",
+      "nextgeo",
+      "nextdata",
+      "nextledger"
+    ],
+    "BRG-0002": [
+      "human-centered-universe"
+    ],
+    "BRG-0003": [
+      "nextarchive",
+      "nextknowledge",
+      "nextgeo",
+      "human-centered-universe"
+    ],
+    "BRG-0004": [
+      "human-centered-universe",
+      "nextknowledge",
+      "nextarchive"
+    ],
+    "BRG-0005": [
+      "nextknowledge",
+      "nextethics",
+      "nexthuman"
+    ],
+    "BRG-0006": [
+      "nextcontribution",
+      "nextledger",
+      "nextcouncil",
+      "nextagora"
+    ],
+    "BRG-0007": [
+      "nexthuman",
+      "nextethics",
+      "nextcouncil",
+      "nextvoice",
+      "nextshield"
+    ],
+    "BRG-0008": [
+      "nextresult",
+      "nextdata",
+      "nextreport",
+      "nextaudit"
+    ],
+    "BRG-0009": [
+      "nextarchive",
+      "nexthuman",
+      "human-centered-universe"
+    ],
+    "BRG-0010": [
+      "nextarchitecture",
+      "nexthumancenteredtransformationarchitect",
+      "nextagora"
+    ],
+    "BRG-0011": [
+      "nexthuman",
+      "nextai",
+      "nextknowledge",
+      "nextgeo",
+      "tapetum-framework"
+    ],
+    "BRG-0012": [
+      "human-centered-universe",
+      "nextagora",
+      "nextroadmap",
+      "nextarchitecture",
+      "nextcode"
+    ],
+    "BRG-0013": [
+      "nexthumancenteredtransformationarchitect",
+      "nextroadmap",
+      "nextproject",
+      "nextresult",
+      "nextcouncil"
+    ],
+    "BRG-0014": [
+      "human-centered-universe"
+    ],
+    "BRG-0015": [
+      "nexthumancenteredtransformationarchitect",
+      "nextknowledge",
+      "nextagora",
+      "nextai",
+      "nexthuman"
+    ],
+    "BRG-0016": [
+      "nextvoice",
+      "nextvote",
+      "nextproject",
+      "nextresult",
+      "nextroadmap",
+      "nextcouncil"
+    ],
+    "BRG-0017": [
+      "nextlife-framework",
+      "nextproject",
+      "nextcontribution",
+      "nextledger",
+      "nextresult",
+      "nextdeveloper",
+      "nextopensource"
+    ],
+    "BRG-0018": [
+      "nextgeo",
+      "nextknowledge",
+      "nextarchive",
+      "nextarticle",
+      "tapetum-sentinel"
+    ],
+    "BRG-0019": [
+      "nextlife",
+      "nextlife-framework",
+      "nextvoice",
+      "nextai",
+      "nextcouncil",
+      "nextproject",
+      "nextcontribution",
+      "nextresult",
+      "nextopensource"
+    ],
+    "BRG-0022": [
+      "nextorg",
+      "nextrole",
+      "nextvoice",
+      "nextethics"
+    ],
+    "BRG-0023": [
+      "nextform",
+      "nextflow",
+      "nextapproval",
+      "nextdata",
+      "nextresult"
+    ],
+    "BRG-0024": [
+      "nextagora",
+      "nextapproval",
+      "nexttask",
+      "nextresult",
+      "nextcontribution"
+    ],
+    "BRG-0025": [
+      "nextform",
+      "nextapproval",
+      "nextrole",
+      "nextethics"
+    ],
+    "BRG-0026": [
+      "nextresult",
+      "nextreport",
+      "nextcontribution",
+      "nextvoice"
+    ],
+    "COM-0001": [
+      "nextcouncil",
+      "nextethics",
+      "nexthuman",
+      "nextvoice"
+    ],
+    "COM-0002": [
+      "human-centered-universe",
+      "nextarchive",
+      "nextshield",
+      "nexthuman"
+    ],
+    "COM-0003": [
+      "nextshield",
+      "nextdata",
+      "nextcollect",
+      "nextknowledge",
+      "nextagora"
+    ],
+    "COM-0004": [
+      "nextopensource",
+      "nextcode",
+      "nextcontribution",
+      "nextledger",
+      "nextagora",
+      "nextroadmap"
+    ],
+    "COM-0005": [
+      "nexthuman",
+      "nextethics",
+      "nextcouncil",
+      "nextshield",
+      "nextrole",
+      "nextresult"
+    ],
+    "COM-0006": [
+      "human-centered-universe",
+      "nextcontribution",
+      "nextagora",
+      "nextdesign"
+    ],
+    "DRK-0001": [
+      "nextid",
+      "nextledger",
+      "nextarchive",
+      "nextcontribution",
+      "nextaudit"
+    ],
+    "HUM-0001": [
+      "tapetum-sentinel",
+      "tapetum-framework",
+      "nextvision",
+      "nexthuman"
+    ],
+    "HUM-0002": [
+      "nextai",
+      "nextshield",
+      "nextdocs",
+      "nextsearch",
+      "nextknowledge",
+      "nextaudit",
+      "nextcouncil"
+    ],
+    "HUM-0003": [
+      "nexthumancenteredtransformationarchitect",
+      "nextproject",
+      "nextresult",
+      "nextgeo",
+      "nextiot",
+      "nextenergy",
+      "nextwater",
+      "nextagro"
+    ],
+    "HUM-0004": [
+      "tapetum-sentinel",
+      "nextvision",
+      "nextiot",
+      "nextai",
+      "nexthuman",
+      "nextgeo"
+    ],
+    "HUM-0005": [
+      "nextproject",
+      "nextcontribution",
+      "nextledger",
+      "nextresult",
+      "nextvoice",
+      "nextshield",
+      "nextapproval"
+    ],
+    "HUM-0006": [
+      "nextai",
+      "nexthuman",
+      "nextaudit",
+      "nextsecurity",
+      "nextcouncil"
+    ],
+    "HUM-0007": [
+      "nexthumancenteredtransformationarchitect",
+      "nexthuman",
+      "nextai",
+      "nextknowledge",
+      "nextethics"
+    ],
+    "HUM-0008": [
+      "nextperson",
+      "nextdata",
+      "nextresult",
+      "nextreport",
+      "nextvoice"
+    ],
+    "HUM-0009": [
+      "nextcontribution",
+      "nextledger",
+      "nextvoice",
+      "nextcouncil",
+      "nextethics"
+    ],
+    "HUM-0010": [
+      "nextresult",
+      "nexthuman",
+      "nextai",
+      "nextcouncil",
+      "nextaudit",
+      "nextroadmap"
+    ],
+    "HUM-0011": [
+      "nexthuman",
+      "nextai",
+      "nextcouncil",
+      "human-centered-review-council",
+      "nextethics",
+      "nextid",
+      "nextshield"
+    ],
+    "LGT-0001": [
+      "nexthuman",
+      "nextethics",
+      "nextvoice",
+      "nextresult",
+      "nextshield"
+    ],
+    "WRK-0001": [
+      "nextflow",
+      "nextapproval",
+      "nextvoice",
+      "nextresult",
+      "nextcontribution",
+      "nextledger",
+      "nextshield"
+    ],
+    "WRK-0002": [
+      "nextorg",
+      "nextrole",
+      "nextvoice"
+    ],
+    "WRK-0003": [
+      "nextvoice",
+      "nextmessage",
+      "nextagora"
+    ],
+    "WRK-0004": [
+      "nextdocs",
+      "nextarchive",
+      "nextcontribution",
+      "nextledger"
+    ],
+    "WRK-0005": [
+      "nextform",
+      "nextdocs",
+      "nextvoice",
+      "nextresult"
+    ],
+    "WRK-0006": [
+      "nextapproval",
+      "nextdocs",
+      "nextrole",
+      "nextaudit"
+    ],
+    "WRK-0007": [
+      "nextrole",
+      "nextorg",
+      "nextcontribution",
+      "nextledger",
+      "nextvoice"
+    ],
+    "WRK-0008": [
+      "nextagora",
+      "nextcontribution",
+      "nextledger",
+      "nextresult",
+      "nextproject"
+    ],
+    "WRK-0009": [
+      "nextcontribution",
+      "nextledger",
+      "nextdocs",
+      "nextaudit"
+    ],
+    "WRK-0010": [
+      "nextcontribution",
+      "nextledger",
+      "nextreport",
+      "nextvoice"
+    ],
+    "WRK-0011": [
+      "nextorg",
+      "nextrole",
+      "nextvoice",
+      "nextresult"
+    ],
+    "WRK-0012": [
+      "nextflow",
+      "nexttask",
+      "nextnotify",
+      "nextresult"
+    ],
+    "WRK-0013": [
+      "nextform",
+      "nextflow",
+      "nextvoice",
+      "nextresult",
+      "nextsupport"
+    ],
+    "WRK-0014": [
+      "nextvoice",
+      "nextresult",
+      "nextethics",
+      "nexthumancenteredtransformationarchitect"
+    ],
+    "WRK-0015": [
+      "nexttask",
+      "nextaudit",
+      "nextethics",
+      "nextresult"
+    ],
+    "WRK-0016": [
+      "nextknowledge",
+      "nextflow",
+      "nextsupport",
+      "nextvoice"
+    ],
+    "WRK-0017": [
+      "nextcontribution",
+      "nextledger",
+      "nextdocs"
+    ],
+    "WRK-0018": [
+      "nextresult",
+      "nextvoice",
+      "nextaudit",
+      "nextreport"
+    ],
+    "WRK-0019": [
+      "nextresult",
+      "nextreport",
+      "nextcontribution",
+      "nextvoice"
+    ],
+    "WRK-0020": [
+      "nextlog",
+      "nextaudit",
+      "nextsupport",
+      "nextsecurity",
+      "nextledger"
+    ],
+    "WRK-0021": [
+      "nextcontribution",
+      "nextknowledge",
+      "nextvoice",
+      "nextarchive"
+    ],
+    "WRK-0022": [
+      "nexttask",
+      "nextknowledge",
+      "nextcontribution",
+      "nextdocs"
+    ],
+    "WRK-0023": [
+      "nextcontribution",
+      "nextledger",
+      "nextaudit"
+    ],
+    "WRK-0024": [
+      "nexttask",
+      "nextproject",
+      "nextresult",
+      "nextcontribution"
+    ],
+    "WRK-0025": [
+      "nextvoice",
+      "nextethics",
+      "nextagora",
+      "nextcouncil"
+    ],
+    "WRK-0026": [
+      "nextresult",
+      "nextflow",
+      "nextvoice",
+      "nextreport"
+    ],
+    "WRK-0027": [
+      "nextvoice",
+      "nextethics",
+      "nexthumancenteredtransformationarchitect"
+    ],
+    "WRK-0028": [
+      "nextcontribution",
+      "nextarchive",
+      "nextknowledge",
+      "nextledger"
+    ],
+    "WRK-0029": [
+      "nextcontribution",
+      "nextledger",
+      "nextdocs",
+      "nextaudit"
+    ],
+    "WRK-0030": [
+      "nextresult",
+      "nextvoice",
+      "nextcontribution",
+      "nextledger",
+      "nextaudit"
+    ]
+  }
+}

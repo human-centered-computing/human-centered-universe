@@ -132,6 +132,6 @@
   "import_too_large": "Yolculuk dosyası en fazla 1 MB olabilir.",
   "import_replace_warning": "Onayladığınızda bu cihazdaki mevcut yolculuk verileri değiştirilir.",
   "story_projects_heading": "İlgili Bilişim Projeleri",
-  "story_projects_description": "Bu hikâyeyle bağlantılı açık kaynak bilişim çalışmalarını inceleyin.",
+  "story_projects_description": "Bu hikâyeyle bağlantılı bilişim projelerini inceleyin. Özel depolar erişim yetkisi gerektirir.",
   "open_github_project": "GitHub'da Aç"
 }

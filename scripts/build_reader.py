@@ -1,5 +1,6 @@
 from pathlib import Path
 import json, shutil, hashlib, os
+from project_catalog import load_catalog, story_projects
 from datetime import datetime, timezone
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,6 +101,7 @@ def read_story_record(meta_path: Path):
     }
 
 records = [read_story_record(p) for p in STORIES.rglob("meta.json")]
+project_catalog = load_catalog(ROOT, {rec["meta"]["id"] for rec in records})
 
 registry_stories = []
 for rec in records:
@@ -145,6 +147,7 @@ for rec in records:
             languages.add(content_file.stem)
 
     entry = migrate_legacy_terms(dict(meta))
+    entry["projects"] = story_projects(meta, project_catalog)
     entry["content"] = content
     if meta.get("id") == "HUM-0009":
         if objection_scene.get("story_id") != meta["id"] or objection_scene.get("source_revision") != meta.get("revision", {}).get("version"):
