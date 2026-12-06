@@ -123,16 +123,6 @@
         "de": "Ein Entwurf zur Wirkungsbewertung, der fragt, ob abgeschlossene Arbeit Menschen tatsächlich nützt. Privates Repository; Zugriff erforderlich.",
         "ar": "تصميم لتقييم الأثر يسأل عمّا إذا كان إنجاز العمل يحقق فائدة حقيقية للناس. مستودع خاص؛ يتطلب صلاحية وصول."
       }
-    },
-    {
-      "name": "PII-Shield",
-      "github_url": "https://github.com/human-centered-computing/pii-shield",
-      "description": {
-        "tr": "Belgelerdeki kişisel verileri yapay zekâ araçlarına göndermeden önce tarayıcıda maskeleyen açık kaynak uygulama.",
-        "en": "Open-source app that masks personal data in documents inside the browser before sharing with AI tools.",
-        "de": "Open-Source-App, die personenbezogene Daten in Dokumenten vor der KI-Nutzung im Browser maskiert.",
-        "ar": "تطبيق مفتوح المصدر يخفي البيانات الشخصية داخل المتصفح قبل مشاركة المستندات مع أدوات الذكاء الاصطناعي."
-      }
     }
   ]
 }
