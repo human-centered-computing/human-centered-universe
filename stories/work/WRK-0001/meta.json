@@ -82,5 +82,57 @@
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
     }
-  }
+  },
+  "projects": [
+    {
+      "name": "NextFlow",
+      "github_url": "https://github.com/human-centered-computing/nextflow",
+      "description": {
+        "tr": "Kurumsal işlemlerin adımlarını, bekleme durumlarını ve insan karar noktalarını tasarlayan iş akışı modülü. Özel depo; erişim yetkisi gerekir.",
+        "en": "A workflow module for designing process steps, waiting states, and human decision points. Private repository; access required.",
+        "de": "Workflow-Modul zur Gestaltung von Prozessschritten, Wartezuständen und menschlichen Entscheidungen. Privates Repository; Zugriff erforderlich.",
+        "ar": "وحدة لتصميم خطوات سير العمل وحالات الانتظار ونقاط القرار البشري. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "NextApproval",
+      "github_url": "https://github.com/human-centered-computing/nextapproval",
+      "description": {
+        "tr": "Onay taleplerinde kimin, neyi ve hangi gerekçeyle onayladığının izlenebilirliğini hedefler. Özel depo; erişim yetkisi gerekir.",
+        "en": "Designed to trace who approves what, under which authority, and for what reason. Private repository; access required.",
+        "de": "Soll nachvollziehbar machen, wer was mit welcher Befugnis und Begründung genehmigt. Privates Repository; Zugriff erforderlich.",
+        "ar": "يهدف إلى تتبع من يوافق على ماذا وبأي صلاحية ولأي سبب. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "NextVoice",
+      "github_url": "https://github.com/human-centered-computing/nextvoice",
+      "description": {
+        "tr": "İnsanların sorun, itiraz ve önerilerini görünür kılan geri bildirim ve katılım çalışması. Özel depo; erişim yetkisi gerekir.",
+        "en": "A feedback and participation project for making people's problems, objections, and ideas visible. Private repository; access required.",
+        "de": "Ein Feedback- und Beteiligungsprojekt, das Probleme, Einwände und Ideen von Menschen sichtbar macht. Privates Repository; Zugriff erforderlich.",
+        "ar": "مشروع للملاحظات والمشاركة يجعل مشكلات الناس واعتراضاتهم وأفكارهم مرئية. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "NextResult",
+      "github_url": "https://github.com/human-centered-computing/nextresult",
+      "description": {
+        "tr": "İşlemin bitmesiyle insanlara sağlanan gerçek faydanın aynı şey olup olmadığını sorgulayan etki değerlendirme tasarımı. Özel depo; erişim yetkisi gerekir.",
+        "en": "An impact-assessment design asking whether completed work actually benefits people. Private repository; access required.",
+        "de": "Ein Entwurf zur Wirkungsbewertung, der fragt, ob abgeschlossene Arbeit Menschen tatsächlich nützt. Privates Repository; Zugriff erforderlich.",
+        "ar": "تصميم لتقييم الأثر يسأل عمّا إذا كان إنجاز العمل يحقق فائدة حقيقية للناس. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "PII-Shield",
+      "github_url": "https://github.com/human-centered-computing/pii-shield",
+      "description": {
+        "tr": "Belgelerdeki kişisel verileri yapay zekâ araçlarına göndermeden önce tarayıcıda maskeleyen açık kaynak uygulama.",
+        "en": "Open-source app that masks personal data in documents inside the browser before sharing with AI tools.",
+        "de": "Open-Source-App, die personenbezogene Daten in Dokumenten vor der KI-Nutzung im Browser maskiert.",
+        "ar": "تطبيق مفتوح المصدر يخفي البيانات الشخصية داخل المتصفح قبل مشاركة المستندات مع أدوات الذكاء الاصطناعي."
+      }
+    }
+  ]
 }
