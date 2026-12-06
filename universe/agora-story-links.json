@@ -1,7 +1,7 @@
 {
   "schema": "nextagora-story-links.v1",
   "source_repository": "human-centered-computing/nextagora",
-  "source_revision": "638baaf3a34948709187c4653874c28343406885",
+  "source_revision": "36639da82e846c720e3ffdd449fb25b485af8b43",
   "topics": [
     {
       "id": "effort",
@@ -211,16 +211,16 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/effort-and-contribution/governance/README.md",
-          "tr": "NextDiscussion/effort-and-contribution/governance/README.tr.md",
-          "de": "NextDiscussion/effort-and-contribution/governance/README.de.md",
-          "ar": "NextDiscussion/effort-and-contribution/governance/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/README.ar.md"
         },
         "research": {
-          "en": "NextResearch/institutional-governance/README.md",
-          "tr": "NextResearch/institutional-governance/README.tr.md",
-          "de": "NextResearch/institutional-governance/README.de.md",
-          "ar": "NextResearch/institutional-governance/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/research/README.ar.md"
         }
       }
     },
@@ -240,13 +240,16 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/README.ar.md"
         },
         "research": {
-          "en": "NextResearch/digital-and-ai-governance/README.md",
-          "tr": "NextResearch/digital-and-ai-governance/README.tr.md",
-          "de": "NextResearch/digital-and-ai-governance/README.de.md",
-          "ar": "NextResearch/digital-and-ai-governance/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/digital-and-ai-governance/research/README.ar.md"
         }
       }
     },
@@ -266,16 +269,16 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/participatory-governance/README.md",
-          "tr": "NextDiscussion/participatory-governance/README.tr.md",
-          "de": "NextDiscussion/participatory-governance/README.de.md",
-          "ar": "NextDiscussion/participatory-governance/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/README.ar.md"
         },
         "research": {
-          "en": "NextResearch/participatory-governance/README.md",
-          "tr": "NextResearch/participatory-governance/README.tr.md",
-          "de": "NextResearch/participatory-governance/README.de.md",
-          "ar": "NextResearch/participatory-governance/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/participatory-governance/research/README.ar.md"
         },
         "article": {
           "en": "NextArticle/participatory-governance-to-institutional-transformation/README.md",
@@ -301,14 +304,16 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md",
-          "tr": "NextDiscussion/participatory-governance/transparency-confidentiality-paradox.tr.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/README.ar.md"
         },
         "research": {
-          "en": "NextResearch/transparency-confidentiality-paradox/README.md",
-          "tr": "NextResearch/transparency-confidentiality-paradox/README.tr.md",
-          "de": "NextResearch/transparency-confidentiality-paradox/README.de.md",
-          "ar": "NextResearch/transparency-confidentiality-paradox/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/transparency-confidentiality-paradox/research/README.ar.md"
         }
       }
     },
@@ -357,16 +362,16 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/next-ethics/README.md",
-          "tr": "NextDiscussion/next-ethics/README.tr.md",
-          "de": "NextDiscussion/next-ethics/README.de.md",
-          "ar": "NextDiscussion/next-ethics/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.ar.md"
         },
         "research": {
-          "en": "NextResearch/data-ethics/README.md",
-          "tr": "NextResearch/data-ethics/README.tr.md",
-          "de": "NextResearch/data-ethics/README.de.md",
-          "ar": "NextResearch/data-ethics/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/data-ethics/research/README.ar.md"
         }
       }
     },
@@ -386,7 +391,7 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals"
+          "en": "NextDiscussion/human-centered-transformation-architecture/data-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals"
         },
         "research": {
           "en": "NextResearch/individual-approvals/README.md",
@@ -617,10 +622,10 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md",
-          "tr": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.tr.md",
-          "de": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.de.md",
-          "ar": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.ar.md"
         }
       }
     },
@@ -640,10 +645,197 @@
       },
       "sources": {
         "discussion": {
-          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.md",
-          "tr": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.tr.md",
-          "de": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.de.md",
-          "ar": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.ar.md"
+          "en": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/governance/institutional-governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "law",
+      "title": {
+        "en": "Human-Centered Law",
+        "tr": "İnsan Merkezli Hukuk",
+        "de": "Menschenzentriertes Recht",
+        "ar": "القانون المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Understand rights, access reliable help and contest decisions.",
+        "tr": "Hakları anlamak, güvenilir yardıma erişmek ve kararlara itiraz edebilmek.",
+        "de": "Rechte verstehen, verlässliche Hilfe finden und Entscheidungen anfechten.",
+        "ar": "فهم الحقوق والوصول إلى المساعدة الموثوقة والطعن في القرارات."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-law/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "politics",
+      "title": {
+        "en": "Human-Centered Politics",
+        "tr": "İnsan Merkezli Siyaset",
+        "de": "Menschenzentrierte Politik",
+        "ar": "السياسة المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Local policy, fair agenda-setting and accountable participation.",
+        "tr": "Yerel siyaset, adil gündem oluşturma ve hesap verebilir katılım.",
+        "de": "Lokale Politik, faire Themensetzung und verantwortliche Beteiligung.",
+        "ar": "السياسة المحلية وتحديد الأولويات العادل والمشاركة الخاضعة للمساءلة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-politics/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "environment",
+      "title": {
+        "en": "Human-Centered Environment and Climate",
+        "tr": "İnsan Merkezli Çevre ve İklim",
+        "de": "Menschenzentrierte Umwelt und Klima",
+        "ar": "البيئة والمناخ المتمحوران حول الإنسان"
+      },
+      "description": {
+        "en": "Climate adaptation, water and energy choices and their human effects.",
+        "tr": "İklim uyumu, su ve enerji tercihleri ve insanlara etkileri.",
+        "de": "Klimaanpassung, Wasser- und Energieentscheidungen und ihre Auswirkungen.",
+        "ar": "التكيف المناخي وخيارات المياه والطاقة وآثارها على الإنسان."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-environment-and-climate/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-environment-and-climate/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-environment-and-climate/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-environment-and-climate/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "social-services",
+      "title": {
+        "en": "Human-Centered Social Services",
+        "tr": "İnsan Merkezli Sosyal Hizmetler",
+        "de": "Menschenzentrierte soziale Dienste",
+        "ar": "الخدمات الاجتماعية المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Design accessible support with people seeking assistance.",
+        "tr": "Yardım arayan insanlarla birlikte erişilebilir destek tasarlama.",
+        "de": "Zugängliche Unterstützung mit Hilfesuchenden gestalten.",
+        "ar": "تصميم دعم يسهل الوصول إليه مع الأشخاص المحتاجين للمساعدة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-social-services/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "social",
+      "title": {
+        "en": "Human-Centered Social",
+        "tr": "İnsan Merkezli Sosyal Katılım",
+        "de": "Menschenzentrierte soziale Beteiligung",
+        "ar": "المشاركة الاجتماعية المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Collect social feedback without confusing popularity with evidence.",
+        "tr": "Popülerliği kanıtla karıştırmadan sosyal geri bildirim toplama.",
+        "de": "Soziale Rückmeldungen sammeln, ohne Popularität mit Evidenz zu verwechseln.",
+        "ar": "جمع الملاحظات الاجتماعية دون الخلط بين الشعبية والأدلة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-social/README.md",
+          "tr": "NextDiscussion/human-centered-social/README.tr.md",
+          "de": "NextDiscussion/human-centered-social/README.de.md",
+          "ar": "NextDiscussion/human-centered-social/README.ar.md"
+        },
+        "research": {
+          "en": "NextDiscussion/human-centered-social/RESEARCH-AND-PILOT.md"
+        }
+      }
+    },
+    {
+      "id": "emotion",
+      "title": {
+        "en": "Emotion, Relationship and Human Meaning",
+        "tr": "Duygular, İlişki ve İnsani Anlam",
+        "de": "Emotion, Beziehung und menschlicher Sinn",
+        "ar": "المشاعر والعلاقات والمعنى الإنساني"
+      },
+      "description": {
+        "en": "Story-derived open inquiry: how do emotions become meaningful through human relationships?",
+        "tr": "Hikâyeden doğan açık soru: duygular insan ilişkileri içinde nasıl anlam kazanır?",
+        "de": "Aus Geschichten abgeleitete offene Frage: Wie gewinnen Emotionen in Beziehungen Bedeutung?",
+        "ar": "سؤال مفتوح مستمد من القصص: كيف تكتسب المشاعر معناها عبر العلاقات الإنسانية؟"
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/story-based-inquiry/emotion-and-relationship/README.md",
+          "tr": "NextDiscussion/story-based-inquiry/emotion-and-relationship/README.tr.md",
+          "de": "NextDiscussion/story-based-inquiry/emotion-and-relationship/README.de.md",
+          "ar": "NextDiscussion/story-based-inquiry/emotion-and-relationship/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "memory",
+      "title": {
+        "en": "Memory, Identity and Uncertainty",
+        "tr": "Hafıza, Kimlik ve Belirsizlik",
+        "de": "Erinnerung, Identität und Unsicherheit",
+        "ar": "الذاكرة والهوية وعدم اليقين"
+      },
+      "description": {
+        "en": "Story-derived open inquiry into memory, identity, narrative and evidence.",
+        "tr": "Hikâyeden doğan hafıza, kimlik, anlatı ve kanıt sorgulaması.",
+        "de": "Aus Geschichten abgeleitete Frage nach Erinnerung, Identität, Erzählung und Evidenz.",
+        "ar": "تساؤل مستمد من القصص حول الذاكرة والهوية والسرد والأدلة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/story-based-inquiry/memory-identity-uncertainty/README.md",
+          "tr": "NextDiscussion/story-based-inquiry/memory-identity-uncertainty/README.tr.md",
+          "de": "NextDiscussion/story-based-inquiry/memory-identity-uncertainty/README.de.md",
+          "ar": "NextDiscussion/story-based-inquiry/memory-identity-uncertainty/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "finite-time",
+      "title": {
+        "en": "Finite Time and Human Agency",
+        "tr": "Sınırlı Zaman ve İnsan İradesi",
+        "de": "Begrenzte Zeit und menschliche Handlungsfreiheit",
+        "ar": "الزمن المحدود والإرادة الإنسانية"
+      },
+      "description": {
+        "en": "Story-derived open inquiry: what does finite time mean for attention, freedom and responsibility?",
+        "tr": "Hikâyeden doğan açık soru: sınırlı zaman dikkat, özgürlük ve sorumluluk için ne ifade eder?",
+        "de": "Aus Geschichten abgeleitete offene Frage: Was bedeutet begrenzte Zeit für Aufmerksamkeit, Freiheit und Verantwortung?",
+        "ar": "سؤال مفتوح من القصص: ماذا يعني الزمن المحدود للانتباه والحرية والمسؤولية؟"
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/story-based-inquiry/finite-time-and-human-agency/README.md",
+          "tr": "NextDiscussion/story-based-inquiry/finite-time-and-human-agency/README.tr.md",
+          "de": "NextDiscussion/story-based-inquiry/finite-time-and-human-agency/README.de.md",
+          "ar": "NextDiscussion/story-based-inquiry/finite-time-and-human-agency/README.ar.md"
         }
       }
     }
@@ -785,6 +977,14 @@
       {
         "topic": "architecture",
         "relation": "thematic"
+      },
+      {
+        "topic": "politics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "social",
+        "relation": "thematic"
       }
     ],
     "BRG-0017": [
@@ -846,6 +1046,10 @@
       },
       {
         "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "politics",
         "relation": "thematic"
       }
     ],
@@ -933,6 +1137,10 @@
       {
         "topic": "verification",
         "relation": "thematic"
+      },
+      {
+        "topic": "social",
+        "relation": "thematic"
       }
     ],
     "COM-0004": [
@@ -987,6 +1195,10 @@
       {
         "topic": "effort",
         "relation": "thematic"
+      },
+      {
+        "topic": "social",
+        "relation": "thematic"
       }
     ],
     "DRK-0001": [
@@ -1037,6 +1249,10 @@
       {
         "topic": "ethics",
         "relation": "thematic"
+      },
+      {
+        "topic": "law",
+        "relation": "thematic"
       }
     ],
     "HUM-0003": [
@@ -1066,6 +1282,14 @@
       },
       {
         "topic": "education",
+        "relation": "thematic"
+      },
+      {
+        "topic": "environment",
+        "relation": "thematic"
+      },
+      {
+        "topic": "social-services",
         "relation": "thematic"
       }
     ],
@@ -1115,6 +1339,10 @@
       {
         "topic": "health",
         "relation": "thematic"
+      },
+      {
+        "topic": "social-services",
+        "relation": "thematic"
       }
     ],
     "HUM-0006": [
@@ -1160,6 +1388,10 @@
       },
       {
         "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "social-services",
         "relation": "thematic"
       }
     ],
@@ -1700,6 +1932,42 @@
       },
       {
         "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0002": [
+      {
+        "topic": "emotion",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0014": [
+      {
+        "topic": "emotion",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0003": [
+      {
+        "topic": "memory",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0004": [
+      {
+        "topic": "memory",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0002": [
+      {
+        "topic": "memory",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0009": [
+      {
+        "topic": "finite-time",
         "relation": "thematic"
       }
     ]
