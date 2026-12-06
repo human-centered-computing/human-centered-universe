@@ -71,6 +71,13 @@ def verify(root):
                 "invalid weight: " + story["id"])
         require(sum(weights.values()) == 100, "center total is not 100: " + story["id"])
 
+    if (root / "universe/agora-story-links.json").is_file():
+        from agora_catalog import load_agora_catalog, story_agora_topics
+        agora = load_agora_catalog(root)
+        for sid in expected:
+            require(actual[sid].get("agora_topics") == story_agora_topics(sid, agora),
+                    "built Agora topics differ from catalogue: " + sid)
+
     parser = Assets()
     parser.feed((site / "index.html").read_text(encoding="utf-8"))
     require(parser.scripts, "no runtime scripts")

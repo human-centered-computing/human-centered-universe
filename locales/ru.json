@@ -133,5 +133,13 @@
   "import_replace_warning": "После подтверждения текущие данные пути на этом устройстве будут заменены.",
   "story_projects_heading": "Связанные программные проекты",
   "story_projects_description": "Изучите вычислительные проекты, связанные с этой историей. Для закрытых репозиториев требуется доступ.",
-  "open_github_project": "Открыть на GitHub"
+  "open_github_project": "Открыть на GitHub",
+  "story_agora_heading": "Связанные идеи и обсуждения — NextAgora",
+  "story_agora_description": "Изучите связанные идеи, обсуждения и исследования. NextAgora требует доступа; тематические связи являются редакционными сопоставлениями, а не доказательством происхождения.",
+  "agora_source_discussion": "Обсуждение",
+  "agora_source_idea": "Идея",
+  "agora_source_research": "Исследование",
+  "agora_source_article": "Статья",
+  "agora_documented": "Документированная связь",
+  "agora_thematic": "Тематическая связь"
 }

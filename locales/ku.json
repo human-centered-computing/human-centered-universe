@@ -133,5 +133,13 @@
   "import_replace_warning": "Piştrastkirin daneyên rêwîtiya heyî li ser vê amûrê diguherîne.",
   "story_projects_heading": "Projeyên nermalavê yên têkildar",
   "story_projects_description": "Projeyên bilişimê yên girêdayî vê çîrokê bibîne. Depoyên taybet destûra gihîştinê dixwazin.",
-  "open_github_project": "Li GitHubê veke"
+  "open_github_project": "Li GitHubê veke",
+  "story_agora_heading": "Raman û nîqaşên têkildar — NextAgora",
+  "story_agora_description": "Raman, nîqaş û lêkolînên têkildar bibîne. NextAgora destûra gihîştinê dixwaze; girêdanên tematîk têkiliyên edîtorî ne, ne delîla eslê.",
+  "agora_source_discussion": "Nîqaş",
+  "agora_source_idea": "Raman",
+  "agora_source_research": "Lêkolîn",
+  "agora_source_article": "Gotar",
+  "agora_documented": "Girêdana belgekirî",
+  "agora_thematic": "Girêdana tematîk"
 }

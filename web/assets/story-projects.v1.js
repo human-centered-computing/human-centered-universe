@@ -49,5 +49,48 @@
       escapeHtml(translate("story_projects_description", "Explore the open-source software connected to this story.")) +
       '</p><div class="story-project-list">' + cards.join("") + '</div></section>';
   }
-  window.HCUStoryProjects = Object.freeze({ normalizeGitHubRepoUrl, renderStoryProjects });
+  function normalizeAgoraUrl(value) {
+    if (typeof value !== "string") return null;
+    try {
+      const url = new URL(value);
+      if (url.protocol !== "https:" || url.hostname !== "github.com" ||
+          url.username || url.password || url.port || url.search) return null;
+      const prefix = "/human-centered-computing/nextagora/blob/main/";
+      if (!url.pathname.startsWith(prefix) ||
+          !/^Next(?:Discussion|Ideas|Research|Article)\/(?:[A-Za-z0-9_-]+\/)*[A-Za-z0-9_.-]+\.md$/.test(url.pathname.slice(prefix.length)) ||
+          (url.hash && !/^#[a-z0-9-]+$/.test(url.hash))) return null;
+      return url.href;
+    } catch { return null; }
+  }
+  function renderStoryAgora(story, language, translate, escapeHtml) {
+    if (!Array.isArray(story?.agora_topics)) return "";
+    const seen = new Set();
+    const cards = [];
+    const kinds = {discussion: "Discussion", idea: "Idea", research: "Research", article: "Article"};
+    for (const topic of story.agora_topics) {
+      if (!topic || !topic.id || seen.has(topic.id)) continue;
+      const name = localized(topic.title, language);
+      if (!name) continue;
+      const links = [];
+      for (const [kind, fallback] of Object.entries(kinds)) {
+        const url = normalizeAgoraUrl(localized(topic.sources?.[kind], language));
+        if (url) links.push('<a href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer">' +
+          escapeHtml(translate("agora_source_" + kind, fallback)) + ' ↗</a>');
+      }
+      if (!links.length) continue;
+      seen.add(topic.id);
+      const relation = topic.relation === "documented" ?
+        translate("agora_documented", "Documented link") : translate("agora_thematic", "Thematic link");
+      cards.push('<div class="story-project-link"><span class="story-project-body"><strong>' +
+        escapeHtml(name) + '</strong><small>' + escapeHtml(localized(topic.description, language)) +
+        '</small><small>' + escapeHtml(relation) + '</small></span><span class="story-project-action">' +
+        links.join(" · ") + '</span></div>');
+    }
+    if (!cards.length) return "";
+    return '<section class="story-projects" aria-labelledby="story-agora-heading"><h2 id="story-agora-heading">' +
+      escapeHtml(translate("story_agora_heading", "Related ideas and discussions — NextAgora")) +
+      '</h2><p>' + escapeHtml(translate("story_agora_description", "Explore the related ideas, discussions and research. NextAgora requires access; thematic links are editorial associations, not proof of origin.")) +
+      '</p><div class="story-project-list">' + cards.join("") + '</div></section>';
+  }
+  window.HCUStoryProjects = Object.freeze({ normalizeGitHubRepoUrl, renderStoryProjects, normalizeAgoraUrl, renderStoryAgora });
 })();

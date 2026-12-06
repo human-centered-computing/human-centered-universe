@@ -133,5 +133,13 @@
   "import_replace_warning": "Confirming replaces the current journey data on this device.",
   "story_projects_heading": "Related software projects",
   "story_projects_description": "Explore computing projects connected to this story. Private repositories require access.",
-  "open_github_project": "Open on GitHub"
+  "open_github_project": "Open on GitHub",
+  "story_agora_heading": "Related ideas and discussions — NextAgora",
+  "story_agora_description": "Explore related ideas, discussions and research. NextAgora requires access; thematic links are editorial associations, not proof of origin.",
+  "agora_source_discussion": "Discussion",
+  "agora_source_idea": "Idea",
+  "agora_source_research": "Research",
+  "agora_source_article": "Article",
+  "agora_documented": "Documented link",
+  "agora_thematic": "Thematic link"
 }

@@ -133,5 +133,13 @@
   "import_replace_warning": "Onayladığınızda bu cihazdaki mevcut yolculuk verileri değiştirilir.",
   "story_projects_heading": "İlgili Bilişim Projeleri",
   "story_projects_description": "Bu hikâyeyle bağlantılı bilişim projelerini inceleyin. Özel depolar erişim yetkisi gerektirir.",
-  "open_github_project": "GitHub'da Aç"
+  "open_github_project": "GitHub'da Aç",
+  "story_agora_heading": "İlgili Fikirler ve Tartışmalar — NextAgora",
+  "story_agora_description": "İlgili fikirleri, tartışmaları ve araştırmaları inceleyin. NextAgora erişim yetkisi gerektirir; tematik bağlantılar editoryal eşleştirmedir, tarihsel kaynak kanıtı değildir.",
+  "agora_source_discussion": "Tartışma",
+  "agora_source_idea": "Fikir",
+  "agora_source_research": "Araştırma",
+  "agora_source_article": "Makale",
+  "agora_documented": "Belgelenmiş bağlantı",
+  "agora_thematic": "Tematik bağlantı"
 }

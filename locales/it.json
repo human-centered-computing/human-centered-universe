@@ -133,5 +133,13 @@
   "import_replace_warning": "La conferma sostituisce i dati del percorso corrente su questo dispositivo.",
   "story_projects_heading": "Progetti software correlati",
   "story_projects_description": "Esplora i progetti informatici collegati a questa storia. I repository privati richiedono accesso.",
-  "open_github_project": "Apri su GitHub"
+  "open_github_project": "Apri su GitHub",
+  "story_agora_heading": "Idee e discussioni correlate — NextAgora",
+  "story_agora_description": "Esplora idee, discussioni e ricerche correlate. NextAgora richiede l'accesso; i collegamenti tematici sono associazioni editoriali, non prove di origine.",
+  "agora_source_discussion": "Discussione",
+  "agora_source_idea": "Idea",
+  "agora_source_research": "Ricerca",
+  "agora_source_article": "Articolo",
+  "agora_documented": "Collegamento documentato",
+  "agora_thematic": "Collegamento tematico"
 }

@@ -1,0 +1,1707 @@
+{
+  "schema": "nextagora-story-links.v1",
+  "source_repository": "human-centered-computing/nextagora",
+  "source_revision": "638baaf3a34948709187c4653874c28343406885",
+  "topics": [
+    {
+      "id": "effort",
+      "title": {
+        "en": "Effort and Contribution",
+        "tr": "Emek ve Katkı",
+        "de": "Arbeit und Beitrag",
+        "ar": "الجهد والمساهمة"
+      },
+      "description": {
+        "en": "How can effort and intellectual contributions become visible without reducing people to metrics?",
+        "tr": "Emek ve fikir katkıları insanı sayılara indirgemeden nasıl görünür kılınır?",
+        "de": "Wie werden Arbeit und Ideen sichtbar, ohne Menschen auf Kennzahlen zu reduzieren?",
+        "ar": "كيف نُظهر الجهد والمساهمات الفكرية دون اختزال الإنسان في أرقام؟"
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/effort-and-contribution/README.md",
+          "tr": "NextResearch/effort-and-contribution/README.tr.md",
+          "de": "NextResearch/effort-and-contribution/README.de.md",
+          "ar": "NextResearch/effort-and-contribution/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "measure",
+      "title": {
+        "en": "Measuring Human Contribution",
+        "tr": "İnsan Katkısının Ölçülmesi",
+        "de": "Messung menschlicher Beiträge",
+        "ar": "قياس المساهمة البشرية"
+      },
+      "description": {
+        "en": "Separate effort, output and human benefit.",
+        "tr": "Emek, çıktı ve insan faydasını ayrı değerlendirme.",
+        "de": "Arbeit, Ergebnis und menschlichen Nutzen getrennt bewerten.",
+        "ar": "فصل تقييم الجهد والمخرجات والمنفعة البشرية."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/measuring-human-contribution/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/measuring-human-contribution/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/measuring-human-contribution/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/measuring-human-contribution/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/measuring-human-contribution/README.md",
+          "tr": "NextResearch/measuring-human-contribution/README.tr.md",
+          "de": "NextResearch/measuring-human-contribution/README.de.md",
+          "ar": "NextResearch/measuring-human-contribution/README.ar.md"
+        },
+        "idea": {
+          "en": "NextIdeas/measuring-human-contribution/README.md",
+          "tr": "NextIdeas/measuring-human-contribution/README.tr.md",
+          "de": "NextIdeas/measuring-human-contribution/README.de.md",
+          "ar": "NextIdeas/measuring-human-contribution/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "approval",
+      "title": {
+        "en": "Contribution Approval",
+        "tr": "Katkı Onayı",
+        "de": "Genehmigung von Beiträgen",
+        "ar": "اعتماد المساهمات"
+      },
+      "description": {
+        "en": "Fair review, reasons, and routes for appeal.",
+        "tr": "Adil inceleme, gerekçe ve itiraz yolları.",
+        "de": "Faire Prüfung, Begründungen und Einspruchsmöglichkeiten.",
+        "ar": "مراجعة عادلة وأسباب وسبل الاعتراض."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/approval/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/approval/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/approval/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/approval/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/contribution-approval/README.md",
+          "tr": "NextResearch/contribution-approval/README.tr.md",
+          "de": "NextResearch/contribution-approval/README.de.md",
+          "ar": "NextResearch/contribution-approval/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "verification",
+      "title": {
+        "en": "Contribution Verification",
+        "tr": "Katkı Doğrulama",
+        "de": "Überprüfung von Beiträgen",
+        "ar": "التحقق من المساهمات"
+      },
+      "description": {
+        "en": "Evaluate evidence and attribution without inventing certainty.",
+        "tr": "Kanıtı ve katkı sahipliğini sahte kesinlik üretmeden değerlendirme.",
+        "de": "Nachweise und Zuordnung ohne falsche Gewissheit prüfen.",
+        "ar": "تقييم الأدلة ونسبة المساهمات دون يقين زائف."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/verification/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/verification/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/verification/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/verification/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/contribution-verification/README.md",
+          "tr": "NextResearch/contribution-verification/README.tr.md",
+          "de": "NextResearch/contribution-verification/README.de.md",
+          "ar": "NextResearch/contribution-verification/README.ar.md"
+        },
+        "idea": {
+          "en": "NextIdeas/contribution-verification/README.md",
+          "tr": "NextIdeas/contribution-verification/README.tr.md",
+          "de": "NextIdeas/contribution-verification/README.de.md",
+          "ar": "NextIdeas/contribution-verification/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "visibility",
+      "title": {
+        "en": "Contribution Visibility",
+        "tr": "Katkı Görünürlüğü",
+        "de": "Sichtbarkeit von Beiträgen",
+        "ar": "إظهار المساهمات"
+      },
+      "description": {
+        "en": "Make work visible while protecting private details.",
+        "tr": "Özel bilgileri koruyarak emeği görünür kılma.",
+        "de": "Arbeit sichtbar machen und private Details schützen.",
+        "ar": "إظهار العمل مع حماية التفاصيل الخاصة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/visibility/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/visibility/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/visibility/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/visibility/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/contribution-visibility/README.md",
+          "tr": "NextResearch/contribution-visibility/README.tr.md",
+          "de": "NextResearch/contribution-visibility/README.de.md",
+          "ar": "NextResearch/contribution-visibility/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "blockchain",
+      "title": {
+        "en": "Blockchain and Record Integrity",
+        "tr": "Blokzincir ve Kayıt Bütünlüğü",
+        "de": "Blockchain und Datenintegrität",
+        "ar": "البلوكتشين وسلامة السجلات"
+      },
+      "description": {
+        "en": "Compare signed histories and independent verification.",
+        "tr": "İmzalı geçmiş ve bağımsız doğrulama seçeneklerini karşılaştırma.",
+        "de": "Signierte Historien und unabhängige Prüfung vergleichen.",
+        "ar": "مقارنة السجلات الموقعة والتحقق المستقل."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/blockchain/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/blockchain/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/blockchain/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/blockchain/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/blockchain-and-record-integrity/README.md",
+          "tr": "NextResearch/blockchain-and-record-integrity/README.tr.md",
+          "de": "NextResearch/blockchain-and-record-integrity/README.de.md",
+          "ar": "NextResearch/blockchain-and-record-integrity/README.ar.md"
+        },
+        "idea": {
+          "en": "NextIdeas/blockchain-and-record-integrity/README.md",
+          "tr": "NextIdeas/blockchain-and-record-integrity/README.tr.md",
+          "de": "NextIdeas/blockchain-and-record-integrity/README.de.md",
+          "ar": "NextIdeas/blockchain-and-record-integrity/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "governance",
+      "title": {
+        "en": "Institutional Governance and Design",
+        "tr": "Kurumsal Yönetişim ve Tasarım",
+        "de": "Institutionelle Governance und Gestaltung",
+        "ar": "الحوكمة والتصميم المؤسسي"
+      },
+      "description": {
+        "en": "Authority, responsibility, participation and oversight.",
+        "tr": "Yetki, sorumluluk, katılım ve denetim.",
+        "de": "Befugnis, Verantwortung, Beteiligung und Aufsicht.",
+        "ar": "الصلاحية والمسؤولية والمشاركة والرقابة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/governance/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/governance/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/governance/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/governance/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/institutional-governance/README.md",
+          "tr": "NextResearch/institutional-governance/README.tr.md",
+          "de": "NextResearch/institutional-governance/README.de.md",
+          "ar": "NextResearch/institutional-governance/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "ai",
+      "title": {
+        "en": "Digital and AI Governance",
+        "tr": "Dijital ve Yapay Zekâ Yönetişimi",
+        "de": "Digitale und KI-Governance",
+        "ar": "الحوكمة الرقمية وحوكمة الذكاء الاصطناعي"
+      },
+      "description": {
+        "en": "Trace AI decisions and retain human authority.",
+        "tr": "Yapay zekâ kararlarını izlenebilir kılma ve insan yetkisini koruma.",
+        "de": "KI-Entscheidungen nachvollziehbar machen und menschliche Befugnis bewahren.",
+        "ar": "تتبع قرارات الذكاء الاصطناعي والحفاظ على سلطة الإنسان."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/common-framework/digital-and-ai-governance.md"
+        },
+        "research": {
+          "en": "NextResearch/digital-and-ai-governance/README.md",
+          "tr": "NextResearch/digital-and-ai-governance/README.tr.md",
+          "de": "NextResearch/digital-and-ai-governance/README.de.md",
+          "ar": "NextResearch/digital-and-ai-governance/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "participation",
+      "title": {
+        "en": "Participatory Governance",
+        "tr": "Katılımcı Yönetişim",
+        "de": "Partizipative Governance",
+        "ar": "الحوكمة التشاركية"
+      },
+      "description": {
+        "en": "Connect feedback, consultation and institutional action.",
+        "tr": "Geri bildirim, danışma ve kurumsal eylemi bağlama.",
+        "de": "Rückmeldungen, Konsultation und institutionelles Handeln verbinden.",
+        "ar": "ربط الملاحظات والتشاور والعمل المؤسسي."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/participatory-governance/README.md",
+          "tr": "NextDiscussion/participatory-governance/README.tr.md",
+          "de": "NextDiscussion/participatory-governance/README.de.md",
+          "ar": "NextDiscussion/participatory-governance/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/participatory-governance/README.md",
+          "tr": "NextResearch/participatory-governance/README.tr.md",
+          "de": "NextResearch/participatory-governance/README.de.md",
+          "ar": "NextResearch/participatory-governance/README.ar.md"
+        },
+        "article": {
+          "en": "NextArticle/participatory-governance-to-institutional-transformation/README.md",
+          "tr": "NextArticle/participatory-governance-to-institutional-transformation/README.tr.md",
+          "de": "NextArticle/participatory-governance-to-institutional-transformation/README.de.md",
+          "ar": "NextArticle/participatory-governance-to-institutional-transformation/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "privacy",
+      "title": {
+        "en": "Transparency and Confidentiality",
+        "tr": "Şeffaflık ve Gizlilik",
+        "de": "Transparenz und Vertraulichkeit",
+        "ar": "الشفافية والسرية"
+      },
+      "description": {
+        "en": "Balance accountability, consent and privacy.",
+        "tr": "Hesap verebilirlik, rıza ve mahremiyet arasında denge.",
+        "de": "Rechenschaftspflicht, Einwilligung und Privatsphäre abwägen.",
+        "ar": "الموازنة بين المساءلة والموافقة والخصوصية."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/participatory-governance/transparency-confidentiality-paradox.md",
+          "tr": "NextDiscussion/participatory-governance/transparency-confidentiality-paradox.tr.md"
+        },
+        "research": {
+          "en": "NextResearch/transparency-confidentiality-paradox/README.md",
+          "tr": "NextResearch/transparency-confidentiality-paradox/README.tr.md",
+          "de": "NextResearch/transparency-confidentiality-paradox/README.de.md",
+          "ar": "NextResearch/transparency-confidentiality-paradox/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "impact",
+      "title": {
+        "en": "Human-Centered Impact Assessment",
+        "tr": "İnsan Merkezli Etki Değerlendirmesi",
+        "de": "Menschenzentrierte Wirkungsbewertung",
+        "ar": "تقييم الأثر المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Test actual effects on people beyond activity counts.",
+        "tr": "İşlem sayılarının ötesinde insanların hayatındaki gerçek etkiyi inceleme.",
+        "de": "Tatsächliche Auswirkungen auf Menschen jenseits von Aktivitätszahlen prüfen.",
+        "ar": "اختبار الأثر الفعلي على الناس بما يتجاوز أعداد الأنشطة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-impact-assessment/README.md",
+          "tr": "NextDiscussion/human-centered-impact-assessment/README.tr.md",
+          "de": "NextDiscussion/human-centered-impact-assessment/README.de.md",
+          "ar": "NextDiscussion/human-centered-impact-assessment/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/human-centered-impact-assessment/README.md",
+          "tr": "NextResearch/human-centered-impact-assessment/README.tr.md",
+          "de": "NextResearch/human-centered-impact-assessment/README.de.md",
+          "ar": "NextResearch/human-centered-impact-assessment/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "ethics",
+      "title": {
+        "en": "Data Ethics",
+        "tr": "Veri Etiği",
+        "de": "Datenethik",
+        "ar": "أخلاقيات البيانات"
+      },
+      "description": {
+        "en": "Purpose, rights, limits and harms of data processing.",
+        "tr": "Veri işlemenin amacı, haklar, sınırlar ve zararlar.",
+        "de": "Zweck, Rechte, Grenzen und Schäden der Datenverarbeitung.",
+        "ar": "غرض معالجة البيانات والحقوق والحدود والأضرار."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/next-ethics/README.md",
+          "tr": "NextDiscussion/next-ethics/README.tr.md",
+          "de": "NextDiscussion/next-ethics/README.de.md",
+          "ar": "NextDiscussion/next-ethics/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/data-ethics/README.md",
+          "tr": "NextResearch/data-ethics/README.tr.md",
+          "de": "NextResearch/data-ethics/README.de.md",
+          "ar": "NextResearch/data-ethics/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "individual",
+      "title": {
+        "en": "Trustworthy Individual Approvals",
+        "tr": "Güvenilir Bireysel Onaylar",
+        "de": "Vertrauenswürdige Einzelgenehmigungen",
+        "ar": "الموافقات الفردية الموثوقة"
+      },
+      "description": {
+        "en": "Separate authentication, consent and authority for a specific decision.",
+        "tr": "Kimlik doğrulama, rıza ve belirli kararın yetkisini ayırma.",
+        "de": "Authentifizierung, Einwilligung und Entscheidungsbefugnis trennen.",
+        "ar": "الفصل بين المصادقة والموافقة وصلاحية القرار."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/next-ethics/README.md#open-question-can-blockchain-support-person-by-person-approvals"
+        },
+        "research": {
+          "en": "NextResearch/individual-approvals/README.md",
+          "tr": "NextResearch/individual-approvals/README.tr.md",
+          "de": "NextResearch/individual-approvals/README.de.md",
+          "ar": "NextResearch/individual-approvals/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "industry5",
+      "title": {
+        "en": "Industry 5.0",
+        "tr": "Sanayi 5.0",
+        "de": "Industrie 5.0",
+        "ar": "الصناعة 5.0"
+      },
+      "description": {
+        "en": "Explore human-centricity, sustainability and resilience beyond productivity.",
+        "tr": "Verimliliğin ötesinde insan merkezlilik, sürdürülebilirlik ve dayanıklılık.",
+        "de": "Menschenzentrierung, Nachhaltigkeit und Resilienz jenseits der Produktivität.",
+        "ar": "المحورية الإنسانية والاستدامة والمرونة بما يتجاوز الإنتاجية."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/industry-5-0/README.md",
+          "tr": "NextDiscussion/industry-5-0/README.tr.md",
+          "de": "NextDiscussion/industry-5-0/README.de.md",
+          "ar": "NextDiscussion/industry-5-0/README.ar.md"
+        },
+        "research": {
+          "en": "NextResearch/industry-5-0/README.md",
+          "tr": "NextResearch/industry-5-0/README.tr.md",
+          "de": "NextResearch/industry-5-0/README.de.md",
+          "ar": "NextResearch/industry-5-0/README.ar.md"
+        },
+        "article": {
+          "en": "NextArticle/industry-5-0/README.md",
+          "tr": "NextArticle/industry-5-0/README.tr.md",
+          "de": "NextArticle/industry-5-0/README.de.md",
+          "ar": "NextArticle/industry-5-0/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "farming",
+      "title": {
+        "en": "Human-Centered Farming",
+        "tr": "İnsan Merkezli Çiftçilik",
+        "de": "Menschenzentrierte Landwirtschaft",
+        "ar": "الزراعة المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Farmer agency, resource use and evidence of benefit.",
+        "tr": "Çiftçinin karar hakkı, kaynak kullanımı ve fayda kanıtı.",
+        "de": "Entscheidungsfreiheit der Landwirte, Ressourcennutzung und Nutzennachweis.",
+        "ar": "استقلال قرار المزارعين واستخدام الموارد وأدلة المنفعة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/README.ar.md"
+        },
+        "research": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/human-centered-farming/research/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "Human-Centered Transformation Architecture",
+        "tr": "İnsan Merkezli Dönüşüm Mimarlığı",
+        "de": "Menschenzentrierte Transformationsarchitektur",
+        "ar": "معمارية التحول المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Design transformation with communities and evaluate outcomes.",
+        "tr": "Topluluklarla dönüşüm tasarlama ve sonuçları değerlendirme.",
+        "de": "Transformation mit Gemeinschaften gestalten und Ergebnisse bewerten.",
+        "ar": "تصميم التحول مع المجتمعات وتقييم النتائج."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "education",
+      "title": {
+        "en": "Human-Centered Education",
+        "tr": "İnsan Merkezli Eğitim",
+        "de": "Menschenzentrierte Bildung",
+        "ar": "التعليم المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Lifelong education from childhood to supervised practice and research.",
+        "tr": "Çocukluktan uygulama ve araştırmaya uzanan yaşam boyu eğitim.",
+        "de": "Lebenslanges Lernen von der Kindheit bis zur Praxis und Forschung.",
+        "ar": "التعلم مدى الحياة من الطفولة إلى الممارسة والبحث."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/README.ar.md"
+        },
+        "research": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-education/RESEARCH-AND-ALIGNMENT.md"
+        }
+      }
+    },
+    {
+      "id": "city",
+      "title": {
+        "en": "Human-Centered City",
+        "tr": "İnsan Merkezli Şehir",
+        "de": "Menschenzentrierte Stadt",
+        "ar": "المدينة المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Resident-defined needs, access and evidence of urban benefit.",
+        "tr": "Kent sakinlerinin belirlediği ihtiyaçlar, erişim ve fayda kanıtı.",
+        "de": "Von Bewohnern definierte Bedürfnisse, Zugang und städtischer Nutzen.",
+        "ar": "احتياجات يحددها السكان والوصول وأدلة المنفعة الحضرية."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-city/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-city/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-city/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-city/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "health",
+      "title": {
+        "en": "Human-Centered Health",
+        "tr": "İnsan Merkezli Sağlık",
+        "de": "Menschenzentrierte Gesundheit",
+        "ar": "الصحة المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Patient and worker participation, accessibility and care impact.",
+        "tr": "Hasta ve çalışan katılımı, erişilebilirlik ve bakım etkisi.",
+        "de": "Beteiligung von Patienten und Beschäftigten, Zugang und Versorgungswirkung.",
+        "ar": "مشاركة المرضى والعاملين وإمكانية الوصول وأثر الرعاية."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-health/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-health/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-health/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-health/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "industry",
+      "title": {
+        "en": "Human-Centered Industry",
+        "tr": "İnsan Merkezli Sanayi",
+        "de": "Menschenzentrierte Industrie",
+        "ar": "الصناعة المتمحورة حول الإنسان"
+      },
+      "description": {
+        "en": "Worker-defined needs, safety, well-being and shared benefits.",
+        "tr": "Çalışanların ihtiyaçları, güvenliği, iyilik hâli ve ortak faydası.",
+        "de": "Bedürfnisse der Beschäftigten, Sicherheit, Wohlbefinden und gemeinsamer Nutzen.",
+        "ar": "احتياجات العاملين وسلامتهم ورفاههم والمنفعة المشتركة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-industry/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-industry/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-industry/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-industry/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "agriculture",
+      "title": {
+        "en": "Human-Centered Agriculture",
+        "tr": "İnsan Merkezli Tarım",
+        "de": "Menschenzentrierter Agrarsektor",
+        "ar": "القطاع الزراعي المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Develop agricultural transformation together with farmers.",
+        "tr": "Çiftçilerle birlikte tarımsal dönüşüm tasarlama.",
+        "de": "Agrartransformation gemeinsam mit Landwirten gestalten.",
+        "ar": "تصميم التحول الزراعي مع المزارعين."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/README.md",
+          "tr": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/README.tr.md",
+          "de": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/README.de.md",
+          "ar": "NextDiscussion/human-centered-transformation-architecture/human-centered-agriculture/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "institution",
+      "title": {
+        "en": "Information Technology and Human-Centered Transformation",
+        "tr": "Bilişim ve İnsan Merkezli Dönüşüm",
+        "de": "Informatik und menschenzentrierte Transformation",
+        "ar": "المعلوماتية والتحول المتمحور حول الإنسان"
+      },
+      "description": {
+        "en": "Explore coordination-office, presidency and ministry models.",
+        "tr": "Koordinatörlük, başkanlık ve bakanlık modellerini araştırma.",
+        "de": "Koordinationsstellen-, Präsidentschafts- und Ministeriumsmodelle untersuchen.",
+        "ar": "بحث نماذج مكاتب التنسيق والرئاسة والوزارة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/README.ar.md"
+        }
+      }
+    },
+    {
+      "id": "harran",
+      "title": {
+        "en": "Harran University Coordination Office",
+        "tr": "Harran Üniversitesi Bilişim Koordinatörlüğü",
+        "de": "Koordinationsstelle der Harran-Universität",
+        "ar": "مكتب التنسيق في جامعة حرّان"
+      },
+      "description": {
+        "en": "A local institutional design proposal, not a claim of established authority.",
+        "tr": "Yerel kurum tasarım önerisi; kurulmuş yetki iddiası değildir.",
+        "de": "Lokaler institutioneller Entwurf, kein Nachweis bestehender Befugnis.",
+        "ar": "مقترح تصميم مؤسسي محلي وليس ادعاءً بسلطة قائمة."
+      },
+      "sources": {
+        "discussion": {
+          "en": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.md",
+          "tr": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.tr.md",
+          "de": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.de.md",
+          "ar": "NextDiscussion/effort-and-contribution/governance/governance-and-institutional-design/information-technology-and-human-centered-transformation/coordination-office/harran-university/README.ar.md"
+        }
+      }
+    }
+  ],
+  "story_topics": {
+    "BRG-0001": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0005": [
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0006": [
+      {
+        "topic": "effort",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0007": [
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0008": [
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0010": [
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0011": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0012": [
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0013": [
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0015": [
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "education",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0016": [
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0017": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "industry5",
+        "relation": "thematic"
+      },
+      {
+        "topic": "industry",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "institution",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0018": [
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0019": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "institution",
+        "relation": "thematic"
+      },
+      {
+        "topic": "harran",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0022": [
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0023": [
+      {
+        "topic": "approval",
+        "relation": "thematic"
+      },
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0024": [
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0025": [
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "BRG-0026": [
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0001": [
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0003": [
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0004": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0005": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "COM-0006": [
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "effort",
+        "relation": "thematic"
+      }
+    ],
+    "DRK-0001": [
+      {
+        "topic": "blockchain",
+        "relation": "thematic"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0001": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0002": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      },
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0003": [
+      {
+        "topic": "city",
+        "relation": "thematic"
+      },
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "agriculture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "health",
+        "relation": "thematic"
+      },
+      {
+        "topic": "education",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0004": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0005": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "approval",
+        "relation": "thematic"
+      },
+      {
+        "topic": "blockchain",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      },
+      {
+        "topic": "health",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0006": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0007": [
+      {
+        "topic": "education",
+        "relation": "thematic"
+      },
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0008": [
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0009": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "approval",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0010": [
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "architecture",
+        "relation": "thematic"
+      }
+    ],
+    "HUM-0011": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      }
+    ],
+    "LGT-0001": [
+      {
+        "topic": "ai",
+        "relation": "thematic"
+      },
+      {
+        "topic": "ethics",
+        "relation": "thematic"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      },
+      {
+        "topic": "city",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0001": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0002": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0003": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0004": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0005": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0006": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "approval",
+        "relation": "thematic"
+      },
+      {
+        "topic": "individual",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0007": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "privacy",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0008": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0009": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "blockchain",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0010": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0011": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0012": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0013": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0014": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "industry",
+        "relation": "thematic"
+      },
+      {
+        "topic": "health",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0015": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "approval",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0016": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0017": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0018": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0019": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0020": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0021": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0022": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0023": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "blockchain",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0024": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0025": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0026": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0027": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "governance",
+        "relation": "thematic"
+      },
+      {
+        "topic": "participation",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0028": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0029": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "visibility",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      },
+      {
+        "topic": "blockchain",
+        "relation": "thematic"
+      }
+    ],
+    "WRK-0030": [
+      {
+        "topic": "effort",
+        "relation": "documented"
+      },
+      {
+        "topic": "impact",
+        "relation": "thematic"
+      },
+      {
+        "topic": "measure",
+        "relation": "thematic"
+      },
+      {
+        "topic": "verification",
+        "relation": "thematic"
+      }
+    ]
+  }
+}

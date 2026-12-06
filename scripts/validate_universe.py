@@ -1,6 +1,7 @@
 from pathlib import Path
 import json, sys, math, re
 from project_catalog import load_catalog, story_projects
+from agora_catalog import load_agora_catalog
 
 ROOT = Path(__file__).resolve().parents[1]
 STORIES = ROOT / "stories"
@@ -209,6 +210,7 @@ if sorted(orders) != list(range(1, len(orders) + 1)):
     errors.append("observation_order must be a continuous 1..N sequence")
 
 try:
+    load_agora_catalog(ROOT, set(all_ids))
     catalog = load_catalog(ROOT, set(all_ids))
     for sid, (mp, meta) in all_ids.items():
         validate_story_projects(story_projects(meta, catalog), f"{mp} (resolved catalogue)")

@@ -133,5 +133,13 @@
   "import_replace_warning": "يؤدي التأكيد إلى استبدال بيانات الرحلة الحالية على هذا الجهاز.",
   "story_projects_heading": "مشاريع برمجية ذات صلة",
   "story_projects_description": "استكشف مشاريع الحوسبة المرتبطة بهذه القصة. تتطلب المستودعات الخاصة صلاحية وصول.",
-  "open_github_project": "فتح على GitHub"
+  "open_github_project": "فتح على GitHub",
+  "story_agora_heading": "أفكار ونقاشات ذات صلة — NextAgora",
+  "story_agora_description": "استكشف الأفكار والنقاشات والأبحاث ذات الصلة. يتطلب NextAgora صلاحية وصول؛ والروابط الموضوعية روابط تحريرية وليست دليلاً على الأصل.",
+  "agora_source_discussion": "نقاش",
+  "agora_source_idea": "فكرة",
+  "agora_source_research": "بحث",
+  "agora_source_article": "مقال",
+  "agora_documented": "رابط موثق",
+  "agora_thematic": "رابط موضوعي"
 }

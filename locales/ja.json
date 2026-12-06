@@ -133,5 +133,13 @@
   "import_replace_warning": "確定すると、この端末にある現在の旅のデータが置き換えられます。",
   "story_projects_heading": "関連ソフトウェアプロジェクト",
   "story_projects_description": "この物語に関連するコンピューティングプロジェクトをご覧ください。非公開リポジトリにはアクセス権が必要です。",
-  "open_github_project": "GitHubで開く"
+  "open_github_project": "GitHubで開く",
+  "story_agora_heading": "関連するアイデアと議論 — NextAgora",
+  "story_agora_description": "関連するアイデア、議論、研究を探索してください。NextAgora にはアクセス権が必要です。テーマ別のリンクは編集上の関連付けであり、起源の証明ではありません。",
+  "agora_source_discussion": "議論",
+  "agora_source_idea": "アイデア",
+  "agora_source_research": "研究",
+  "agora_source_article": "論文",
+  "agora_documented": "記録されたリンク",
+  "agora_thematic": "テーマ別リンク"
 }

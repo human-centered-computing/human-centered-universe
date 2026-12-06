@@ -133,5 +133,13 @@
   "import_replace_warning": "确认后将替换此设备上当前的旅程数据。",
   "story_projects_heading": "相关软件项目",
   "story_projects_description": "探索与本故事相关的计算项目。私有仓库需要访问权限。",
-  "open_github_project": "在 GitHub 上打开"
+  "open_github_project": "在 GitHub 上打开",
+  "story_agora_heading": "相关理念与讨论 — NextAgora",
+  "story_agora_description": "探索相关理念、讨论和研究。NextAgora 需要访问权限；主题链接是编辑关联，而非来源证明。",
+  "agora_source_discussion": "讨论",
+  "agora_source_idea": "理念",
+  "agora_source_research": "研究",
+  "agora_source_article": "文章",
+  "agora_documented": "已记录的链接",
+  "agora_thematic": "主题链接"
 }
