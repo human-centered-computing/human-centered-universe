@@ -123,6 +123,36 @@
         "de": "Ein Entwurf zur Wirkungsbewertung, der fragt, ob abgeschlossene Arbeit Menschen tatsächlich nützt. Privates Repository; Zugriff erforderlich.",
         "ar": "تصميم لتقييم الأثر يسأل عمّا إذا كان إنجاز العمل يحقق فائدة حقيقية للناس. مستودع خاص؛ يتطلب صلاحية وصول."
       }
+    },
+    {
+      "name": "NextContribution",
+      "github_url": "https://github.com/human-centered-computing/nextcontribution",
+      "description": {
+        "tr": "Fikir, emek ve yaratıcı katkıları kanıtlarıyla kaydetmeyi, doğrulamayı ve hak sahiplerine atfetmeyi amaçlayan katkı kayıt pilotu. Özel depo; erişim yetkisi gerekir.",
+        "en": "A contribution registry pilot for recording, reviewing, and attributing ideas, effort, and creative contributions with supporting evidence. Private repository; access required.",
+        "de": "Pilot eines Beitragsregisters zur beleggestützten Erfassung, Prüfung und Zuordnung von Ideen, Arbeit und kreativen Beiträgen. Privates Repository; Zugriff erforderlich.",
+        "ar": "مشروع تجريبي لسجل المساهمات يوثق الأفكار والجهد والإسهامات الإبداعية بالأدلة ويراجعها وينسبها إلى أصحابها. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "NextLedger",
+      "github_url": "https://github.com/human-centered-computing/nextledger",
+      "description": {
+        "tr": "Katkı ve diğer kayıtların bütünlüğünü korumaya, değişiklikleri ve sürüm geçmişini kriptografik kanıtlarla izlemeye yönelik blokzincir pilotu. Özel depo; erişim yetkisi gerekir.",
+        "en": "A blockchain pilot for preserving record integrity and tracking revisions of contribution and other records through cryptographic evidence. Private repository; access required.",
+        "de": "Blockchain-Pilot zur Wahrung der Integrität von Beitrags- und anderen Aufzeichnungen sowie zur Nachverfolgung ihrer Revisionen anhand kryptografischer Nachweise. Privates Repository; Zugriff erforderlich.",
+        "ar": "مشروع بلوكتشين تجريبي لصون سلامة سجلات المساهمات وغيرها وتتبع مراجعاتها بأدلة تشفيرية. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
+    },
+    {
+      "name": "NextShield",
+      "github_url": "https://github.com/human-centered-computing/nextshield",
+      "description": {
+        "tr": "Yapay zekâ ile paylaşılacak metinlerde hassas bilgileri yerel olarak maskelemeye yönelik gizlilik pilotu; insan denetimi gerektirir. Özel depo; erişim yetkisi gerekir.",
+        "en": "A local privacy gateway pilot for masking sensitive information in text shared with AI; human review is required. Private repository; access required.",
+        "de": "Pilot eines lokalen Datenschutz-Gateways zur Maskierung sensibler Informationen in Texten für KI-Dienste; eine menschliche Prüfung ist erforderlich. Privates Repository; Zugriff erforderlich.",
+        "ar": "بوابة خصوصية محلية تجريبية لإخفاء المعلومات الحساسة في النصوص المعدة للمشاركة مع الذكاء الاصطناعي؛ وتتطلب مراجعة بشرية. مستودع خاص؛ يتطلب صلاحية وصول."
+      }
     }
   ]
 }
