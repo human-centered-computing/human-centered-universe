@@ -1,0 +1,58 @@
+{
+  "schema": "hcu-participant-followup.v1",
+  "data_kind": "synthetic_fiction",
+  "scene_blob_sha": "d15e3a574293210e81ee2b33183f0b723e547134",
+  "plan_id": "assisted",
+  "events": [
+    {
+      "id": "no-response-1",
+      "expected_revision": 0,
+      "person_id": "participant_b",
+      "source": {
+        "kind": "simulated_participant",
+        "reference": "fictional-contact-1"
+      },
+      "kind": "no_response",
+      "changes": []
+    },
+    {
+      "id": "response-1",
+      "expected_revision": 1,
+      "person_id": "participant_b",
+      "source": {
+        "kind": "simulated_participant",
+        "reference": "fictional-response-1"
+      },
+      "kind": "response",
+      "changes": [
+        {
+          "field": "offered_pay",
+          "expected_before": null,
+          "value": 120
+        },
+        {
+          "field": "person_confirmed",
+          "expected_before": false,
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "correction-1",
+      "expected_revision": 2,
+      "person_id": "participant_b",
+      "source": {
+        "kind": "simulated_participant",
+        "reference": "fictional-correction-1"
+      },
+      "kind": "response",
+      "changes": [
+        {
+          "field": "offered_pay",
+          "expected_before": 120,
+          "value": null
+        }
+      ]
+    }
+  ]
+}

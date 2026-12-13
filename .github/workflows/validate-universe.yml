@@ -62,6 +62,9 @@ jobs:
       - name: Test HUM-0010 human benefit comparison
         run: node --test experiments/hum0010-benefit/test.cjs
 
+      - name: Test HUM-0010 participant follow-up
+        run: node --test experiments/hum0010-followup/test.cjs
+
       - name: Test reader artifact verifier failure cases
         run: python scripts/test_verify_reader_build.py
 
