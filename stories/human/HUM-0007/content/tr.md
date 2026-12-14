@@ -422,7 +422,7 @@ Lina pencerenin camına elini koydu.
 
 ---
 
-Konuşma kaydedilmişti.
+Lina konuşmanın tamamını paylaşmadı. Kai’nin adını ve uyku verilerini çıkardı. Sonuna kendi sorusunu ekledi.
 
 Önce birkaç kişi izledi.
 
@@ -560,13 +560,7 @@ Bu hareketten zamanla yeni bir kavram doğdu:
 
 ## **Dönüşüm Mimarı**
 
-Bu bir meslek değildi.
-
-Bir makam değildi.
-
-Bir diploma hiç değildi.
-
-Dönüşüm Mimarı, insanın kendi gelişimini hayatı boyunca sürdürmesiydi.
+Bazıları bunu meslek edindi. Ama bir makam ya da diploma kimseyi tek başına dönüşüm mimarı yapmıyordu. Asıl iş, insanın kendi gelişimini hayatı boyunca sürdürmesiydi.
 
 Yapay zekâ geliştikçe kendisini yeniden değerlendirmesi.
 

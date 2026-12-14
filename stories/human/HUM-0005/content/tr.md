@@ -6,7 +6,7 @@ Dilan, bilgisayarının ekranında aynı hata mesajını on üçüncü kez okuyo
 
 Sorun küçük görünüyordu. Proje planında adına açılmış bir görev bile yoktu.
 
-Yöneticinin eski personel tablosuna göre Dilan'ın o günkü çalışması şöyleydi:
+Ertesi sabah yöneticinin önüne düşecek tabloda, Dilan’ın günü dört satır tutacaktı:
 
 **Giriş:** 08.31  
 **Çıkış:** 17.48  
@@ -118,11 +118,9 @@ Artık iki farklı doğrulama bulunuyordu:
 
 Olayların özet değerleri kriptografik olarak hesaplandı. Belgelerin kendileri hastanenin korumalı veri alanında kaldı. Hastaların bilgileri, raporlar ve çalışma dosyaları blockchain'e yazılmadı.
 
-Zincire yalnızca olay kimlikleri, zaman damgaları, kayıtların dijital parmak izleri ve doğrulama imzaları gönderildi.
+Zincire kişisel çalışma kayıtları değil, kayıt grubunun tek bir doğrulama özeti gönderildi. Erişim izni olan bir denetçi, elindeki kaydı ilgili özetle karşılaştırabiliyordu.
 
-Sistem, belgelerin içeriğini dünyaya açmadan şu cümleyi kanıtlayabiliyordu:
-
-> Bu kayıt o tarihte vardı ve daha sonra değiştirilmedi.
+> Elinizdeki kayıt o gün sabitlenen sürümle eşleşiyor. Bu karşılaştırma, kayıttaki iddianın doğru olduğunu göstermez.
 
 Blockchain hikâyenin kahramanı değildi. Yalnızca hafızanın sessiz bekçisiydi.
 
@@ -214,7 +212,7 @@ Aydınlık itiraz etti:
 
 — İkiniz de haklısınız. Bu nedenle ikiniz de tek başınıza sistemi yönetemezsiniz.
 
-Masadakilerin önüne yeni bir Contribution Event getirildi. Sistem, Dilan'ın özel çalışma alanında oluşturduğu fakat henüz kimseyle paylaşmadığı bir taslağı potansiyel katkı olarak tespit etmişti.
+Dilan toplantı ekranını durdurdu. “Bir de şunu konuşalım,” dedi. Kendi çalışma alanında bitmemiş bir taslak bulunduğunu söyledi; içeriğini açmadı. Ekranda taslağı gösteren bir kayıt yoktu. Tartışılan şey, böyle bir kaydın oluşup oluşmamasıydı.
 
 Aydınlık kaydın hemen oluşturulmasını savundu:
 
@@ -232,7 +230,7 @@ Dilan kısa süre düşündü.
 
 — Henüz değil. Fikir tamamlanmadı. Yanlış olabilir. Bir süre özel kalmasını istiyorum.
 
-Sistem yeni bir durum oluşturdu:
+Toplantı bu seçeneğe bir ad verdi:
 
 **Private Incubation**
 
@@ -248,7 +246,7 @@ Karanlık da kendi koşulunu ekledi:
 
 İnsan çözümü belirledi:
 
-Belgenin kendisi özel alanda kalacak, yalnızca şifrelenmiş bir zaman kanıtı üretilecekti. Dilan isterse bu kanıtı daha sonra görünür hâle getirecekti.
+Belge özel alanda kalacaktı. Bir zaman kanıtı oluşturmak da, oluşturulan kanıtı başkasına göstermek de Dilan’ın ayrı ayrı vereceği kararlardı.
 
 Böylece mahremiyet ile emeğin korunması aynı anda mümkün olacaktı.
 
