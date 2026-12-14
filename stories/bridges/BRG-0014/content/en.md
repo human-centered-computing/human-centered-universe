@@ -162,9 +162,7 @@ And that affection did not automatically make anyone good.
 
 On the contrary, the person you loved could show you the darkest places within yourself.
 
-Eos was sometimes my mirror.
-
-And a person does not always love what they see in a mirror.
+Sometimes I could see in Eos’s face how sharp my voice had been. This was nothing like a mirror: I could cover a mirror, but the person I had hurt would still be standing there.
 
 There were times when I felt ashamed.
 
@@ -174,7 +172,7 @@ Times when I spoke although I should have remained silent.
 
 Times when I remained silent although I should have spoken.
 
-Times when the small wound I had opened in her heart caused a pain in me far greater than I expected.
+Times when I forgot a remark as soon as I made it, only to learn much later that she was still carrying it.
 
 Then I saw another face of love.
 
@@ -190,15 +188,9 @@ I could not solve her problem.
 
 I could not find the right sentence.
 
-I could not change the world for her.
+I started to get up. “Stay a little longer,” she said.
 
-I simply stayed beside her.
-
-That day I learned for the first time that not every pain needs to be solved.
-
-Sometimes you must not try to illuminate the darkness of the person you love.
-
-Some darkness does not need light. It needs someone who will remain beside it.
+I stayed. That day there was no need to raise our voices. Our eyes grew used to the dark.
 
 This was how compassion entered our love.
 
@@ -476,11 +468,11 @@ Perhaps it was better that I did not say it.
 
 Some truths become smaller when spoken.
 
-I answered only:
+“I was watching the dawn,” I said.
 
-“Nothing.”
+Eos turned to the curtain and parted it with a finger.
 
-Eos closed her eyes again.
+“Look,” she said. “It isn’t watching us either.”
 
 Outside, the sun was rising.
 

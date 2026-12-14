@@ -32,7 +32,7 @@ Birinci katmanda, kuzeydeki iki sütunun arasında çevresinden daha sıcak bir 
 
 Üçüncü katmanda ise toprağa belirli aralıklarla iletilen çok hafif titreşimler bulunuyordu.
 
-— Isı izi yüzde kırk bir, solunum örüntüsü yüzde yirmi, zemin titreşimi yüzde on iki katkı sağlıyor. Toplam güven düzeyim yüzde yetmiş üç. Bunun bir insan olduğunu kesin olarak söyleyemem. Küçük bir hayvan, ısınmış bir taş yüzeyi veya ölçüm hatası olasılığı devam ediyor.
+— Uyarıyı en çok ısı izi etkiledi. Solunuma benzeyen ses ve zemin titreşimi de aynı yönü işaret ediyor. Ama üçünü ayrı ayrı doğrulanmış kanıt sayamam; hava koşulları birden fazla ölçümü yanıltmış olabilir. Karşımızda bir insan olduğunu bilmiyorum.
 
 Maran gülümsedi.
 

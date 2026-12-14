@@ -334,7 +334,7 @@ Maran devam etti:
 
 “Ne?”
 
-**“Başkalarının sonuçlarını da kendi karar alanının içinde kabul etmek.”**
+**“Kapıyı sen kapatıyorsun. Susuz kalanlar o kapının öte yanında.”**
 
 Karanlık:
 

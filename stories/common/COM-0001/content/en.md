@@ -888,7 +888,7 @@ Light:
 
 Maran:
 
-“The human does not always decide alone either.”
+“Putting people at the center does not mean handing judgment to a single person. A system can show us an option, or stop at a safety limit we have already set. But it cannot be left unclear who must justify the outcome, or who can challenge it.”
 
 Light:
 

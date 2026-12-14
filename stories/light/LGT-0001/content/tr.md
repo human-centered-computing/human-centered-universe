@@ -742,9 +742,9 @@ Sorun, sistemin giderek şu varsayıma yaklaşmasıydı:
 
 **ÖNLENEBİLEN HER BELİRSİZLİK ÖNLENMELİDİR.**
 
-Maran bu cümleyi sildi.
+Maran imleci cümlenin sonuna götürdü. Silme tuşuna dokunmadı. Yanına “Tartışmaya aç” yazdı.
 
-Yerine yazdı:
+Altına iki öneri bıraktı:
 
 **ÖNLENEBİLEN HER ZARAR AYNI DEĞİLDİR.**
 

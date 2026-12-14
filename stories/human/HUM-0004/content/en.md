@@ -32,7 +32,7 @@ The second showed an irregular breathing sound isolated from the noise of the wi
 
 The third showed faint vibrations reaching the ground at measured intervals.
 
-“The heat trace contributes forty-one percent, the breathing pattern twenty percent and the ground vibration twelve percent. My total confidence is seventy-three percent. I cannot state with certainty that it is a human. A small animal, a sun-warmed stone surface or a measurement error remain possible.”
+“The heat trace had the most influence on the warning. The breathing-like sound and the ground vibration point the same way. But I can’t count them as three independently confirmed pieces of evidence; weather conditions could have distorted more than one reading. I don’t know whether there’s a person ahead.”
 
 Maran smiled.
 
