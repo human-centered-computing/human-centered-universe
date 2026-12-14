@@ -30,7 +30,7 @@ Hiçbir rüya diğerinden daha gerçek kabul edilmiyordu.
 
 Sistem yalnızca ilişkileri gösteriyordu.
 
-Bir gece bütün ağ yeniden tarandı.
+Bir gece, paylaşım izni verilmiş kayıtların ortak dizini yeniden okundu. Kişisel kayıtlar sahiplerinin cihazlarında kaldı.
 
 Maran ekranın karşısında tek başına oturuyordu.
 
@@ -292,9 +292,7 @@ Rojin.
 
 Hiçbiri diğerini tanımıyordu.
 
-Maran ekranındaki bağlantıya dokundu.
-
-Üç ayrı görüntü açıldı.
+Maran ekranındaki bağlantıya dokundu. Önce kendi kamerasının kapalı olduğunu gördü. Parmağını çekti; pencere açılmak için ondan ikinci bir dokunuş bekledi. Ancak o da kendi görüntüsünü paylaşmayı seçtiğinde, izin veren üç bağlantı ayrı ayrı açıldı.
 
 Bir adam karanlık bir odada bilgisayarın karşısındaydı.
 
@@ -450,7 +448,7 @@ Parça geri geldi.
 
 Ayo bağlantıyı kapattı.
 
-İkinci bölüm söndü.
+İkinci bölüm söndü. Kalan üç kişi hiçbir düğmeye basmadı. Bu kez birbirlerine bakmadılar bile; birinin geri dönmesini beklemekle onu geri çağırmak arasında fark vardı.
 
 Rojin ayrıldığında üçüncü bölüm yok oldu.
 
@@ -606,4 +604,4 @@ Sonra ikinci satır:
 
 Ve ilk kez geri sayım başladı.
 
-Kapı, başka bir ilişki alanında yeniden görünür hâle geliyordu.
+Kapı, başka bir ilişki alanında yeniden görünür hâle geliyordu. Maran “ilk koşul”u defterine geçirdi, ama yanına bir soru daha yazdı: Ayrılmak istediğimizde de bu söz geçerli mi?

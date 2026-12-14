@@ -4,7 +4,7 @@ The three hundred and seventeen people who heard the message were not alike in a
 
 One called a sibling they had not spoken to in years. One resigned from a job. A woman said that for the first time she noticed a homeless person beneath a bridge she crossed every morning. Another became suspicious of everyone they saw. The call did not move everyone toward goodness. In some people it also magnified fears they had suppressed.
 
-The research network gave these people the name Alpha One. The designation had been chosen to classify them, but over time the participants began to see themselves as a community. Those who believed the message was divine formed prayer groups. Those who thought it came from space compared sky maps. Neurologists searched for a shared brain pattern. Software developers collected audio recordings and device logs in an open repository.
+The research network gave these people the name Alpha One. The designation had been chosen to classify them, but over time the participants began to see themselves as a community. Those who believed the message was divine formed prayer groups. Those who thought it came from space compared sky maps. Neurologists searched for a shared brain pattern. Software developers made a public review space for volunteered recordings and device logs. They turned down the first upload because somebody else could be heard in the room.
 
 Elena opposed storing all the data in a single center.
 
@@ -12,13 +12,13 @@ Elena opposed storing all the data in a single center.
 
 The network therefore adopted a different method. Each participant’s data remained on their own device. The shared system received only verified patterns and evidence the person had agreed to share. No interpretation was treated as truth on its own; every claim was published together with a competing explanation.
 
-Elena created three separate evidence fields for findings: observed, reasonably inferred, and present only in narrative. Amara added to the protocol the right of participants to refuse to share their dreams. Kenji published raw audio in an open format that anyone could re-examine. Lucía, rather than translating dreams told in twenty-nine languages into a single story, built a world map in which similarities and contradictions could be seen side by side.
+Elena created three separate evidence fields for findings: observed, reasonably inferred, and present only in narrative. Amara added to the protocol the right of participants to refuse to share their dreams. Kenji published audio excerpts in a format anyone could re-examine, but only when permission covered the specific excerpt and it did not identify another person. The originals stayed with their owners. Lucía, rather than translating dreams told in twenty-nine languages into a single story, built a world map in which similarities and contradictions could be seen side by side.
 
 Kawa refused to allow place names on the map to be translated automatically.
 
 “When you translate a name, you may lose not only its meaning but its sound, and who called the place by that name,” he said.
 
-Each name began to be preserved with local pronunciation, the narrator’s age, village, and remembered story.
+The local pronunciation was kept. An age, a village, or a memory went on the map only if the narrator chose to share it separately. Lucía had never thought a blank field on a map could be accurate before.
 
 Maran developed a distributed verification system so that these pieces could work together without ruling one another. A claim no longer became stronger merely because many people repeated it. It was evaluated together with the conditions in which it appeared, the instrument used, and the cultural interpretation surrounding it.
 
@@ -42,7 +42,7 @@ DECOHERENCE / SHARED LIFE STABILIZES SOME POSSIBILITIES AS RESPONSIBILITY, RULE,
 
 These four lines were not a theory of religions. They were methodological limits the network imposed upon itself: make similarity visible without erasing difference; investigate connection without inventing a common origin; do not reduce what is sacred to a data point; do not assume that any single interpretation represents all humanity.
 
-The first major finding appeared in underground shelters. Alpha One members heard the message beneath the natural sky, but not inside structures with thick electromagnetic shielding. This strengthened the possibility of an external signal. Yet when the same people knew they were being observed, the message also disappeared outdoors.
+The first distinction emerged in underground shelters. Some members of Alpha One reported hearing the call beneath an open sky but not inside heavily shielded structures. The same people said it disappeared outdoors when they knew they were being watched. Elena moved the first entry into the “observed” column: the record showed what people had reported. A signal from the sky stayed in another column, as an inference.
 
 Instead of searching for the signal as a classical broadcast, Kenji built independent measurement setups. The direction of each device’s measurement was selected by physical sources of randomness after the signal had been recorded. In some data sets, results from distant devices showed correlations stronger than classical common-cause models could easily explain. But the sample was small, missing data were significant, and device defects might have changed the result.
 
@@ -70,4 +70,4 @@ At 04:17 that day, one hundred and nineteen devices around the world recorded th
 
 PURIFY YOURSELF AND RETURN TO YOUR ESSENCE
 
-The source of the signal was not in the sky. Every device indicated that the source was inside itself.
+None of the screens pointed to a source in the sky. Each device located it within itself. Kenji set three of them side by side. They looked as if they had heard the same conversation three times. They all carried the same label. That did not mean they had measured the same thing.

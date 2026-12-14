@@ -30,7 +30,7 @@ No dream was treated as more real than another.
 
 The system displayed relationships only.
 
-One night the entire network was scanned again.
+One night the shared index was read again, using only the records their owners had chosen to contribute. Their private records stayed on their own devices.
 
 Maran was sitting alone in front of the screen.
 
@@ -292,9 +292,7 @@ Rojin.
 
 None of them knew the others.
 
-Maran touched the connection on his screen.
-
-Three images opened.
+Maran touched the connection on his screen. His own camera was off. He lifted his finger; the window waited for a second touch. Only after he chose to share his image did three windows open, one at a time, each with permission from its side.
 
 A man sat before a computer in a dark room.
 
@@ -450,7 +448,7 @@ The section returned.
 
 Ayo closed the connection.
 
-A second section faded.
+A second section faded. The other three pressed nothing. This time they did not even look at one another. Waiting for someone to come back was different from calling them back.
 
 When Rojin left, a third section vanished.
 
@@ -606,4 +604,4 @@ Then a second line:
 
 And for the first time, the countdown began.
 
-The door was becoming visible again in another relational field.
+The door was becoming visible again in another relational field. Maran wrote down the first condition, then put a question beside it: Does it still hold if we want to leave?

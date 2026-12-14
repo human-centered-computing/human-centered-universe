@@ -4,7 +4,7 @@ Mesajı duyan üç yüz on yedi kişi, yaş, dil, ülke ve inanç bakımından b
 
 Biri yıllardır konuşmadığı kardeşini aramıştı. Biri işinden istifa etmişti. Bir kadın, her sabah geçtiği köprünün altında ilk kez evsiz birini fark ettiğini söylüyordu. Bir başkası, gördüğü herkesten şüphelenmeye başlamıştı. Çağrı herkesi iyiliğe yöneltmemişti. Bazılarının içinde bastırdığı korkuyu da büyütmüştü.
 
-Araştırma ağı bu kişilere Alfa Bir adını verdi. İsim, onları sınıflandırmak için seçilmişti; fakat zamanla insanlar kendilerini bir topluluk gibi görmeye başladı. Mesajın ilahi olduğuna inananlar dua grupları kurdu. Uzaydan geldiğini düşünenler gökyüzü haritalarını karşılaştırdı. Nörologlar ortak bir beyin örüntüsü aradı. Yazılımcılar ses kayıtlarını ve cihaz günlüklerini açık bir depoda topladı.
+Araştırma ağı bu kişilere Alfa Bir adını verdi. İsim, onları sınıflandırmak için seçilmişti; fakat zamanla insanlar kendilerini bir topluluk gibi görmeye başladı. Mesajın ilahi olduğuna inananlar dua grupları kurdu. Uzaydan geldiğini düşünenler gökyüzü haritalarını karşılaştırdı. Nörologlar ortak bir beyin örüntüsü aradı. Yazılımcılar gönüllü kayıtlar ve cihaz günlükleri için açık bir inceleme alanı kurdu. İlk yükleme isteğini, bir kayıtta odadaki başka birinin de sesi duyulduğu için geri çevirdiler.
 
 Elena, bütün verilerin tek merkezde tutulmasına karşı çıktı.
 
@@ -12,9 +12,9 @@ Elena, bütün verilerin tek merkezde tutulmasına karşı çıktı.
 
 Bu nedenle ağ farklı bir yöntem benimsedi. Her katılımcının verisi kendi cihazında kaldı. Ortak sistem yalnız doğrulanmış örüntüleri ve kişinin paylaşmayı kabul ettiği kanıtları alıyordu. Hiçbir yorum tek başına gerçek sayılmıyor; her iddia karşıt açıklamasıyla birlikte yayımlanıyordu.
 
-Elena buluntular için üç ayrı kayıt alanı açtı: görülen, makul biçimde çıkarılan ve yalnızca anlatıda var olan. Amara, katılımcıların rüyalarını paylaşmayı reddetme hakkını protokole ekledi. Kenji ham ses kayıtlarını herkesin yeniden inceleyebileceği açık bir biçimde yayımladı. Lucía ise yirmi dokuz dilde anlatılan rüyaları tek bir hikâyeye çevirmek yerine, benzerliklerin ve uyuşmazlıkların yan yana görülebildiği bir dünya haritası kurdu.
+Elena buluntular için üç ayrı kayıt alanı açtı: görülen, makul biçimde çıkarılan ve yalnızca anlatıda var olan. Amara, katılımcıların rüyalarını paylaşmayı reddetme hakkını protokole ekledi. Kenji, açıkça paylaşılmasına izin verilen ve başka birini tanıtmayan ses parçalarını, yeniden incelenebilecek bir biçimde yayımladı. Orijinaller sahiplerinde kaldı. Lucía ise yirmi dokuz dilde anlatılan rüyaları tek bir hikâyeye çevirmek yerine, benzerliklerin ve uyuşmazlıkların yan yana görülebildiği bir dünya haritası kurdu.
 
-Kawa haritadaki yer adlarının otomatik çevrilmesine izin vermedi. "Bir adı çevirdiğinde yalnız anlamını değil, sesini ve ona kimin seslendiğini de kaybedebilirsin," dedi. Her adın yanında yerel söyleniş, anlatıcının yaşı, köyü ve adla ilgili hatırladığı hikâye korunmaya başladı.
+Kawa haritadaki yer adlarının otomatik çevrilmesine izin vermedi. "Bir adı çevirdiğinde yalnız anlamını değil, sesini ve ona kimin seslendiğini de kaybedebilirsin," dedi. Yerel söyleniş korundu. Yaş, köy ve hatıra ancak anlatıcı ayrı ayrı paylaşmayı seçtiğinde haritaya eklendi. Lucía ilk kez bir haritada boş bir kutunun da doğru bilgi olabileceğini düşündü.
 
 Maran bu parçaların birbirine hükmetmeden çalışabilmesi için dağıtık bir doğrulama sistemi geliştirdi. Artık bir iddia yalnız çok kişi tekrar ettiği için güçlenmiyor; hangi koşulda, hangi araçla ve hangi kültürel yorum içinde ortaya çıktığıyla birlikte değerlendiriliyordu.
 
@@ -38,7 +38,7 @@ DEKOHERENS / ORTAK YAŞAM, BAZI İHTİMALLERİ SORUMLULUK, KURAL VE HAFIZA OLARA
 
 Bu dört satır bir dinler teorisi değildi. Ağın kendisine koyduğu metodolojik sınırdı: benzerliği görünür kıl, farkı silme; bağlantıyı araştır, ortak köken uydurma; kutsal olanı veri noktasına indirgeme; hiçbir yorumun bütün insanlığı temsil ettiğini varsayma.
 
-İlk önemli sonuç yeraltı sığınaklarında ortaya çıktı. Alfa Bir üyeleri doğal gökyüzünün altında mesajı duyuyor; kalın elektromanyetik yalıtımlı yapılarda ise duymuyordu. Bu bulgu uzay sinyali ihtimalini güçlendiriyordu. Fakat aynı kişiler gözlem altında olduklarını bildiklerinde açık havada da mesaj kesiliyordu.
+İlk ayrım yeraltı sığınaklarında fark edildi. Bazı Alfa Bir üyeleri açık gökyüzünün altında çağrıyı duyduklarını, kalın elektromanyetik yalıtımlı yapılarda ise duymadıklarını bildirdi. Aynı kişiler izlendiğini bildiğinde açık havada da çağrının kesildiğini söylediler. Elena ilk satırı “gözlenen” sütununa taşıdı: Kayıtta insanların ne söylediği vardı. Sesin gökten geldiği ise başka bir sütunda, bir çıkarım olarak kaldı.
 
 Kenji, sinyali klasik bir yayın gibi aramak yerine bağımsız ölçüm düzenekleri kurdu. Cihazların ölçüm yönleri, sinyal kaydedildikten sonra fiziksel rastgelelik kaynaklarıyla seçildi. Bazı veri kümelerinde, birbirinden uzak cihazların sonuçları klasik ortak neden modellerinin açıklayabildiğinden daha güçlü bağıntılar gösteriyordu. Fakat örnek sayısı küçüktü; kayıp veriler ve cihaz kusurları sonucu değiştirebilirdi. Kenji bulgunun yanına büyük harflerle yazdı: KUANTUM DOLANIKLIK KANITI DEĞİL.
 
@@ -62,4 +62,4 @@ O gün saat 04:17'de dünya üzerindeki yüz on dokuz cihaz aynı anda çok kıs
 
 ARIN VE ÖZÜNE DÖN
 
-Sinyalin kaynağı gökyüzünde değildi. Her cihaz, kaynağın kendi içinde olduğunu gösteriyordu.
+Ekranların hiçbiri gökyüzünde bir kaynak göstermedi. Her cihaz kaynağı kendi içinde işaretliyordu. Kenji aynı konuşmayı üç defa dinlemiş gibi duran üç cihazı yan yana koydu. Üçü de aynı etiketi taşıyordu. Bu, üçünün de aynı şeyi ölçtüğü anlamına gelmiyordu.
