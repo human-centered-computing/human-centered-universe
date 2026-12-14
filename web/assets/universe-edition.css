@@ -247,3 +247,19 @@ body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:
 .cover-index a span{color:#724d32;font-size:.85em}
 .cover-index a b{margin-inline-start:auto}
 @media(max-width:620px){.cover-index ol{grid-template-columns:minmax(0,1fr);gap:0}.universe-entrance{margin-inline:4px}.entrance-actions{align-items:flex-start}}
+
+/* Let the settings read like four marginal notes, rather than an app dashboard. */
+.book-view .settings-page .explore-head{display:block;margin:0}
+.book-view .settings-page .explore-head p{margin:0 0 12px;color:#624a35;font:italic 1.04rem/1.45 Georgia,serif}
+.book-view .settings-page .settings-grid{display:block;border-block-start:1px solid #aa8052;counter-reset:folio-setting}
+.book-view .settings-page .create-card{position:relative;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:.3em 1em;border:0;border-block-end:1px solid #aa805288;border-radius:0;box-shadow:none;background:transparent;padding:12px 0 12px clamp(32px,6vw,58px);counter-increment:folio-setting}
+.book-view .settings-page .create-card::before{content:counter(folio-setting,upper-roman);color:#734524;position:absolute;inset-inline-start:7px;inset-block-start:14px;font:500 .95rem/1.1 Georgia,serif}
+.book-view .settings-page .create-card h2{grid-column:1;grid-row:1;font:500 1.18rem/1.2 Georgia,serif;padding:0;margin:0;border:0}
+.book-view .settings-page .create-card p{grid-column:1;margin:0;font:400 .94rem/1.36 Georgia,serif}
+.book-view .settings-page .action-button{grid-column:2;grid-row:1/span 2;align-self:center;justify-self:end;padding:.45em .65em;min-height:36px;border:1px solid #936344;border-radius:2px;box-shadow:none;background:#63402d;color:#fff1d8;font:600 .88rem/1.18 Georgia,serif}
+.book-view .settings-page .danger-button{color:#692e24;background:#f0d7ae;border-color:#9d6750}
+.book-view .settings-page .import-status{grid-column:1/-1}
+.book-view .settings-page .import-status:empty{display:none}
+.book-view .settings-page .import-status .action-button{margin-top:.55rem}
+.book-view .create-card .action-button{border-radius:2px}
+@media(max-width:515px){.book-view .settings-page .create-card{grid-template-columns:minmax(0,1fr)}.book-view .settings-page .action-button{grid-column:1;grid-row:auto;justify-self:start;margin-top:.33rem}}
