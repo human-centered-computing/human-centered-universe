@@ -547,18 +547,40 @@ const entranceCopy={
   ku:["Girê Miraza · Rûpela yekem","Berî demê lerzek hebû.","Ronahiyê her tişt dagirtibû. Paşê di nav wê de cih ji tarîtiyê re vebû. Di navbera wan de, di nav kevirên Girê Miraza de, çîroka mirov dest pê dike. Li şûna rêza dîrokan, pey girêdanên çîrokan bikeve.","Rûpela yekem veke","Xwendinê bidomîne","Atlasa çîrokan veke","Sê awayên nêrînê","Em çi ji ber çavan derdixin?","Çi zelaltir dibe?","Jiyana kê diguhere?"],
   pt:["Göbekli Tepe · A primeira folha","Antes do tempo, houve uma vibração.","A luz preenchia tudo. Então abriu-se nela um espaço para a escuridão. Entre as duas, no meio das pedras de Göbekli Tepe, começa a história humana. Siga as ligações entre as histórias, não a ordem das datas.","Abra a primeira folha","Continue a ler","Abra o atlas de histórias","Três olhares","O que nos escapa?","O que fica mais claro?","De quem é a vida que muda?"]
 };
+const coverCopy={
+  en:["Open the book","Experience the first vibration","Leaves of the codex"],
+  tr:["Kitabı aç","İlk titreşimi yaşa","Kitabın yaprakları"],
+  de:["Das Buch öffnen","Die erste Schwingung erleben","Blätter des Kodex"],
+  ar:["افتح الكتاب","اختبر الاهتزاز الأول","أوراق المخطوط"],
+  ku:["Pirtûkê veke","Lerza yekem hîs bike","Pelên destnivîsê"],
+  es:["Abre el libro","Siente la primera vibración","Hojas del códice"],
+  ja:["本を開く","最初の振動を体験する","写本のページ"],
+  "zh-CN":["打开书","体验初次振动","手抄本的书页"],
+  fr:["Ouvrir le livre","Ressentir la première vibration","Feuillets du codex"],
+  it:["Apri il libro","Vivi la prima vibrazione","Fogli del codice"],
+  pt:["Abra o livro","Sinta a primeira vibração","Folhas do códice"],
+  ru:["Открыть книгу","Почувствовать первую вибрацию","Листы кодекса"]
+};
 function renderHome(){
-  const [kicker,title,description,enter,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
+  const [kicker,title,description,,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
   const lang=encodeURIComponent(state.locale);
   const last=storyById(localStorage.getItem("hcu.lastStory"));
   const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
+  const [openBook,experience,contents]=coverCopy[state.locale]||coverCopy.en;
+  const directBook=["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale);
+  const bookHref=directBook?`./first-vibration-book.html?lang=${lang}`:`?mode=read&story=${origin}&lang=${lang}`;
+  const entries=[
+    [explore,`?mode=explore&lang=${lang}`],
+    [t("create","Create"),`?mode=create&story=${origin}&lang=${lang}`],
+    [t("settings","Settings"),`?mode=settings&story=${origin}&lang=${lang}`]
+  ];
   const centers=["DARK","LIGHT","HUMAN"];
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <p class="entrance-description">${escapeHtml(description)}</p>
-    <div class="entrance-actions"><a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(enter)} <span aria-hidden="true">→</span></a>
-    ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}
-    <a href="?mode=explore&lang=${lang}">${escapeHtml(explore)}</a></div></div>
+    <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
+    <a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(experience)} <span aria-hidden="true">→</span></a>
+    ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
       <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
       <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
@@ -567,6 +589,10 @@ function renderHome(){
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    </section>
+    <section class="cover-index" aria-labelledby="cover-index-title">
+      <h2 id="cover-index-title">${escapeHtml(contents)}</h2>
+      <ol>${entries.map(([label,href],i)=>`<li><a href="${href}"><span aria-hidden="true">${["Ⅰ","Ⅱ","Ⅲ"][i]}</span>${escapeHtml(label)} <b aria-hidden="true">↗</b></a></li>`).join("")}</ol>
     </section>
     <section class="entrance-centers" aria-labelledby="entrance-centers-title">
       <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>

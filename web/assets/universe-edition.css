@@ -230,3 +230,20 @@ body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:
 .book-view::-webkit-scrollbar-thumb{background:#8b5839;border:2px solid #efdbb2;border-radius:12px}
 .book-view::-webkit-scrollbar-thumb:hover{background:#633c28}
 @media(forced-colors:active){.book-view{scrollbar-color:auto}}
+
+/* The public entrance reads as a cover followed by a codex index. */
+.universe-entrance{border:1px solid #a2764d;border-radius:8px;box-shadow:0 0 0 5px #3f2d29,0 0 0 6px #886649,0 22px 48px #0b080791}
+.entrance-text .edition-kicker{letter-spacing:.075em}
+.entrance-actions .cover-read{background:#503025;color:#fff1d1;border:1px solid #503025;border-radius:2px;font-weight:700;padding:.65em .95em;text-decoration:none}
+.entrance-actions .cover-read:hover{background:#784932}
+.entrance-actions .entry-button{background:transparent;color:#533124;border-color:#895f43;border-radius:2px}
+.entrance-actions .entry-button:hover{background:#d9b783}
+.cover-index{margin-top:clamp(16px,3vw,35px);padding:clamp(15px,3vw,34px);background:radial-gradient(ellipse at 40% 0,#f7e6c3,#e4c99d);color:#4d3324;border:1px solid #a7784e;border-radius:3px}
+.cover-index h2{font:400 clamp(1.38rem,3vw,2.18rem)/1.15 var(--edition-serif);margin:0 0 .7em;color:inherit}
+.cover-index ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(6px,2vw,22px);list-style:none;padding:0;margin:0}
+.cover-index a{display:flex;align-items:center;gap:.55em;min-height:44px;padding:.35em .18em;color:#4d3123;text-decoration:none;border-block-start:1px solid #a7784e;font:500 clamp(.95rem,1.9vw,1.23rem)/1.25 var(--edition-serif)}
+.cover-index a:hover{text-decoration:underline;text-underline-offset:.22em}
+.cover-index a:focus-visible{outline:2px solid #5e3823;outline-offset:2px}
+.cover-index a span{color:#724d32;font-size:.85em}
+.cover-index a b{margin-inline-start:auto}
+@media(max-width:620px){.cover-index ol{grid-template-columns:minmax(0,1fr);gap:0}.universe-entrance{margin-inline:4px}.entrance-actions{align-items:flex-start}}
