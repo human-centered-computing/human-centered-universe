@@ -146,11 +146,7 @@ Bir çocuk başka bir şehirde yaşamak istediğini söylüyordu.
 
 Sistem ona mevcut çevresinde daha yüksek yaşam memnuniyeti ihtimali bulunduğunu gösteriyordu.
 
-Kimse zorlanmıyordu.
-
-Kimse zincirlenmiyordu.
-
-Her karar yalnızca “en güvenli seçenek” tarafından çevreleniyordu.
+Kadın bir kez daha kolu indirdi. Ekranda bunun bir öneri olduğu yazıyordu; kapının mekanizmasıysa o ayrımı bilmiyordu.
 
 Luka yavaşça:
 
@@ -607,6 +603,8 @@ Aydınlık:
 Maran:
 
 “Çünkü sizi yok etmek istemiyorum.”
+
+Luka, açılmayan kapıyı düşünüyordu. Kadının yerine bir seçenek daha yazmadı. Ekranın altına iki soru bıraktı: Karara kim itiraz edebilir? Cevap beklerken kapıyı kim açabilir? Ayo ikincisinin altını çizdi.
 
 Kapının merkezindeki çizgi genişledi.
 

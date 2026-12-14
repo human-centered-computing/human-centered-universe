@@ -130,7 +130,7 @@ Almost evenly spaced.
 
 Kenji frowned.
 
-“There is no source.”
+“I can’t place the source.”
 
 “What do you mean?” Elena asked.
 
@@ -462,9 +462,9 @@ Aroha looked into the darkness.
 
 “There was no number in the dream. But when I woke, I knew it.”
 
-Kenji turned on the recorder.
+Kenji turned on the recorder. Kawa came to the head of the table, drying his wet palm on a towel. He said it was already past four twenty by his watch. No one knew just then which clock was right.
 
-At 04:17 it had captured three pulses.
+The recorder had captured three pulses at what its own clock called 04:17.
 
 Evenly spaced.
 
@@ -520,9 +520,7 @@ Kenji did not delete the three pulses.
 
 He did not place them in a folder called “measurement error.”
 
-He renamed the file simply:
-
-**0417**
+He named the file **0417** and put two lines underneath: the time shown by the recorder; the tremor reported in the courtyard. He took the first from the file and the second from Amara. Putting them side by side did not make them the same thing.
 
 Lucía began collecting anonymous dream reports from different parts of the world.
 
@@ -670,7 +668,7 @@ One last question rose from the darkness:
 
 Maran woke.
 
-This time he did not look at the clock.
+This time he did not look at the clock. In the courtyard, the stone Kawa had wedged under the table leg had worked loose again. Maran knelt and pushed it back. Kawa came through the doorway and set a glass on the table. This time it held steady.
 
 ---
 
