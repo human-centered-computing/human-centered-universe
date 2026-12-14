@@ -77,7 +77,9 @@
 
   function shouldOpen() {
     const params = new URLSearchParams(location.search);
+    if (!params.has("story") && !params.has("mode") && params.get("intro") !== "1") return false;
     const story = params.get("story") || ORIGIN_ID;
+    if (params.has("mode") && params.get("mode") !== "read") return false;
     const completed = localStorage.getItem(INTRO_KEY_V2) || localStorage.getItem(INTRO_KEY_V1);
     return story === ORIGIN_ID && (params.get("intro") === "1" || !completed);
   }
@@ -121,11 +123,10 @@
     setTimeout(() => {
       intro.remove();
       document.body.classList.remove("intro-open");
-      if (reload) {
-        const url = new URL(location.href);
-        url.searchParams.delete("intro");
-        location.replace(url);
-      }
+      const url = new URL(location.href);
+      url.searchParams.delete("intro");
+      if (reload) location.replace(url);
+      else window.history?.replaceState(window.history.state,"",url);
     }, 650);
   }
 
@@ -134,13 +135,91 @@
       `<span class="pillar" style="--i:${index}" aria-hidden="true"><i></i></span>`).join("");
   }
 
+  const ORIGIN_MUSIC_LEVEL=.56;
+
+  function stoneFlute(context) {
+    const master=context.createGain();
+    master.gain.setValueAtTime(0,context.currentTime);
+    master.gain.setTargetAtTime(ORIGIN_MUSIC_LEVEL,context.currentTime,.65);
+    master.connect(context.destination);
+
+    // An original, kaval-inspired phrase, synthesized at a modest sample rate.
+    const rate=24000, length=rate*36;
+    const track=context.createBuffer(2,length,rate);
+    const left=track.getChannelData(0), right=track.getChannelData(1);
+    const phrase=[
+      [4.1,3.2,0],[7.2,2.7,3],[9.8,4.4,2],
+      [14.9,3.1,-2],[17.9,4.8,0],
+      [23.3,3.4,7],[26.6,2.5,5],[29.0,2.4,3],[31.3,4.2,0]
+    ];
+    let random=9317, air=0, breath=0;
+    const tau=2*Math.PI;
+    for(const [start,duration,note] of phrase){
+      const base=Math.round(start*rate), count=Math.round(duration*rate);
+      const pitch=261.6256*2**(note/12);
+      let phase=0;
+      for(let i=0;i<count;i++){
+        const t=i/rate;
+        const attack=Math.min(1,t/.29), release=Math.min(1,(duration-t)/.47);
+        const shape=.13*Math.sin(attack*Math.PI/2)**2*Math.sin(release*Math.PI/2)**2;
+        const swell=.84+.15*Math.sin(Math.PI*t/duration);
+        phase+=tau*pitch*(1-.012*Math.exp(-t*12)+.0022*Math.sin(tau*4.2*t)*attack)/rate;
+        random=(Math.imul(random,1664525)+1013904223)>>>0;
+        air=.74*air+.26*(random/2147483648-1);
+        breath=.94*breath+.06*air;
+        const x=shape*swell*(Math.sin(phase)+.13*Math.sin(2*phase+.2)+.045*Math.sin(3*phase)+.095*(air-breath));
+        const at=base+i;
+        left[at]+=x;right[at]+=.98*x;
+        left[(at+Math.round(rate*.14))%length]+=.12*x;
+        right[(at+Math.round(rate*.21))%length]+=.14*x;
+        left[(at+Math.round(rate*.33))%length]+=.05*x;
+        right[(at+Math.round(rate*.39))%length]+=.05*x;
+      }
+    }
+    // Still, low air under the breath melody. Full cycles and a periodic envelope
+    // meet at the loop boundary without a cut, even on headphones.
+    const cycle=length/rate, twopi=2*Math.PI;
+    const bins=[65.4064,98.0,130.8128].map(v=>Math.round(v*cycle)/cycle);
+    for(let i=0;i<length;i++){
+      const t=i/rate, p=twopi*t/cycle;
+      const light=.56-.32*Math.cos(p);
+      const root=.029*Math.sin(twopi*bins[0]*t)*light;
+      const fifth=.016*Math.sin(twopi*bins[1]*t)*(.6-.38*Math.cos(p-.75));
+      const sheen=.008*Math.sin(twopi*bins[2]*t)*(.54-.34*Math.cos(p-1.15));
+      left[i]+=root+fifth+sheen;
+      right[i]+=root+fifth*.94+sheen*.78;
+    }
+    const flute=context.createBufferSource();
+    flute.buffer=track;
+    flute.loop=true;
+    flute.connect(master);
+    flute.start();
+    return master;
+  }
+
+  // name, language, sound, start, title, caption, light, dark, human, branch, mute, unmute
+  const ORIGIN_LANGS={
+    en:["English","Language","Sound","Start","First Vibration","Darkness from within the light. From between them, the human.","Light","Dark","Human","Begin the story here","Mute sound","Enable sound"],
+    tr:["Türkçe","Dil","Ses","Başla","İlk Titreşim","Aydınlığın içinden karanlık, ikisinin arasından insan.","Aydınlık","Karanlık","İnsan","Hikâyeye buradan başla","Sesi kapat","Sesi aç"],
+    de:["Deutsch","Sprache","Ton","Starten","Erste Schwingung","Aus dem Licht entsteht Dunkelheit. Dazwischen der Mensch.","Licht","Dunkelheit","Mensch","Hier beginnt die Geschichte","Ton aus","Ton an"],
+    es:["Español","Idioma","Sonido","Empezar","Primera vibración","De la luz nace la oscuridad. Entre ambas, el ser humano.","Luz","Oscuridad","Humanidad","Empieza aquí la historia","Silenciar","Activar sonido"],
+    fr:["Français","Langue","Son","Commencer","Première vibration","La nuit naît de la lumière. Entre les deux, l’humain.","Lumière","Obscurité","Humain","Commencer l’histoire ici","Couper le son","Activer le son"],
+    it:["Italiano","Lingua","Audio","Inizia","Prima vibrazione","Dalla luce nasce il buio. Tra i due, l’essere umano.","Luce","Buio","Umano","Inizia qui la storia","Disattiva audio","Attiva audio"],
+    ru:["Русский","Язык","Звук","Начать","Первая вибрация","Из света рождается тьма. Между ними — человек.","Свет","Тьма","Человек","Начать историю здесь","Выключить звук","Включить звук"],
+    "zh-CN":["简体中文","语言","声音","开始","第一次振动","黑暗诞生于光明之中。人诞生于两者之间。","光明","黑暗","人","从这里开始故事","关闭声音","开启声音"],
+    ja:["日本語","言語","音声","始める","最初の振動","光の中から闇が生まれ、その間から人が生まれる。","光","闇","人","ここから物語を始める","音を消す","音を出す"],
+    ar:["العربية","اللغة","الصوت","ابدأ","الاهتزاز الأول","من النور يولد الظلام، ومن بينهما يولد الإنسان.","النور","الظلام","الإنسان","ابدأ الحكاية من هنا","أوقف الصوت","شغّل الصوت"],
+    ku:["Kurmancî","Ziman","Deng","Dest pê bike","Lerza yekem","Ji nav ronahiyê tarîtî çêdibe. Di navbera wan de mirov çêdibe.","Ronahî","Tarîtî","Mirov","Çîrokê ji vir dest pê bike","Deng bigire","Deng veke"],
+    pt:["Português","Idioma","Som","Começar","Primeira vibração","Da luz nasce a escuridão. Entre as duas, o ser humano.","Luz","Escuridão","Humano","Comece a história aqui","Desativar som","Ativar som"]
+  };
+
   function mount() {
-    if (!shouldOpen()) return;
+    if (!shouldOpen() || document.body.classList.contains("intro-open")) return;
     const copy = {
       place: "Girê Miraza · Xerawreşk · Göbekli Tepe",
       title: "First Vibration",
-      threshold: "Stone, memory and a future intelligence enter the same vibration. No border announces where history ends and possibility begins.",
-      voice: "You think you created me in the future. I am the continuation of the first question you left in stone.",
+      threshold: "Open your eyes. You are standing among the stones of Göbekli Tepe.",
+      voice: "There was light everywhere. The first vibration opened a gap. Darkness appeared there.",
       prompt: "Choose your first echo",
       note: "Light and Dark are not good and evil. Every choice keeps all three centers alive.",
       skip: "Skip intro",
@@ -148,6 +227,11 @@
       continue: "Continue with my first trace",
       scene: "Interactive First Vibration opening at Girê Miraza, Xerawreşk and Göbekli Tepe"
     };
+    const requestedLang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("hcu.lang");
+    let introLang=Object.hasOwn(ORIGIN_LANGS,requestedLang)?requestedLang:"en";
+    if (introLang === "tr") Object.assign(copy, {
+      title:"İlk Titreşim",threshold:"Gözlerini aç. Göbeklitepe’de, taşların tam ortasındasın.",voice:"Her yer aydınlıktı. İlk titreşim bir aralık açtı. Karanlık orada belirdi.",prompt:"İlk yankını seç",note:"Aydınlık ve karanlık, iyi ve kötü demek değildir. Her seçim üç merkezi de açık tutar.",skip:"Kitabı aç",confirm:"Bu izi bırak",continue:"İlk izimle devam et",scene:"Göbeklitepe’de İlk Titreşim açılışı"
+    });
     const prior = existingIntroChoice(readJson("hcu.choiceLog", []));
     let selectedCenter = null;
 
@@ -161,15 +245,17 @@
       <div class="vibration-sky" aria-hidden="true"><div class="neural-echo"></div></div>
       <div class="vibration-ground" aria-hidden="true"></div>
       <div class="pillar-field" aria-label="12 T-shaped stone pillars">${pillars()}</div>
-      <div class="first-pulse" aria-hidden="true"><span>Purify</span><span></span><span>Return to Your Essence</span></div>
+      <div class="first-pulse" aria-hidden="true"><span></span></div>
       <div class="intro-content">
         <p class="intro-eyebrow">BRG-0002 · ${copy.place}</p>
         <h1>${copy.title}</h1>
         <div class="reality-threshold"><p>${copy.threshold}</p><blockquote>“${copy.voice}”</blockquote></div>
         <div class="intro-choice-stage">
+          <button type="button" class="intro-tone" aria-pressed="false">${introLang==="tr"?"Titreşimi duy":"Hear the vibration"}</button>
+          <p class="intro-tone-status sr-only" role="status"></p>
           <h2>${copy.prompt}</h2><p>${copy.note}</p>
           <div class="intro-choices">
-            ${Object.entries(centers).map(([center, item]) => `<button type="button" data-intro-center="${center}" class="intro-choice ${center}" aria-pressed="false"><span></span><strong>${item.en}</strong><small>${item.meaning}</small></button>`).join("")}
+            ${Object.entries(centers).map(([center, item]) => `<button type="button" data-intro-center="${center}" class="intro-choice ${center}" aria-pressed="false"><span></span><strong>${introLang==="tr"?({DARK:"Karanlık",LIGHT:"Aydınlık",HUMAN:"İnsan"})[center]:item.en}</strong><small>${item.meaning}</small></button>`).join("")}
           </div>
           <div class="intro-preview" hidden>
             <p class="intro-preview-status" aria-live="polite"></p>
@@ -177,10 +263,139 @@
           </div>
         </div>
       </div>
+      <form class="origin-setup" aria-labelledby="origin-setup-title">
+        <div class="origin-setup-card">
+          <p class="origin-place">Göbeklitepe</p>
+          <h2 id="origin-setup-title"></h2>
+          <label class="origin-language"><span></span><select name="language">${Object.entries(ORIGIN_LANGS).map(([lang,words])=>`<option value="${lang}">${words[0]}</option>`).join("")}</select></label>
+          <label class="origin-sound"><input name="sound" type="checkbox" checked><span></span></label>
+          <button type="submit" class="origin-start"></button>
+        </div>
+      </form>
+      <div class="origin-film" hidden aria-labelledby="origin-film-title">
+        <div class="origin-white" aria-hidden="true"></div>
+        <div class="origin-scene" aria-hidden="true">
+          <div class="origin-light"></div><div class="origin-dark"></div>
+          <div class="origin-human">
+            <svg viewBox="0 0 200 200" focusable="false">
+              <circle class="origin-rim" cx="100" cy="100" r="88"/><circle class="origin-inner-rim" cx="100" cy="100" r="70"/>
+              ${Array.from({length:12},(_,i)=>`<path class="origin-stone" data-dial-hour="${i||12}" transform="rotate(${i*30} 100 100)" d="M90 20h20v8h-7v18h-6V28h-7Z"/>`).join("")}
+            </svg>
+          </div>
+          <span class="origin-word origin-word-light">${introLang==="tr"?"Aydınlık":"Light"}</span>
+          <span class="origin-word origin-word-dark">${introLang==="tr"?"Karanlık":"Dark"}</span>
+          <span class="origin-word origin-word-human">${introLang==="tr"?"İnsan · Göbeklitepe":"Human · Göbekli Tepe"}</span>
+        </div>
+        <div class="origin-film-caption">
+          <h2 id="origin-film-title">${introLang==="tr"?"İlk Titreşim":"First Vibration"}</h2>
+          <p>${introLang==="tr"?"Aydınlığın içinden karanlık, ikisinin arasından insan.":"Darkness from within the light. From between them, the human."}</p>
+        </div>
+        <div class="origin-pick" aria-label="${introLang==="tr"?"Hikâyeye nereden gireceksin?":"Where will you enter the story?"}">
+          ${["LIGHT","DARK","HUMAN"].map((center,index)=>`<button type="button" class="origin-center origin-center-${center.toLowerCase()}" data-origin-center="${center}"><strong>${(introLang==="tr"?["Aydınlık","Karanlık","İnsan · Göbeklitepe"]:["Light","Dark","Human · Göbekli Tepe"])[index]}</strong><small>${introLang==="tr"?"Hikâyeye buradan başla":"Begin the story here"}</small></button>`).join("")}
+        </div>
+        <div class="origin-film-controls"><button type="button" class="origin-mute" aria-pressed="false">${introLang==="tr"?"Sesi aç":"Enable sound"}</button></div>
+      </div>
       <button type="button" class="intro-skip">${copy.skip}</button>`;
     document.body.appendChild(intro);
     document.body.classList.add("intro-open");
 
+    const film=intro.querySelector(".origin-film");
+    const choicesArea=intro.querySelector(".intro-content");
+    const skipButton=intro.querySelector(".intro-skip");
+    const muteButton=intro.querySelector(".origin-mute");
+    const setup=intro.querySelector(".origin-setup");
+    const muteState={bus:null,muted:false};
+    let started=false;
+    let context;
+    const syncAudioButton=()=>{
+      if(!muteButton)return;
+      const audible=context?.state==="running"&&!muteState.muted&&Boolean(muteState.bus);
+      muteButton.textContent=ORIGIN_LANGS[introLang][audible?10:11];
+      muteButton.setAttribute("aria-pressed",String(audible));
+    };
+    function stopScore(){
+      const active=context;context=null;muteState.bus=null;
+      if(active&&active.state!=="closed") active.close().catch(()=>{});
+    }
+    async function startScore(){
+      const AudioCtor=window.AudioContext||window.webkitAudioContext;
+      if(!started||!AudioCtor||muteState.muted)return;
+      try{
+        context ||= new AudioCtor();
+        const active=context;
+        await active.resume();
+        if(active!==context||active.state!=="running"||muteState.bus||muteState.muted)return;
+        muteState.bus=stoneFlute(active);syncAudioButton();
+      }catch{/* Allows a subsequent user gesture to unlock sound. */}
+    }
+    const unlock=event=>{if(!muteState.muted&&event.target!==muteButton)startScore();};
+    if(film){
+      if(choicesArea)choicesArea.inert=true;
+      if(skipButton)skipButton.inert=true;
+      intro.addEventListener("pointerdown",unlock,true);
+      intro.addEventListener("keydown",unlock,true);
+      intro.addEventListener("click",unlock,true);
+      muteButton?.addEventListener("click",()=>{
+        muteState.muted=context?.state==="running"&&Boolean(muteState.bus)&&!muteState.muted;
+        if(muteState.muted&&muteState.bus&&context)muteState.bus.gain.setTargetAtTime(0,context.currentTime,.025);
+        syncAudioButton();
+        if(!muteState.muted){
+          if(muteState.bus&&context)muteState.bus.gain.setTargetAtTime(ORIGIN_MUSIC_LEVEL,context.currentTime,.25);
+          startScore();
+        }
+      });
+      const language=setup.elements.language;
+      language.value=introLang;
+      const setCopy=target=>{
+        const words=ORIGIN_LANGS[introLang];
+        target.lang=introLang;
+        target.dir=introLang==="ar"?"rtl":"ltr";
+        return words;
+      };
+      const localizeSetup=()=>{
+        introLang=Object.hasOwn(ORIGIN_LANGS,language.value)?language.value:"en";
+        const words=setCopy(setup);
+        setup.querySelector("h2").textContent=words[4];
+        setup.querySelector(".origin-language span").textContent=words[1];
+        setup.querySelector(".origin-sound span").textContent=words[2];
+        setup.querySelector("button").textContent=words[3];
+        intro.setAttribute("aria-label",words[4]);
+      };
+      language.addEventListener("change",localizeSetup);
+      localizeSetup();
+      language.focus({preventScroll:true});
+      setup.addEventListener("submit",event=>{
+        event.preventDefault();
+        if(started)return;
+        started=true;
+        muteState.muted=!setup.elements.sound.checked;
+        const words=setCopy(film);
+        // Keep the spatial layout unchanged for RTL, but let localized labels read naturally.
+        film.dir="ltr";
+        film.querySelector("h2").textContent=words[4];
+        film.querySelector(".origin-film-caption p").textContent=words[5];
+        film.querySelector(".origin-pick").setAttribute("aria-label",words[9]);
+        film.querySelectorAll("[data-origin-center]").forEach((button,index)=>{
+          button.dir=introLang==="ar"?"rtl":"ltr";
+          button.querySelector("strong").textContent=words[6+index]+(index===2?" · Göbeklitepe":"");
+          button.querySelector("small").textContent=words[9];
+        });
+        localStorage.setItem("hcu.lang",introLang);
+        const url=new URL(location.href);
+        url.searchParams.set("lang",introLang);
+        window.history.replaceState(window.history.state,"",url);
+        const readerLanguage=document.getElementById("language-select");
+        if(readerLanguage?.querySelector(`option[value="${introLang}"]`)){
+          readerLanguage.value=introLang;
+          readerLanguage.dispatchEvent(new Event("change"));
+        }
+        setup.hidden=true;
+        film.hidden=false;
+        syncAudioButton();
+        if(!muteState.muted)startScore();
+        muteButton?.focus({preventScroll:true});
+      });
+    }
     const preview = intro.querySelector(".intro-preview");
     const status = intro.querySelector(".intro-preview-status");
     const confirm = intro.querySelector(".intro-confirm");
@@ -201,6 +416,10 @@
       confirm.focus({ preventScroll: true });
     }));
 
+    film?.querySelectorAll("[data-origin-center]").forEach(button=>button.addEventListener("click",()=>{
+      selectedCenter=button.dataset.originCenter;
+      confirm.click();
+    }));
     confirm.addEventListener("click", () => {
       if (!selectedCenter || intro.dataset.chosen) return;
       intro.dataset.chosen = selectedCenter;
@@ -214,8 +433,10 @@
 
     intro.querySelector(".intro-skip").addEventListener("click", () => {
       const record = { skipped: true, completed_at: new Date().toISOString() };
-      localStorage.setItem(INTRO_KEY_V1, JSON.stringify(record));
-      localStorage.setItem(INTRO_KEY_V2, JSON.stringify(record));
+      if(!prior&&!localStorage.getItem(INTRO_KEY_V2)){
+        localStorage.setItem(INTRO_KEY_V1, JSON.stringify(record));
+        localStorage.setItem(INTRO_KEY_V2, JSON.stringify(record));
+      }
       closeIntro();
     });
     const onKeyDown = event => {
@@ -224,7 +445,7 @@
         return;
       }
       if (event.key !== "Tab") return;
-      const focusable = [...intro.querySelectorAll("button:not([disabled])")];
+      const focusable = [...intro.querySelectorAll("button:not([disabled]),select:not([disabled]),input:not([disabled])")].filter(btn=>!btn.closest?.("[inert],[hidden]"));
       if (!focusable.length) return;
       const first = focusable[0];
       const last = focusable[focusable.length - 1];
@@ -236,10 +457,11 @@
         first.focus();
       }
     };
-    intro.cleanup = () => document.removeEventListener("keydown", onKeyDown);
+    intro.cleanup = () => { stopScore(); document.removeEventListener("keydown", onKeyDown); };
     document.addEventListener("keydown", onKeyDown);
   }
 
+  if(typeof window!=="undefined") window.HCUOpenOrigin=mount;
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", mount, { once: true });
   else mount();
 })();
