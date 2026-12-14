@@ -184,11 +184,17 @@ function bookToolUrl(mode){
   url.search=new URLSearchParams({leaf:mode,lang:state.locale,context:state.storyId||"BRG-0002"});
   return url.href;
 }
+function clearStoryRibbon(){
+  if(!["#story-text","#observer-choices","#story-connections","#story-observer","#story-companions"].includes(location.hash))return;
+  const url=new URL(location.href);url.hash="";history.replaceState({},"",url);
+}
 function setMode(mode){
   if(bookTools.has(mode)&&bookLocales.has(state.locale)&&!bookView){location.assign(bookToolUrl(mode));return;}
+  if(state.mode!==mode)clearStoryRibbon();
   state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
 function setStory(id,{record=true}={}){
   if(!storyById(id)) return;
+  if(state.storyId!==id)clearStoryRibbon();
   state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
   if(record) recordPath(id);
   modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
@@ -320,6 +326,25 @@ function renderEditorialLeaves(story){
   </section>`;
 }
 
+const storyRibbonCopy={
+  en:["Book ribbons","Read the story","Choose a path","Story connections","Observer State","Companion leaves"],
+  tr:["Kitap ayıraçları","Hikâyeyi oku","Yolunu seç","Hikâye bağları","Gözlemci durumu","Ek yapraklar"],
+  de:["Lesezeichen","Geschichte lesen","Weg wählen","Verbundene Geschichten","Beobachterstatus","Beiblätter"],
+  ar:["علامات الكتاب","اقرأ الحكاية","اختر مسارًا","روابط الحكايات","حالة المراقب","أوراق ملحقة"],
+  ku:["Nîşanên pirtûkê","Çîrokê bixwîne","Rêya xwe hilbijêre","Girêdanên çîrokan","Rewşa çavdêr","Pelên pêvek"],
+  es:["Marcapáginas","Leer el relato","Elegir un camino","Relatos relacionados","Estado del observador","Hojas complementarias"],
+  ja:["しおり","物語を読む","道を選ぶ","関連する物語","観測者の状態","補遺"],
+  "zh-CN":["书签","阅读故事","选择道路","故事关联","观察者状态","附页"]
+};
+function storyRibbons(hasExtras){
+  const [label,read,choice,links,observer,extras]=storyRibbonCopy[state.locale]||storyRibbonCopy.en;
+  const items=[["story-text",read],["observer-choices",choice],["story-connections",links],["story-observer",observer]];
+  if(hasExtras)items.push(["story-companions",extras]);
+  return `<nav aria-label="${escapeHtml(label)}" class="story-ribbons">${items.map(([id,name],i)=>
+    `<a href="#${id}"><span aria-hidden="true">${["Ⅰ","Ⅱ","Ⅲ","Ⅳ","Ⅴ"][i]}</span>${escapeHtml(name)}</a>`
+  ).join("")}</nav>`;
+}
+
 function renderRead(){
   const story=currentStory(); if(!story) return;
   state.storyId=story.id; recordPath(story.id);
@@ -374,7 +399,9 @@ function renderRead(){
   const notch3d=story.id==="HUM-0008"?`<section class="tn3d-card" aria-labelledby="tn3d-title"><div class="tn3d-head"><div><span>WEBGL · 13 NOTCHES · 13 PEOPLE</span><h2 id="tn3d-title">${escapeHtml(notchCopy.title||"THE THIRTEENTH NOTCH — 3D observation")}</h2></div><button type="button" class="action-button" id="tn3d-reset">${escapeHtml(notchCopy.reset||"Reset view")}</button></div><canvas id="thirteenth-notch-3d" class="tn3d-canvas" tabindex="0" aria-describedby="tn3d-help tn3d-note" aria-label="${escapeHtml(notchCopy.title||"THE THIRTEENTH NOTCH — 3D observation")}"></canvas><p class="tn3d-legend">${escapeHtml(notchCopy.legend||"Your choice changes the relation between the notch and the uncounted thirteenth person.")}</p><p id="tn3d-help" class="tn3d-help">${escapeHtml(notchCopy.help||"Drag or use arrow keys to orbit.")}</p><p id="tn3d-note" class="tn3d-note">${escapeHtml(notchCopy.note||"Symbolic science-fiction interpretation; not an archaeological reconstruction.")}</p><p class="tn3d-fallback" hidden>${escapeHtml(notchCopy.fallback||"WebGL is unavailable. The story and choices remain available as text.")}</p></section>`:"";
   const recommendation=next?`<div class="recommendation"><span>${t("recommended_next","Recommended next story")}</span><button data-story="${next.id}"><strong>${escapeHtml(storyTitle(next))}</strong><small>${centerLabel(primaryCenter(next))} · ${formatWeights(storyWeights(next))}</small><small class="recommendation-reason">${escapeHtml(recommendationReason(nextResult))}</small></button></div>`:"";
 
-  app.innerHTML=`<section class="reader-layout">
+  const originBook=story.id==="BRG-0002"&&bookLocales.has(state.locale);
+  const companionLeaves=storyProjectsPanel+storyAgoraPanel+renderEditorialLeaves(story);
+  app.innerHTML=`<section class="reader-layout">${originBook?"":storyRibbons(Boolean(companionLeaves))}
     <article class="reader-card">
       ${fallback?`<div class="fallback">${t("translation_unavailable")}</div>`:""}
       <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
@@ -388,17 +415,20 @@ function renderRead(){
       ${story.id==="HUM-0008"?choicePanel:""}
       <div class="story-content">${renderedContent}</div>
       ${["BRG-0002","HUM-0008"].includes(story.id)?"":choicePanel}
-      ${storyProjectsPanel}
-      ${storyAgoraPanel}
-      ${renderEditorialLeaves(story)}
+      ${companionLeaves?`<div id="story-companions" class="story-companions" tabindex="-1">${companionLeaves}</div>`:""}
       <div class="reader-toolbar"><button class="action-button" id="back-path" ${!backId?"disabled":""}>← ${t("back_in_path","Back in my path")}</button><button class="action-button" id="mark-read">${state.readIds.has(story.id)?t("read_again","Read again"):t("mark_read","Mark as read")}</button><button class="action-button primary" id="open-explore">${t("other_possibilities","Explore other possibilities")}</button></div>
       ${recommendation}
     </article>
     ${renderObserverCard()}
-    <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
+    <aside class="side-card" id="story-connections" tabindex="-1"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  const originBook=story.id==="BRG-0002"&&bookLocales.has(state.locale);
+  const textLeaf=app.querySelector(".story-content");
+  if(!originBook&&textLeaf){textLeaf.id="story-text";textLeaf.tabIndex=-1;}
+  const observerCard=app.querySelector(".observer-card");
+  if(observerCard){observerCard.id="story-observer";observerCard.tabIndex=-1;}
+  const choiceBookmark=app.querySelector("#observer-choices");
+  if(choiceBookmark)choiceBookmark.tabIndex=-1;
   if(!originBook) mountStoryFolio(app.querySelector(".story-content"));
   if(originBook){
     const storyBody=app.querySelector(".story-content");
@@ -459,7 +489,7 @@ function renderRead(){
   document.getElementById("mark-read")?.addEventListener("click",()=>markRead(story.id));
   document.getElementById("open-explore")?.addEventListener("click",()=>setMode("explore"));
   const section=location.hash.slice(1);
-  if(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"].includes(section)){
+  if(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading","story-text","story-connections","story-observer","story-companions"].includes(section)){
     requestAnimationFrame(()=>document.getElementById(section)?.scrollIntoView({block:"start"}));
   }
 }

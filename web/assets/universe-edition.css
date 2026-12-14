@@ -263,3 +263,11 @@ body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:
 .book-view .settings-page .import-status .action-button{margin-top:.55rem}
 .book-view .create-card .action-button{border-radius:2px}
 @media(max-width:515px){.book-view .settings-page .create-card{grid-template-columns:minmax(0,1fr)}.book-view .settings-page .action-button{grid-column:1;grid-row:auto;justify-self:start;margin-top:.33rem}}
+
+/* Every story has the same working ribbons, regardless of its length. */
+.story-ribbons{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:5px 8px;padding-inline:clamp(4px,2vw,22px);align-items:start}
+.story-ribbons a{display:inline-flex;gap:.55em;align-items:center;min-height:42px;padding:.48em .95em .62em;border:1px solid #ae8556;border-radius:2px 2px 8px 2px;background:#edcda0;color:#392713;font:600 .92rem/1.2 var(--edition-serif);text-decoration:none;box-shadow:0 3px 0 #0003}
+.story-ribbons a>span{color:#6e4623;font-size:.83em}
+.story-ribbons a:is(:hover,:focus-visible){background:#ffdfac;color:#2d1c0f}
+#story-text,#observer-choices,#story-connections,#story-observer,#story-companions{scroll-margin-block-start:clamp(84px,14vh,155px)}
+@media(max-width:700px){.story-ribbons{gap:4px}.story-ribbons a{font-size:.84rem}}

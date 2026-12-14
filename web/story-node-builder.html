@@ -60,6 +60,27 @@ svg{width:100%;height:auto;display:block}
 .legend{font-size:12px;color:var(--muted);text-align:center}
 hr{border:0;border-top:1px solid var(--line);margin:18px 0}
 code{background:#0d111b;padding:.08em .35em;border-radius:5px}
+
+/* The scriptorium belongs to the same parchment edition as the reader. */
+:root{color-scheme:light;--bg:#19251e;--panel:#f1e2c2;--panel2:#faeccd;--text:#352719;--muted:#68503b;--line:#ba9d6f;--human:#764610;--light:#155c51;--dark:#654776;--danger:#8c2e26;--ok:#225c48}
+body{background:radial-gradient(ellipse at 50% 0,#344637,transparent 70%),var(--bg)}
+h1,h2,h3{font-family:Georgia,"Noto Serif",serif;font-weight:500}
+.hero,.card{min-inline-size:0;background:radial-gradient(ellipse at 37% 5%,#fff1d5,transparent 72%),repeating-linear-gradient(10deg,#74533308 0 1px,transparent 1px 5px),var(--panel);border:1px solid var(--line);border-radius:3px;box-shadow:inset 7px 0 18px #673f251b,0 5px 13px #0003}
+.hero{position:relative;border-block-start:4px double #9c7444;padding:clamp(20px,5vw,58px)}
+.kicker{color:#72532d}
+input,textarea,select,pre,.story-preview,code,.weight,.box,.choice,.question,.notice{background:#fff0d4;color:var(--text);border-color:#b59465;border-radius:3px}
+.notice,.question{border-inline-start:3px solid #98673c;border-left-width:3px}
+td{border-color:#bf9d74}
+button{background:#e9cfa6;border-color:#9b713e;border-radius:3px;min-height:42px}
+button.primary{background:#543b27;color:#fff2d9;border-color:#543b27}
+button.primary:hover:not(:disabled){background:#724c2e}
+:focus-visible{outline:2px solid #805526;outline-offset:2px}
+pre,.story-preview,textarea{scrollbar-color:#997048 #ecdbba}
+.grid,.row,.criteria{grid-template-columns:repeat(2,minmax(0,1fr))}
+.criteria{grid-template-columns:repeat(3,minmax(0,1fr))}
+.card,.hero{overflow-wrap:anywhere}
+@media(max-width:900px){.grid,.criteria{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.row{grid-template-columns:minmax(0,1fr)}main{padding-inline:10px}.weight{padding:.65em .2em}}
 </style>
 </head>
 <body>
