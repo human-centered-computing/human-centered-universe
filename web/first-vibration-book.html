@@ -47,7 +47,7 @@ body{background:radial-gradient(ellipse at 52% 0,#513435,#201a20 75%);color:#f5e
 .mast button,nav button,.mast select{border-color:#96705b;background:#392b32;color:#f9e1bd;border-radius:3px}
 .atlas{border:1px solid #9f6d4e}.atlas::backdrop{background:#1d1721c9}
 .book-settings{border:1px solid #96705b;color:#f9e1bd;background:#392b32;padding:.55rem .7rem;border-radius:3px;font:650 .83rem/1.2 system-ui;text-decoration:none}
-.end-leaf .index-links{display:grid;gap:clamp(3px,1.25vh,14px);margin:0;padding:0;list-style:none}.end-leaf .index-links a,.end-leaf .index-links button{display:block;width:100%;min-height:34px;padding:clamp(4px,1vh,11px) 8px;border:0;border-block-end:1px solid #80603e55;background:none;color:inherit;text-align:start;font:inherit;text-decoration:underline;text-underline-offset:3px}.end-leaf h2{margin-block:.2em .5em}.end-leaf .body{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain}.book-wrap{position:relative;display:grid;grid-template-rows:minmax(0,1fr);min-height:0}.reading-bookmark{position:absolute;z-index:5;inset-block-start:0;inset-inline-start:50%;translate:-50% -3px;background:#774332;color:#fff3d9;border:1px solid #d8a878;border-radius:1px 1px 5px 5px;padding:.28rem .55rem;font:650 .72rem/1.2 system-ui;white-space:nowrap;box-shadow:0 3px 8px #180e0990;min-height:32px}.reading-bookmark::before{content:"◇";margin-inline-end:.35em}[dir="rtl"] .reading-bookmark{translate:50% -3px}.reading-bookmark:focus-visible{outline:2px solid #2d221d;outline-offset:2px}@media(max-width:730px){.reading-bookmark{inset-inline-start:auto;inset-inline-end:8px;translate:0 -5px}[dir="rtl"] .reading-bookmark{translate:0 -5px}}.choice-leaf .index-links{gap:4px}.choice-leaf .index-links button[aria-pressed=true]{background:#d5b784;font-weight:700}.choice-leaf .measurement{font:650 clamp(.72rem,2vw,.94rem)/1.45 system-ui}.choice-leaf .body{flex:1;min-height:0}</style></head><body><main><header class="mast"><span class="mark">Human-Centered Universe<br>BRG-0002</span><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option></select></label></div></header><div class="book-wrap"><section class="book" aria-label="Book" id="book"></section><button type="button" class="reading-bookmark" id="reading-bookmark" aria-controls="book"></button></div><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
+.end-leaf .index-links{display:grid;gap:clamp(3px,1.25vh,14px);margin:0;padding:0;list-style:none}.end-leaf .index-links a,.end-leaf .index-links button{display:block;width:100%;min-height:34px;padding:clamp(4px,1vh,11px) 8px;border:0;border-block-end:1px solid #80603e55;background:none;color:inherit;text-align:start;font:inherit;text-decoration:underline;text-underline-offset:3px}.end-leaf h2{margin-block:.2em .5em}.end-leaf .body{min-height:0;flex:1;overflow:auto;overscroll-behavior:contain}.book-wrap{position:relative;display:grid;grid-template-rows:minmax(0,1fr);min-height:0}.reading-bookmark{position:absolute;z-index:5;inset-block-start:0;inset-inline-start:50%;translate:-50% -3px;background:#774332;color:#fff3d9;border:1px solid #d8a878;border-radius:1px 1px 5px 5px;padding:.28rem .55rem;font:650 .72rem/1.2 system-ui;white-space:nowrap;box-shadow:0 3px 8px #180e0990;min-height:32px}.reading-bookmark::before{content:"◇";margin-inline-end:.35em}[dir="rtl"] .reading-bookmark{translate:50% -3px}.reading-bookmark:focus-visible{outline:2px solid #2d221d;outline-offset:2px}@media(max-width:730px){.reading-bookmark{inset-inline-start:auto;inset-inline-end:8px;translate:0 -5px}[dir="rtl"] .reading-bookmark{translate:0 -5px}}.choice-leaf .index-links{gap:4px}.choice-leaf .index-links button[aria-pressed=true]{background:#d5b784;font-weight:700}.choice-leaf .measurement{font:650 clamp(.72rem,2vw,.94rem)/1.45 system-ui}.choice-leaf .body{flex:1;min-height:0}.bookmarks{position:absolute;z-index:6;inset-block-start:-4px;inset-inline:9px;display:flex;gap:4px;justify-content:center;flex-wrap:wrap;pointer-events:none}.bookmarks button{pointer-events:auto;color:#fff3da;background:#774332;border:1px solid #d8a878;border-radius:2px 2px 5px 5px;padding:4px 7px;font:650 .72rem/1.2 system-ui;min-height:26px;box-shadow:0 2px 5px #20140e66}.bookmarks #reading-bookmark{position:static;translate:none}.bookmarks #reading-bookmark::before{content:none}.bookmarks button[aria-pressed=true]{background:#513c2b;color:#fff9e9}.bookmarks button:nth-child(3){background:#4b5341}.bookmarks button:nth-child(4){background:#585049}.bookmarks button:nth-child(5){background:#49464e}.leaf{padding-block-start:max(32px,4dvh)}.tool-frame{display:block;width:100%;height:100%;border:0;background:transparent}.leaf.tool-leaf{padding-inline:clamp(7px,2vw,23px)}.tool-leaf .body{overflow:hidden}.tool-leaf h2{font-size:clamp(1rem,2.2vw,1.35rem)}@media(max-width:520px){.bookmarks{gap:3px}.bookmarks button{font-size:.65rem;padding:4px 5px}.leaf{padding-block-start:53px}}</style></head><body><main><header class="mast"><span class="mark">Human-Centered Universe<br>BRG-0002</span><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option></select></label></div></header><div class="book-wrap"><section class="book" aria-label="Book" id="book"></section><div class="bookmarks" role="group"><button type="button" data-leaf="1" aria-controls="book"></button><button type="button" data-leaf="2" id="reading-bookmark" aria-controls="book"></button><button type="button" data-leaf="7" aria-controls="book"></button><button type="button" data-leaf="8" aria-controls="book"></button><button type="button" data-leaf="9" aria-controls="book"></button></div></div><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
 <dialog id="atlas" class="atlas" aria-labelledby="atlas-title"><div class="atlas-inner"><button type="button" id="close-atlas" autofocus>Kapat</button><span id="atlas-kicker" class="kicker">İlk Titreşim · Ek yapraklar</span><h2 id="atlas-title">Hikâye bağları</h2>
 <svg class="frieze" viewBox="0 0 540 14" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="clay" width="27" height="14" patternUnits="userSpaceOnUse"><path d="M0 10h5V3h14v8H9V7h6" fill="none" stroke="currentColor" stroke-width="1.4"/></pattern></defs><path d="M0 1h540M0 13h540" stroke="currentColor" opacity=".55"/><rect width="540" height="14" fill="url(#clay)"/></svg>
 <nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script src="./assets/observer-engine.v2.js"></script><script>
@@ -82,9 +82,9 @@ const endCopy={
  ja:['補遺','宇宙とGitHub','物語の地図','宇宙のホーム','GitHubリポジトリ','本の原文ソース','Next Lifeへのリンク'],
  'zh-CN':['附页','宇宙与 GitHub','故事地图','宇宙首页','GitHub 仓库','书籍源文稿','Next Life 链接']
 };
-const lastLeaf=()=>fitted.length+6;
+const lastLeaf=()=>fitted.length+9;
 const notesLeaf=()=>fitted.length+2;
-let noteReturn=null,leafChoice=-1;
+let noteReturn=null,leafChoice=-1,activeLeaf=null;
 const confirmCopy={tr:"Seçimi kaydetmek için ana okuyucuyu aç",en:"Open the main reader to confirm",de:"Zum Bestätigen die Hauptleseansicht öffnen",ar:"افتح القارئ الرئيسي لتأكيد الاختيار",ku:"Ji bo pejirandinê xwendevanê sereke veke",es:"Abrir el lector principal para confirmar",ja:"本編で選択を確定する","zh-CN":"前往主阅读器确认选择"};
 const $=s=>document.querySelector(s), book=$('#book'), lang=$('#lang'), back=$('#back'), next=$('#next'), status=$('#status'), mobile=matchMedia('(max-width:730px)'), reduced=matchMedia('(prefers-reduced-motion:reduce)');
 const requestedLocale=new URLSearchParams(location.search).get('lang');lang.value=Object.hasOwn(data,requestedLocale)?requestedLocale:'en';
@@ -168,12 +168,19 @@ function elementsFor(i,d,c){
    const tools=toolsCopy[lang.value]||toolsCopy.en, reader=storyURL('BRG-0002');
    body.append(el('h2','',tools[0]));
    [[createCopy[lang.value]||createCopy.en,storyURL('BRG-0002','create')],[tools[1],reader+'#fv3d-title'],[tools[2],storyURL('BRG-0002','explore')],[tools[3],reader+'#story-projects-heading'],[tools[4],storyURL('BRG-0002','settings')]].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
+  }else if(annexIndex>=7){
+   const mode={7:'explore',8:'create',9:'settings'}[annexIndex], names=bookmarkNames();
+   a.classList.add('tool-leaf');
+   const title=el('h2','',names[annexIndex-5]);title.id='book-tool-'+mode;title.tabIndex=-1;
+   const frame=el('iframe','tool-frame');frame.title=names[annexIndex-5];
+   const url=new URL(storyURL('BRG-0002',mode));url.searchParams.set('bookView','1');frame.src=url.href;
+   body.append(frame);a.append(title);
   }else{
    body.append(el('h2','',labels[6]));
    const modules=annexIndex===5?[['Next Life',''],['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Developer','nextdeveloper']]:[['Next Project','nextproject'],['Next Result','nextresult'],['Next Design','nextdesign'],['Next AI','nextai']];
    modules.forEach(([title,path])=>{const item=el('li');item.append(link(title,'https://nextlife.harran.edu.tr/'+(path?path+'/':'')));list.append(item)});
   }
-  body.append(list);a.append(body,el('footer','folio',String(i)));
+  if(list.children.length)body.append(list);a.append(body,el('footer','folio',String(i)));
  }else a.setAttribute('aria-hidden','true');
  return a;
 }
@@ -187,7 +194,7 @@ function render(change=0){
 }
 function turn(dir){const step=mobile.matches?1:2;const to=position+dir*step;if(to<0||to>lastLeaf())return;position=to;render(dir);if((dir>0&&next.disabled)||(dir<0&&back.disabled))status.setAttribute('tabindex','-1'),status.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
 back.addEventListener('click',()=>turn(-1));next.addEventListener('click',()=>turn(1));
-lang.addEventListener('change',()=>{position=0;leafChoice=-1;noteReturn=null;render()});
+lang.addEventListener('change',()=>{position=0;leafChoice=-1;noteReturn=null;activeLeaf=null;render()});
 const resize=new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>render())});resize.observe(book);
 document.addEventListener('keydown',e=>{if($('#atlas').open||e.target.matches('select,input,textarea,button')||e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}});
 
@@ -228,12 +235,16 @@ function renderAtlas(focus=false){
  if(focus)tabs.children[tabIndex]?.focus();
 }
 let readingVoice=false,spoken=[],spokenIndex=0,nextSpeech;
-function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;bookmark.textContent=t.tabs[3];listen.textContent=readingVoice?t.stop:t.listen;listen.setAttribute('aria-pressed',String(readingVoice))}
-atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};bookmark.onclick=()=>{
- const page=notesLeaf(), spread=mobile.matches?page:page-page%2;
- if(position===spread&&noteReturn!==null){position=noteReturn;noteReturn=null;render(-1);bookmark.focus({preventScroll:true});return;}
- noteReturn=position;position=spread;render(1);$('#book-notes-title')?.focus({preventScroll:true});
-};$('#close-atlas').onclick=()=>atlas.close();
+const tabStrip=$('.bookmarks'), tabButtons=[...tabStrip.querySelectorAll('button')];
+function bookmarkNames(){const t=annex[lang.value]||annex.en;return [t.tabs[0],t.tabs[3],(endCopy[lang.value]||endCopy.en)[2],createCopy[lang.value]||createCopy.en,settingsButton.textContent]}
+function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf))});listen.textContent=readingVoice?t.stop:t.listen;listen.setAttribute('aria-pressed',String(readingVoice))}
+atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};tabButtons.forEach(b=>b.onclick=()=>{
+ const index=Number(b.dataset.leaf),page=fitted.length+index, spread=mobile.matches?page:page-page%2;
+ if(activeLeaf===index&&position===spread&&noteReturn!==null){position=noteReturn;noteReturn=null;activeLeaf=null;render(-1);b.focus({preventScroll:true});return;}
+ if(noteReturn===null)noteReturn=position;
+ activeLeaf=index;position=spread;render(1);
+ (index===2?$('#book-notes-title'):$('#book-tool-'+({7:'explore',8:'create',9:'settings'}[index]||'')))?.focus({preventScroll:true});
+});$('#close-atlas').onclick=()=>atlas.close();
 function stopReading(){readingVoice=false;window.speechSynthesis?.cancel();nextSpeech=null;refreshControls()}
 function playNext(){
  if(!readingVoice||spokenIndex>=spoken.length){stopReading();return;}
