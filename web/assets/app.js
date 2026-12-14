@@ -171,7 +171,8 @@ function recordPath(id){
 }
 function setUrl(){
   const url=new URL(location.href); url.searchParams.set("mode",state.mode);
-  if(state.storyId) url.searchParams.set("story",state.storyId);
+  if(state.storyId&&state.mode!=="home") url.searchParams.set("story",state.storyId);
+  else url.searchParams.delete("story");
   url.searchParams.set("lang",state.locale); history.replaceState({},"",url);
 }
 function setMode(mode){ state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
@@ -249,7 +250,11 @@ function updateStaticUi(){
   document.documentElement.lang=state.locale;
   const projectName=t("project_name","Human-Centered Universe"); document.title=projectName;
   document.querySelector(".brand strong").textContent=projectName;
-  modeButtons.forEach(button=>button.textContent=t(button.dataset.mode,button.textContent));
+  modeButtons.forEach(button=>{
+    button.textContent=t(button.dataset.mode,button.dataset.mode==="home"&&state.locale==="tr"?"Başlangıç":button.textContent);
+    if(button.dataset.mode===state.mode) button.setAttribute("aria-current","page");
+    else button.removeAttribute("aria-current");
+  });
   const live=document.getElementById("live-status"); if(live) live.textContent=t("live_universe","Live universe");
   const spans=document.querySelectorAll("footer span"); if(spans[0]) spans[0].textContent=projectName; if(spans[2]) spans[2].textContent=t("creation_unfinished","Creation is unfinished.");
 }
@@ -280,6 +285,22 @@ function renderObserverCard(){
     <strong>${t("quantum_path","Quantum Path")}</strong>
     <div class="path-list">${pathTitles||`<span class="muted">${t("start_reading","Start at First Vibration")}</span>`}</div>
   </aside>`;
+}
+
+function renderEditorialLeaves(story){
+  const lang=state.locale;
+  const echoes=(state.data.editorial_echoes||[]).filter(x=>x.source===story.id&&x.text?.[lang]).map(edge=>{
+    const target=storyById(edge.target);
+    return target?`<button type="button" class="connection" data-story="${escapeHtml(target.id)}"><strong>${escapeHtml(storyTitle(target))}</strong><small>${escapeHtml(edge.text[lang])}</small></button>`:"";
+  }).join("");
+  const questions=(state.data.editorial_module_questions||[]).filter(x=>x.story===story.id&&x.question?.[lang]).map(item=>
+    `<li><strong>${escapeHtml(item.module)}</strong> <span>${escapeHtml(item.question[lang])}</span></li>`).join("");
+  if(!echoes&&!questions)return "";
+  const tr=lang==="tr";
+  return `<section class="editorial-leaves" aria-label="${tr?"Ek yapraklar":"Companion leaves"}">
+    ${echoes?`<h2>${tr?"Başka hikâyelere açılan kapılar":"Doorways into other stories"}</h2><p>${tr?"Bunlar edebî bağlar, bir zaman sırası değil.":"These are literary connections, not a timeline."}</p><div class="connection-list">${echoes}</div>`:""}
+    ${questions?`<h2>${tr?"Hikâyeden Next Life’a":"From the story to Next Life"}</h2><ul>${questions}</ul>`:""}
+  </section>`;
 }
 
 function renderRead(){
@@ -332,10 +353,9 @@ function renderRead(){
   const recommendation=next?`<div class="recommendation"><span>${t("recommended_next","Recommended next story")}</span><button data-story="${next.id}"><strong>${escapeHtml(storyTitle(next))}</strong><small>${centerLabel(primaryCenter(next))} · ${formatWeights(storyWeights(next))}</small><small class="recommendation-reason">${escapeHtml(recommendationReason(nextResult))}</small></button></div>`:"";
 
   app.innerHTML=`<section class="reader-layout">
-    ${renderObserverCard()}
     <article class="reader-card">
       ${fallback?`<div class="fallback">${t("translation_unavailable")}</div>`:""}
-      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
+      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
       ${workHeading||standardHeading}
       ${storyCredit}
       <div class="story-profile"><strong>${t("center_profile","Center profile")}</strong>${weightBars(w)}</div>
@@ -348,12 +368,35 @@ function renderRead(){
       ${["BRG-0002","HUM-0008"].includes(story.id)?"":choicePanel}
       ${storyProjectsPanel}
       ${storyAgoraPanel}
+      ${renderEditorialLeaves(story)}
       <div class="reader-toolbar"><button class="action-button" id="back-path" ${!backId?"disabled":""}>← ${t("back_in_path","Back in my path")}</button><button class="action-button" id="mark-read">${state.readIds.has(story.id)?t("read_again","Read again"):t("mark_read","Mark as read")}</button><button class="action-button primary" id="open-explore">${t("other_possibilities","Explore other possibilities")}</button></div>
       ${recommendation}
     </article>
+    ${renderObserverCard()}
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
+  const originBook=story.id==="BRG-0002"&&["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale);
+  if(!originBook) mountStoryFolio(app.querySelector(".story-content"));
+  if(originBook){
+    const storyBody=app.querySelector(".story-content");
+    const fr=document.createElement("iframe");
+    app.querySelector(".reader-layout")?.classList.add("book-edition");
+    fr.className="vibration-book-frame";
+    fr.title=state.locale==="tr"?"İlk Titreşim · Kitap":"First Vibration · Book";
+    const path=new URL("./first-vibration-book.html",location.href);
+    path.search=new URLSearchParams({lang:state.locale,embedded:"1"});
+    fr.src=path.href;
+    if (storyBody) {
+      const alt=document.createElement("details");
+      const label=document.createElement("summary");
+      label.textContent=state.locale==="tr"?"Metin görünümü":"Text view";
+      storyBody.replaceWith(alt);
+      alt.append(label,storyBody);
+    }
+    const heading=app.querySelector(".story-credit,.work-heading,.story-heading");
+    (app.querySelector(".story-credit")||heading)?.after(fr);
+  }
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
   const tn3d=story.id==="HUM-0008"?notchEngine?.mount({canvas:document.getElementById("thirteenth-notch-3d"),fallback:document.querySelector(".tn3d-fallback"),mode:sceneMode}):null;
@@ -436,6 +479,83 @@ function renderCreate(){
     <article class="create-card"><h2>${t("contribution_guide","Contribution guide")}</h2><p>${t("language_policy_description","English is the canonical source; any language can be a source or translation layer under the same story ID.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t("contribution_guide")}</a><a class="action-button" href="${repo}/issues" target="_blank" rel="noopener">${t("issues","Issues")}</a></div></article>
   </div></section>`;
 }
+const folioCopy={
+  en:["← Previous leaf","Next leaf →","Leaf"],tr:["← Önceki yaprak","Sonraki yaprak →","Yaprak"],
+  de:["← Voriges Blatt","Nächstes Blatt →","Blatt"],ar:["الورقة السابقة","الورقة التالية","الورقة"],
+  ku:["← Rûpela berê","Rûpela din →","Rûpel"],es:["← Hoja anterior","Hoja siguiente →","Hoja"],
+  ja:["← 前のページ","次のページ →","ページ"],"zh-CN":["← 上一页","下一页 →","页"]
+};
+function mountStoryFolio(content){
+  if(!content||content.children.length<2)return;
+  const [prevLabel,nextLabel,pageLabel]=folioCopy[state.locale]||folioCopy.en;
+  const nodes=[...content.childNodes].filter(node=>node.nodeType===1||node.textContent.trim());
+  const groups=[];let items=[],length=0;
+  for(const node of nodes){
+    const size=node.textContent.trim().length;
+    if(items.length&&length+size>1650&&!/^H[1-6]$/.test(items.at(-1).nodeName)){
+      groups.push(items);items=[];length=0;
+    }
+    items.push(node);length+=size;
+  }
+  if(items.length)groups.push(items);
+  if(groups.length<2)return;
+  const pages=groups.map(group=>{
+    const page=document.createElement("div");
+    page.className="story-folio-leaf";
+    page.append(...group);return page;
+  });
+  const nav=document.createElement("div");nav.className="story-folio-nav";
+  const prev=document.createElement("button"),next=document.createElement("button"),status=document.createElement("output");
+  for(const button of [prev,next]){button.type="button";button.className="action-button";}
+  prev.textContent=prevLabel;next.textContent=nextLabel;status.setAttribute("aria-live","polite");
+  nav.append(prev,status,next);content.replaceChildren(...pages,nav);
+  let position=0;
+  const display=()=>{pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
+  prev.addEventListener("click",()=>{position--;display(); if(prev.disabled)next.focus({preventScroll:true});});
+  next.addEventListener("click",()=>{position++;display(); if(next.disabled)prev.focus({preventScroll:true});});
+  // Keeping all text in the DOM preserves access for the existing copy and read-aloud controls.
+  display();
+}
+const entranceCopy={
+  en:["Göbekli Tepe · Threshold","Open your eyes here.","The first vibration passes through stone. Time is not a line here: every story opens a door into another.","Enter the first vibration","Continue reading","Explore the atlas"],
+  tr:["Göbeklitepe · Eşik","İlk gözünü burada aç.","Taşın içinden ilk titreşim geçiyor. Burada zaman bir çizgi değil: Bir hikâye, ötekinin kapısını açıyor.","İlk titreşime gir","Okumaya devam et","Atlası keşfet"],
+  de:["Die Schwelle","Jede Geschichte beginnt mit einer Frage.","Beginne in Göbekli Tepe: Eine Schwingung dringt durch Stein und öffnet Wege in viele mögliche Zukünfte.","Zur ersten Schwingung","Weiterlesen","Atlas erkunden"],
+  ar:["العتبة","تبدأ كل حكاية بسؤال.","ابدأ من غوبيكلي تبه، حيث يعبر اهتزازٌ الحجر ويفتح سُبلاً إلى مستقبَلات ممكنة.","ادخل الاهتزاز الأول","تابع القراءة","استكشف الأطلس"],
+  ku:["Ber derî","Her çîrok bi pirsekê dest pê dike.","Ji Girê Miraza dest pê bike: lerzek di nav kevir re derbas dibe û rê li ber gelek pêşerojan vedike.","Bikeve lerza yekem","Xwendinê bidomîne","Atlasê keşif bike"],
+  es:["El umbral","Toda historia empieza con una pregunta.","Empieza en Göbekli Tepe: una vibración atraviesa la piedra y abre caminos hacia muchos futuros posibles.","Entra en la primera vibración","Sigue leyendo","Explora el atlas"],
+  ja:["入り口","物語は、ひとつの問いから始まる。","ギョベクリ・テペから始めよう。石を伝わる振動が、いくつもの未来への道をひらく。","最初の振動に入る","続きを読む","地図を探索する"],
+  "zh-CN":["门槛","每个故事都始于一个问题。","从哥贝克力石阵出发。一次穿过石头的振动，开启了通往不同未来的道路。","进入第一次振动","继续阅读","探索图谱"]
+};
+function renderHome(){
+  const [kicker,title,description,enter,resume,explore]=entranceCopy[state.locale]||entranceCopy.en;
+  const lang=encodeURIComponent(state.locale);
+  const last=storyById(localStorage.getItem("hcu.lastStory"));
+  const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
+  const centers=["DARK","LIGHT","HUMAN"];
+  app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
+    <div class="entrance-text"><p class="edition-kicker">01 / ${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
+    <p class="entrance-description">${escapeHtml(description)}</p>
+    <div class="entrance-actions"><a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(enter)} <span aria-hidden="true">→</span></a>
+    ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}
+    <a href="?mode=explore&lang=${lang}">${escapeHtml(explore)}</a></div></div>
+    <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
+      <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
+      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/><path d="M28 245H472M250 23V467M90 85l320 320m0-320L90 405"/></g>
+      <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
+      <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
+      <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
+    </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    </section>`;
+  app.querySelector(".entry-button")?.addEventListener("click",event=>{
+    if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
+    event.preventDefault();
+    setStory(state.data.origin_node||"BRG-0002");
+    const url=new URL(location.href);url.searchParams.set("intro","1");history.replaceState(history.state,"",url);
+    window.HCUOpenOrigin();
+  });
+}
+
 function renderSettings(){
   app.innerHTML=`<section class="settings-page"><div class="explore-head"><div><h1>${t("settings","Settings")}</h1><p>${t("settings_intro","Manage reading progress and your Observer journey on this device.")}</p></div></div>
     <div class="settings-grid">
@@ -494,7 +614,7 @@ function renderSettings(){
     const url=new URL(location.href); url.searchParams.set("mode","read"); url.searchParams.set("story",state.data.origin_node||"BRG-0002"); url.searchParams.set("intro","1"); url.searchParams.set("lang",state.locale); location.replace(url);
   });
 }
-function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
+function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
 
 function displayLanguageName(code){
   try { return new Intl.DisplayNames(["en"],{type:"language"}).of(code) || code; } catch { return code; }
@@ -514,8 +634,8 @@ async function boot(){
   languageSelect.value=state.locale; languageSelect.addEventListener("change",()=>{ state.locale=languageSelect.value; localStorage.setItem("hcu.lang",state.locale); render(); window.dispatchEvent(new CustomEvent("hcu:languagechange",{detail:{lang:state.locale}})); });
   const requestedStory=params.get("story"); const last=localStorage.getItem("hcu.lastStory");
   state.storyId=storyById(requestedStory)?.id || storyById(last)?.id || state.data.origin_node;
-  const requestedMode=params.get("mode"); state.mode=["read","explore","create","settings"].includes(requestedMode)?requestedMode:"read";
+  const requestedMode=params.get("mode"); state.mode=["home","read","explore","create","settings"].includes(requestedMode)?requestedMode:(requestedStory||params.get("intro")==="1"?"read":"home");
   modeButtons.forEach(button=>{ button.classList.toggle("active",button.dataset.mode===state.mode); button.addEventListener("click",()=>setMode(button.dataset.mode)); });
-  recordPath(state.storyId); render();
+  if(state.mode==="read")recordPath(state.storyId); render();
 }
 boot().catch(error=>{ console.error(error); app.innerHTML=`<section class="empty-card">${escapeHtml(error.message)}</section>`; });
