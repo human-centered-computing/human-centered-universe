@@ -186,3 +186,22 @@ body{background:radial-gradient(ellipse at 82% 2%,#46313360,transparent 48%),rep
 footer{border-top-color:#8f665b77}
 @media(max-width:900px){.reader-layout,.book-edition{grid-template-columns:minmax(0,1fr);grid-template-rows:auto}.reader-layout>.reader-card{grid-column:1;grid-row:1}.reader-layout>.observer-card{grid-column:1;grid-row:2}.reader-layout>.side-card:last-child{grid-column:1;grid-row:3}}
 @media(max-width:700px){.mode-nav{overflow-x:auto;flex-wrap:nowrap}.mode-button{flex:none}.universe-entrance{grid-template-columns:minmax(0,1fr)}.explore-head{align-items:stretch;flex-direction:column}.github-link{display:none}.topbar{padding-inline:12px}}
+
+/* The cover is a two-leaf codex, not a conventional site banner. */
+.universe-entrance{position:relative;padding:0;align-items:stretch;gap:0;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);min-height:0;border:1px solid #8b6349;border-radius:5px;overflow:hidden;box-shadow:0 14px 55px #080609a1,inset 0 0 15px #78452344;background:#e5c69a;color:#352219}
+.entrance-text,.entrance-art{min-width:0;padding:clamp(19px,4.8vw,70px);background:radial-gradient(ellipse at 35% 44%,#fff1d2,transparent 72%),repeating-linear-gradient(5deg,#7b452209 0 1px,transparent 1px 8px),#ebd1a6}
+.entrance-text{display:flex;flex-direction:column;justify-content:center;position:relative;border-inline-end:1px solid #83563d;box-shadow:inset -11px 0 28px #71442c22}
+.entrance-text h1{font-size:clamp(2.35rem,6vw,5.8rem);line-height:1.02}
+.entrance-text .edition-kicker{color:#754b31}.entrance-description{color:#4b3225;max-width:42ch}
+.entrance-actions a{color:#542e23}.entrance-actions .entry-button{background:#583422;color:#fff1d4;border:1px solid #583422}
+.entrance-actions .entry-button:hover{background:#744b35}
+.entrance-art{align-self:stretch;display:grid;align-content:center;padding:clamp(12px,2.7vw,38px);box-shadow:inset 9px 0 22px #81533335;background:radial-gradient(ellipse,#f8dfaf,transparent 68%),#d9b47f}
+.entrance-art .plate-grid{stroke:#6d4535}.entrance-art .plate-triangle{stroke:#704632}.entrance-art .plate-pillars{fill:#85513a;stroke:#4c2c1f}
+.entrance-art .plate-dark{fill:#522e55}.entrance-art .plate-light{fill:#4c6142}.entrance-art .plate-human{fill:#9a4e28}.entrance-art .plate-wave{stroke:#613d28}
+.entrance-art .seal-dark{color:#522e55}.entrance-art .seal-light{color:#35492b}.entrance-art .seal-human{color:#74381b}
+.entrance-centers{margin-top:clamp(20px,4vw,48px);padding:clamp(16px,3.6vw,38px);border-block:1px solid #a7795c73}
+.entrance-centers h2{font:400 clamp(1.5rem,4vw,2.5rem)/1.2 var(--edition-serif);margin:0 0 1rem}
+.entrance-centers ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3.1vw,45px)}
+.entrance-centers li{border-block-start:1px solid currentColor;padding-top:.8rem}.entrance-centers li span{font:600 .75rem/1 system-ui}.entrance-centers h3{font:500 1.24rem/1.1 var(--edition-serif);margin:.45rem 0}.entrance-centers p{color:var(--text);margin:0}
+body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:#663b27}
+@media(max-width:720px){.universe-entrance,.entrance-centers ul{grid-template-columns:1fr}.entrance-text{border-inline-end:0;border-block-end:1px solid #83563d}.entrance-centers ul{gap:16px}}

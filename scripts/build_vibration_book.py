@@ -28,6 +28,10 @@ for lang in ('en','tr','de','ar','ku','es','ja','zh-CN'):
   data[lang]={'title':title.lstrip('# '),'pages':pages,
    'choices':[{'label':c['labels'].get(lang,c['labels']['en']),'effects':c['effects'],'target':c['branch']['target'],'title':c['branch']['heading'].get(lang,c['branch']['heading']['en']),'outcome':c['branch']['outcome'].get(lang,c['branch']['outcome']['en']),'cta':c['branch']['cta'].get(lang,c['branch']['cta']['en'])} for c in meta['observer_choices']],
    'links':[{'target':l['target'],'label':linked_title(l['target'],lang),'type':l['type'],'note':meta['localized'][lang].get('link_notes',{}).get(l['target'],l['note'])} for l in meta['links']],
+   'incoming':[{'target':node['id'],'label':linked_title(node['id'],lang)}
+               for node in registry.values() if node['id']!='BRG-0002'
+               and node['id'] not in {link['target'] for link in meta['links']}
+               and any(link.get('target')=='BRG-0002' for link in node.get('links',[]))],
    'projects':[{'name':j['name'],'url':j['github_url'],'description':j['description'].get(lang,j['description']['en'])} for j in meta['projects']],
    'editorial_echoes':[{'target':e['target'],'title':linked_title(e['target'],lang),'note':e['text'][lang]} for e in editorial['edges'] if e['source']=='BRG-0002' and lang in e['text']],
    'notes':[(meta['choice_epistemic_layers']['labels'].get(lang,meta['choice_epistemic_layers']['labels']['en'])[k],v.get(lang,v['en'])) for k,v in meta['choice_epistemic_layers']['notes'].items()],

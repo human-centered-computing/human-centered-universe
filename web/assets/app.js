@@ -334,7 +334,12 @@ function renderRead(){
   const authorityHtml=authority?.html(escapeHtml)||(authorityRequired?
     '<p role="status">'+escapeHtml(state.locale==="tr"?"Yetki sahnesi yüklenemedi; seçimi kaydetmeden yeniden yüklemeliyim.":"The authority scene did not load; I must reload before recording a choice.")+'</p>':"");
   const backId=state.path.length>1 ? state.path[state.path.length-2] : null;
-  const connections=related.length?related.map(({link,story:target})=>`<button class="connection" data-story="${target.id}"><span class="badge ${primaryCenter(target)}">${escapeHtml(linkTypeLabel(link.type))}</span><strong>${escapeHtml(storyTitle(target))}</strong><small>${escapeHtml(linkNote(story,link))}</small></button>`).join(""):`<p class="muted">${t("no_results","No matching stories.")}</p>`;
+  const linkedIds=new Set(related.map(({story:target})=>target.id));
+  const linkedFrom=(state.data.stories||[]).filter(source=>source.id!==story.id&&!linkedIds.has(source.id)&&(source.links||[]).some(link=>link.target===story.id));
+  const connectionCard=(target,kind,note="")=>`<button class="connection" data-story="${escapeHtml(target.id)}"><span class="badge ${primaryCenter(target)}">${escapeHtml(kind)}</span><strong>${escapeHtml(storyTitle(target))}</strong>${note?`<small>${escapeHtml(note)}</small>`:""}</button>`;
+  const connections=related.map(({link,story:target})=>connectionCard(target,linkTypeLabel(link.type),linkNote(story,link))).concat(
+    linkedFrom.map(source=>connectionCard(source,state.locale==="tr"?"Bu hikâyeye açılan kapı":"A doorway into this story"))
+  ).join("")||`<p class="muted">${t("no_results","No matching stories.")}</p>`;
   const choiceButtons=choices.map(c=>{
     const projected=projectedObserver(c.effects||{}); const selected=choiceMatchesRecord(c,recorded);
     return `<button class="observer-choice${selected?" selected":""}" data-choice="${escapeHtml(c.key)}" ${recorded||(objectionRequired&&!objection?.ready())||(authorityRequired&&!authority?.ready())?"disabled":""} aria-pressed="${selected}"><strong>${escapeHtml(choiceLabel(c))}</strong><small>${escapeHtml(t("projected_observer_state","Projected Observer State"))}: ${formatWeights(projected)}</small></button>`;
@@ -517,23 +522,27 @@ function mountStoryFolio(content){
   display();
 }
 const entranceCopy={
-  en:["Göbekli Tepe · Threshold","Open your eyes here.","The first vibration passes through stone. Time is not a line here: every story opens a door into another.","Enter the first vibration","Continue reading","Explore the atlas"],
-  tr:["Göbeklitepe · Eşik","İlk gözünü burada aç.","Taşın içinden ilk titreşim geçiyor. Burada zaman bir çizgi değil: Bir hikâye, ötekinin kapısını açıyor.","İlk titreşime gir","Okumaya devam et","Atlası keşfet"],
-  de:["Die Schwelle","Jede Geschichte beginnt mit einer Frage.","Beginne in Göbekli Tepe: Eine Schwingung dringt durch Stein und öffnet Wege in viele mögliche Zukünfte.","Zur ersten Schwingung","Weiterlesen","Atlas erkunden"],
-  ar:["العتبة","تبدأ كل حكاية بسؤال.","ابدأ من غوبيكلي تبه، حيث يعبر اهتزازٌ الحجر ويفتح سُبلاً إلى مستقبَلات ممكنة.","ادخل الاهتزاز الأول","تابع القراءة","استكشف الأطلس"],
-  ku:["Ber derî","Her çîrok bi pirsekê dest pê dike.","Ji Girê Miraza dest pê bike: lerzek di nav kevir re derbas dibe û rê li ber gelek pêşerojan vedike.","Bikeve lerza yekem","Xwendinê bidomîne","Atlasê keşif bike"],
-  es:["El umbral","Toda historia empieza con una pregunta.","Empieza en Göbekli Tepe: una vibración atraviesa la piedra y abre caminos hacia muchos futuros posibles.","Entra en la primera vibración","Sigue leyendo","Explora el atlas"],
-  ja:["入り口","物語は、ひとつの問いから始まる。","ギョベクリ・テペから始めよう。石を伝わる振動が、いくつもの未来への道をひらく。","最初の振動に入る","続きを読む","地図を探索する"],
-  "zh-CN":["门槛","每个故事都始于一个问题。","从哥贝克力石阵出发。一次穿过石头的振动，开启了通往不同未来的道路。","进入第一次振动","继续阅读","探索图谱"]
+  en:["Göbekli Tepe · The first leaf","Before there was time, there was a vibration.","Light filled everything. Then it opened a space for darkness. Between the two, among the stones of Göbekli Tepe, the human story begins. Read where a connection takes you, not where a timeline tells you to go.","Open the first leaf","Continue reading","Open the story atlas","Three ways to look","What might we be missing?","What becomes clearer?","Whose life changes?"],
+  tr:["Göbeklitepe · İlk yaprak","Zamandan önce bir titreşim vardı.","Her yer aydınlıktı. Sonra aydınlığın içinde karanlığa yer açıldı. İkisinin arasında, Göbeklitepe’nin taşları arasında, insanın hikâyesi başlar. Bu kitapta bir çağdan ötekine tarihlerle değil, hikâyelerin birbirine açtığı kapılarla geçersin.","İlk yaprağı aç","Okumaya devam et","Hikâye atlasını aç","Üç ayrı bakış","Neyi gözden kaçırıyoruz?","Ne daha açık görünüyor?","Kimin hayatı değişiyor?"],
+  de:["Göbekli Tepe · Das erste Blatt","Vor der Zeit war eine Schwingung.","Licht erfüllte alles. Dann öffnete sich darin ein Raum für die Dunkelheit. Zwischen beiden, inmitten der Steine von Göbekli Tepe, beginnt die Geschichte des Menschen. Hier führen Verbindungen weiter, keine Zeitleiste.","Das erste Blatt öffnen","Weiterlesen","Geschichtenatlas öffnen","Drei Betrachtungsweisen","Was übersehen wir?","Was wird klarer?","Wessen Leben verändert sich?"],
+  es:["Göbekli Tepe · La primera hoja","Antes del tiempo hubo una vibración.","La luz lo llenaba todo. Después se abrió un espacio para la oscuridad. Entre ambas, entre las piedras de Göbekli Tepe, empieza la historia humana. Sigue las conexiones entre relatos, no el orden de las fechas.","Abre la primera hoja","Sigue leyendo","Abre el atlas de relatos","Tres miradas","¿Qué se nos escapa?","¿Qué se vuelve más claro?","¿La vida de quién cambia?"],
+  fr:["Göbekli Tepe · Le premier feuillet","Avant le temps, il y eut une vibration.","La lumière emplissait tout. Puis elle fit place à l’obscurité. Entre les deux, parmi les pierres de Göbekli Tepe, commence l’histoire humaine. Suivez les liens entre les récits, pas l’ordre des dates.","Ouvrir le premier feuillet","Continuer à lire","Ouvrir l’atlas des récits","Trois regards","Qu’est-ce qui nous échappe ?","Qu’est-ce qui devient plus clair ?","La vie de qui change ?"],
+  it:["Göbekli Tepe · Il primo foglio","Prima del tempo ci fu una vibrazione.","La luce riempiva ogni cosa. Poi si aprì uno spazio per il buio. Tra i due, fra le pietre di Göbekli Tepe, inizia la storia umana. Segui i legami tra le storie, non la successione delle date.","Apri il primo foglio","Continua a leggere","Apri l’atlante dei racconti","Tre sguardi","Che cosa ci sfugge?","Che cosa diventa più chiaro?","La vita di chi cambia?"],
+  ru:["Гёбекли-Тепе · Первый лист","До времени была вибрация.","Свет заполнял всё. Затем в нём появилось место для тьмы. Между ними, среди камней Гёбекли-Тепе, начинается история человека. Дальше ведут связи между историями, а не даты.","Открыть первый лист","Читать дальше","Открыть атлас историй","Три взгляда","Что мы упускаем?","Что становится яснее?","Чья жизнь меняется?"],
+  "zh-CN":["哥贝克力石阵 · 第一页","在时间之前，先有一次振动。","光曾充满一切。后来，光中为黑暗留出了一处空间。两者之间，在哥贝克力的石柱里，人的故事开始了。在这里，指引你前行的是故事之间的联系，而不是时间顺序。","翻开第一页","继续阅读","打开故事图谱","三种视角","我们忽略了什么？","什么变得更清楚了？","谁的生活因此改变？"],
+  ja:["ギョベクリ・テペ · 最初の頁","時が生まれる前に、振動があった。","光がすべてを満たしていた。やがて光の中に、闇の居場所が生まれた。その間、ギョベクリ・テペの石のあいだで、人の物語が始まる。年代順ではなく、物語どうしのつながりをたどろう。","最初の頁を開く","続きを読む","物語の地図を開く","三つの視点","何を見落としている？","何がはっきり見えてきた？","誰の暮らしが変わる？"],
+  ar:["غوبيكلي تبه · الورقة الأولى","قبل الزمن كان هناك اهتزاز.","كان النور يملأ كل شيء. ثم انفتح فيه مكان للظلام. وبينهما، بين حجارة غوبيكلي تبه، تبدأ حكاية الإنسان. اتبع الروابط بين الحكايات، لا ترتيب التواريخ.","افتح الورقة الأولى","تابع القراءة","افتح أطلس الحكايات","ثلاث زوايا للنظر","ما الذي يغيب عنّا؟","ما الذي صار أوضح؟","حياة من تتغير؟"],
+  ku:["Girê Miraza · Rûpela yekem","Berî demê lerzek hebû.","Ronahiyê her tişt dagirtibû. Paşê di nav wê de cih ji tarîtiyê re vebû. Di navbera wan de, di nav kevirên Girê Miraza de, çîroka mirov dest pê dike. Li şûna rêza dîrokan, pey girêdanên çîrokan bikeve.","Rûpela yekem veke","Xwendinê bidomîne","Atlasa çîrokan veke","Sê awayên nêrînê","Em çi ji ber çavan derdixin?","Çi zelaltir dibe?","Jiyana kê diguhere?"],
+  pt:["Göbekli Tepe · A primeira folha","Antes do tempo, houve uma vibração.","A luz preenchia tudo. Então abriu-se nela um espaço para a escuridão. Entre as duas, no meio das pedras de Göbekli Tepe, começa a história humana. Siga as ligações entre as histórias, não a ordem das datas.","Abra a primeira folha","Continue a ler","Abra o atlas de histórias","Três olhares","O que nos escapa?","O que fica mais claro?","De quem é a vida que muda?"]
 };
 function renderHome(){
-  const [kicker,title,description,enter,resume,explore]=entranceCopy[state.locale]||entranceCopy.en;
+  const [kicker,title,description,enter,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
   const lang=encodeURIComponent(state.locale);
   const last=storyById(localStorage.getItem("hcu.lastStory"));
   const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
   const centers=["DARK","LIGHT","HUMAN"];
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
-    <div class="entrance-text"><p class="edition-kicker">01 / ${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
+    <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <p class="entrance-description">${escapeHtml(description)}</p>
     <div class="entrance-actions"><a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(enter)} <span aria-hidden="true">→</span></a>
     ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}
@@ -546,6 +555,10 @@ function renderHome(){
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    </section>
+    <section class="entrance-centers" aria-labelledby="entrance-centers-title">
+      <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>
+      <ul>${centers.map((center,i)=>`<li class="seal-${center.toLowerCase()}"><span>${["Ⅰ","Ⅱ","Ⅲ"][i]}</span><h3>${escapeHtml(centerLabel(center))}</h3><p>${escapeHtml(questions[i])}</p></li>`).join("")}</ul>
     </section>`;
   app.querySelector(".entry-button")?.addEventListener("click",event=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
