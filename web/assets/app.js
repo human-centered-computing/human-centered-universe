@@ -441,6 +441,10 @@ function renderRead(){
   document.getElementById("back-path")?.addEventListener("click",()=>{ if(backId){ state.path.pop(); saveObserver(); setStory(backId,{record:false}); } });
   document.getElementById("mark-read")?.addEventListener("click",()=>markRead(story.id));
   document.getElementById("open-explore")?.addEventListener("click",()=>setMode("explore"));
+  const section=location.hash.slice(1);
+  if(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"].includes(section)){
+    requestAnimationFrame(()=>document.getElementById(section)?.scrollIntoView({block:"start"}));
+  }
 }
 
 function trianglePoint(w){
