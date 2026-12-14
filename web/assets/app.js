@@ -687,6 +687,18 @@ async function boot(){
   state.storyId=storyById(requestedStory)?.id || storyById(last)?.id || state.data.origin_node;
   const requestedMode=params.get("mode"); state.mode=["home","read","explore","create","settings"].includes(requestedMode)?requestedMode:(requestedStory||params.get("intro")==="1"?"read":"home");
   modeButtons.forEach(button=>{ button.classList.toggle("active",button.dataset.mode===state.mode); button.addEventListener("click",()=>setMode(button.dataset.mode)); });
-  if(state.mode==="read")recordPath(state.storyId); render();
+  if(state.mode==="read")recordPath(state.storyId);
+  const useBook=requestedMode==="read"&&requestedStory==="BRG-0002"&&state.storyId==="BRG-0002"&&
+    ["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale)&&
+    params.get("intro")!=="1"&&!location.hash&&!bookView;
+  if(useBook){
+    const cover=new URL("./first-vibration-book.html",location.href);
+    cover.searchParams.set("lang",state.locale);
+    const page=params.get("page");
+    if(page&&/^[1-9][0-9]{0,3}$/.test(page))cover.searchParams.set("page",page);
+    location.replace(cover.href);
+    return;
+  }
+  render();
 }
 boot().catch(error=>{ console.error(error); app.innerHTML=`<section class="empty-card">${escapeHtml(error.message)}</section>`; });
