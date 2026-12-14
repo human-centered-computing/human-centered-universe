@@ -223,3 +223,10 @@ body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:
 .book-view .action-button{border-color:#9c6f43;background:#ead1a0;color:#4b3122}
 .book-view .action-button.primary{background:#7e4e33;color:#fff4da}
 .book-view .story-node .node-id,.book-view .story-node small,.book-view .muted{color:#604833}
+
+.book-view{scrollbar-color:#8b5839 #efdbb2;scrollbar-width:thin;scrollbar-gutter:stable}
+.book-view::-webkit-scrollbar{width:10px;height:10px}
+.book-view::-webkit-scrollbar-track{background:#efdbb2;border-radius:12px}
+.book-view::-webkit-scrollbar-thumb{background:#8b5839;border:2px solid #efdbb2;border-radius:12px}
+.book-view::-webkit-scrollbar-thumb:hover{background:#633c28}
+@media(forced-colors:active){.book-view{scrollbar-color:auto}}
