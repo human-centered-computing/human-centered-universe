@@ -177,7 +177,16 @@ function setUrl(){
   else url.searchParams.delete("story");
   url.searchParams.set("lang",state.locale); history.replaceState({},"",url);
 }
-function setMode(mode){ state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
+const bookLocales=new Set(["en","tr","de","ar","ku","es","ja","zh-CN"]);
+const bookTools=new Set(["explore","create","settings"]);
+function bookToolUrl(mode){
+  const url=new URL("./first-vibration-book.html",location.href);
+  url.search=new URLSearchParams({leaf:mode,lang:state.locale,context:state.storyId||"BRG-0002"});
+  return url.href;
+}
+function setMode(mode){
+  if(bookTools.has(mode)&&bookLocales.has(state.locale)&&!bookView){location.assign(bookToolUrl(mode));return;}
+  state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
 function setStory(id,{record=true}={}){
   if(!storyById(id)) return;
   state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
@@ -389,7 +398,7 @@ function renderRead(){
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  const originBook=story.id==="BRG-0002"&&["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale);
+  const originBook=story.id==="BRG-0002"&&bookLocales.has(state.locale);
   if(!originBook) mountStoryFolio(app.querySelector(".story-content"));
   if(originBook){
     const storyBody=app.querySelector(".story-content");
@@ -567,7 +576,7 @@ function renderHome(){
   const last=storyById(localStorage.getItem("hcu.lastStory"));
   const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
   const [openBook,experience,contents]=coverCopy[state.locale]||coverCopy.en;
-  const directBook=["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale);
+  const directBook=bookLocales.has(state.locale);
   const bookHref=directBook?`./first-vibration-book.html?lang=${lang}`:`?mode=read&story=${origin}&lang=${lang}`;
   const entries=[
     [explore,`?mode=explore&lang=${lang}`],
@@ -688,8 +697,12 @@ async function boot(){
   const requestedMode=params.get("mode"); state.mode=["home","read","explore","create","settings"].includes(requestedMode)?requestedMode:(requestedStory||params.get("intro")==="1"?"read":"home");
   modeButtons.forEach(button=>{ button.classList.toggle("active",button.dataset.mode===state.mode); button.addEventListener("click",()=>setMode(button.dataset.mode)); });
   if(state.mode==="read")recordPath(state.storyId);
+  if(bookTools.has(state.mode)&&bookLocales.has(state.locale)&&!bookView&&!location.hash){
+    location.replace(bookToolUrl(state.mode));
+    return;
+  }
   const useBook=requestedMode==="read"&&requestedStory==="BRG-0002"&&state.storyId==="BRG-0002"&&
-    ["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale)&&
+    bookLocales.has(state.locale)&&
     params.get("intro")!=="1"&&!location.hash&&!bookView;
   if(useBook){
     const cover=new URL("./first-vibration-book.html",location.href);
