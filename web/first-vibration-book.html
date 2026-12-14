@@ -1,0 +1,176 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First Vibration · Reading Edition</title><style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 48% 10%,#344238,#18241e 72%);min-height:100vh;color:#eadcc0;font-family:system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:24px clamp(12px,4vw,60px) 38px}.mast,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.mast{padding-block:0 24px}.mark{font:600 .7rem/1.3 system-ui;text-transform:uppercase;letter-spacing:.22em;color:#e5cda1}.mast label{font-size:.79rem}select,button{color:inherit;background:#27372d;border:1px solid #82927e;padding:.65rem .9rem;border-radius:5px;font:inherit}button:not(:disabled){cursor:pointer}button:hover:not(:disabled){background:#415549}button:disabled{opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #f3c77e;outline-offset:3px}.book{position:relative;background:#71513b;border-radius:8px 10px 12px 9px;padding:3px 6px 8px;display:grid;grid-template-columns:1fr 1fr;perspective:1700px;box-shadow:0 20px 55px #050c09aa,0 4px 0 #38251d,0 8px 0 #5a3d30}.leaf{--paper:#f2e4c8;position:relative;display:flex;flex-direction:column;min-width:0;min-height:min(644px,80vh);padding:clamp(24px,4vw,64px) clamp(20px,4.1vw,55px) 32px;color:#332b23;background:repeating-linear-gradient(6deg,#61472c05 0 1px,transparent 1px 4px),radial-gradient(ellipse at 40% 10%,#fff8e7,transparent 72%),var(--paper);font:clamp(16px,1.5vw,19px)/1.6 Georgia,serif;box-shadow:inset 0 -1px #725d43,inset 0 -3px #f8edda,inset 0 -5px #b7a58a,inset 0 -7px #e9d9bd;overflow-wrap:anywhere}.leaf.left{border-radius:8px 2px 2px 8px;box-shadow:inset -22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf.right{border-radius:2px 8px 8px 2px;box-shadow:inset 22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf p,.leaf blockquote{margin:0 0 .8em}.leaf blockquote{font-style:italic;color:#6e4b36;border-inline-start:1px solid #ad7950;padding-inline-start:1em}.leaf h2,.leaf h3{font-weight:500;line-height:1.2;margin:.25em 0 .7em}.folio{margin-top:auto;padding-top:26px;text-align:center;color:#765331;font-size:.78rem}.title-leaf{text-align:center;justify-content:center}.title-leaf .folio{margin-top:14px}.title-leaf svg{width:min(230px,72%);margin:0 auto 12px;color:#875c3a}.title-leaf h1{font:500 clamp(1.85rem,4vw,3.4rem)/1.05 Georgia,serif;margin:.35em 0}.rubric{font:650 .63rem system-ui;letter-spacing:.18em;text-transform:uppercase;color:#6e4b36}.opening .body p:first-of-type::first-letter{float:left;font-size:3.3em;line-height:.87;padding:.08em .1em 0 0;color:#805135}.running{font:600 .63rem/1.35 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#785737;border-bottom:1px solid #bca681;padding-bottom:.65rem;margin-bottom:1.25rem}nav{margin-top:22px}output{font:italic 1rem Georgia;text-align:center}.flip{position:absolute;z-index:3;inset:3px 6px 8px 50%;transform-origin:left center;border-radius:3px 9px 9px 3px;background:linear-gradient(90deg,#d6bb92,#fcf1d7 68%,#b3966d);backface-visibility:hidden;pointer-events:none;animation:turn 445ms ease-in-out both}.book[data-dir=back] .flip{inset-inline:6px 50%;transform-origin:right center;animation-name:back}@keyframes turn{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(-166deg);opacity:0}}@keyframes back{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(166deg);opacity:0}}@media(max-width:730px){.book{grid-template-columns:1fr}.leaf{min-height:66vh}.leaf.right{border-radius:7px}.book .flip,.book[data-dir=back] .flip{inset-inline:6px}.mast{padding-block-end:16px}nav{gap:4px}button{padding-inline:.55rem}.title-leaf svg{max-width:160px}}@media(prefers-reduced-motion:reduce){.flip{display:none}}
+
+/* Header and navigation consume their real height, leaving the rest to the paper. */
+main{height:100dvh;min-height:300px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(9px,2dvh,21px);padding-block:clamp(9px,2dvh,23px) clamp(13px,2.4dvh,30px)}
+.mast{padding:0}
+nav{margin:0}
+.book{min-height:0;grid-template-rows:minmax(0,1fr)}
+.leaf{min-height:0;padding-block:clamp(11px,4dvh,45px) clamp(11px,3dvh,32px);font-size:clamp(16px,1.5vw,19px);line-height:1.52}
+.running,.folio{flex:none}
+.running{padding-bottom:clamp(3px,1dvh,10px);margin-bottom:clamp(5px,1.8dvh,20px)}
+.folio{padding-top:clamp(3px,2dvh,22px)}
+.body{flex:none}
+.title-leaf svg{display:block;max-height:23dvh;margin-bottom:clamp(4px,1.1dvh,12px)}
+.title-leaf h1{font-size:clamp(1.35rem,min(4vw,5dvh),3.4rem)}
+.title-leaf .folio{margin-top:clamp(0px,1dvh,14px)}
+.measure-leaf{position:absolute;inset-block:3px 8px;inset-inline-start:6px;width:calc((100% - 12px) / 2);visibility:hidden;pointer-events:none}
+@media(max-width:730px){.measure-leaf{width:calc(100% - 12px)}}
+@media(max-height:480px){.leaf{padding-block:10px;font-size:16px;line-height:1.38}.leaf p,.leaf blockquote{margin-bottom:.38em}.running{padding-bottom:3px;margin-bottom:5px}.folio{padding-top:3px}.title-leaf svg{max-height:19dvh}}
+
+.mast-tools{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.mast-tools button{font-size:.83rem;padding:.55rem .7rem}
+#listen[aria-pressed=true]{background:#495b43;border-color:#e3c481}
+.atlas{border:0;padding:0;width:min(620px,calc(100% - 24px));max-height:calc(100dvh - 24px);background:#f4e4c3;color:#382b22;border-radius:7px;box-shadow:0 18px 70px #140e0a99;font:1rem/1.5 Georgia,serif}
+.atlas::backdrop{background:#172018ad}
+.atlas-inner{padding:clamp(13px,4vw,32px);background:repeating-linear-gradient(8deg,#75482307 0 1px,transparent 1px 5px)}
+.atlas h2{color:#783f2b;font-size:clamp(1.5rem,4vw,2.15rem);margin:.35rem 0}
+.atlas .kicker{font:600 .67rem system-ui;letter-spacing:.16em;text-transform:uppercase;color:#77482e}
+.atlas .frieze{display:block;width:100%;height:12px;color:#ab6846}
+.atlas nav{flex-wrap:wrap;justify-content:flex-start;margin:.75rem 0}
+.atlas button,.atlas a{display:inline-block;color:#492d23;background:#efdbc0;border:1px solid #ab7b5f;border-radius:4px;padding:.4rem .65rem;font:600 .87rem/1.35 system-ui;text-decoration:none}
+.atlas .topic[aria-pressed=true],.atlas button:hover{background:#783f2b;color:#fff4da}
+.atlas ul{padding:0;list-style:none}
+.atlas li{padding:.65rem 0;border-top:1px solid #b2805b85}
+.atlas li p{margin:.3rem 0 0}
+.atlas #close-atlas{float:right}
+.atlas .choice-result{border-inline-start:3px solid #a7643f;padding:.15rem .75rem;margin:.65rem 0;background:#e6cb9f8a}
+.a11y{position:absolute;inset-block-start:0;inset-inline-start:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:520px){.mast{gap:5px}.mark{font-size:.56rem;letter-spacing:.12em}.mast-tools{gap:4px}.mast-tools button,.mast select{font-size:.72rem;padding:.35rem .42rem}.mast label{font-size:.72rem}}
+
+/* The book is still paper; copper and ink carry over from the universe shell. */
+body{background:radial-gradient(ellipse at 52% 0,#513435,#201a20 75%);color:#f5e3c3}
+.book{isolation:isolate;box-shadow:0 14px 40px #0b060bc0}
+.leaf{background:radial-gradient(ellipse at 55% 36%,#fff4d8 5%,transparent 73%),repeating-linear-gradient(8deg,#8152380c 0 1px,transparent 1px 6px),#ebd2a4;color:#3b281f}
+.leaf .running,.leaf .folio{color:#70442e;border-color:#ae7d56}
+.mast{border-bottom:1px solid #996c57;padding-bottom:.35rem}
+.mast button,nav button,.mast select{border-color:#96705b;background:#392b32;color:#f9e1bd;border-radius:3px}
+.atlas{border:1px solid #9f6d4e}.atlas::backdrop{background:#1d1721c9}
+.book-settings{border:1px solid #96705b;color:#f9e1bd;background:#392b32;padding:.55rem .7rem;border-radius:3px;font:650 .83rem/1.2 system-ui;text-decoration:none}
+</style></head><body><main><header class="mast"><span class="mark">Human-Centered Universe<br>BRG-0002</span><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option></select></label></div></header><section class="book" aria-label="Book" id="book"></section><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
+<dialog id="atlas" class="atlas" aria-labelledby="atlas-title"><div class="atlas-inner"><button type="button" id="close-atlas" autofocus>Kapat</button><span id="atlas-kicker" class="kicker">İlk Titreşim · Ek yapraklar</span><h2 id="atlas-title">Hikâye bağları</h2>
+<svg class="frieze" viewBox="0 0 540 14" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="clay" width="27" height="14" patternUnits="userSpaceOnUse"><path d="M0 10h5V3h14v8H9V7h6" fill="none" stroke="currentColor" stroke-width="1.4"/></pattern></defs><path d="M0 1h540M0 13h540" stroke="currentColor" opacity=".55"/><rect width="540" height="14" fill="url(#clay)"/></svg>
+<nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script>
+const data=JSON.parse(document.querySelector('#book-data').textContent);
+const copy={en:{edition:'Reading edition',prev:'← Previous',next:'Next →',lang:'Language',page:'Pages',book:'Book',nav:'Page navigation'},tr:{edition:'Okuma baskısı',prev:'← Önceki',next:'Sonraki →',lang:'Dil',page:'Sayfa',book:'Kitap',nav:'Sayfa gezinmesi'}};
+const $=s=>document.querySelector(s), book=$('#book'), lang=$('#lang'), back=$('#back'), next=$('#next'), status=$('#status'), mobile=matchMedia('(max-width:730px)'), reduced=matchMedia('(prefers-reduced-motion:reduce)');
+const requestedLocale=new URLSearchParams(location.search).get('lang');lang.value=Object.hasOwn(data,requestedLocale)?requestedLocale:'en';
+const embedded=new URLSearchParams(location.search).has('embedded');if(embedded)$('#lang').closest('label').hidden=true;
+let position=0, fitted=[], fitKey="", frame=0;
+const el=(tag,c,text)=>{const a=document.createElement(tag);if(c)a.className=c;if(text!==undefined)a.textContent=text;return a};
+const blockParts=b=>{const m=b.match(/^(#{1,3}|>)\s+([\s\S]*)$/);return m?{kind:m[1],text:m[2]}:{kind:'',text:b}};
+const blockNode=({kind,text})=>el(kind==='>'?'blockquote':kind==='###'?'h3':kind?'h2':'p','',text.replace(/\*\*/g,''));
+function repaginate(d){
+ const ruler=el('article','leaf measure-leaf opening');ruler.setAttribute('aria-hidden','true');
+ const head=el('div','running',d.title),body=el('div','body'),foot=el('footer','folio','1');
+ ruler.append(head,body,foot);book.append(ruler);
+ const pages=[];let blocks=[], wordsBefore=0, wordsOnPage=0;
+ const fits=()=>foot.getBoundingClientRect().bottom<=ruler.getBoundingClientRect().bottom-parseFloat(getComputedStyle(ruler).paddingBottom)+.5;
+ function finish(){if(!blocks.length)return;pages.push({blocks,at:wordsBefore});wordsBefore+=wordsOnPage;wordsOnPage=0;blocks=[];body.replaceChildren();ruler.classList.remove('opening')}
+ for(const raw of d.pages.flat()){
+  const {kind,text}=blockParts(raw), chars=/^(ja|zh)/.test(lang.value), words=chars?Array.from(text.trim()):text.trim().split(/\s+/), join=chars?"":" ";if(!text.trim())continue;
+  let start=0;
+  while(start<words.length){
+   const item=blockNode({kind,text:words.slice(start).join(join)});body.append(item);
+   if(fits()){blocks.push({kind,text:words.slice(start).join(join)});wordsOnPage+=words.length-start;break}
+   if(kind.startsWith('#')&&blocks.length){item.remove();finish();continue}
+   let lo=1,hi=words.length-start,best=0;
+   while(lo<=hi){const n=(lo+hi)>>1;item.textContent=words.slice(start,start+n).join(join).replace(/\*\*/g,'');if(fits()){best=n;lo=n+1}else hi=n-1}
+   if(!best&&blocks.length){item.remove();finish();continue}
+   if(!best)best=1;
+   if(best<4&&blocks.length){item.remove();finish();continue}
+   blocks.push({kind,text:words.slice(start,start+best).join(join)});wordsOnPage+=best;start+=best;finish();
+  }
+ }
+ finish();ruler.remove();return pages;
+}
+function ensureFit(d){
+ const key=[lang.value,book.clientWidth,book.clientHeight,mobile.matches].join(':');if(key===fitKey)return;
+ const previous=position>0&&fitKey.startsWith(lang.value+':')?fitted[position-1]?.at:null;
+ fitted=repaginate(d);fitKey=key;
+ if(previous!=null){let i=fitted.findLastIndex(p=>p.at<=previous);position=Math.max(1,i+1);}
+ if(!mobile.matches)position-=position%2;
+}
+function elementsFor(i,d,c){
+ const a=el('article','leaf '+(mobile.matches?'right':i%2?'right':'left')); if(i===0){
+  a.classList.add('title-leaf');a.append(el('div','rubric',c.edition+' · 001'));
+  const figure=el('div');figure.innerHTML='<svg viewBox="0 0 240 170" aria-hidden="true"><g stroke="currentColor" fill="none"><circle cx="120" cy="83" r="71" opacity=".26"/><circle cx="120" cy="83" r="55" opacity=".33"/><circle cx="120" cy="83" r="39" stroke-dasharray="2 5" opacity=".65"/><path d="M15 84h60c14 0 15-28 24-28 10 0 11 58 21 58s12-58 22-58c9 0 10 28 23 28h60" stroke-width="1.5"/><path d="M120 8v30m0 89v33M42 29l30 23m96 63 30 23m0-109-30 23m-96 63-30 23" opacity=".4"/></g><circle cx="120" cy="84" r="5" fill="currentColor"/></svg>';a.append(figure,el('h1','',d.title),el('div','folio','•'));
+ }else if(fitted[i-1]){
+  if(i===1)a.classList.add('opening'); a.append(el('div','running',d.title));const body=el('div','body');
+  for(const b of fitted[i-1].blocks)body.append(blockNode(b));a.append(body,el('footer','folio',String(i)));
+ }else a.setAttribute('aria-hidden','true');
+ return a;
+}
+function render(change=0){
+ const d=data[lang.value],c=(copy[lang.value]||copy.en);document.documentElement.lang=lang.value;document.documentElement.dir=lang.value==='ar'?'rtl':'ltr';book.dir=document.documentElement.dir;document.title=d.title+' · '+c.edition;book.setAttribute('aria-label',c.book);$('nav').setAttribute('aria-label',c.nav);$('#lang-label').textContent=c.lang;back.textContent=c.prev;next.textContent=c.next;
+ ensureFit(d);const step=mobile.matches?1:2;
+ book.replaceChildren(elementsFor(position,d,c));if(step===2)book.append(elementsFor(position+1,d,c));
+ status.textContent=c.page+' '+(position+1)+(step===2&&position<fitted.length?'–'+(position+2):'')+' / '+(fitted.length+1);
+ back.disabled=position===0;next.disabled=position+step>fitted.length;
+ if(change&&!reduced.matches){book.dataset.dir=change<0?'back':'forward';const leaf=el('span','flip');leaf.setAttribute('aria-hidden','true');leaf.addEventListener('animationend',()=>leaf.remove(),{once:true});book.append(leaf)}
+}
+function turn(dir){const step=mobile.matches?1:2;const to=position+dir*step;if(to<0||to>fitted.length)return;position=to;render(dir);if((dir>0&&next.disabled)||(dir<0&&back.disabled))status.setAttribute('tabindex','-1'),status.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
+back.addEventListener('click',()=>turn(-1));next.addEventListener('click',()=>turn(1));
+lang.addEventListener('change',()=>{position=0;render()});
+const resize=new ResizeObserver(()=>{cancelAnimationFrame(frame);frame=requestAnimationFrame(()=>render())});resize.observe(book);
+document.addEventListener('keydown',e=>{if($('#atlas').open||e.target.matches('select,input,textarea,button')||e.altKey||e.metaKey||e.ctrlKey)return;if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();turn(e.key==='ArrowRight'?1:-1)}});
+
+const atlas=$('#atlas'),narration=$('#narration'),listen=$('#listen'), atlasOpen=$('#open-atlas');
+const settingsButton=$('.book-settings');
+function syncBookSettings(){settingsButton.textContent=({tr:"Ayarlar",en:"Settings",de:"Einstellungen",ar:"الإعدادات",ku:"Mîheng",es:"Ajustes",ja:"設定","zh-CN":"设置"})[lang.value]||"Settings";settingsButton.href="./?"+new URLSearchParams({mode:"settings",story:"BRG-0002",lang:lang.value});}
+lang.addEventListener("change",syncBookSettings);
+syncBookSettings();
+const base=new URL('./',location.href).href;
+function storyURL(id,mode='read'){const u=new URL(base);u.search=new URLSearchParams({mode,story:id,lang:lang.value});return u.href}
+const annex={
+tr:{listen:'Sesli oku · Deneme sesi',pause:'Duraklat',audioError:'Ses kaydı açılamadı.',open:'Hikâye bağları',close:'Kapat',kicker:'İlk Titreşim · Ek yapraklar',tabs:['Seçimler','Bağlı hikâyeler','Projeler','Okuma notları'],echo:'Yankı',quantum:'Kuantum yankısı',choiceIntro:'Bir seçimin hikâyeyi nereye götürdüğünü keşfet. Bu denemede seçimlerin evrendeki okuma geçmişine kaydedilmez.',effects:'Gözlemci etkisi',centers:['İnsan','Aydınlık','Karanlık'],full:'Özgün okuma ve 3B sahne',explore:'Diğer olasılıkları keşfet',"stop":"Durdur","noVoice":"Bu dil için cihazınızda ses bulunamadı.","doorway":"Bu hikâyeye açılan kapı","passage":"Edebî geçiş","questions":["Duyulmayan bir deneyimi nasıl görünür kılarız?","Bir soru, başka bakışlara açıldığında neye dönüşür?","Bir tartışmadan, hayata dokunan bir çözüm nasıl çıkar?"]},
+en:{listen:'Listen · Preview voice',pause:'Pause',audioError:'The narration could not be opened.',open:'Story connections',close:'Close',kicker:'First Vibration · Companion leaves',tabs:['Choices','Story links','Projects','Reading notes'],echo:'Echo',quantum:'Quantum echo',choiceIntro:'See where each choice leads. These previews do not save to your Universe reading journey.',effects:'Observer effect',centers:['Human','Light','Dark'],full:'Original reader and 3D scene',explore:'Explore other possibilities',"stop":"Stop","noVoice":"No on-device voice was found for this language.","doorway":"A doorway into this story","passage":"Literary passage","questions":["How can we bring an unheard experience into view?","What does a question become when others can examine it?","How might a conversation become a solution that changes a life?"]},
+"de":{"listen":"Vorlesen · Gerätestimme","pause":"Pause","audioError":"Vorlesen fehlgeschlagen.","open":"Verbindungen","close":"Schließen","kicker":"Erste Schwingung · Beiblätter","tabs":["Entscheidungen","Verknüpfte Geschichten","Projekte","Lesenotizen"],"echo":"Echo","quantum":"Quantenecho","choiceIntro":"Entdecke, wohin jede Wahl führt. Diese Vorschau ändert deinen Leseverlauf nicht.","effects":"Beobachtereffekt","centers":["Mensch","Licht","Dunkelheit"],"full":"Lesefassung und 3D-Szene","explore":"Weitere Möglichkeiten","stop":"Stopp","noVoice":"Keine Gerätestimme für diese Sprache verfügbar.","doorway":"Ein Zugang zu dieser Geschichte","passage":"Literarischer Übergang","questions":["Wie machen wir eine ungehörte Erfahrung sichtbar?","Was wird aus einer Frage, wenn andere sie prüfen?","Wie kann aus einem Gespräch eine Lösung werden, die das Leben verbessert?"]},
+"ar":{"listen":"استمع · صوت الجهاز","pause":"إيقاف مؤقت","audioError":"تعذّرت القراءة الصوتية.","open":"روابط الحكاية","close":"إغلاق","kicker":"الاهتزاز الأول · أوراق ملحقة","tabs":["الخيارات","الحكايات المرتبطة","المشاريع","ملاحظات القراءة"],"echo":"صدى","quantum":"صدى كمومي","choiceIntro":"اكتشف إلى أين يقود كل خيار. لا تُحفظ المعاينة في سجل قراءتك.","effects":"أثر المراقب","centers":["الإنسان","النور","الظلام"],"full":"نسخة القراءة والمشهد ثلاثي الأبعاد","explore":"استكشف احتمالات أخرى","stop":"إيقاف","noVoice":"لا يتوفر صوت على جهازك لهذه اللغة.","doorway":"مدخل إلى هذه الحكاية","passage":"انتقال أدبي","questions":["كيف نجعل تجربة لم تُسمع مرئية؟","ماذا يحدث لسؤال حين ينظر فيه الآخرون؟","كيف يتحول حوار إلى حل يغيّر حياة إنسان؟"]},
+"ku":{"listen":"Bi deng bixwîne · Dengê amûrê","pause":"Rawestîne","audioError":"Xwendina bi deng dest pê nekir.","open":"Girêdanên çîrokê","close":"Bigire","kicker":"Lerzîna Yekem · Pelên pêvek","tabs":["Hilbijartin","Çîrokên girêdayî","Proje","Notên xwendinê"],"echo":"Vejeng","quantum":"Vejenga kuantûmî","choiceIntro":"Bibîne her hilbijartin te ku dibe. Ev pêşdîtin di dîroka xwendina te de nayê tomarkirin.","effects":"Bandora çavdêr","centers":["Mirov","Ronahî","Tarîtî"],"full":"Xwendin û dîmena 3D","explore":"Îmkanên din vekole","stop":"Bisekinîne","noVoice":"Ji bo vê zimanê dengek li ser amûra te nehat dîtin.","doorway":"Deriyek ber bi vê çîrokê","passage":"Derbasbûna edebî","questions":["Em çawa ezmûneke nehatî bihîstin eşkere bikin?","Dema ku kesên din lê dinêrin, pirs dibe çi?","Gotûbêj çawa dibe çareseriyek ku jiyanê diguherîne?"]},
+"es":{"listen":"Escuchar · Voz del dispositivo","pause":"Pausar","audioError":"No se pudo iniciar la lectura.","open":"Conexiones del relato","close":"Cerrar","kicker":"Primera Vibración · Hojas complementarias","tabs":["Decisiones","Relatos vinculados","Proyectos","Notas de lectura"],"echo":"Eco","quantum":"Eco cuántico","choiceIntro":"Descubre adónde lleva cada elección. La vista previa no modifica tu historial de lectura.","effects":"Efecto del observador","centers":["Humano","Luz","Oscuridad"],"full":"Lectura y escena 3D","explore":"Explorar otras posibilidades","stop":"Detener","noVoice":"No hay una voz disponible en el dispositivo para este idioma.","doorway":"Una entrada a este relato","passage":"Transición literaria","questions":["¿Cómo hacemos visible una experiencia que nadie ha escuchado?","¿En qué se convierte una pregunta cuando otros pueden examinarla?","¿Cómo puede una conversación convertirse en una solución que cambie una vida?"]},
+"ja":{"listen":"読み上げ · 端末の音声","pause":"一時停止","audioError":"読み上げを開始できませんでした。","open":"物語のつながり","close":"閉じる","kicker":"最初の震え · 補遺","tabs":["選択肢","関連する物語","プロジェクト","読書ノート"],"echo":"こだま","quantum":"量子的なこだま","choiceIntro":"それぞれの選択の行方を確かめましょう。プレビューは読書履歴に保存されません。","effects":"観測者の影響","centers":["人間","光","闇"],"full":"本文と3Dシーン","explore":"別の可能性を探る","stop":"停止","noVoice":"この言語に対応する端末の音声はありません。","doorway":"この物語への入り口","passage":"物語の渡り廊下","questions":["まだ聞かれていない経験を、どうすれば見えるようにできるでしょう？","ほかの人が考えを重ねると、問いは何に変わるでしょう？","対話を、誰かの暮らしを変える解決策にどうつなげられるでしょう？"]},
+"zh-CN":{"listen":"朗读 · 设备语音","pause":"暂停","audioError":"无法开始朗读。","open":"故事关联","close":"关闭","kicker":"第一次振动 · 附页","tabs":["选择","关联故事","项目","阅读笔记"],"echo":"回声","quantum":"量子回声","choiceIntro":"看看每项选择通往何处。预览不会写入你的阅读记录。","effects":"观察者效应","centers":["人","光明","黑暗"],"full":"正文与三维场景","explore":"探索其他可能","stop":"停止","noVoice":"设备上没有此语言的语音。","doorway":"进入这个故事的一道门","passage":"文学过渡","questions":["如何让从未被倾听的经历被看见？","当他人也能审视一个问题时，它会如何变化？","对话怎样才能变成改善某个人生活的方案？"]}
+};
+const link=(label,url)=>{const a=el('a','',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
+let tabIndex=0,choiceIndex=-1;
+function renderAtlas(focus=false){
+ const t=(annex[lang.value]||annex.en),d=data[lang.value]; $('#close-atlas').textContent=t.close;$('#atlas-kicker').textContent=t.kicker;$('#atlas-title').textContent=t.open;const tabs=$('#atlas-tabs');tabs.setAttribute('aria-label',t.open);
+ tabs.replaceChildren(...t.tabs.map((label,i)=>{const b=el('button','topic',label);b.type='button';b.setAttribute('aria-pressed',String(i===tabIndex));b.onclick=()=>{tabIndex=i;renderAtlas(true)};return b}));
+ const area=$('#atlas-body'),list=el('ul');area.replaceChildren();
+ function row(heading,body,href,tag){const li=el('li');if(tag)li.append(el('div','kicker',tag));li.append(href?link(heading,href):el('strong','',heading));if(body)li.append(el('p','',body));list.append(li);return li}
+ if(tabIndex===0){area.append(el('p','',t.choiceIntro));d.choices.forEach((c,i)=>{const li=el('li'),b=el('button','branch',c.label);b.type='button';b.setAttribute('aria-expanded',String(i===choiceIndex));b.onclick=()=>{choiceIndex=choiceIndex===i?-1:i;renderAtlas();$('#atlas-body').querySelectorAll('.branch')[i]?.focus({preventScroll:true})};li.append(b);if(i===choiceIndex){const result=el('div','choice-result');result.append(el('strong','',c.title),el('p','',c.outcome),el('p','',t.effects+': '+['HUMAN','LIGHT','DARK'].map((key,j)=>t.centers[j]+' +'+c.effects[key]).join(' · ')),link(c.cta,storyURL(c.target)));li.append(result)}list.append(li)});}
+ if(tabIndex===1){(d.incoming||[]).forEach(x=>row(x.label,"",storyURL(x.target),t.doorway));d.links.forEach(x=>row(x.label,x.note,storyURL(x.target),x.type==='quantum_echo'?t.quantum:t.echo));(d.editorial_echoes||[]).forEach(x=>row(x.title,x.note,storyURL(x.target),t.passage))}
+ if(tabIndex===2){
+   d.projects.forEach(x=>row(x.name,x.description,x.url));
+   [['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Project','nextproject']].forEach(([title,path],i)=>row(title,t.questions[i],'https://nextlife.harran.edu.tr/'+path+'/','Next Life'));
+ }
+ if(tabIndex===3){d.notes.forEach(([label,note])=>row(label,note));d.sources.forEach(x=>row(x.title,'',x.uri));}
+ area.append(list);
+ if(tabIndex===1)area.append(link(t.explore,storyURL('BRG-0002','explore')));
+ if(tabIndex===0||tabIndex===3)area.append(link(t.full,storyURL('BRG-0002')));
+ if(focus)tabs.children[tabIndex]?.focus();
+}
+let readingVoice=false,spoken=[],spokenIndex=0,nextSpeech;
+function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;listen.textContent=readingVoice?t.stop:t.listen;listen.setAttribute('aria-pressed',String(readingVoice))}
+atlasOpen.onclick=()=>{renderAtlas();atlas.showModal()};$('#close-atlas').onclick=()=>atlas.close();
+function stopReading(){readingVoice=false;window.speechSynthesis?.cancel();nextSpeech=null;refreshControls()}
+function playNext(){
+ if(!readingVoice||spokenIndex>=spoken.length){stopReading();return;}
+ const utterance=new SpeechSynthesisUtterance(spoken[spokenIndex++]);utterance.lang=lang.value;utterance.rate=.87;
+ const voice=speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase()===lang.value.toLowerCase())||speechSynthesis.getVoices().find(v=>v.localService&&v.lang.toLowerCase().split(/[-_]/)[0]===lang.value.toLowerCase().split(/[-_]/)[0]);
+ if(!voice){stopReading();$('#audio-status').textContent=(annex[lang.value]||annex.en).noVoice;return;}
+ utterance.voice=voice;nextSpeech=utterance;
+ utterance.onend=()=>{if(nextSpeech===utterance)playNext()};
+ utterance.onerror=()=>{if(nextSpeech===utterance&&readingVoice){stopReading();$('#audio-status').textContent=(annex[lang.value]||annex.en).audioError}};
+ speechSynthesis.speak(utterance);
+}
+listen.onclick=()=>{if(readingVoice){stopReading();return;}if(!window.speechSynthesis)return;
+ $('#audio-status').textContent='';spoken=[data[lang.value].title,...data[lang.value].pages.flat().map(x=>blockParts(x).text.replace(/\*\*/g,''))];
+ spokenIndex=0;readingVoice=true;refreshControls();playNext();
+};
+lang.addEventListener('change',()=>{stopReading();listen.removeAttribute('title')});
+window.addEventListener('pagehide',stopReading);
+listen.hidden=!window.speechSynthesis;
+refreshControls();render();
+</script></body></html>

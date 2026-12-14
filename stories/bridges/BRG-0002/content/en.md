@@ -2,13 +2,13 @@
 
 > “The deepest darkness is when light is least present.”
 
-In an age before time existed, the entire universe was light. There were no stars and no shadows. Because everything was visible to the same degree, there was no difference between looking and knowing. Light could not see its own boundary, because there was nothing before it that could limit it.
+In an age before time existed, the entire universe was light. There were no stars and no shadows. Because everything was visible to the same degree, there was no difference between looking and knowing. Light could not see its boundary. Nowhere did it end and something else begin.
 
 Then a vibration was born at its center.
 
-It was so small that Light did not consider it a flaw. Perhaps the word flaw had not yet been created. As the vibration repeated, barely perceptible intervals opened within the perfect order. Inside those intervals, the first possibilities appeared. The thought that something could be otherwise was the first shadow to fall into existence.
+It was so small that Light did not consider it a flaw. Perhaps the word flaw had not yet been created. As the vibration repeated, barely perceptible intervals opened within the perfect order. Each interval lasted just long enough for the next vibration to be different from the one before. The thought that something could be otherwise was the first shadow to fall into existence.
 
-Light could not fully see the vibration. To see, there had to be a distance between the observer and the observed; yet separation did not yet exist. Even so, Light moved toward it. This movement was neither thought nor decision. It was existence's desire to approach something other than itself.
+Light could not fully see the vibration. To see, there had to be a distance between the observer and the observed; yet separation did not yet exist. Even so, Light moved toward it. There was no thought yet, no decision. Only a leaning toward the gap.
 
 Curiosity was born this way.
 
@@ -20,11 +20,11 @@ Love was born this way.
 
 In its pure state, love did not carry the desire to make what it loved resemble itself. It regarded the other's existence as being as real as its own. For the first time, Light said to something, “Remain different from me; still, exist.” The words had no sound. Yet the vibration heard them and expanded.
 
-Darkness mistook Light's movement toward it for love. It was not wrong, but it saw only one face of love. It took the attention given to it as proof of its own existence. It believed that if Light moved away, it would return to nothingness. It wanted to keep Light beside it.
+The gap opened by the vibration widened. Light did not fill it. The first Darkness appeared there. When Light leaned toward the gap, Darkness took it for love. It was not wrong, but it saw only one face of love. It took the attention given to it as proof of its own existence. It believed that if Light moved away, it would return to nothingness. It wanted to keep Light beside it.
 
 Attachment was born this way.
 
-In its pure state, attachment was an invisible bridge built between two beings, carrying them both. But when the bridge began to think it owned the road, the desire to possess appeared. Darkness was no longer satisfied with preserving the part of Light that touched it; it wanted all of Light. Light, meanwhile, forgot that love had arisen within itself and began to believe that Darkness was the source of all the beauty it felt.
+An invisible bridge carried them both. Then Darkness mistook the freedom to cross it for the right to decide who else could. Darkness was no longer satisfied with preserving the part of Light that touched it; it wanted all of Light. Light, meanwhile, forgot that love had arisen within itself and began to believe that Darkness was the source of all the beauty it felt.
 
 Thus the first illusion was born: within what humans would one day call “I cannot live without you” there was both love and the fear of losing oneself.
 
@@ -36,7 +36,7 @@ In its pure state, longing was not the wish to bring the past back. It was prese
 
 As Darkness grew, order gave way to difference, certainty to possibility, silence to sound. Some sounds became harmony, others noise. Light realized that its own center was slipping from its grasp. If it tried to destroy Darkness, it would destroy a part of itself as well. If it set Darkness entirely free, everything it knew would be transformed.
 
-For the first time, it saw that the future could cause harm.
+There was no future yet. Still, Light sensed that the next vibration could take something from it.
 
 Fear was born this way.
 
@@ -64,13 +64,13 @@ Regret was born this way.
 
 In its pure state, regret could not change the past, but it refused to let the future remain the same. It revealed the distance between what had been done and what should have been done. Later, this distance would live within the human being under the name conscience.
 
-Light saw its own act reflected in Darkness's gaze. The being that had believed itself perfect had, for the first time, moved away from its own image.
+Light looked among the scattered fragments. The boundary it had drawn was still there. Not one fragment lay on the far side of it.
 
 Shame was born this way.
 
 In its pure state, shame was not becoming small before others. It was seeing, without cover, the difference between the person one was and the person one could become. But when shame seized the whole, it judged not the act but existence itself: instead of saying, “You did wrong,” it said, “You were wrong.” Light wanted to hide itself. Darkness hardened so that its own wound would not be seen.
 
-For the first time, although they carried the same pain, they believed each other's pain was separate.
+Light hid its wound to appear flawless. Darkness hardened around its cracks to show it had not been hurt. Each believed the other had escaped unwounded.
 
 Then one of the fragments of Darkness moved toward the Light that had wounded it. It could have swallowed Light, could have diminished it further. Instead, it remained around Light and left just enough shadow to cover the wound.
 
@@ -82,7 +82,7 @@ Light did not destroy the fragment of Darkness that approached it. Though wounde
 
 Forgiveness was born this way.
 
-In its pure state, forgiveness was not forgetting or erasing accountability. It was refusing to allow the harm that had been done to govern every future relationship. Darkness was not freed from responsibility for what it had done; Light was not declared unwounded. But together they rejected the ending dictated by pain.
+In its pure state, forgiveness was not forgetting or erasing accountability. It was refusing to allow the harm that had been done to govern every future relationship. Light could not restore what it had shattered; Darkness could not make its encirclement unhappen. But neither would let its wound decide what came next.
 
 Within that refusal, another emotion appeared. It was neither as calm as trust nor as ancient as fear. It was a small step forward where the outcome was unknown.
 
@@ -90,7 +90,7 @@ Courage was born this way.
 
 In its pure state, courage was not the absence of fear. It was seeing the danger shown by fear and still walking toward what was valued. Later, when a person told the truth, stood against a tyrant, opened their heart to someone they loved, or admitted they had been wrong, this first step would vibrate again in the body.
 
-Light and Darkness approached one another again. This time they did not know that neither would become the other. They only believed that approach was possible.
+Light and Darkness approached one another again. This time neither tried to make the other in its own image. They knew that coming closer would change them both. They did not know how.
 
 Trust was born this way.
 
@@ -120,7 +120,7 @@ What was pure was not what was unstained. It was what had not yet been determine
 
 If love left another free, it would move toward good; if it imprisoned the other within itself, it would move toward evil. If fear protected life, it would become wisdom; if it stopped life, a prison. If anger defended a boundary, it would become dignity; if it denied the other's right to exist, oppression. If compassion bent toward a wound, healing; if it erased accountability and responsibility, a new injustice.
 
-The universe could find no single center capable of carrying all these emotions alone. When Light stood alone, it wanted to make everything visible and perfect; when Darkness stood alone, it wanted to release every possibility from its consequences. A third place was needed, where emotions could limit, transform, and give meaning to one another.
+Alone, Light exposed even the wound that needed shelter. Alone, Darkness could conceal how the wound had been made. There had to be a third place: somewhere the wound could be seen without reducing the wounded to it.
 
 That place was not yet human. But it was the first draft of humanity.
 
@@ -138,13 +138,13 @@ Hope.
 
 In its pure state, hope was not believing that everything would turn out well. It was accepting that something good was still possible. It did not close its eyes in the middle of darkness; it said that there might still be a path there that had not yet been seen.
 
-When the point exploded, time began. Light spread through the universe; Darkness expanded after it. Matter, energy, stars, and planets formed as traces of this great separation. Emotions remained invisible, yet every particle carried the direction of the first vibration. From that day forward, no light remained without shadow, and no darkness without light.
+When the point opened, the story's time began. Light spread far; Darkness grew with it. Much later, starlight learned that something could stand in its path. A shadow no longer marked a place where light had lost. It marked a place where light had touched something.
 
 Billions of years later, bodies formed from stardust. Within those bodies, hearts accelerated, hands trembled, eyes searched for one another. Humans gave names to emotions and believed them to be their own. Yet in every fear there remained a trace of the first separation, in every love the first movement toward another, in every anger the first boundary, and in every compassion the shadow left by Darkness upon the wound of Light.
 
 Humanity was not the result of the war between Light and Darkness. It was the possibility of that war becoming relationship.
 
-Just before the explosion, a single sentence spread through all the possibilities of the universe:
+Yet before any of this, while the point was still closed, a sentence was heard:
 
 > “Purify yourself and return to your essence.”
 

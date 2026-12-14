@@ -1,5 +1,5 @@
 from pathlib import Path
-import json, shutil, hashlib, os
+import json, shutil, hashlib, os, subprocess, sys
 from project_catalog import load_catalog, story_projects
 from agora_catalog import load_agora_catalog, story_agora_topics
 from datetime import datetime, timezone
@@ -183,7 +183,14 @@ for rec in records:
 stories.sort(key=lambda x: (x.get("observation_order", 9999), x["id"]))
 
 language_order = {code: i for i, code in enumerate(supported_languages)}
+editorial_path = ROOT / "universe" / "editorial-echoes.json"
+editorial_data = json.loads(editorial_path.read_text(encoding="utf-8"))
+live_ids = {entry["id"] for entry in stories}
+assert all(edge["source"] in live_ids and edge["target"] in live_ids and edge["source"] != edge["target"]
+           for edge in editorial_data["edges"])
 payload = {
+    "editorial_echoes": editorial_data["edges"],
+    "editorial_module_questions": editorial_data["moduleLinks"],
     "project": "Human-Centered Universe",
     "repository": "https://github.com/human-centered-computing/human-centered-universe",
     "canonical_language": canonical_language,
@@ -258,6 +265,8 @@ css_hash = short_hash(css_path) if css_path.exists() else "missing"
 index_html = index_html.replace('./assets/app.js"', f'./assets/app.js?v={app_hash}"')
 index_html = index_html.replace('./assets/styles.css"', f'./assets/styles.css?v={css_hash}"')
 index_path.write_text(index_html, encoding="utf-8")
+
+subprocess.run([sys.executable, str(ROOT / "scripts" / "build_vibration_book.py")], check=True)
 
 print(f"Interactive reader built: {len(stories)} live story nodes.")
 print(f"Story registry built: {len(registry_stories)} total committed story IDs.")

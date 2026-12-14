@@ -171,7 +171,8 @@ function recordPath(id){
 }
 function setUrl(){
   const url=new URL(location.href); url.searchParams.set("mode",state.mode);
-  if(state.storyId) url.searchParams.set("story",state.storyId);
+  if(state.storyId&&state.mode!=="home") url.searchParams.set("story",state.storyId);
+  else url.searchParams.delete("story");
   url.searchParams.set("lang",state.locale); history.replaceState({},"",url);
 }
 function setMode(mode){ state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
@@ -249,7 +250,11 @@ function updateStaticUi(){
   document.documentElement.lang=state.locale;
   const projectName=t("project_name","Human-Centered Universe"); document.title=projectName;
   document.querySelector(".brand strong").textContent=projectName;
-  modeButtons.forEach(button=>button.textContent=t(button.dataset.mode,button.textContent));
+  modeButtons.forEach(button=>{
+    button.textContent=t(button.dataset.mode,button.dataset.mode==="home"&&state.locale==="tr"?"Başlangıç":button.textContent);
+    if(button.dataset.mode===state.mode) button.setAttribute("aria-current","page");
+    else button.removeAttribute("aria-current");
+  });
   const live=document.getElementById("live-status"); if(live) live.textContent=t("live_universe","Live universe");
   const spans=document.querySelectorAll("footer span"); if(spans[0]) spans[0].textContent=projectName; if(spans[2]) spans[2].textContent=t("creation_unfinished","Creation is unfinished.");
 }
@@ -280,6 +285,22 @@ function renderObserverCard(){
     <strong>${t("quantum_path","Quantum Path")}</strong>
     <div class="path-list">${pathTitles||`<span class="muted">${t("start_reading","Start at First Vibration")}</span>`}</div>
   </aside>`;
+}
+
+function renderEditorialLeaves(story){
+  const lang=state.locale;
+  const echoes=(state.data.editorial_echoes||[]).filter(x=>x.source===story.id&&x.text?.[lang]).map(edge=>{
+    const target=storyById(edge.target);
+    return target?`<button type="button" class="connection" data-story="${escapeHtml(target.id)}"><strong>${escapeHtml(storyTitle(target))}</strong><small>${escapeHtml(edge.text[lang])}</small></button>`:"";
+  }).join("");
+  const questions=(state.data.editorial_module_questions||[]).filter(x=>x.story===story.id&&x.question?.[lang]).map(item=>
+    `<li><strong>${escapeHtml(item.module)}</strong> <span>${escapeHtml(item.question[lang])}</span></li>`).join("");
+  if(!echoes&&!questions)return "";
+  const tr=lang==="tr";
+  return `<section class="editorial-leaves" aria-label="${tr?"Ek yapraklar":"Companion leaves"}">
+    ${echoes?`<h2>${tr?"Başka hikâyelere açılan kapılar":"Doorways into other stories"}</h2><p>${tr?"Bunlar edebî bağlar, bir zaman sırası değil.":"These are literary connections, not a timeline."}</p><div class="connection-list">${echoes}</div>`:""}
+    ${questions?`<h2>${tr?"Hikâyeden Next Life’a":"From the story to Next Life"}</h2><ul>${questions}</ul>`:""}
+  </section>`;
 }
 
 function renderRead(){
@@ -313,7 +334,12 @@ function renderRead(){
   const authorityHtml=authority?.html(escapeHtml)||(authorityRequired?
     '<p role="status">'+escapeHtml(state.locale==="tr"?"Yetki sahnesi yüklenemedi; seçimi kaydetmeden yeniden yüklemeliyim.":"The authority scene did not load; I must reload before recording a choice.")+'</p>':"");
   const backId=state.path.length>1 ? state.path[state.path.length-2] : null;
-  const connections=related.length?related.map(({link,story:target})=>`<button class="connection" data-story="${target.id}"><span class="badge ${primaryCenter(target)}">${escapeHtml(linkTypeLabel(link.type))}</span><strong>${escapeHtml(storyTitle(target))}</strong><small>${escapeHtml(linkNote(story,link))}</small></button>`).join(""):`<p class="muted">${t("no_results","No matching stories.")}</p>`;
+  const linkedIds=new Set(related.map(({story:target})=>target.id));
+  const linkedFrom=(state.data.stories||[]).filter(source=>source.id!==story.id&&!linkedIds.has(source.id)&&(source.links||[]).some(link=>link.target===story.id));
+  const connectionCard=(target,kind,note="")=>`<button class="connection" data-story="${escapeHtml(target.id)}"><span class="badge ${primaryCenter(target)}">${escapeHtml(kind)}</span><strong>${escapeHtml(storyTitle(target))}</strong>${note?`<small>${escapeHtml(note)}</small>`:""}</button>`;
+  const connections=related.map(({link,story:target})=>connectionCard(target,linkTypeLabel(link.type),linkNote(story,link))).concat(
+    linkedFrom.map(source=>connectionCard(source,state.locale==="tr"?"Bu hikâyeye açılan kapı":"A doorway into this story"))
+  ).join("")||`<p class="muted">${t("no_results","No matching stories.")}</p>`;
   const choiceButtons=choices.map(c=>{
     const projected=projectedObserver(c.effects||{}); const selected=choiceMatchesRecord(c,recorded);
     return `<button class="observer-choice${selected?" selected":""}" data-choice="${escapeHtml(c.key)}" ${recorded||(objectionRequired&&!objection?.ready())||(authorityRequired&&!authority?.ready())?"disabled":""} aria-pressed="${selected}"><strong>${escapeHtml(choiceLabel(c))}</strong><small>${escapeHtml(t("projected_observer_state","Projected Observer State"))}: ${formatWeights(projected)}</small></button>`;
@@ -332,10 +358,9 @@ function renderRead(){
   const recommendation=next?`<div class="recommendation"><span>${t("recommended_next","Recommended next story")}</span><button data-story="${next.id}"><strong>${escapeHtml(storyTitle(next))}</strong><small>${centerLabel(primaryCenter(next))} · ${formatWeights(storyWeights(next))}</small><small class="recommendation-reason">${escapeHtml(recommendationReason(nextResult))}</small></button></div>`:"";
 
   app.innerHTML=`<section class="reader-layout">
-    ${renderObserverCard()}
     <article class="reader-card">
       ${fallback?`<div class="fallback">${t("translation_unavailable")}</div>`:""}
-      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
+      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
       ${workHeading||standardHeading}
       ${storyCredit}
       <div class="story-profile"><strong>${t("center_profile","Center profile")}</strong>${weightBars(w)}</div>
@@ -348,12 +373,35 @@ function renderRead(){
       ${["BRG-0002","HUM-0008"].includes(story.id)?"":choicePanel}
       ${storyProjectsPanel}
       ${storyAgoraPanel}
+      ${renderEditorialLeaves(story)}
       <div class="reader-toolbar"><button class="action-button" id="back-path" ${!backId?"disabled":""}>← ${t("back_in_path","Back in my path")}</button><button class="action-button" id="mark-read">${state.readIds.has(story.id)?t("read_again","Read again"):t("mark_read","Mark as read")}</button><button class="action-button primary" id="open-explore">${t("other_possibilities","Explore other possibilities")}</button></div>
       ${recommendation}
     </article>
+    ${renderObserverCard()}
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
+  const originBook=story.id==="BRG-0002"&&["en","tr","de","ar","ku","es","ja","zh-CN"].includes(state.locale);
+  if(!originBook) mountStoryFolio(app.querySelector(".story-content"));
+  if(originBook){
+    const storyBody=app.querySelector(".story-content");
+    const fr=document.createElement("iframe");
+    app.querySelector(".reader-layout")?.classList.add("book-edition");
+    fr.className="vibration-book-frame";
+    fr.title=state.locale==="tr"?"İlk Titreşim · Kitap":"First Vibration · Book";
+    const path=new URL("./first-vibration-book.html",location.href);
+    path.search=new URLSearchParams({lang:state.locale,embedded:"1"});
+    fr.src=path.href;
+    if (storyBody) {
+      const alt=document.createElement("details");
+      const label=document.createElement("summary");
+      label.textContent=state.locale==="tr"?"Metin görünümü":"Text view";
+      storyBody.replaceWith(alt);
+      alt.append(label,storyBody);
+    }
+    const heading=app.querySelector(".story-credit,.work-heading,.story-heading");
+    (app.querySelector(".story-credit")||heading)?.after(fr);
+  }
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
   const tn3d=story.id==="HUM-0008"?notchEngine?.mount({canvas:document.getElementById("thirteenth-notch-3d"),fallback:document.querySelector(".tn3d-fallback"),mode:sceneMode}):null;
@@ -436,6 +484,91 @@ function renderCreate(){
     <article class="create-card"><h2>${t("contribution_guide","Contribution guide")}</h2><p>${t("language_policy_description","English is the canonical source; any language can be a source or translation layer under the same story ID.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t("contribution_guide")}</a><a class="action-button" href="${repo}/issues" target="_blank" rel="noopener">${t("issues","Issues")}</a></div></article>
   </div></section>`;
 }
+const folioCopy={
+  en:["← Previous leaf","Next leaf →","Leaf"],tr:["← Önceki yaprak","Sonraki yaprak →","Yaprak"],
+  de:["← Voriges Blatt","Nächstes Blatt →","Blatt"],ar:["الورقة السابقة","الورقة التالية","الورقة"],
+  ku:["← Rûpela berê","Rûpela din →","Rûpel"],es:["← Hoja anterior","Hoja siguiente →","Hoja"],
+  ja:["← 前のページ","次のページ →","ページ"],"zh-CN":["← 上一页","下一页 →","页"]
+};
+function mountStoryFolio(content){
+  if(!content||content.children.length<2)return;
+  const [prevLabel,nextLabel,pageLabel]=folioCopy[state.locale]||folioCopy.en;
+  const nodes=[...content.childNodes].filter(node=>node.nodeType===1||node.textContent.trim());
+  const groups=[];let items=[],length=0;
+  for(const node of nodes){
+    const size=node.textContent.trim().length;
+    if(items.length&&length+size>1650&&!/^H[1-6]$/.test(items.at(-1).nodeName)){
+      groups.push(items);items=[];length=0;
+    }
+    items.push(node);length+=size;
+  }
+  if(items.length)groups.push(items);
+  if(groups.length<2)return;
+  const pages=groups.map(group=>{
+    const page=document.createElement("div");
+    page.className="story-folio-leaf";
+    page.append(...group);return page;
+  });
+  const nav=document.createElement("div");nav.className="story-folio-nav";
+  const prev=document.createElement("button"),next=document.createElement("button"),status=document.createElement("output");
+  for(const button of [prev,next]){button.type="button";button.className="action-button";}
+  prev.textContent=prevLabel;next.textContent=nextLabel;status.setAttribute("aria-live","polite");
+  nav.append(prev,status,next);content.replaceChildren(...pages,nav);
+  let position=0;
+  const display=()=>{pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
+  prev.addEventListener("click",()=>{position--;display(); if(prev.disabled)next.focus({preventScroll:true});});
+  next.addEventListener("click",()=>{position++;display(); if(next.disabled)prev.focus({preventScroll:true});});
+  // Keeping all text in the DOM preserves access for the existing copy and read-aloud controls.
+  display();
+}
+const entranceCopy={
+  en:["Göbekli Tepe · The first leaf","Before there was time, there was a vibration.","Light filled everything. Then it opened a space for darkness. Between the two, among the stones of Göbekli Tepe, the human story begins. Read where a connection takes you, not where a timeline tells you to go.","Open the first leaf","Continue reading","Open the story atlas","Three ways to look","What might we be missing?","What becomes clearer?","Whose life changes?"],
+  tr:["Göbeklitepe · İlk yaprak","Zamandan önce bir titreşim vardı.","Her yer aydınlıktı. Sonra aydınlığın içinde karanlığa yer açıldı. İkisinin arasında, Göbeklitepe’nin taşları arasında, insanın hikâyesi başlar. Bu kitapta bir çağdan ötekine tarihlerle değil, hikâyelerin birbirine açtığı kapılarla geçersin.","İlk yaprağı aç","Okumaya devam et","Hikâye atlasını aç","Üç ayrı bakış","Neyi gözden kaçırıyoruz?","Ne daha açık görünüyor?","Kimin hayatı değişiyor?"],
+  de:["Göbekli Tepe · Das erste Blatt","Vor der Zeit war eine Schwingung.","Licht erfüllte alles. Dann öffnete sich darin ein Raum für die Dunkelheit. Zwischen beiden, inmitten der Steine von Göbekli Tepe, beginnt die Geschichte des Menschen. Hier führen Verbindungen weiter, keine Zeitleiste.","Das erste Blatt öffnen","Weiterlesen","Geschichtenatlas öffnen","Drei Betrachtungsweisen","Was übersehen wir?","Was wird klarer?","Wessen Leben verändert sich?"],
+  es:["Göbekli Tepe · La primera hoja","Antes del tiempo hubo una vibración.","La luz lo llenaba todo. Después se abrió un espacio para la oscuridad. Entre ambas, entre las piedras de Göbekli Tepe, empieza la historia humana. Sigue las conexiones entre relatos, no el orden de las fechas.","Abre la primera hoja","Sigue leyendo","Abre el atlas de relatos","Tres miradas","¿Qué se nos escapa?","¿Qué se vuelve más claro?","¿La vida de quién cambia?"],
+  fr:["Göbekli Tepe · Le premier feuillet","Avant le temps, il y eut une vibration.","La lumière emplissait tout. Puis elle fit place à l’obscurité. Entre les deux, parmi les pierres de Göbekli Tepe, commence l’histoire humaine. Suivez les liens entre les récits, pas l’ordre des dates.","Ouvrir le premier feuillet","Continuer à lire","Ouvrir l’atlas des récits","Trois regards","Qu’est-ce qui nous échappe ?","Qu’est-ce qui devient plus clair ?","La vie de qui change ?"],
+  it:["Göbekli Tepe · Il primo foglio","Prima del tempo ci fu una vibrazione.","La luce riempiva ogni cosa. Poi si aprì uno spazio per il buio. Tra i due, fra le pietre di Göbekli Tepe, inizia la storia umana. Segui i legami tra le storie, non la successione delle date.","Apri il primo foglio","Continua a leggere","Apri l’atlante dei racconti","Tre sguardi","Che cosa ci sfugge?","Che cosa diventa più chiaro?","La vita di chi cambia?"],
+  ru:["Гёбекли-Тепе · Первый лист","До времени была вибрация.","Свет заполнял всё. Затем в нём появилось место для тьмы. Между ними, среди камней Гёбекли-Тепе, начинается история человека. Дальше ведут связи между историями, а не даты.","Открыть первый лист","Читать дальше","Открыть атлас историй","Три взгляда","Что мы упускаем?","Что становится яснее?","Чья жизнь меняется?"],
+  "zh-CN":["哥贝克力石阵 · 第一页","在时间之前，先有一次振动。","光曾充满一切。后来，光中为黑暗留出了一处空间。两者之间，在哥贝克力的石柱里，人的故事开始了。在这里，指引你前行的是故事之间的联系，而不是时间顺序。","翻开第一页","继续阅读","打开故事图谱","三种视角","我们忽略了什么？","什么变得更清楚了？","谁的生活因此改变？"],
+  ja:["ギョベクリ・テペ · 最初の頁","時が生まれる前に、振動があった。","光がすべてを満たしていた。やがて光の中に、闇の居場所が生まれた。その間、ギョベクリ・テペの石のあいだで、人の物語が始まる。年代順ではなく、物語どうしのつながりをたどろう。","最初の頁を開く","続きを読む","物語の地図を開く","三つの視点","何を見落としている？","何がはっきり見えてきた？","誰の暮らしが変わる？"],
+  ar:["غوبيكلي تبه · الورقة الأولى","قبل الزمن كان هناك اهتزاز.","كان النور يملأ كل شيء. ثم انفتح فيه مكان للظلام. وبينهما، بين حجارة غوبيكلي تبه، تبدأ حكاية الإنسان. اتبع الروابط بين الحكايات، لا ترتيب التواريخ.","افتح الورقة الأولى","تابع القراءة","افتح أطلس الحكايات","ثلاث زوايا للنظر","ما الذي يغيب عنّا؟","ما الذي صار أوضح؟","حياة من تتغير؟"],
+  ku:["Girê Miraza · Rûpela yekem","Berî demê lerzek hebû.","Ronahiyê her tişt dagirtibû. Paşê di nav wê de cih ji tarîtiyê re vebû. Di navbera wan de, di nav kevirên Girê Miraza de, çîroka mirov dest pê dike. Li şûna rêza dîrokan, pey girêdanên çîrokan bikeve.","Rûpela yekem veke","Xwendinê bidomîne","Atlasa çîrokan veke","Sê awayên nêrînê","Em çi ji ber çavan derdixin?","Çi zelaltir dibe?","Jiyana kê diguhere?"],
+  pt:["Göbekli Tepe · A primeira folha","Antes do tempo, houve uma vibração.","A luz preenchia tudo. Então abriu-se nela um espaço para a escuridão. Entre as duas, no meio das pedras de Göbekli Tepe, começa a história humana. Siga as ligações entre as histórias, não a ordem das datas.","Abra a primeira folha","Continue a ler","Abra o atlas de histórias","Três olhares","O que nos escapa?","O que fica mais claro?","De quem é a vida que muda?"]
+};
+function renderHome(){
+  const [kicker,title,description,enter,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
+  const lang=encodeURIComponent(state.locale);
+  const last=storyById(localStorage.getItem("hcu.lastStory"));
+  const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
+  const centers=["DARK","LIGHT","HUMAN"];
+  app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
+    <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
+    <p class="entrance-description">${escapeHtml(description)}</p>
+    <div class="entrance-actions"><a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(enter)} <span aria-hidden="true">→</span></a>
+    ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}
+    <a href="?mode=explore&lang=${lang}">${escapeHtml(explore)}</a></div></div>
+    <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
+      <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
+      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/><path d="M28 245H472M250 23V467M90 85l320 320m0-320L90 405"/></g>
+      <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
+      <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
+      <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
+    </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    </section>
+    <section class="entrance-centers" aria-labelledby="entrance-centers-title">
+      <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>
+      <ul>${centers.map((center,i)=>`<li class="seal-${center.toLowerCase()}"><span>${["Ⅰ","Ⅱ","Ⅲ"][i]}</span><h3>${escapeHtml(centerLabel(center))}</h3><p>${escapeHtml(questions[i])}</p></li>`).join("")}</ul>
+    </section>`;
+  app.querySelector(".entry-button")?.addEventListener("click",event=>{
+    if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
+    event.preventDefault();
+    setStory(state.data.origin_node||"BRG-0002");
+    const url=new URL(location.href);url.searchParams.set("intro","1");history.replaceState(history.state,"",url);
+    window.HCUOpenOrigin();
+  });
+}
+
 function renderSettings(){
   app.innerHTML=`<section class="settings-page"><div class="explore-head"><div><h1>${t("settings","Settings")}</h1><p>${t("settings_intro","Manage reading progress and your Observer journey on this device.")}</p></div></div>
     <div class="settings-grid">
@@ -494,7 +627,7 @@ function renderSettings(){
     const url=new URL(location.href); url.searchParams.set("mode","read"); url.searchParams.set("story",state.data.origin_node||"BRG-0002"); url.searchParams.set("intro","1"); url.searchParams.set("lang",state.locale); location.replace(url);
   });
 }
-function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
+function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
 
 function displayLanguageName(code){
   try { return new Intl.DisplayNames(["en"],{type:"language"}).of(code) || code; } catch { return code; }
@@ -514,8 +647,8 @@ async function boot(){
   languageSelect.value=state.locale; languageSelect.addEventListener("change",()=>{ state.locale=languageSelect.value; localStorage.setItem("hcu.lang",state.locale); render(); window.dispatchEvent(new CustomEvent("hcu:languagechange",{detail:{lang:state.locale}})); });
   const requestedStory=params.get("story"); const last=localStorage.getItem("hcu.lastStory");
   state.storyId=storyById(requestedStory)?.id || storyById(last)?.id || state.data.origin_node;
-  const requestedMode=params.get("mode"); state.mode=["read","explore","create","settings"].includes(requestedMode)?requestedMode:"read";
+  const requestedMode=params.get("mode"); state.mode=["home","read","explore","create","settings"].includes(requestedMode)?requestedMode:(requestedStory||params.get("intro")==="1"?"read":"home");
   modeButtons.forEach(button=>{ button.classList.toggle("active",button.dataset.mode===state.mode); button.addEventListener("click",()=>setMode(button.dataset.mode)); });
-  recordPath(state.storyId); render();
+  if(state.mode==="read")recordPath(state.storyId); render();
 }
 boot().catch(error=>{ console.error(error); app.innerHTML=`<section class="empty-card">${escapeHtml(error.message)}</section>`; });

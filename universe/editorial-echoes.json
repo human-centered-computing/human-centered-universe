@@ -1,0 +1,233 @@
+{
+  "schema": 1,
+  "interpretation": "A quantum echo is a literary device, not a causal or scientific claim.",
+  "entry": {
+    "intro": "Göbeklitepe",
+    "firstStory": "BRG-0002",
+    "mode": "nonchronological"
+  },
+  "edges": [
+    {
+      "source": "BRG-0002",
+      "target": "BRG-0014",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "Bir aralık açılmıştı; içine önce karanlık sığdı. Eos’un yüzüne şafak vurduğunda aynı aralığa bir insanın bütün duyguları sığacak.",
+        "en": "A gap had opened; darkness was the first thing it held. When dawn reaches Eos’s face, that same gap will hold all the feelings of a human being."
+      },
+      "canonicalEdge": null,
+      "position": "after_story"
+    },
+    {
+      "source": "BRG-0002",
+      "target": "LGT-0001",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "İlk Aydınlıkta bakmakla bilmek arasında fark yoktu. Beyaz şehirde Maran’a her cevabı vermeden önce ona hangi sorunun bırakıldığını sor.",
+        "en": "In the first Light, looking and knowing were indistinguishable. Before the white city gives Maran every answer, ask what question it leaves him."
+      },
+      "canonicalEdge": "quantum_echo",
+      "position": "after_story"
+    },
+    {
+      "source": "BRG-0002",
+      "target": "DRK-0001",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "İlk boşluk bir ihtimali taşıdı. Maran’ın adımıyla biçimlenen toprağa bak: Her adımda yeni bir yol varsa, düşerken tutunacağın şey nedir?",
+        "en": "The first gap held a possibility. Watch the ground take shape under Maran’s feet: if every step can make a new path, what will you hold on to when you fall?"
+      },
+      "canonicalEdge": "quantum_echo",
+      "position": "after_story"
+    },
+    {
+      "source": "BRG-0002",
+      "target": "COM-0001",
+      "kind": "echo",
+      "text": {
+        "tr": "Karanlık, Aydınlığın yarasını örtecek kadar gölge bırakmıştı. İki dünya yeniden karşı karşıya geldiğinde, o küçük gölge kadar yer açılabilir mi?",
+        "en": "Darkness left just enough shadow to cover Light’s wound. When the two worlds face each other again, can they make room for even that much?"
+      },
+      "canonicalEdge": "echo",
+      "position": "after_story"
+    },
+    {
+      "source": "BRG-0001",
+      "target": "BRG-0002",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "Yedi taş yolu ekranda belirdi; aralarındaki boşluk hâlâ yerindeydi. Ölçüm orada durur. Hikâye ise o boşluğun içine ilk titreşimi bırakır.",
+        "en": "Seven stone paths appear on the screen; the gap between them remains. Measurement stops there. The story places a first vibration inside the gap."
+      },
+      "canonicalEdge": null,
+      "position": "after_story"
+    },
+    {
+      "source": "LGT-0001",
+      "target": "DRK-0001",
+      "kind": "contrast",
+      "text": {
+        "tr": "Beyaz şehrin kilitlerini aç. Yol geri gelmez; yol, ayağını nereye koyduğuna göre oluşur. Bu kez neyin korunmasını isteyeceksin?",
+        "en": "Open the locks of the white city. The road does not return; it forms where you put your foot. What will you want protected this time?"
+      },
+      "canonicalEdge": "contrast",
+      "position": "after_story"
+    },
+    {
+      "source": "DRK-0001",
+      "target": "COM-0001",
+      "kind": "echo",
+      "text": {
+        "tr": "Bir eli bırakabilmek özgürlüktür. Peki yeniden tutmak istediğinde el yerinde olacak mı? Meydanda iki dünya bu soruya ayrı ayrı yanıt verir.",
+        "en": "Being able to let go of a hand is freedom. Will it still be there when you want to reach for it again? In the square, two worlds give different answers."
+      },
+      "canonicalEdge": "echo",
+      "position": "after_story"
+    },
+    {
+      "source": "COM-0001",
+      "target": "COM-0004",
+      "kind": "echo",
+      "text": {
+        "tr": "Bir evde hiç kimse bütün anahtarları elinde tutmamalı. Şimdi o evin dışına çık: Ağın anahtarını nerede bırakacağız?",
+        "en": "In a home, no one should hold every key. Step outside that home now: where will we leave the key to the network?"
+      },
+      "canonicalEdge": "echo",
+      "position": "after_story"
+    },
+    {
+      "source": "COM-0004",
+      "target": "COM-0005",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "Merkez yer değiştirince ağ açık kalabilir. Ama kapılar açık diye içeridekiler hammadde olmaz. Bir insanın “hayır”ı bu mimaride nerede duruyor?",
+        "en": "A network can stay open even when its center moves. But open doors do not make the people inside raw material. Where does a person’s “no” stand in this architecture?"
+      },
+      "canonicalEdge": "quantum_echo",
+      "position": "after_story"
+    },
+    {
+      "source": "HUM-0010",
+      "target": "BRG-0002",
+      "kind": "quantum_echo",
+      "text": {
+        "tr": "Dosyadaki ses kendi sesi, ama sözün hatırası yok. Bir başka hikâyede de cümle, söyleyecek kişiden önce gelir. İkisini aynı açıklamaya bağlamak zorunda değilsin.",
+        "en": "The voice on the recording is his, but he has no memory of speaking. In another story, a sentence arrives before its speaker. You need not give them the same explanation."
+      },
+      "canonicalEdge": "quantum_echo",
+      "position": "after_story"
+    },
+    {
+      "source": "WRK-0002",
+      "target": "WRK-0003",
+      "kind": "editorial_echo",
+      "text": {
+        "tr": "Masaların yüzeyi aynı. Bir sandalyenin çekilişini dinlediğinde yerin, mobilyanın durduğu noktadan daha fazlası olduğunu anlayacaksın.",
+        "en": "The desks have the same surface. Listen to a chair being pulled back and you will find that a place is more than where the furniture stands."
+      },
+      "canonicalEdge": null,
+      "position": "after_story"
+    },
+    {
+      "source": "WRK-0003",
+      "target": "WRK-0004",
+      "kind": "editorial_echo",
+      "text": {
+        "tr": "Kapının arkasında önce sandalye, sonra dosya duyuldu. Bu yaprakta kulağını kâğıda ver: Kimin sesi kayda girmiş, kimin sesi odada kalmış?",
+        "en": "Behind the door, a chair sounded first, then a file. In this leaf, listen to the paper: whose voice made it into the record, and whose stayed in the room?"
+      },
+      "canonicalEdge": null,
+      "position": "after_story"
+    },
+    {
+      "source": "WRK-0004",
+      "target": "COM-0005",
+      "kind": "editorial_echo",
+      "text": {
+        "tr": "Kâğıt masaya kısa bir sesle düşer. Bir insanı yalnız o kâğıtta yazanla tanıdığını sanmak, çok daha uzun süren bir hatadır.",
+        "en": "Paper lands on the desk with a brief sound. Believing it tells you everything about a person is a mistake that lasts much longer."
+      },
+      "canonicalEdge": null,
+      "position": "after_story"
+    }
+  ],
+  "moduleLinks": [
+    {
+      "story": "BRG-0001",
+      "module": "NextVision",
+      "question": {
+        "tr": "Görüntüde bir iz belirdiğinde, görüntüyü iyileştirmekle yeni bir kanıt üretmek arasındaki ayrım nedir?",
+        "en": "When a trace becomes visible, what separates improving an image from creating new evidence?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextvision",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "LGT-0001",
+      "module": "NextVoice",
+      "question": {
+        "tr": "Beyaz şehrin kararından etkilenen biri, kendisine sorulmamış soruyu hangi yolla gündeme getirebilir?",
+        "en": "How can someone affected by the white city’s decision raise the question they were never asked?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextvoice",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "DRK-0001",
+      "module": "NextContribution",
+      "question": {
+        "tr": "Bir başkasının da emeği olan bir şeyi sonradan değiştirdiğimizde, o emeğin izi nasıl korunur?",
+        "en": "When we change something others helped make, how can their contribution remain visible?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextcontribution",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "COM-0001",
+      "module": "NextEthics",
+      "question": {
+        "tr": "Bir karar yeniden açılabiliyorsa, bunu sağlayan kural ne olmalı?",
+        "en": "If a decision can be reopened, what rule should make that possible?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextethics",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "COM-0004",
+      "module": "NextAgora",
+      "question": {
+        "tr": "Ağdaki bir itiraz, tek bir kurumu aşan ortak bir tartışmaya nasıl dönüşebilir?",
+        "en": "How might an objection in the network become a discussion shared across institutions?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextagora",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "COM-0005",
+      "module": "NextRole",
+      "question": {
+        "tr": "Bir görevi yapmak için verilen yetki, ne zaman insanın hayatını yönetmeye başlar?",
+        "en": "When does authority granted for a task begin to govern a person’s life?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextrole",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    },
+    {
+      "story": "HUM-0010",
+      "module": "NextResult",
+      "question": {
+        "tr": "Hesap doğru olabilir. İnsan için neyin iyileştiğini, iyileşmediyse bunu nasıl anlayacağımızı hangi kanıt gösterir?",
+        "en": "The calculation may be right. What evidence tells us what improved for people, or whether anything did?"
+      },
+      "reference": "https://github.com/human-centered-computing/nextresult",
+      "routeStatus": "requires_local_verification",
+      "position": "optional_after_story"
+    }
+  ]
+}

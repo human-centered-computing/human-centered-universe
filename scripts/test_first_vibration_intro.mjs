@@ -85,7 +85,7 @@ function runIntro(storage, search = "") {
     console,
     setTimeout: callback => { callback(); return 1; }
   });
-  return { choices, preview, status, confirm };
+  return { choices, preview, status, confirm, markup: intro.innerHTML };
 }
 
 const storage = new Map();
@@ -111,3 +111,7 @@ assert.equal(storage.get("hcu.observerRaw"), rawAfterFirstChoice, "Re-entering t
 assert.equal(JSON.parse(storage.get("hcu.choiceLog")).length, 1, "Re-entering the intro must not duplicate the choice log");
 
 console.log("OK: First Vibration preview, 100-point normalization and idempotent choice recording verified.");
+
+const dial=[...first.markup.matchAll(/data-dial-hour="(\d+)" transform="rotate\((\d+) 100 100\)"/g)];
+assert.deepEqual(dial.map(match=>Number(match[1])),[12,1,2,3,4,5,6,7,8,9,10,11]);
+assert.deepEqual(dial.map(match=>Number(match[2])),Array.from({length:12},(_,i)=>i*30));
