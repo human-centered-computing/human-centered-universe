@@ -205,3 +205,28 @@ footer{border-top-color:#8f665b77}
 .entrance-centers li{border-block-start:1px solid currentColor;padding-top:.8rem}.entrance-centers li span{font:600 .75rem/1 system-ui}.entrance-centers h3{font:500 1.24rem/1.1 var(--edition-serif);margin:.45rem 0}.entrance-centers p{color:var(--text);margin:0}
 body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:#663b27}
 @media(max-width:720px){.universe-entrance,.entrance-centers ul{grid-template-columns:1fr}.entrance-text{border-inline-end:0;border-block-end:1px solid #83563d}.entrance-centers ul{gap:16px}}
+
+.book-view{--bg:#ebd2a4;--panel:#f4e0bb;--panel2:#f9edce;--text:#3b281f;--muted:#5c4030;--line:#a57b52;--human:#794b25;--light:#365e55;--dark:#65475f;color-scheme:light}
+.book-view body{background:transparent}
+.book-view .topbar,.book-view .mode-nav,.book-view body>footer{display:none}
+.book-view .app-shell{padding:4px 6px 12px;margin:0;max-width:none}
+.book-view .explore-head,.book-view .create-grid,.book-view .observer-trajectory-list{grid-template-columns:minmax(0,1fr)}
+.book-view :is(a,button,input,select):focus-visible{outline-color:#764a30}
+
+.book-view .app-shell{padding:2px clamp(3px,2vw,22px) 13px}
+.book-view .explore-head>div>h1{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.book-view .create-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:10px}
+.book-view :is(.create-card,.triangle-card,.story-node,.explore-count){background:#f7e7c5;border:1px solid #ab865b;border-radius:2px;box-shadow:none}
+.book-view .create-card h2,.book-view .story-node h3{font-family:Georgia,serif;font-weight:500;color:#694327}
+.book-view .create-card h2{margin-top:0;padding-bottom:.35rem;border-bottom:1px solid #a57b5266}
+.book-view .create-card p,.book-view .story-node p{font-family:Georgia,serif;color:#5a4030}
+.book-view .action-button{border-color:#9c6f43;background:#ead1a0;color:#4b3122}
+.book-view .action-button.primary{background:#7e4e33;color:#fff4da}
+.book-view .story-node .node-id,.book-view .story-node small,.book-view .muted{color:#604833}
+
+.book-view{scrollbar-color:#8b5839 #efdbb2;scrollbar-width:thin;scrollbar-gutter:stable}
+.book-view::-webkit-scrollbar{width:10px;height:10px}
+.book-view::-webkit-scrollbar-track{background:#efdbb2;border-radius:12px}
+.book-view::-webkit-scrollbar-thumb{background:#8b5839;border:2px solid #efdbb2;border-radius:12px}
+.book-view::-webkit-scrollbar-thumb:hover{background:#633c28}
+@media(forced-colors:active){.book-view{scrollbar-color:auto}}

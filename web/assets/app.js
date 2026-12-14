@@ -3,6 +3,8 @@ const OBSERVER_BASELINE = {HUMAN:34,LIGHT:33,DARK:33};
 const OBSERVER_MODEL_VERSION = 2;
 const MAX_JOURNEY_IMPORT_BYTES = 1024 * 1024;
 const observerEngine = window.HCUObserverEngine;
+const bookView=window.parent!==window&&new URLSearchParams(location.search).get("bookView")==="1";
+if(bookView)document.documentElement.classList.add("book-view");
 const GENERIC_CHOICES = [
   {key:"human_direction", label_key:"generic_choice_human", label:"Follow the human meaning, agency, and relationship in this story.", effects:{HUMAN:10,LIGHT:2,DARK:2}},
   {key:"light_direction", label_key:"generic_choice_light", label:"Seek greater clarity, structure, knowledge, and protection.", effects:{HUMAN:2,LIGHT:10,DARK:2}},
@@ -259,11 +261,17 @@ function updateStaticUi(){
   const spans=document.querySelectorAll("footer span"); if(spans[0]) spans[0].textContent=projectName; if(spans[2]) spans[2].textContent=t("creation_unfinished","Creation is unfinished.");
 }
 function bindStoryNavigation(root=app){
+  function openStory(id){
+    if(!bookView){setStory(id);return;}
+    if(!storyById(id))return;
+    const url=new URL("./",location.href);url.search=new URLSearchParams({mode:"read",story:id,lang:state.locale});
+    window.open(url.href,"_blank","noopener");
+  }
   root.querySelectorAll("[data-story]").forEach(el=>{
-    el.addEventListener("click",()=>setStory(el.dataset.story));
+    el.addEventListener("click",()=>openStory(el.dataset.story));
     el.addEventListener("keydown",event=>{
       if(event.key!=="Enter"&&event.key!==" ") return;
-      event.preventDefault(); setStory(el.dataset.story);
+      event.preventDefault(); openStory(el.dataset.story);
     });
   });
 }
@@ -441,6 +449,10 @@ function renderRead(){
   document.getElementById("back-path")?.addEventListener("click",()=>{ if(backId){ state.path.pop(); saveObserver(); setStory(backId,{record:false}); } });
   document.getElementById("mark-read")?.addEventListener("click",()=>markRead(story.id));
   document.getElementById("open-explore")?.addEventListener("click",()=>setMode("explore"));
+  const section=location.hash.slice(1);
+  if(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"].includes(section)){
+    requestAnimationFrame(()=>document.getElementById(section)?.scrollIntoView({block:"start"}));
+  }
 }
 
 function trianglePoint(w){
