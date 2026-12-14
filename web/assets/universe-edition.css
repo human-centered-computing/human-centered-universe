@@ -205,3 +205,10 @@ footer{border-top-color:#8f665b77}
 .entrance-centers li{border-block-start:1px solid currentColor;padding-top:.8rem}.entrance-centers li span{font:600 .75rem/1 system-ui}.entrance-centers h3{font:500 1.24rem/1.1 var(--edition-serif);margin:.45rem 0}.entrance-centers p{color:var(--text);margin:0}
 body[data-universe-mode="home"] .universe-entrance :focus-visible{outline-color:#663b27}
 @media(max-width:720px){.universe-entrance,.entrance-centers ul{grid-template-columns:1fr}.entrance-text{border-inline-end:0;border-block-end:1px solid #83563d}.entrance-centers ul{gap:16px}}
+
+.book-view{--bg:#ebd2a4;--panel:#f4e0bb;--panel2:#f9edce;--text:#3b281f;--muted:#5c4030;--line:#a57b52;--human:#794b25;--light:#365e55;--dark:#65475f;color-scheme:light}
+.book-view body{background:transparent}
+.book-view .topbar,.book-view .mode-nav,.book-view body>footer{display:none}
+.book-view .app-shell{padding:4px 6px 12px;margin:0;max-width:none}
+.book-view .explore-head,.book-view .create-grid,.book-view .observer-trajectory-list{grid-template-columns:minmax(0,1fr)}
+.book-view :is(a,button,input,select):focus-visible{outline-color:#764a30}
