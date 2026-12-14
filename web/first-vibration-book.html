@@ -61,6 +61,16 @@ for(const [code,v] of Object.entries({
  ja:['読書版','← 前へ','次へ →','言語','ページ','本','ページ操作'],
  'zh-CN':['阅读版','← 上一页','下一页 →','语言','页','书','翻页']
 }))copy[code]=Object.fromEntries(['edition','prev','next','lang','page','book','nav'].map((k,i)=>[k,v[i]]));
+const toolsCopy={
+ tr:['Okuma araçları','3B Göbeklitepe sahnesi','Gözlemci durumu ve yolculuğu','Bağlı projeler ve Agora','Ayarlar ve okuma geçmişi'],
+ en:['Reading tools','Göbeklitepe 3D scene','Observer state and journey','Linked projects and Agora','Settings and reading history'],
+ de:['Lesewerkzeuge','Göbeklitepe in 3D','Beobachterstatus und Reise','Verknüpfte Projekte und Agora','Einstellungen und Leseverlauf'],
+ ar:['أدوات القراءة','مشهد غوبيكلي تبه ثلاثي الأبعاد','حالة المراقب ورحلته','المشاريع المرتبطة والأغورا','الإعدادات وسجل القراءة'],
+ ku:['Amûrên xwendinê','Dîmena 3D ya Girê Mirazan','Rewş û rêwîtiya çavdêr','Projeyên girêdayî û Agora','Mîheng û dîroka xwendinê'],
+ es:['Herramientas de lectura','Escena 3D de Göbeklitepe','Estado y recorrido del observador','Proyectos vinculados y Ágora','Ajustes e historial de lectura'],
+ ja:['読書ツール','ギョベクリ・テペの3Dシーン','観測者の状態と旅路','関連プロジェクトとアゴラ','設定と読書履歴'],
+ 'zh-CN':['阅读工具','哥贝克力石阵三维场景','观察者状态与旅程','关联项目与广场','设置与阅读记录']
+};
 const endCopy={
  tr:['Ek yapraklar','Evren ve GitHub','Hikâye haritası','Evrenin ana sayfası','GitHub deposu','Kitabın kaynak metni','Next Life bağlantıları'],
  en:['Companion leaves','Universe and GitHub','Story atlas','Universe home','GitHub repository','Book source text','Next Life links'],
@@ -71,7 +81,7 @@ const endCopy={
  ja:['補遺','宇宙とGitHub','物語の地図','宇宙のホーム','GitHubリポジトリ','本の原文ソース','Next Lifeへのリンク'],
  'zh-CN':['附页','宇宙与 GitHub','故事地图','宇宙首页','GitHub 仓库','书籍源文稿','Next Life 链接']
 };
-const lastLeaf=()=>fitted.length+5;
+const lastLeaf=()=>fitted.length+6;
 const notesLeaf=()=>fitted.length+2;
 let noteReturn=null,leafChoice=-1;
 const confirmCopy={tr:"Seçimi kaydetmek için ana okuyucuyu aç",en:"Open the main reader to confirm",de:"Zum Bestätigen die Hauptleseansicht öffnen",ar:"افتح القارئ الرئيسي لتأكيد الاختيار",ku:"Ji bo pejirandinê xwendevanê sereke veke",es:"Abrir el lector principal para confirmar",ja:"本編で選択を確定する","zh-CN":"前往主阅读器确认选择"};
@@ -153,9 +163,13 @@ function elementsFor(i,d,c){
    const home=new URL(base);home.searchParams.set('lang',lang.value);
    const repo='https://github.com/human-centered-computing/human-centered-universe';
    [[labels[2],storyURL('BRG-0002','explore')],[labels[3],home.href],[labels[4],repo],[labels[5],repo+'/blob/main/stories/bridges/BRG-0002/content/'+lang.value+'.md']].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
+  }else if(annexIndex===4){
+   const tools=toolsCopy[lang.value]||toolsCopy.en, reader=storyURL('BRG-0002');
+   body.append(el('h2','',tools[0]));
+   [[tools[1],reader+'#fv3d-title'],[tools[2],storyURL('BRG-0002','explore')],[tools[3],reader+'#story-projects-heading'],[tools[4],storyURL('BRG-0002','settings')]].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
   }else{
    body.append(el('h2','',labels[6]));
-   const modules=annexIndex===4?[['Next Life',''],['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Developer','nextdeveloper']]:[['Next Project','nextproject'],['Next Result','nextresult'],['Next Design','nextdesign'],['Next AI','nextai']];
+   const modules=annexIndex===5?[['Next Life',''],['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Developer','nextdeveloper']]:[['Next Project','nextproject'],['Next Result','nextresult'],['Next Design','nextdesign'],['Next AI','nextai']];
    modules.forEach(([title,path])=>{const item=el('li');item.append(link(title,'https://nextlife.harran.edu.tr/'+(path?path+'/':'')));list.append(item)});
   }
   body.append(list);a.append(body,el('footer','folio',String(i)));
