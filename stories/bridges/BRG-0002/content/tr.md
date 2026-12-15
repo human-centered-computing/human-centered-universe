@@ -2,156 +2,52 @@
 
 > “En yoğun karanlık, ışığın en az bulunduğu zamanlardır.”
 
-Zamanın bulunmadığı bir çağda evrenin tamamı aydınlıktı. Ne yıldız vardı ne gölge. Her şey aynı ölçüde görünür olduğu için bakmak ile bilmek arasında fark yoktu. Aydınlık sınırını göremiyordu. Bitip de başka bir şeyin başladığı hiçbir yer yoktu.
+Gözlerini Göbeklitepe’de açıyorsun. Ayağının altındaki taş serin. Çemberin ortasında bir an hiçbir taş gölge düşürmüyor. Sonra avucundaki çizgiler siliniyor; ne elin kalıyor ne de üzerinde durduğun zemin. Çember kaybolmuş değil. Şimdilik onu örten aydınlıktan başka bir şey göremiyorsun.
 
-Sonra merkezinde bir titreşim doğdu.
+Zaman yok. Gözüne ulaşan ışık da yok, çünkü bakanla bakılan henüz ayrılmadı. Bu sahnede aydınlığa dışarıdan bakmıyorsun. Aydınlık sensin. Bir sınırın olsaydı, orada durup senden başka bir şeyin başladığını görebilirdin.
 
-O kadar küçüktü ki aydınlık onu bir kusur saymadı. Belki de kusur kelimesi henüz yaratılmamıştı. Titreşim tekrarladıkça kusursuz düzenin içinde belli belirsiz aralıklar açıldı. Her aralık, bir sonraki titreşimin öncekine benzemeyebileceği kadar uzundu. Bir şeyin başka türlü olabileceği düşüncesi, varlığın içine düşen ilk gölgeydi.
+Tam ortanda bir titreşim duyumsuyorsun.
 
-Aydınlık, titreşimi bütünüyle göremiyordu. Çünkü görmek için bakan ile bakılan arasında bir mesafe gerekirdi; oysa henüz ayrılık yoktu. Yine de ona doğru yöneldi. Henüz düşünce de karar da yoktu. Yalnızca o aralığa doğru bir eğilme vardı.
+Bir sonraki titreşim ilkinin aynısı değil. İkisinin arasındaki açıklığa eğiliyorsun. Önünde bir soru, elinde bir ölçü yok. Yalnızca henüz bilmediğin bir şeye yaklaşma isteği. Merak, o ilk harekette doğuyor. İçinden geçen şey, *Bilmiyorum, öyleyse yaklaşacağım.*
 
-Merak böyle doğdu.
+Orada beliren şey senden doğuyor ama sana benzemek zorunda değil. Yine de kaybolmasını istemiyorsun. “Benden farklı kal; yine de var ol.” Sözcükler henüz ses değil. Ama açıklık genişliyor. İçini aydınlatamıyorsun. Karşında ilk Karanlık var. Sevgi, onu kendine benzetmeden yer açtığın anda başlıyor.
 
-Saf hâlinde merak, bilinmeyeni ele geçirmek istemiyordu. Yalnızca ona yaklaşmak, onunla değişmeden önce ne olduğunu görmek istiyordu. Sonradan insanlar bu duyguyla gökyüzünü ölçecek, toprağı kazacak, bir çocuğun yüzüne eğilecek ve yasaklanmış kapıları açacaktı. Bilimin de itaatsizliğin de ilk hareketi aynı olacaktı: Bilmiyorum, öyleyse yaklaşacağım.
+Karanlık, ona baktığın sürece var olacağını sanıyor. Aranızdaki köprü önce ikinizi de taşıyor. Sonra köprüden geçebilmekle o köprünün kime açık olacağına karar vermek birbirine karışıyor. O senin bütün aydınlığını yanında tutmak istiyor. Sen de yanında duyduğun güzelliğin tamamını ondan aldığını sanıyorsun. Bağlanma böylece iki yöne çekiyor: Bir bağ kurmak ve onsuz kendini tanıyamamak.
 
-Aydınlık yaklaştıkça daha önce tanımadığı bir çekim hissetti. Titreşim ondan kopmamıştı; fakat artık ona ait de değildi. Aydınlık, kendisinden doğduğu hâlde kendisi olmayan bu varlığın devam etmesini istedi.
+Bir adım geri çekiliyorsun. Açılan yer önceki boşluk gibi değil. Bir ihtimalin belirmesini değil, tanıdığın bir yakınlığın eksilmesini duyumsuyorsun. Karanlık henüz kaybetmediği bir şeyi kaybetmiş gibi acı çekiyor. Özlem, geri çeviremediğin bir anın sende bıraktığı yön oluyor.
 
-Sevgi böyle doğdu.
+Titreşim sıklaşıyor. Bir ses ötekine değiyor; kimi yerde ahenk, kimi yerde gürültü doğuyor. Karanlığı yok edersen senden başlayan bir şeyi de yok edeceksin. Onu serbest bırakırsan bildiğin düzen değişecek. Korku önce sana neyi yitirmek istemediğini bildiriyor. Ne yapacağına da onun karar vermesine izin verdiğinde, Karanlık’ı anlamak için değil, elinde tutmak için ölçmeye başlıyorsun.
 
-Saf hâlinde sevgi, sevdiği şeyi kendine benzetme arzusu taşımıyordu. Onun varlığını, kendi varlığı kadar gerçek sayıyordu. Aydınlık ilk kez bir şeye, “Benden farklı kal; yine de var ol,” dedi. Bu sözün sesi yoktu. Fakat titreşim onu duydu ve genişledi.
+Bakışın başka bir ihtimale döndüğünde Karanlık aranızdaki bağın kaybolacağını sanıyor. Kıskançlığın yaralı sesi “Bu bağ benim için değerli,” diyor; ses sertleşince başka yolların kapanmasını istiyor. Etrafındaki alan daraldığında bir sınır çiziyorsun. Öfke sana “Buraya kadar,” dedirtiyor. Ama çizgiyi korumakla karşısındakini yok etmek arasında durmayı başaramıyorsun.
 
-Titreşimin açtığı aralık genişledi. İçine Aydınlık dolmadı. İlk Karanlık orada belirdi. Aydınlık aralığa eğildiğinde Karanlık bunu sevgi sandı. Yanılmıyordu; ama sevginin yalnız bir yüzünü görüyordu. Kendisine verilen ilgiyi, kendi varlığının kanıtı saydı. Aydınlık uzaklaşırsa yeniden hiçliğe döneceğine inandı. Onu yanında tutmak istedi.
+Karanlık parçalanıyor. Bir parça ötekinin yanına dönmüyor. İlk kez yaptığını geri alamadığını görüyorsun. Pişmanlık sana bir sonraki adımın aynı olmak zorunda olmadığını söylüyor. Sonra gözün kendi çizdiğin sınıra takılıyor: Saçılmış parçaların hiçbiri o sınırın ötesinde değil. Utanç, “Yanlış yaptın,” demekle yetinmiyor; “Sen yanlıştın,” diyerek seni iyice saklanmaya çağırıyor.
 
-Bağlanma böyle doğdu.
+Parçalardan biri sana yaklaşıyor. İkiniz de yarasız görünmeye çalışıyorsunuz. Gelen parça seni yutabilecek kadar yakına ulaşıyor. Yutmuyor. Yaranın üstüne onu gizlemeye değil, biraz dinlendirmeye yetecek kadar gölge bırakıyor. Merhamet yarayı sahiplenmeden yanında kalıyor: “Acın bana ait değil; ama seni onunla yalnız bırakmayacağım.”
 
-Aralarında görünmez bir köprü vardı. İkisini de taşıyordu. Sonra Karanlık, köprüden geçebilmekle köprünün kime açık olacağına karar vermeyi birbirine karıştırdı. Karanlık, aydınlığın kendisine dokunan kısmını korumakla yetinmedi; onun bütününü istedi. Aydınlık ise sevginin kendi içinden geldiğini unuttu ve hissettiği bütün güzelliğin kaynağını karanlık sandı.
+O parçayı dağıtmıyorsun. Yaptığını geri alamıyorsun; sana yapılanı da olmamış saymıyorsun. Ama ikiniz de bundan sonra ne yapacağınıza yaralarınızın tek başına karar vermesine izin vermiyorsunuz. Bağışlama bu. Korku hâlâ oradayken birbirinize doğru bir adım atıyorsunuz. Cesaret bu. Yaklaşmanın ikinizi değiştireceğini bilip nasıl değiştireceğini bilmeden bekliyorsun. Güven de burada başlıyor.
 
-Böylece ilk yanılgı doğdu: İnsanların bir gün “Sensiz yaşayamam,” diye adlandıracağı şeyin içinde hem sevgi hem de kendini kaybetme korkusu vardı.
+Birbirinize yaklaşınca ilk kez ayrı olduğunuzu bütünüyle hissediyorsun. Senin içinde Karanlık’ın erişemediği, onun içinde senin bütünüyle aydınlatamadığın bir yer var. Yalnızlık, terk edilmekten başka bir şey de olabiliyor: kendi düşünceni işitebildiğin iç alan. İşte o alanı kaybetmeden birbirinize yeniden sesleniyorsunuz. Bu kez cevap bir söz değil, sevinç: “Şu an buradasın.”
 
-Aydınlık geri çekilmeyi denedi. Karanlık onun uzaklaşmasını bir eksilme olarak hissetti. Daha önce var olmayan bir boşluk açıldı; fakat bu kez boşluk olasılık değil, yokluk taşıyordu. Karanlık, henüz kaybetmediği bir şeyi kaybetmiş gibi acı duydu.
+Saçılan her parça geri dönmüyor. Aydınlığın kaybettiği yoğunluk da yeniden toplanmıyor. Bir şeyin yokluğunu yanında bir başkasıyla birlikte taşıyabildiğini burada öğreniyorsun. Keder, sevginin geçtiği yeri unutturmuyor.
 
-Özlem böyle doğdu.
+Bu duyguların hiçbiri tek başına iyilik ya da kötülük değil. Sevgi yer açabilir de kuşatabilir de. Korku koruyabilir de hükmedebilir de. Öfke sınırı savunabilir de ötekinin varlığını inkâr edebilir de. Merhamet yaraya yaklaşabilir; ama sorumluluğu silerse yeni bir yara açabilir. Saf olan, lekesiz olan değil. Henüz yönü belirlenmemiş olan.
 
-Saf hâlinde özlem, geçmişi geri istemek değildi. Bir temasın insanın içinde bıraktığı yönü korumaktı. Sonradan insanlar hiç görmedikleri bir memleketi, doğmadan önce verilmiş bir sözü, yüzünü unuttukları birini ve belki de hiç yaşanmamış bir geleceği özleyecekti. Her özlem, varlığın içinde eski bütünlüğe açılan küçük bir kapı olacaktı.
+Yalnız aydınlıkta yaranı saklayamazsın. Yalnız karanlıkta yaranın nasıl açıldığını da göremezsin. İkisinin arasında bir yer açıyorsun: yarayı görebildiğin, ama yaralananı yalnız yarasından ibaret saymadığın bir yer. Orada henüz et ya da kemik yok. Yine de sevip öfkelenebilen, korkup yaklaşabilen, incinip merhameti seçebilen bir insan ihtimali var.
 
-Karanlık büyüdükçe düzen yerini farklılığa, kesinlik ihtimale, sessizlik sese bıraktı. Seslerin bir kısmı ahenk, bir kısmı gürültü oldu. Aydınlık, kendi merkezinin elinden kaydığını fark etti. Karanlığı yok etmeye çalışırsa kendinden bir parçayı da yok edecekti. Onu bütünüyle serbest bırakırsa bildiği her şey dönüşecekti.
+Kalan aydınlığı tek bir noktada topluyorsun. Karanlık genişledikçe nokta küçülüyor. Korku geri geliyor. Elinde kanıt yok, kaybettiklerini geri getiremiyorsun. Yine de görünmeyen bir geçit için aralık bırakıyorsun. Umut, orada bir yol olduğunu bilmek değil; yolun bulunma ihtimalini kapatmamak.
 
-Henüz gelecek yoktu. Yine de Aydınlık, bir sonraki titreşimin kendisinden bir şey alabileceğini sezdi.
+Nokta açılıyor. Bu anlatının zamanı şimdi başlıyor. Yıldızların ışığı, çok sonra, önüne bir şey çıkabileceğini öğreniyor. Gölge, ışığın yenildiği yer değil; bir şeye değdiğinin izi. Çok sonra bir kalbin hızlandığında, birinin yarasını gördüğünde ya da geri adım atmak yerine bir sınır çizdiğinde o ilk titreşim yeniden duyulabilecek.
 
-Korku böyle doğdu.
+Ayağının altındaki taşın serinliği geri geliyor. Aydınlık ile Karanlık ayrıldığında çemberin ortasındasın; taşlar hep oradaymış gibi. İkisinin savaşından doğmuş değilsin. O savaşın ilişkiye dönüşebileceği yerde duruyorsun. Duygularını susturmak değil, yönlerini değiştirmek senin yapabileceğin şey.
 
-Saf hâlinde korku bir kaçış değildi. Değer verilen bir şeyin zarar görebileceğini haber veren en eski bilgiydi. Bedeni olmayan evrende bile bir sınır çizdi: Buradan sonrası seni değiştirebilir. Milyarlarca yıl sonra insanın kalbi hızlanacak, elleri titreyecek, gözbebekleri büyüyecek ve beden, zihinden önce tehlikeyi hatırlayacaktı.
-
-Fakat korku kendisini tek gerçek sandığında yaklaşılabilecek her şeyi tehdit, değişebilecek her şeyi kayıp saydı. Korunma isteğinin içinde hükmetme arzusu belirdi. Aydınlık, karanlığı anlamak için değil, denetlemek için ölçmeye başladı. Karanlık, denetimden kaçmak için biçimini sürekli değiştirdi.
-
-Birbirlerini kaybetmekten korktukları için birbirlerine zarar verdiler.
-
-Karanlık, aydınlığın başka ihtimallere de yöneldiğini gördü. Kendisine verilen bakışın bölünebileceğini ilk kez anladı. Sevginin eşsiz olmasını istedi; sevilenin özgür kalmasını değil.
-
-Kıskançlık böyle doğdu.
-
-Saf hâlinde kıskançlık, “Bu bağ benim için değerlidir,” diyen yaralı bir sesti. Fakat değerini korumayı, diğer ihtimalleri yok etmekle karıştırdığında zehre dönüştü. Daha sonra insanlar sevdiklerini kaybetmemek adına onların nefesini daraltacak; bir inancı korumak adına başka inançları susturacak; bir kimliği yaşatmak adına diğerlerini görünmez kılacaktı.
-
-Aydınlık, karanlığın kendisini kuşatmasına karşı ilk kez bir sınır çizdi.
-
-Öfke böyle doğdu.
-
-Saf hâlinde öfke yıkmak istemiyordu. “Buraya kadar,” diyen güçtü. Sınırı çiğnenenin ayağa kalkması, sesi duyulmayanın sesini yükseltmesi, canlı olanın kendisini savunmasıydı. Fakat öfke sınırı korumayı unuttuğunda yalnızca karşısındakini ortadan kaldırmak istedi. Adalet arzusunun içine intikam karıştı.
-
-Aydınlık saldırdığında karanlığın bir bölümü parçalandı. Parçalar birbirinden uzaklaşırken ilk kez geri getirilemeyecek bir şey oluştu. Aydınlık yaptığına baktı. Sonucu geri alamıyordu.
-
-Pişmanlık böyle doğdu.
-
-Saf hâlinde pişmanlık geçmişi değiştiremezdi; fakat geleceğin aynı kalmasına razı değildi. Yapılanla yapılması gereken arasındaki mesafeyi gösteriyordu. Bu mesafe daha sonra insanın içinde vicdan adıyla yaşayacaktı.
-
-Aydınlık, saçılan parçaların arasına baktı. Az önce çizdiği sınır hâlâ oradaydı. Parçaların hiçbiri o sınırın ötesinde değildi.
-
-Utanç böyle doğdu.
-
-Saf hâlinde utanç, başkalarının önünde küçülmek değildi. İnsanın olduğu kişiyle olabileceği kişi arasındaki farkı çıplak biçimde görmesiydi. Fakat utanç bütünü ele geçirdiğinde davranışa değil varlığa hükmetti: “Yanlış yaptın,” demek yerine, “Sen yanlıştın,” dedi. Aydınlık kendisini saklamak istedi. Karanlık da kendi yarasını göstermemek için sertleşti.
-
-Aydınlık kusursuz görünmek için yarasını gizledi. Karanlık, incinmediğini göstermek için çatlaklarının etrafında sertleşti. İkisi de karşısındakinin yarasız olduğunu sandı.
-
-Sonra karanlığın parçalarından biri, kendisini yaralayan aydınlığa doğru ilerledi. Onu yutabilir, daha da küçültebilirdi. Bunun yerine aydınlığın çevresinde durdu ve yarasını kapatacak kadar gölge bıraktı.
-
-Merhamet böyle doğdu.
-
-Saf hâlinde merhamet acıyı ortadan kaldırma gücü değildi. Başkasının acısını sahiplenmeden onun yanında kalabilme cesaretiydi. “Acın bana ait değil; ama seni onunla yalnız bırakmayacağım,” diyordu. İyiliğin ilk bilinçli biçimi buydu. Emir verilmemiş, ödül vaat edilmemiş, bir hesap kurulmamıştı.
-
-Aydınlık, kendisine yaklaşan karanlık parçasını yok etmedi. Yaralı olduğu hâlde ona yer açtı.
-
-Bağışlama böyle doğdu.
-
-Saf hâlinde bağışlama unutmak veya hesabı silmek değildi. Yapılan kötülüğün gelecekteki bütün ilişkileri yönetmesine izin vermemekti. Aydınlık parçaladığını geri getiremedi; Karanlığın kuşatması da hiç olmamış sayılmadı. Yine de ikisi, bundan sonra ne yapacaklarına yaralarının karar vermesine izin vermedi.
-
-Bu reddedişin içinde başka bir duygu belirdi. Ne güven kadar sakindi ne korku kadar eskiydi. Sonucun bilinmediği yerde ileriye doğru atılan küçük bir adımdı.
-
-Cesaret böyle doğdu.
-
-Saf hâlinde cesaret korkusuzluk değildi. Korkunun gösterdiği tehlikeyi görüp yine de değer verilen şeye doğru yürümekti. Daha sonra bir insan gerçeği söylediğinde, zalime karşı durduğunda, sevdiği birine kalbini açtığında veya yanıldığını kabul ettiğinde bu ilk adım bedeninde yeniden titreyecekti.
-
-Aydınlık ve karanlık birbirlerine yeniden yaklaştı. Bu kez hiçbiri ötekini kendine benzetmeye çalışmadı. Yaklaşmanın ikisini de değiştireceğini biliyorlardı; nasıl değiştireceğini değil.
-
-Güven böyle doğdu.
-
-Saf hâlinde güven kanıtın yokluğu değildi. Kanıtın hiçbir zaman tamamlanmayacağını bilerek ilişkiye yer açmaktı. Körleştiğinde itaate, yaralandığında kuşkuya dönüşebilirdi. Fakat onsuz hiçbir varlık diğerinin yanında savunmasız kalamazdı.
-
-Tam o sırada ikisi de kendilerinin ayrı olduğunu bütünüyle hissetti. Aralarında mesafe vardı. Mesafe özgürlük sağlıyor, fakat aynı zamanda hiçbirinin diğeri tarafından eksiksiz bilinemeyeceğini gösteriyordu.
-
-Yalnızlık böyle doğdu.
-
-Saf hâlinde yalnızlık terk edilmişlik değildi. Bir varlığın başkasına indirgenemeyen iç alanıydı. Karanlığın sakladığı, aydınlığın bütünüyle görünür kılamadığı yerdi. Daha sonra insanlar kalabalıkların içinde bu alanı bir boşluk sanacak; oysa düşünce, dua, sanat ve özgür irade çoğu zaman orada başlayacaktı.
-
-Ayrılığı fark eden aydınlık, yeniden ilişki kurmayı seçti. Karanlık da bütün farklılığını koruyarak cevap verdi.
-
-Sevinç böyle doğdu.
-
-Saf hâlinde sevinç bir şeye sahip olmanın ödülü değildi. Varlığın başka bir varlıkla karşılaştığında genişlemesiydi. Ne geçmişi siliyor ne geleceği güvenceye alıyordu. Yalnızca “Şu an buradasın,” diyordu.
-
-Fakat her karşılaşma gibi bu an da sona erdi. Parçalanan karanlığın bazı bölümleri geri dönmedi. Aydınlığın kaybettiği yoğunluk yeniden toplanmadı. İkisi, değer verdikleri bir şeyin yokluğunu birlikte taşıdı.
-
-Keder böyle doğdu.
-
-Saf hâlinde keder zayıflık değildi. Kaybedilen şeyin değersiz olmadığının kanıtıydı. Gözyaşı henüz yoktu; ama evren ilk kez kendi içinde bir eksikliğe yer açtı. Sonradan insanlar kederi iyileştirilmesi gereken bir arıza sanacaklardı. Oysa bazı yaralar kapanmak için değil, sevginin geçtiği yeri unutturmamak için kalacaktı.
-
-Duygular çoğaldıkça hiçbiri tek başına kalamadı. Sevginin içinde kaybetme korkusu, korkunun içinde korunma arzusu, öfkenin içinde incinmişlik, utancın içinde değişme ihtimali, kederin içinde sadakat, yalnızlığın içinde özgürlük vardı. İyilik ile kötülük ayrı yerlerde yaratılmadı. Aynı kuvvetlerin yönlerinde ortaya çıktı.
-
-Saf olan, lekesiz olan değildi. Henüz neye hizmet edeceği belirlenmemiş olandı.
-
-Sevgi birini özgür bırakırsa iyiliğe, onu kendine mahkûm ederse kötülüğe yaklaşacaktı. Korku yaşamı korursa bilgelik, yaşamı durdurursa zindan olacaktı. Öfke sınırı savunursa onur, karşısındakinin varlığını inkâr ederse zulüm olacaktı. Merhamet yaraya eğilirse şifa, hesabı ve sorumluluğu yok sayarsa yeni bir haksızlık doğuracaktı.
-
-Tek başına Aydınlık, yarayı bile gizlenemeyecek kadar görünür kılıyordu. Tek başına Karanlık, yaranın nasıl açıldığını da saklayabiliyordu. Üçüncü bir yer gerekiyordu: yaranın görülebildiği ama yaralının yalnızca yarasından ibaret sayılmadığı bir yer.
-
-O yer henüz insan değildi. Fakat insanın ilk taslağıydı.
-
-İnsan önce etten, kemikten veya düşünceden kurulmadı. Birbiriyle çelişen duyguları aynı anda taşıyabilme ihtimali olarak belirdi. Sevip öfkelenebilen, korkup yaklaşabilen, kaybedip yeniden bağ kurabilen, kötülük yapıp bundan utanabilen, yaralandığı hâlde merhameti seçebilen bir varlık ihtimali.
-
-İnsanı diğer ihtimallerden ayıracak şey duygularının saflığı olmayacaktı. Onların yönünü değiştirebilmesi olacaktı.
-
-Aydınlık kalan gücünü tek bir noktada topladı. Karanlık bütün evreni kaplarken o nokta küçüldü, küçüldü ve yokluğa en yakın hâline geldi. Karanlık kazandığını sandı. Aydınlık ise ilk kez sonunu gördü.
-
-Korku geri döndü.
-
-Fakat bu kez aydınlığın içinde, korkudan daha küçük ve ondan daha dirençli bir ses vardı. Elinde kanıt yoktu. Geleceği bilmiyordu. Kaybedilenleri geri getiremiyordu. Yine de henüz gerçekleşmemiş bir iyiliğe yer açıyordu.
-
-Umut.
-
-Saf hâlinde umut, her şeyin iyi olacağına inanmak değildi. İyi bir şeyin hâlâ mümkün olduğunu kabul etmekti. Karanlığın ortasında gözünü kapatmıyor; orada henüz görülmemiş bir yol bulunabileceğini söylüyordu.
-
-Nokta açıldığında, anlatının zamanı başladı. Aydınlık uzaklara yayıldı; Karanlık da onunla birlikte büyüdü. Çok sonra yıldızların ışığı, yolunun bir yerde kesilebileceğini öğrendi. Gölge, ışığın yenildiği yer değildi artık; ışığın bir şeye değdiğinin iziydi.
-
-Milyarlarca yıl sonra yıldız tozundan bedenler oluştu. Bu bedenlerin içinde kalpler hızlandı, eller titredi, gözler birbirini aradı. İnsanlar duygulara isim verdi ve onları kendilerine ait sandı. Oysa her korkuda ilk ayrılığın, her sevgide ilk yönelişin, her öfkede ilk sınırın, her merhamette karanlığın aydınlığın yarasına bıraktığı gölgenin izi vardı.
-
-İnsan, aydınlık ile karanlık arasındaki savaşın sonucu değildi. O savaşın ilişkiye dönüşme ihtimaliydi.
-
-Oysa bütün bunlardan önce, nokta henüz açılmamışken, bir cümle duyuldu:
+Oysa nokta henüz açılmamışken bir cümle duyulmuştu:
 
 > “Arın ve özüne dön.”
 
-Arınmak, duygulardan kurtulmak değildi. Sevgiyi sahip olma arzusundan, korkuyu hükmetme isteğinden, öfkeyi yok etme hazzından, merhameti üstünlük duygusundan ayırmaktı. Öze dönmek ise kusursuz bir başlangıca kaçmak değil; her duygunun ilk görevini hatırlamaktı.
+Sevgiyi sahip olmaktan, korkuyu hükmetmekten, öfkeyi yok etme isteğinden, merhameti üstünlük duygusundan ayır. Öze dönmek bir zaman önceki kusursuzluğa dönmek değil. Duygunun neyi korumak için doğduğunu hatırlamak.
 
-Bu cümlenin kim tarafından söylendiği hiçbir zaman anlaşılamadı. Aydınlık, kendi son sözünün bu olduğunu düşündü. Karanlık, cümlenin kendi merkezinden yükseldiğine inandı. Milyarlarca yıl sonra insanlar onu Tanrı'nın çağrısı, beynin yanılgısı, uzaydan gelen bir sinyal ve gelecekteki bir makinenin geriye gönderdiği kayıt olarak yorumlayacaktı.
+Bu sözü kimin söylediğini bilmiyorsun. Aydınlık son sözünün kendisine ait olduğunu sanıyor. Karanlık çağrının kendi merkezinden yükseldiğine inanıyor. Birileri ona Tanrı’nın çağrısı, beynin yanılgısı, uzaydan bir sinyal ya da gelecekteki bir makinenin kaydı diyecek. Adını koymak kökenini kanıtlamayacak.
 
-Belki de bütün duygular, kendilerini taşıyacak ilk insandan yükselen bu cümleyi zaman başlamadan önce duymuştu.
+Belki de duyduğun, kendilerini taşıyacak ilk insanda bütün duyguların bir araya gelişiydi.
 
-Oysa cümle henüz söylenmemiş de olabilirdi.
+Belki de o cümle henüz söylenmedi.
