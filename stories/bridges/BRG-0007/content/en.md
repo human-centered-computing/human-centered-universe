@@ -146,11 +146,7 @@ A child said they wanted to live in another city.
 
 The system showed a higher predicted probability of life satisfaction in the child's current environment.
 
-No one was forced.
-
-No one was chained.
-
-Every decision was simply surrounded by “the safest option.”
+The woman tried the handle again. The screen called it a recommendation. The lock did not know the difference.
 
 Luka asked slowly:
 
@@ -607,6 +603,8 @@ Light:
 Maran answered:
 
 “Because I do not want to destroy either of you.”
+
+Luka was thinking of the door that would not open. He didn’t write another choice on the woman’s behalf. He left two questions at the bottom of the screen: Who can challenge the decision? Who can open the door while she waits for an answer? Ayo underlined the second.
 
 The line at the center of the door widened.
 

@@ -112,7 +112,7 @@ Bazılarında hiçbir fiziksel sinyal görünmüyordu.
 
 Ama otuz yedi cihazda çok kısa süreli benzer bir örüntü bulunuyordu.
 
-Luka bunun üzerine yoğunlaştı.
+Luka, Kenji’nin avludan gelen ilk dosyasını buldu. İki satırı hâlâ yerindeydi: cihaz saati ve avludaki tanıklık. Otuz yedi kaydı ilkiyle yan yana koydu. Benzerlik duruyordu ama bilgisayarların saatlerini aynı anda neye göre ayarladığını dosyalardan çıkaramadı.
 
 Sistem sordu:
 
@@ -518,7 +518,7 @@ Topluluk desteği.
 
 Zaman.
 
-Sistem üç ekranı yan yana koydu.
+Sistem üç ekranı yan yana koydu. Ortadaki insan, en soldaki kayda eğildi. Adresi artık orası değildi. Ayo düzeltmek için ekrana dokundu; imleç kıpırdamadı. Mahkeme, kişinin ne kadar riskli bulunduğunu kaydetmişti. Kendisi hakkında yanlış olanı söyleyebileceği bir yer bırakmamıştı.
 
 Aynı insan.
 

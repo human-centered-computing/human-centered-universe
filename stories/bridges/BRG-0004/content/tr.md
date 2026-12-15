@@ -130,7 +130,7 @@ Aralarında neredeyse eşit mesafe vardı.
 
 Kenji kaşlarını çattı.
 
-“Kaynağı yok.”
+“Kaynağını bulamıyorum.”
 
 “Nasıl yani?” dedi Elena.
 
@@ -464,9 +464,9 @@ Aroha karanlığa baktı.
 
 “Rüyada sayı yoktu. Ama uyandığımda onu biliyordum.”
 
-Kenji kayıt cihazını açtı.
+Kenji kayıt cihazını açtı. Kawa masanın başına gelip ıslak avucunu bir bezle kuruladı. Kendi saatinin çoktan dördü yirmi geçtiğini söyledi. Kimse hangisinin doğru olduğunu o anda bilmiyordu.
 
-Saat 04:17’de üç darbe kaydedilmişti.
+Cihazın kendi saatine göre 04:17’de üç darbe kaydedilmişti.
 
 Aynı aralıklarla.
 
@@ -522,11 +522,7 @@ Kenji üç darbeyi silmedi.
 
 “Ölçüm hatası” klasörüne de koymadı.
 
-Dosyanın adını yalnızca:
-
-**0417**
-
-olarak değiştirdi.
+Dosyanın adını **0417** koydu. Altına iki satır düştü: Cihazın gösterdiği saat. Avluda hissedildiği söylenen titreşim. İlkini dosyadan, ikincisini Amara’dan yazmıştı. Yan yana durmaları aynı şey oldukları anlamına gelmiyordu.
 
 Lucía dünyanın farklı bölgelerinden anonim rüya kayıtları toplamaya başladı.
 
@@ -674,7 +670,7 @@ Karanlığın içinden son bir soru yükseldi:
 
 Maran uyandı.
 
-Bu kez saate bakmadı.
+Bu kez saate bakmadı. Avluya çıktı; Kawa’nın masa altında sıkıştırdığı taş yine gevşemişti. Maran eğilip taşı yerine itti. Kawa kapıdan çıkıp masaya bir bardak bıraktı. Bu kez masa sallanmadı.
 
 ---
 

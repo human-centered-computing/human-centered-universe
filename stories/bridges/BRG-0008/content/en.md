@@ -112,7 +112,7 @@ Some showed no physical signal at all.
 
 But thirty-seven devices contained a very brief similar pattern.
 
-Luka focused on it.
+Luka found Kenji’s first file from the courtyard. The two lines were still there: the recorder’s time and the account from the courtyard. He set the thirty-seven records beside the first line. The resemblance held, but the files couldn’t tell him whether the devices had set their clocks by the same reference.
 
 The system asked:
 
@@ -514,7 +514,7 @@ Community support.
 
 Time.
 
-The system placed the three screens side by side.
+The system placed the three screens side by side. The person standing between them leaned toward the record on the left. They no longer lived at that address. Ayo touched the screen to correct it; the cursor wouldn’t move. The court had recorded how risky it found this person. It had left them nowhere to say what it had got wrong.
 
 The same human being.
 
