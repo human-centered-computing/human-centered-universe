@@ -214,41 +214,41 @@
     return master;
   }
 
-  // name, language, sound, start, title, caption, light, dark, human, branch, mute, unmute
+  // name, language, sound, start, title, caption, light, dark, human, branch, mute, unmute, center group
   const ORIGIN_LANGS={
-    en:["English","Language","Sound","Start","First Vibration","Darkness from within the light. From between them, the human.","Light","Dark","Human","Begin the story here","Mute sound","Enable sound"],
-    tr:["Türkçe","Dil","Ses","Başla","İlk Titreşim","Aydınlığın içinden karanlık, ikisinin arasından insan.","Aydınlık","Karanlık","İnsan","Hikâyeye buradan başla","Sesi kapat","Sesi aç"],
-    de:["Deutsch","Sprache","Ton","Starten","Erste Schwingung","Aus dem Licht entsteht Dunkelheit. Dazwischen der Mensch.","Licht","Dunkelheit","Mensch","Hier beginnt die Geschichte","Ton aus","Ton an"],
-    es:["Español","Idioma","Sonido","Empezar","Primera vibración","De la luz nace la oscuridad. Entre ambas, el ser humano.","Luz","Oscuridad","Humanidad","Empieza aquí la historia","Silenciar","Activar sonido"],
-    fr:["Français","Langue","Son","Commencer","Première vibration","La nuit naît de la lumière. Entre les deux, l’humain.","Lumière","Obscurité","Humain","Commencer l’histoire ici","Couper le son","Activer le son"],
-    it:["Italiano","Lingua","Audio","Inizia","Prima vibrazione","Dalla luce nasce il buio. Tra i due, l’essere umano.","Luce","Buio","Umano","Inizia qui la storia","Disattiva audio","Attiva audio"],
-    ru:["Русский","Язык","Звук","Начать","Первая вибрация","Из света рождается тьма. Между ними — человек.","Свет","Тьма","Человек","Начать историю здесь","Выключить звук","Включить звук"],
-    "zh-CN":["简体中文","语言","声音","开始","第一次振动","黑暗诞生于光明之中。人诞生于两者之间。","光明","黑暗","人","从这里开始故事","关闭声音","开启声音"],
-    ja:["日本語","言語","音声","始める","最初の振動","光の中から闇が生まれ、その間から人が生まれる。","光","闇","人","ここから物語を始める","音を消す","音を出す"],
-    ar:["العربية","اللغة","الصوت","ابدأ","الاهتزاز الأول","من النور يولد الظلام، ومن بينهما يولد الإنسان.","النور","الظلام","الإنسان","ابدأ الحكاية من هنا","أوقف الصوت","شغّل الصوت"],
-    ku:["Kurmancî","Ziman","Deng","Dest pê bike","Lerza yekem","Ji nav ronahiyê tarîtî çêdibe. Di navbera wan de mirov çêdibe.","Ronahî","Tarîtî","Mirov","Çîrokê ji vir dest pê bike","Deng bigire","Deng veke"],
-    pt:["Português","Idioma","Som","Começar","Primeira vibração","Da luz nasce a escuridão. Entre as duas, o ser humano.","Luz","Escuridão","Humano","Comece a história aqui","Desativar som","Ativar som"]
+    en:["English","Language","Sound","Start","First Vibration","Darkness from within the light. From between them, the human.","Light Center","Dark Center","Human Center","Begin the story here","Mute sound","Enable sound","Three Centers"],
+    tr:["Türkçe","Dil","Ses","Başla","İlk Titreşim","Aydınlığın içinden karanlık, ikisinin arasından insan.","Aydınlık Merkez","Karanlık Merkez","İnsan Merkezi","Hikâyeye buradan başla","Sesi kapat","Sesi aç","Üç Merkez"],
+    de:["Deutsch","Sprache","Ton","Starten","Erste Schwingung","Aus dem Licht entsteht Dunkelheit. Dazwischen der Mensch.","Lichtzentrum","Dunkelzentrum","Menschliches Zentrum","Hier beginnt die Geschichte","Ton aus","Ton an","Drei Zentren"],
+    es:["Español","Idioma","Sonido","Empezar","Primera vibración","De la luz nace la oscuridad. Entre ambas, el ser humano.","Centro de la Luz","Centro de la Oscuridad","Centro Humano","Empieza aquí la historia","Silenciar","Activar sonido","Tres centros"],
+    fr:["Français","Langue","Son","Commencer","Première vibration","La nuit naît de la lumière. Entre les deux, l’humain.","Centre de la Lumière","Centre de l’Obscurité","Centre Humain","Commencer l’histoire ici","Couper le son","Activer le son","Trois centres"],
+    it:["Italiano","Lingua","Audio","Inizia","Prima vibrazione","Dalla luce nasce il buio. Tra i due, l’essere umano.","Centro della Luce","Centro dell’Oscurità","Centro Umano","Inizia qui la storia","Disattiva audio","Attiva audio","Tre centri"],
+    ru:["Русский","Язык","Звук","Начать","Первая вибрация","Из света рождается тьма. Между ними — человек.","Центр Света","Центр Тьмы","Центр Человека","Начать историю здесь","Выключить звук","Включить звук","Три центра"],
+    "zh-CN":["简体中文","语言","声音","开始","第一次振动","黑暗诞生于光明之中。人诞生于两者之间。","光明中心","黑暗中心","人类中心","从这里开始故事","关闭声音","开启声音","三个中心"],
+    ja:["日本語","言語","音声","始める","最初の振動","光の中から闇が生まれ、その間から人が生まれる。","光の中心","闇の中心","人の中心","ここから物語を始める","音を消す","音を出す","三つの中心"],
+    ar:["العربية","اللغة","الصوت","ابدأ","الاهتزاز الأول","من النور يولد الظلام، ومن بينهما يولد الإنسان.","مركز النور","مركز الظلام","مركز الإنسان","ابدأ الحكاية من هنا","أوقف الصوت","شغّل الصوت","المراكز الثلاثة"],
+    ku:["Kurmancî","Ziman","Deng","Dest pê bike","Lerza yekem","Ji nav ronahiyê tarîtî çêdibe. Di navbera wan de mirov çêdibe.","Navenda Ronahiyê","Navenda Tarîtiyê","Navenda Mirov","Çîrokê ji vir dest pê bike","Deng bigire","Deng veke","Sê Navend"],
+    pt:["Português","Idioma","Som","Começar","Primeira vibração","Da luz nasce a escuridão. Entre as duas, o ser humano.","Centro da Luz","Centro da Escuridão","Centro Humano","Comece a história aqui","Desativar som","Ativar som","Três centros"]
   };
 
   function mount() {
     if (!shouldOpen() || document.body.classList.contains("intro-open")) return;
     const copy = {
-      place: "Girê Miraza · Xerawreşk · Göbekli Tepe",
       title: "First Vibration",
-      threshold: "Open your eyes. You are standing among the stones of Göbekli Tepe.",
+      threshold: "Open your eyes. You are standing among twelve stones.",
       voice: "There was light everywhere. The first vibration opened a gap. Darkness appeared there.",
       prompt: "Choose your first echo",
       note: "Light and Dark are not good and evil. Every choice keeps all three centers alive.",
       skip: "Skip intro",
       confirm: "Leave this trace",
       continue: "Continue with my first trace",
-      scene: "Interactive First Vibration opening at Girê Miraza, Xerawreşk and Göbekli Tepe"
+      scene: "Interactive First Vibration: Three Centers"
     };
     const requestedLang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("hcu.lang");
     let introLang=Object.hasOwn(ORIGIN_LANGS,requestedLang)?requestedLang:"en";
     if (introLang === "tr") Object.assign(copy, {
-      title:"İlk Titreşim",threshold:"Gözlerini aç. Göbeklitepe’de, taşların tam ortasındasın.",voice:"Her yer aydınlıktı. İlk titreşim bir aralık açtı. Karanlık orada belirdi.",prompt:"İlk yankını seç",note:"Aydınlık ve karanlık, iyi ve kötü demek değildir. Her seçim üç merkezi de açık tutar.",skip:"Kitabı aç",confirm:"Bu izi bırak",continue:"İlk izimle devam et",scene:"Göbeklitepe’de İlk Titreşim açılışı"
+      title:"İlk Titreşim",threshold:"Gözlerini aç. On iki taşın tam ortasındasın.",voice:"Her yer aydınlıktı. İlk titreşim bir aralık açtı. Karanlık orada belirdi.",prompt:"İlk yankını seç",note:"Aydınlık ve karanlık, iyi ve kötü demek değildir. Her seçim üç merkezi de açık tutar.",skip:"Kitabı aç",confirm:"Bu izi bırak",continue:"İlk izimle devam et",scene:"İlk Titreşim: Üç Merkez"
     });
+    const initialWords=ORIGIN_LANGS[introLang];
     const prior = existingIntroChoice(readJson("hcu.choiceLog", []));
     let selectedCenter = null;
 
@@ -264,7 +264,7 @@
       <div class="pillar-field" aria-label="12 T-shaped stone pillars">${pillars()}</div>
       <div class="first-pulse" aria-hidden="true"><span></span></div>
       <div class="intro-content">
-        <p class="intro-eyebrow">BRG-0002 · ${copy.place}</p>
+        <p class="intro-eyebrow">BRG-0002 · ${initialWords[12]}</p>
         <h1>${copy.title}</h1>
         <div class="reality-threshold"><p>${copy.threshold}</p><blockquote>“${copy.voice}”</blockquote></div>
         <div class="intro-choice-stage">
@@ -272,7 +272,7 @@
           <p class="intro-tone-status sr-only" role="status"></p>
           <h2>${copy.prompt}</h2><p>${copy.note}</p>
           <div class="intro-choices">
-            ${Object.entries(centers).map(([center, item]) => `<button type="button" data-intro-center="${center}" class="intro-choice ${center}" aria-pressed="false"><span></span><strong>${introLang==="tr"?({DARK:"Karanlık",LIGHT:"Aydınlık",HUMAN:"İnsan"})[center]:item.en}</strong><small>${item.meaning}</small></button>`).join("")}
+            ${Object.entries(centers).map(([center, item]) => `<button type="button" data-intro-center="${center}" class="intro-choice ${center}" aria-pressed="false"><span></span><strong>${initialWords[6+["LIGHT","DARK","HUMAN"].indexOf(center)]}</strong><small>${item.meaning}</small></button>`).join("")}
           </div>
           <div class="intro-preview" hidden>
             <p class="intro-preview-status" aria-live="polite"></p>
@@ -282,7 +282,7 @@
       </div>
       <form class="origin-setup" aria-labelledby="origin-setup-title">
         <div class="origin-setup-card">
-          <p class="origin-place">Göbeklitepe</p>
+          <p class="origin-place">${initialWords[12]}</p>
           <h2 id="origin-setup-title"></h2>
           <label class="origin-language"><span></span><select name="language">${Object.entries(ORIGIN_LANGS).map(([lang,words])=>`<option value="${lang}">${words[0]}</option>`).join("")}</select></label>
           <label class="origin-sound"><input name="sound" type="checkbox" checked><span></span></label>
@@ -299,16 +299,16 @@
               ${Array.from({length:12},(_,i)=>`<path class="origin-stone" data-dial-hour="${i||12}" transform="rotate(${i*30} 100 100)" d="M90 20h20v8h-7v18h-6V28h-7Z"/>`).join("")}
             </svg>
           </div>
-          <span class="origin-word origin-word-light">${introLang==="tr"?"Aydınlık":"Light"}</span>
-          <span class="origin-word origin-word-dark">${introLang==="tr"?"Karanlık":"Dark"}</span>
-          <span class="origin-word origin-word-human">${introLang==="tr"?"İnsan · Göbeklitepe":"Human · Göbekli Tepe"}</span>
+          <span class="origin-word origin-word-light">${initialWords[6]}</span>
+          <span class="origin-word origin-word-dark">${initialWords[7]}</span>
+          <span class="origin-word origin-word-human">${initialWords[8]}</span>
         </div>
         <div class="origin-film-caption">
           <h2 id="origin-film-title">${introLang==="tr"?"İlk Titreşim":"First Vibration"}</h2>
           <p>${introLang==="tr"?"Aydınlığın içinden karanlık, ikisinin arasından insan.":"Darkness from within the light. From between them, the human."}</p>
         </div>
         <div class="origin-pick" aria-label="${introLang==="tr"?"Hikâyeye nereden gireceksin?":"Where will you enter the story?"}">
-          ${["LIGHT","DARK","HUMAN"].map((center,index)=>`<button type="button" class="origin-center origin-center-${center.toLowerCase()}" data-origin-center="${center}"><strong>${(introLang==="tr"?["Aydınlık","Karanlık","İnsan · Göbeklitepe"]:["Light","Dark","Human · Göbekli Tepe"])[index]}</strong><small>${introLang==="tr"?"Hikâyeye buradan başla":"Begin the story here"}</small></button>`).join("")}
+          ${["LIGHT","DARK","HUMAN"].map((center,index)=>`<button type="button" class="origin-center origin-center-${center.toLowerCase()}" data-origin-center="${center}"><strong>${initialWords[6+index]}</strong><small>${introLang==="tr"?"Hikâyeye buradan başla":"Begin the story here"}</small></button>`).join("")}
         </div>
         <div class="origin-film-controls"><button type="button" class="origin-mute" aria-pressed="false">${introLang==="tr"?"Sesi aç":"Enable sound"}</button></div>
       </div>
@@ -373,6 +373,7 @@
         introLang=Object.hasOwn(ORIGIN_LANGS,language.value)?language.value:"en";
         const words=setCopy(setup);
         setup.querySelector("h2").textContent=words[4];
+        setup.querySelector(".origin-place").textContent=words[12];
         setup.querySelector(".origin-language span").textContent=words[1];
         setup.querySelector(".origin-sound span").textContent=words[2];
         setup.querySelector("button").textContent=words[3];
@@ -392,9 +393,10 @@
         film.querySelector("h2").textContent=words[4];
         film.querySelector(".origin-film-caption p").textContent=words[5];
         film.querySelector(".origin-pick").setAttribute("aria-label",words[9]);
+        film.querySelectorAll(".origin-word").forEach((label,index)=>{label.textContent=words[6+index];});
         film.querySelectorAll("[data-origin-center]").forEach((button,index)=>{
           button.dir=introLang==="ar"?"rtl":"ltr";
-          button.querySelector("strong").textContent=words[6+index]+(index===2?" · Göbeklitepe":"");
+          button.querySelector("strong").textContent=words[6+index];
           button.querySelector("small").textContent=words[9];
         });
         localStorage.setItem("hcu.lang",introLang);
