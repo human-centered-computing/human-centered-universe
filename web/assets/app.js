@@ -535,6 +535,11 @@ function mountStoryFolio(content){
   const display=()=>{pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
   prev.addEventListener("click",()=>{position--;display(); if(prev.disabled)next.focus({preventScroll:true});});
   next.addEventListener("click",()=>{position++;display(); if(next.disabled)prev.focus({preventScroll:true});});
+  window.HCUPageGestures?.bind(content,dir=>{
+    const target=position+dir;
+    if(target<0||target>=pages.length)return;
+    position=target;display();content.scrollIntoView({block:"start",behavior:"instant"});
+  },{isRtl:()=>document.documentElement.dir==="rtl"});
   // Keeping all text in the DOM preserves access for the existing copy and read-aloud controls.
   display();
 }
@@ -610,6 +615,15 @@ function renderHome(){
   });
 }
 
+function replaceReaderLocation(url){
+  // A settings leaf is an iframe; the reader and first vibration belong at the top level.
+  (bookView ? window.parent.location : location).replace(url);
+}
+function readerIntroUrl(id,locale){
+  const url=new URL("./",location.href);
+  url.search=new URLSearchParams({mode:"read",story:id,lang:locale,intro:"1"});
+  return url.href;
+}
 function renderSettings(){
   app.innerHTML=`<section class="settings-page"><div class="explore-head"><div><h1>${t("settings","Settings")}</h1><p>${t("settings_intro","Manage reading progress and your Observer journey on this device.")}</p></div></div>
     <div class="settings-grid">
@@ -619,7 +633,12 @@ function renderSettings(){
       <article class="create-card danger-card"><h2>${t("journey_data","Journey Data")}</h2><p>${t("reset_journey_description","Clear reading history, choices, HUMAN/LIGHT/DARK scores, Quantum Path, and the First Vibration intro record on this device.")}</p><button type="button" class="action-button danger-button" id="reset-entire-journey">${t("reset_entire_journey","Reset Entire Journey")}</button></article>
     </div></section>`;
   document.getElementById("restart-current-story")?.addEventListener("click",()=>{
-    state.readIds.delete(state.storyId); saveObserver(); state.mode="read";
+    state.readIds.delete(state.storyId); saveObserver();
+    if(bookLocales.has(state.locale)){
+      replaceReaderLocation(readingBookUrl(state.storyId,state.locale,{page:"1"}));
+      return;
+    }
+    state.mode="read";
     modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
   });
   document.getElementById("export-journey")?.addEventListener("click",()=>{
@@ -665,7 +684,7 @@ function renderSettings(){
     const warning=t("reset_journey_warning","Reset your entire journey? Reading progress, choices, and Observer State will be permanently cleared on this device.");
     if(!window.confirm(warning)) return;
     ["hcu.readIds","hcu.observerRaw","hcu.observerModelVersion","hcu.choiceLog","hcu.quantumPath","hcu.lastStory","hcu.firstVibrationIntro.v1","hcu.firstVibrationIntro.v2"].forEach(key=>localStorage.removeItem(key));
-    const url=new URL(location.href); url.searchParams.set("mode","read"); url.searchParams.set("story",state.data.origin_node||"BRG-0002"); url.searchParams.set("intro","1"); url.searchParams.set("lang",state.locale); location.replace(url);
+    replaceReaderLocation(readerIntroUrl(state.data.origin_node||"BRG-0002",state.locale));
   });
 }
 function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; document.documentElement.classList.toggle("codex-entry",state.mode==="home"&&!bookView); if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }

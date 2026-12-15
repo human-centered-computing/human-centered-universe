@@ -116,19 +116,35 @@
     return { saved: true, center };
   }
 
+  function introExitUrl(href) {
+    const url = new URL(href);
+    const lang = url.searchParams.get("lang") || "en";
+    if (["en","tr","de","ar","ku","es","ja","zh-CN"].includes(lang)) {
+      const book = new URL("./first-vibration-book.html",url);
+      book.search = new URLSearchParams({lang,handoff:"1"});
+      return book.href;
+    }
+    url.searchParams.delete("intro");
+    url.searchParams.delete("bookView");
+    return url.href;
+  }
+
   function closeIntro({ reload = false } = {}) {
     const intro = document.getElementById("first-vibration-intro");
-    if (!intro) return;
+    if (!intro || intro.classList.contains("is-leaving")) return;
     intro.cleanup?.();
     intro.classList.add("is-leaving");
+    const delay = globalThis.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches ? 0 : 650;
     setTimeout(() => {
+      // Keep the dimmed scene mounted until the new document replaces it.
+      if (reload) { location.replace(introExitUrl(location.href)); return; }
       intro.remove();
       document.body.classList.remove("intro-open");
+      document.documentElement.classList.remove("codex-intro");
       const url = new URL(location.href);
       url.searchParams.delete("intro");
-      if (reload) location.replace(url);
-      else window.history?.replaceState(window.history.state,"",url);
-    }, 650);
+      window.history?.replaceState(window.history.state,"",url);
+    }, delay);
   }
 
   function pillars() {

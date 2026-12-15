@@ -77,3 +77,18 @@
   .codex-reader .mast button, .codex-reader .mast select { min-height: 34px }
   .codex-entry .top-actions select { min-width: 0; max-width: 100% }
 }
+
+.book:not(.wide-tool) .leaf, .story-folio-leaf { touch-action: pan-y pinch-zoom }
+.codex-intro body, body.intro-open { background: var(--codex-room) }
+.codex-intro :is(.topbar,.mode-nav,.app-shell,body > footer),
+body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden }
+.vibration-intro.is-leaving { animation: none; pointer-events: none }
+.vibration-intro::after { content: ""; position: absolute; inset: 0; z-index: 50;
+  background: var(--codex-room); opacity: 0; pointer-events: none; transition: opacity 580ms ease }
+.vibration-intro.is-leaving::after { opacity: 1 }
+.codex-arrival > main { animation: codex-arrive 420ms ease-out both }
+@keyframes codex-arrive { from { opacity: 0; transform: translateY(5px) } to { opacity: 1; transform: none } }
+@media (prefers-reduced-motion: reduce) {
+  .vibration-intro::after { transition: none }
+  .codex-arrival > main { animation: none }
+}

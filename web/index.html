@@ -25,12 +25,13 @@
       const home = mode === "home" || (!mode && !query.has("story") && query.get("intro") !== "1");
       const reader = mode === "read" || (!mode && query.has("story"));
       if (embedded) document.documentElement.classList.add("book-view");
+      else if (query.get("intro") === "1" && (reader || !mode)) document.documentElement.classList.add("codex-intro");
       else if (home) document.documentElement.classList.add("codex-entry");
       else if (bookLocale && (reader || ["explore","create","settings"].includes(mode)))
         document.documentElement.classList.add("codex-routing");
     })();
   </script>
-  <link rel="stylesheet" href="./assets/codex.v1.css">
+  <link rel="stylesheet" href="./assets/codex.v1.css?v=2">
 </head>
 <body>
   <header class="topbar">
@@ -48,8 +49,9 @@
   <script src="./assets/hum0009-objection-reader.v1.js?v=1.0" defer></script>
   <script src="./assets/hum0011-flow.v1.js?v=1.0" defer></script>
   <script src="./assets/hum0011-authority-reader.v1.js?v=1.0" defer></script>
+  <script src="./assets/book-gestures.v1.js" defer></script>
   <script src="./assets/app.js" defer></script>
-  <script src="./assets/first-vibration-intro.v1.js?v=4.9" defer></script>
+  <script src="./assets/first-vibration-intro.v1.js?v=5.0" defer></script>
   <script src="./assets/language-direction.v1.js?v=1.0" defer></script>
   <script src="./assets/media.v1.js" defer></script>
   <script src="./assets/story-gallery.v1.js?v=1.0" defer></script>
