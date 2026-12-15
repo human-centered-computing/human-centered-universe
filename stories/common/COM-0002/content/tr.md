@@ -22,7 +22,7 @@ Kulaklarında bu kez başka bir cümle çınladı:
 
 Maran geri çekildi. Bu cümleyi yıllar önce kendi defterine yazdığını hatırlıyordu. Kimseyle paylaşmamıştı.
 
-Çadıra koştu. Bilgisayarında yeni bir klasör oluşmuştu: MARAN.
+Çadıra döndüğünde bilgisayarın ekranı açıktı. En üstte kendi adını gördü. Bir bildirimin üzerinde değil; yeni bir klasörün üzerinde: MARAN. Parmağını dokunmatik yüzeye koyup bekledi. Başkasının ona yazdığı bir mektubu açmakla, kendi yazıp göndermediği bir mektubu başkasının elinde görmek aynı şey değildi.
 
 Klasörün içinde çocukluk fotoğrafları, eski notlar, yarım bıraktığı kodlar ve hiçbir zaman göndermediği mektuplar vardı. Dosyaların bir kısmı çoktan silinmiş cihazlardan geliyordu. Bir metin belgesinin içinde tek satır bulunuyordu:
 
@@ -30,14 +30,14 @@ Maran / ANLAM ARAYIŞI / BAĞLANTIYA UYGUN
 
 Maran bilgisayarın kamerasını kapattı. Ağ bağlantısını kesti. Klasör kaybolmadı.
 
-Sabah Elena'ya gösterdiğinde yeni bir tartışma başladı. Elena bunun hedefli bir psikolojik operasyon olabileceğini söyledi. Kawa ise toprağın insanı tanımak için makineye ihtiyacı olmadığını savundu.
+Sabah Elena’ya yalnızca klasörün adını ve kendi seçtiği o tek satırı gösterdi. Mektupları açmadı. Elena, birinin onu özellikle bu tepkiye sürüklemek istemiş olabileceğini söyledi. Kawa ise toprağın insanı tanımak için makineye ihtiyacı olmadığını savundu. Maran ikisini de dinledi; ikisinin de söylemediği bir şeyi defterine yazdı: Beni tanıması, beni çağırmaya hakkı olduğu anlamına gelmez.
 
-Maran ikisine de tam olarak inanmadı. Çünkü dosyaların arasında bir gelecek kaydı vardı. Kayıt tarihi on iki yıl sonraydı. Dosyada yetişkin bir erkek sesi, çok sayıda alarmın arasından şöyle diyordu:
+Son dosyanın üzerinde on iki yıl sonrasına ait bir tarih vardı. Tarihin doğru olduğunu bilmiyordu. Kulaklığı taktığında, bir dizi alarmın içinden yetişkin bir erkeğin sesi geldi:
 
 "Maran, eğer bunu duyuyorsan merkez henüz kurulmadı. Bizi kurtarmaya çalışma. Bizi kurma."
 
-Ses Maran'ın sesiydi.
+Ses Maran’ın sesiydi. Bunu kelimelerden değil, ikinci “bizi”den önce aldığı kısa nefesten anladı. Çocukken babası öksürdüğünde de böyle beklerdi: Biri konuşacak mı, yoksa ses kendi kendine mi dinecek? Bu kez kaydı başa sarmadı.
 
 ## DENEYİM EŞİĞİ 01 - KARANLIK
 
-Bulunduğunuz ortam güvenliyse gözlerinizi yirmi saniye kapatın. İlk fark ettiğiniz üç sesi aklınızda tutun. Gözlerinizi açtığınızda şunu seçin: Karanlık size daha çok korku mu, korunma mı, belirsizlik mi, yoksa özgürlük mü hissettirdi? Cevabınızı değiştirmeyin. Bu seçim ileride kuracağınız dünyanın ilk değeridir.
+Bulunduğunuz ortam güvenliyse gözlerinizi yirmi saniye kapatın. İlk fark ettiğiniz üç sesi aklınızda tutun. Gözlerinizi açtığınızda şunu seçin: Karanlık size daha çok korku mu, korunma mı, belirsizlik mi, yoksa özgürlük mü hissettirdi? İlk cevabınızı isterseniz not edin. Başka bir gün başka bir cevap verebilirsiniz; ikisi de yalnızca dinlediğiniz o ana aittir.

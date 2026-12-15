@@ -22,9 +22,11 @@ Another sentence rang in his ears:
 
 Maran stepped back. He remembered writing that sentence in a private notebook years ago. He had never shared it.
 
-He ran to the tent. A new folder had appeared on his computer:
+When he returned to the tent, the computer screen was on. His name sat at the top, not on a notification but on a new folder:
 
 MARAN.
+
+He rested one finger on the trackpad. Opening a letter someone wrote to you was not the same as finding a letter you had never sent in somebody else’s hands.
 
 Inside were childhood photographs, old notes, unfinished code, and letters he had never sent. Some files came from devices that had long since been erased. A text document contained a single line:
 
@@ -32,14 +34,14 @@ Maran / SEARCH FOR MEANING / SUITABLE FOR CONNECTION
 
 Maran covered the computer camera and disconnected the network. The folder remained.
 
-When he showed Elena in the morning, another argument began. Elena said it might be a targeted psychological operation. Kawa insisted the earth did not need a machine in order to know a person.
+In the morning he showed Elena only the folder name and the line he had chosen to share. He did not open the letters. Elena said someone might have wanted him to react in exactly this way. Kawa insisted the earth did not need a machine in order to know a person. Maran listened to both, then wrote down something neither had said: Knowing me does not give it the right to call me.
 
-Maran believed neither explanation completely. Among the files was a record from the future. Its date was twelve years ahead. Through multiple alarms, an adult male voice said:
+The last file carried a date twelve years ahead. He had no way to know whether the date was right. When he put on his headphones, an adult man spoke through a series of alarms:
 
 “Maran, if you can hear this, the center has not yet been built. Do not try to save us. Do not build us.”
 
-The voice was Maran’s.
+The voice was Maran’s. It was not the words that told him but the short breath before the second “us.” He used to wait like that when his father coughed in the dark, listening to see if someone would speak or the sound would die away. This time he did not rewind the recording.
 
 ## EXPERIENCE THRESHOLD 01 — DARKNESS
 
-If your surroundings are safe, close your eyes for twenty seconds. Remember the first three sounds you notice. When you open your eyes, choose: did darkness feel more like fear, protection, uncertainty, or freedom? Do not change your answer. This choice is the first value of the world you will build.
+If your surroundings are safe, close your eyes for twenty seconds. Remember the first three sounds you notice. When you open your eyes, choose: did darkness feel more like fear, protection, uncertainty, or freedom? Write down your first answer if you want to. On another day you might answer differently. Each belongs to the moment in which you listened.
