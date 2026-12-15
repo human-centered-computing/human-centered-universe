@@ -153,3 +153,13 @@ function swipe(opts={}){
 swipe(); swipe({type:'mouse'}); swipe({x:10}); swipe({blocked:true}); swipe({cancel:true}); swipe({multi:true});
 assert.deepEqual(moves,[1]);
 console.log('Touch gestures and direct intro-to-book handoff verified.');
+const audioSource=book.slice(book.indexOf('function compiledNarrationUrl('),book.indexOf('function refreshRecording('));
+const compiled=vm.runInNewContext(audioSource+'\ncompiledNarrationUrl',{URL});
+const ghRecording={language:'tr',chapters:[{id:'BRG-0002',file:'./BRG-0002.mp3',engine:'Piper'}]};
+const reader='https://example.invalid/hcu/first-vibration-book.html?lang=tr';
+assert.equal(compiled(ghRecording,'tr',reader),'https://example.invalid/hcu/assets/audio/tr/BRG-0002.mp3');
+assert.equal(compiled(ghRecording,'en',reader),null);
+assert.equal(compiled(null,'tr',reader),null);
+assert.equal(compiled({language:'tr',chapters:[{id:'BRG-0002',file:'https://example.invalid/external.mp3'}]},'tr',reader),null);
+assert(book.indexOf('if(source){\n  try{await narration.play();}') < book.indexOf('spoken=[data[locale].title'));
+console.log('Book prefers the matching published GitHub recording over browser speech.');

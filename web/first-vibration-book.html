@@ -284,9 +284,40 @@ function renderAtlas(focus=false){
  if(focus)tabs.children[tabIndex]?.focus();
 }
 let readingVoice=false,spoken=[],spokenIndex=0,nextSpeech;
+let recorded=null,checkedLocale='',checkedAt=0,lookupVersion=0,pendingNarration=null;
+const recordedLabel={en:'Listen · GitHub recording',tr:'Sesli oku · GitHub kaydı',de:'Anhören · GitHub-Aufnahme',ar:'استمع · تسجيل GitHub',ku:'Guhdarî bike · Tomara GitHub',es:'Escuchar · Grabación de GitHub',ja:'聴く · GitHub の録音', 'zh-CN':'收听 · GitHub 录音'};
+const recordingRetry={en:'Press Listen again to play the recording.',tr:'Kaydı dinlemek için “Sesli oku”ya tekrar dokun.'};
+function compiledNarrationUrl(manifest,locale,href,story='BRG-0002'){
+ if(!/^[a-z]{2}(?:-[A-Z]{2})?$/.test(locale)||!(/^[A-Z]{3}-[0-9]{4}$/).test(story))return null;
+ const entry=manifest?.chapters?.find?.(row=>row?.id===story);
+ if(manifest?.language!==locale||!entry||entry.file!=='./'+story+'.mp3')return null;
+ return new URL('./assets/audio/'+locale+'/'+story+'.mp3',href).href;
+}
+function refreshRecording({force=false}={}){
+ const locale=lang.value;
+ if(chapterContext)return Promise.resolve(null);
+ if(!force&&checkedLocale===locale&&Date.now()-checkedAt<30000)return Promise.resolve(recorded);
+ if(pendingNarration?.locale===locale)return pendingNarration.job;
+ const generation=++lookupVersion;
+ const job=(async()=>{
+  let url=null;
+  try{
+   const response=await fetch('./assets/audio/'+encodeURIComponent(locale)+'/manifest.json',{cache:'no-store'});
+   if(response.ok)url=compiledNarrationUrl(await response.json(),locale,location.href);
+  }catch(_){}
+  if(generation!==lookupVersion||lang.value!==locale)return null;
+  pendingNarration=null;checkedLocale=locale;checkedAt=Date.now();recorded=url;
+  if(url&&narration.src!==url)narration.src=url;
+  if(!url&&narration.hasAttribute('src'))narration.removeAttribute('src');
+  refreshControls();
+  return url;
+ })();
+ pendingNarration={locale,job};
+ return job;
+}
 const tabStrip=$('.bookmarks'), tabButtons=[...tabStrip.querySelectorAll('button')];
 function bookmarkNames(){const t=annex[lang.value]||annex.en;return [t.tabs[0],t.tabs[3],(endCopy[lang.value]||endCopy.en)[2],createCopy[lang.value]||createCopy.en,settingsButton.textContent]}
-function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf))});listen.textContent=readingVoice?t.stop:t.listen;listen.setAttribute('aria-pressed',String(readingVoice))}
+function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf))});const playing=readingVoice||!narration.paused;listen.textContent=playing?t.stop:(recorded?(recordedLabel[lang.value]||recordedLabel.en):t.listen);listen.setAttribute('aria-pressed',String(playing));listen.hidden=chapterContext||(!window.speechSynthesis&&!recorded)}
 atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};tabButtons.forEach(b=>b.onclick=()=>{
  const index=Number(b.dataset.leaf),page=fitted.length+index, spread=mobile.matches||page>=firstTool()?page:page-page%2;
  if(activeLeaf===index&&position===spread&&noteReturn!==null){position=noteReturn;noteReturn=null;activeLeaf=null;render(-1);b.focus({preventScroll:true});return;}
@@ -294,7 +325,7 @@ atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};tabButtons.fo
  activeLeaf=index;position=spread;render(1);
  (index===2?$('#book-notes-title'):$('#book-tool-'+({7:'explore',8:'create',9:'settings'}[index]||'')))?.focus({preventScroll:true});
 });$('#close-atlas').onclick=()=>atlas.close();
-function stopReading(){readingVoice=false;window.speechSynthesis?.cancel();nextSpeech=null;refreshControls()}
+function stopReading(){readingVoice=false;window.speechSynthesis?.cancel();narration.pause();nextSpeech=null;refreshControls()}
 function playNext(){
  if(!readingVoice||spokenIndex>=spoken.length){stopReading();return;}
  const utterance=new SpeechSynthesisUtterance(spoken[spokenIndex++]);utterance.lang=lang.value;utterance.rate=.87;
@@ -305,13 +336,29 @@ function playNext(){
  utterance.onerror=()=>{if(nextSpeech===utterance&&readingVoice){stopReading();$('#audio-status').textContent=(annex[lang.value]||annex.en).audioError}};
  speechSynthesis.speak(utterance);
 }
-listen.onclick=()=>{if(readingVoice){stopReading();return;}if(!window.speechSynthesis)return;
- $('#audio-status').textContent='';spoken=[data[lang.value].title,...data[lang.value].pages.flat().map(x=>blockParts(x).text.replace(/\*\*/g,''))];
+listen.onclick=async()=>{
+ if(readingVoice||!narration.paused){stopReading();return;}
+ const locale=lang.value;
+ $('#audio-status').textContent='';
+ const source=recorded||(await refreshRecording({force:true}));
+ if(lang.value!==locale)return;
+ if(source){
+  try{await narration.play();}catch(_){$('#audio-status').textContent=recordingRetry[locale]||recordingRetry.en;}
+  return; // A published recording never falls back to browser speech on a blocked playback.
+ }
+ if(!window.speechSynthesis)return;
+ spoken=[data[locale].title,...data[locale].pages.flat().map(x=>blockParts(x).text.replace(/\*\*/g,''))];
  spokenIndex=0;readingVoice=true;refreshControls();playNext();
 };
-lang.addEventListener('change',()=>{stopReading();listen.removeAttribute('title')});
+for(const event of ['play','pause','ended'])narration.addEventListener(event,refreshControls);
+narration.addEventListener('error',()=>{if(recorded)$('#audio-status').textContent=(annex[lang.value]||annex.en).audioError;});
+lang.addEventListener('change',()=>{
+ stopReading();++lookupVersion;pendingNarration=null;checkedLocale='';recorded=null;
+ narration.removeAttribute('src');narration.load();refreshControls();refreshRecording();
+});
 window.addEventListener('pagehide',stopReading);
-listen.hidden=!window.speechSynthesis||chapterContext;
+window.addEventListener('focus',()=>refreshRecording());
+refreshRecording();
 if(chapterContext){
  atlasOpen.style.display='none';
  $('nav').style.display='none';
