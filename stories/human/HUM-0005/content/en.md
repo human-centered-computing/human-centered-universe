@@ -6,7 +6,7 @@ Dilan was reading the same error message for the thirteenth time. The new appoin
 
 The problem looked small. It did not even have a task of its own in the project plan.
 
-According to the manager's old personnel table, Dilan's day looked like this:
+In the report that would reach her manager the next morning, Dilan’s day would take up four lines:
 
 **Arrival:** 08:31  
 **Departure:** 17:48  
@@ -118,11 +118,9 @@ There were now two independent forms of verification:
 
 Cryptographic summaries of the events were calculated. The documents themselves remained in the hospital's protected data layer. Patient information, reports and working files were not written to a blockchain.
 
-Only event identifiers, timestamps, digital fingerprints and verification signatures were anchored to the chain.
+The chain received one verification digest for the batch, not personal work records. An authorized auditor could compare a record in their possession against its reference.
 
-Without exposing a document's contents to the world, the system could prove one thing:
-
-> This record existed at that time and was not subsequently altered.
+> The record you have matches the version anchored that day. The comparison does not establish whether the claim in the record is true.
 
 Blockchain was not the hero of the story. It was only the quiet guardian of memory.
 
@@ -214,7 +212,7 @@ Human spoke for the first time:
 
 “Both of you are right. That is why neither of you can govern the system alone.”
 
-A new Contribution Event appeared. The system had detected a draft in Dilan's private workspace that she had not shared with anyone.
+Dilan paused the meeting display. “Let’s talk about this one too,” she said. She had an unfinished draft in her workspace, but she did not show its contents. No record of it appeared on the screen. The question was whether such a record should exist at all.
 
 Light argued for immediate registration:
 
@@ -232,7 +230,7 @@ Dilan considered the question.
 
 “Not yet. The idea is unfinished. It may be wrong. I want it to remain private for a while.”
 
-The system created a new state:
+The group gave that option a name:
 
 **Private Incubation**
 
@@ -248,7 +246,7 @@ Darkness added another:
 
 Human defined the solution.
 
-The document would remain private. Only an encrypted proof of time would be created, and Dilan could choose whether to reveal that proof later.
+The document would stay private. Whether to create a timestamped proof and whether to show it to anyone were two separate choices, both Dilan’s.
 
 Privacy and the protection of labor could exist together.
 

@@ -422,7 +422,7 @@ Lina placed her hand on the glass.
 
 ---
 
-The conversation had been recorded.
+Lina did not share the whole conversation. She removed Kai’s name and her sleep data, then added a question of her own.
 
 At first, only a few people watched it.
 
@@ -558,13 +558,7 @@ From this movement emerged a new idea:
 
 ## **Transformation Architect**
 
-It was not a profession.
-
-Not an office.
-
-Not even a diploma.
-
-A Transformation Architect was a person who accepted responsibility for continuing their own development throughout life.
+Some made it their profession. But a position or a diploma alone did not make anyone a Transformation Architect. The work began with taking responsibility for their own development throughout life.
 
 As AI changed, the person changed too.
 
