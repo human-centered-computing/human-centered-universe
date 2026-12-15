@@ -30,6 +30,9 @@ jobs:
       - name: Test Observer flow v2
         run: node scripts/test_observer_flow.cjs
 
+      - name: Test unified book routes and cover
+        run: node scripts/test_book_routes.cjs
+
       - name: Test FIRST VIBRATION branches
         run: node scripts/test_first_vibration_branches.mjs
 
