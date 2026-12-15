@@ -56,3 +56,10 @@ assert(css.includes('.codex-entry .mode-nav { display: none }'));
 assert(app.includes('düzenin içinde bir olasılık doğdu'));
 assert(app.includes('Kuantum zamanında hikâyeni okumaya başla.'));
 console.log('Codex surface verified: cover, eight-language deep links, embedded leaves and fallback.');
+const cover=vm.runInNewContext(app.slice(app.indexOf('const entranceCopy='),app.indexOf('const coverCopy='))+'\nentranceCopy');
+assert.equal(Object.keys(cover).length,12);
+for(const [locale, content] of Object.entries(cover)) {
+  assert.equal(content.length,10,locale);
+  assert(Array.from(content[2]).length>65,locale);
+}
+assert(cover.tr[2].includes('Geçmişi, bugünü ve geleceği tek bir zamanda'));
