@@ -185,10 +185,26 @@ function bookToolUrl(mode){
   return url.href;
 }
 function setMode(mode){
+  if(mode==="read"&&state.storyId&&bookLocales.has(state.locale)&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
   if(bookTools.has(mode)&&bookLocales.has(state.locale)&&!bookView){location.assign(bookToolUrl(mode));return;}
   state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
+const bookAnchors=new Set(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"]);
+function readingBookUrl(id, locale, {hash="", page=""}={}){
+  const url=new URL("./first-vibration-book.html",location.href);
+  url.searchParams.set("lang",locale);
+  const focus=hash.replace(/^#/,"");
+  if(id!=="BRG-0002"||bookAnchors.has(focus)){
+    url.searchParams.set("leaf","story");
+    url.searchParams.set("context",id);
+    if(bookAnchors.has(focus))url.searchParams.set("focus",focus);
+  }else if(/^[1-9][0-9]{0,3}$/.test(page)){
+    url.searchParams.set("page",page);
+  }
+  return url.href;
+}
 function setStory(id,{record=true}={}){
   if(!storyById(id)) return;
+  if(!bookView&&bookLocales.has(state.locale)){location.assign(readingBookUrl(id,state.locale));return;}
   state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
   if(record) recordPath(id);
   modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
@@ -274,7 +290,7 @@ function bindStoryNavigation(root=app){
     if(!bookView){setStory(id);return;}
     if(!storyById(id))return;
     const url=new URL("./",location.href);url.search=new URLSearchParams({mode:"read",story:id,lang:state.locale});
-    window.open(url.href,"_blank","noopener");
+    window.parent.location.assign(url.href);
   }
   root.querySelectorAll("[data-story]").forEach(el=>{
     el.addEventListener("click",()=>openStory(el.dataset.story));
@@ -398,27 +414,7 @@ function renderRead(){
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  const originBook=story.id==="BRG-0002"&&bookLocales.has(state.locale);
-  if(!originBook) mountStoryFolio(app.querySelector(".story-content"));
-  if(originBook){
-    const storyBody=app.querySelector(".story-content");
-    const fr=document.createElement("iframe");
-    app.querySelector(".reader-layout")?.classList.add("book-edition");
-    fr.className="vibration-book-frame";
-    fr.title=state.locale==="tr"?"İlk Titreşim · Kitap":"First Vibration · Book";
-    const path=new URL("./first-vibration-book.html",location.href);
-    path.search=new URLSearchParams({lang:state.locale,embedded:"1"});
-    fr.src=path.href;
-    if (storyBody) {
-      const alt=document.createElement("details");
-      const label=document.createElement("summary");
-      label.textContent=state.locale==="tr"?"Metin görünümü":"Text view";
-      storyBody.replaceWith(alt);
-      alt.append(label,storyBody);
-    }
-    const heading=app.querySelector(".story-credit,.work-heading,.story-heading");
-    (app.querySelector(".story-credit")||heading)?.after(fr);
-  }
+  mountStoryFolio(app.querySelector(".story-content"));
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
   const tn3d=story.id==="HUM-0008"?notchEngine?.mount({canvas:document.getElementById("thirteenth-notch-3d"),fallback:document.querySelector(".tn3d-fallback"),mode:sceneMode}):null;
@@ -610,9 +606,7 @@ function renderHome(){
   app.querySelector(".entry-button")?.addEventListener("click",event=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
     event.preventDefault();
-    setStory(state.data.origin_node||"BRG-0002");
-    const url=new URL(location.href);url.searchParams.set("intro","1");history.replaceState(history.state,"",url);
-    window.HCUOpenOrigin();
+    location.assign(event.currentTarget.href);
   });
 }
 
@@ -701,15 +695,10 @@ async function boot(){
     location.replace(bookToolUrl(state.mode));
     return;
   }
-  const useBook=requestedMode==="read"&&requestedStory==="BRG-0002"&&state.storyId==="BRG-0002"&&
-    bookLocales.has(state.locale)&&
-    params.get("intro")!=="1"&&!location.hash&&!bookView;
+  const useBook=state.mode==="read"&&bookLocales.has(state.locale)&&
+    params.get("intro")!=="1"&&!bookView;
   if(useBook){
-    const cover=new URL("./first-vibration-book.html",location.href);
-    cover.searchParams.set("lang",state.locale);
-    const page=params.get("page");
-    if(page&&/^[1-9][0-9]{0,3}$/.test(page))cover.searchParams.set("page",page);
-    location.replace(cover.href);
+    location.replace(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
     return;
   }
   render();
