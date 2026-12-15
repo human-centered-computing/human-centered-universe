@@ -182,3 +182,6 @@ assert(grouped.includes('“Ne gördün?”')&&grouped.includes('“Bir olasıl�
 assert(grouped.includes('### Yeni bir bölüm')&&grouped.includes('> “En yoğun karanlık.”'));
 assert(grouped.length<samples.length);
 console.log('Novel typography keeps words and separate dialogue, merging short prose only.');
+assert(book.includes("classList.add('title-leaf','frontispiece')"));
+assert(css.includes('.frontispiece::before'));
+assert(book.includes('frontispiece-place'));

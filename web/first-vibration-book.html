@@ -67,7 +67,7 @@ body{background:radial-gradient(ellipse at 52% 0,#513435,#201a20 75%);color:#f5e
 .end-leaf:not(.tool-leaf) .body::-webkit-scrollbar-thumb,.atlas::-webkit-scrollbar-thumb{background:#8b5839;border:2px solid #efdbb2;border-radius:12px}
 .end-leaf:not(.tool-leaf) .body::-webkit-scrollbar-thumb:hover,.atlas::-webkit-scrollbar-thumb:hover{background:#633c28}
 @media(forced-colors:active){.end-leaf .body,.atlas{scrollbar-color:auto}}
-</style><link rel="stylesheet" href="./assets/codex.v1.css?v=3"></head><body class="codex-reader"><script>
+</style><link rel="stylesheet" href="./assets/codex.v1.css?v=4"></head><body class="codex-reader"><script>
 if(new URLSearchParams(location.search).get("handoff")==="1")document.body.classList.add("codex-arrival");
 </script><main><header class="mast"><a class="mark book-home" href="./?mode=home">Human-Centered Universe<br>BRG-0002</a><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option></select></label></div></header><div class="book-wrap"><section class="book" aria-label="Book" id="book"></section><div class="bookmarks" role="group"><button type="button" data-leaf="1" aria-controls="book"></button><button type="button" data-leaf="2" id="reading-bookmark" aria-controls="book"></button><button type="button" data-leaf="7" aria-controls="book"></button><button type="button" data-leaf="8" aria-controls="book"></button><button type="button" data-leaf="9" aria-controls="book"></button></div></div><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
 <dialog id="atlas" class="atlas" aria-labelledby="atlas-title"><div class="atlas-inner"><button type="button" id="close-atlas" autofocus>Kapat</button><span id="atlas-kicker" class="kicker">İlk Titreşim · Ek yapraklar</span><h2 id="atlas-title">Hikâye bağları</h2>
@@ -180,8 +180,12 @@ function ensureFit(d){
 }
 function elementsFor(i,d,c){
  const a=el('article','leaf '+(mobile.matches?'right':i%2?'right':'left')); if(i===0){
-  a.classList.add('title-leaf');a.append(el('div','rubric',c.edition+' · 001'));
-  const figure=el('div');figure.innerHTML='<svg viewBox="0 0 240 170" aria-hidden="true"><g stroke="currentColor" fill="none"><circle cx="120" cy="83" r="71" opacity=".26"/><circle cx="120" cy="83" r="55" opacity=".33"/><circle cx="120" cy="83" r="39" stroke-dasharray="2 5" opacity=".65"/><path d="M15 84h60c14 0 15-28 24-28 10 0 11 58 21 58s12-58 22-58c9 0 10 28 23 28h60" stroke-width="1.5"/><path d="M120 8v30m0 89v33M42 29l30 23m96 63 30 23m0-109-30 23m-96 63-30 23" opacity=".4"/></g><circle cx="120" cy="84" r="5" fill="currentColor"/></svg>';a.append(figure,el('h1','',d.title),el('div','folio','•'));
+  a.classList.add('title-leaf','frontispiece');
+  a.append(el('div','rubric',c.edition+' · Ⅰ'));
+  const figure=el('div','frontispiece-mark');
+  const stones=Array.from({length:12},(_,i)=>'<path transform="rotate('+i*30+' 120 89)" d="M115 26h10v4h-3v9h-4v-9h-3z"/>').join('');
+  figure.innerHTML='<svg viewBox="0 0 240 178" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M24 90h32m128 0h32" opacity=".55"/><circle cx="120" cy="89" r="70" opacity=".36"/><circle cx="120" cy="89" r="53" opacity=".22"/><circle cx="120" cy="89" r="33" stroke-dasharray="1 4" opacity=".7"/><path d="M74 89h29l8-13 10 26 9-19 6 6h30" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="currentColor" opacity=".78">'+stones+'</g><circle cx="120" cy="89" r="3" fill="currentColor"/></svg>';
+  a.append(figure,el('h1','',d.title),el('p','frontispiece-place','Xirabreşk'),el('div','folio','•'));
  }else if(fitted[i-1]){
   if(i===1)a.classList.add('opening'); a.append(el('div','running',d.title));const body=el('div','body');
   for(const b of fitted[i-1].blocks)body.append(blockNode(b));a.append(body,el('footer','folio',String(i)));
