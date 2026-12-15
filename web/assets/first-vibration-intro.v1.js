@@ -78,6 +78,7 @@
   function shouldOpen() {
     const params = new URLSearchParams(location.search);
     if (!params.has("story") && !params.has("mode") && params.get("intro") !== "1") return false;
+    if (window.parent!==window&&params.get("bookView")==="1") return false;
     const story = params.get("story") || ORIGIN_ID;
     if (params.has("mode") && params.get("mode") !== "read") return false;
     const completed = localStorage.getItem(INTRO_KEY_V2) || localStorage.getItem(INTRO_KEY_V1);
@@ -437,7 +438,7 @@
         localStorage.setItem(INTRO_KEY_V1, JSON.stringify(record));
         localStorage.setItem(INTRO_KEY_V2, JSON.stringify(record));
       }
-      closeIntro();
+      closeIntro({reload:true});
     });
     const onKeyDown = event => {
       if (event.key === "Escape") {
