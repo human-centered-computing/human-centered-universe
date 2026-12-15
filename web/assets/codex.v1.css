@@ -92,3 +92,19 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
   .vibration-intro::after { transition: none }
   .codex-arrival > main { animation: none }
 }
+
+/* Typeset prose as continuous book paragraphs, keeping speech and quotations separate. */
+.codex-reader .leaf.opening .body p,
+.codex-reader .leaf:not(.end-leaf) .body p {
+  margin: 0 0 .57em;
+  line-height: 1.57;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.codex-reader .leaf .body .novel-prose + .novel-prose { text-indent: 1.18em }
+.codex-reader .leaf .body blockquote { margin-block: .28em .95em }
+.codex-reader .leaf.opening .body blockquote + .novel-prose::first-letter,
+.codex-reader .leaf.opening .body p:first-child::first-letter { font-size: 3em; line-height: .9 }
+@media(max-width:550px) {
+  .codex-reader .leaf:not(.end-leaf) .body p { line-height: 1.47; margin-block-end: .48em }
+}

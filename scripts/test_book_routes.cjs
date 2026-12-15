@@ -163,3 +163,22 @@ assert.equal(compiled(null,'tr',reader),null);
 assert.equal(compiled({language:'tr',chapters:[{id:'BRG-0002',file:'https://example.invalid/external.mp3'}]},'tr',reader),null);
 assert(book.indexOf('if(source){\n  try{await narration.play();}') < book.indexOf('spoken=[data[locale].title'));
 console.log('Book prefers the matching published GitHub recording over browser speech.');
+const typer=book.slice(book.indexOf('const blockParts='),book.indexOf('function repaginate('));
+const prose=vm.runInNewContext(typer+'\nnovelBlocks');
+const samples=[
+ '> “En yoğun karanlık.”',
+ 'Aydınlık, titreşimi bütünüyle göremiyordu. Çünkü aralarında henüz bir mesafe yoktu. Yine de ona doğru yöneldi.',
+ 'Merak böyle doğdu.',
+ '“Ne gördün?”',
+ '“Bir olasılık.”',
+ '### Yeni bir bölüm',
+ 'Karanlık yaklaştı.',
+ 'Karanlık eskisinden farklı bir boşlukta yürürken aydınlığın sesinin o kadar uzaktan bile duyulabildiğini fark etti.'
+];
+const grouped=Array.from(prose(samples,'tr'));
+assert.equal(grouped.join(' ').replace(/\s+/g,' '),samples.join(' ').replace(/\s+/g,' '));
+assert(grouped.some(x=>x.includes('yöneldi. Merak böyle doğdu.')));
+assert(grouped.includes('“Ne gördün?”')&&grouped.includes('“Bir olasılık.”'));
+assert(grouped.includes('### Yeni bir bölüm')&&grouped.includes('> “En yoğun karanlık.”'));
+assert(grouped.length<samples.length);
+console.log('Novel typography keeps words and separate dialogue, merging short prose only.');
