@@ -63,3 +63,5 @@ for(const [locale, content] of Object.entries(cover)) {
   assert(Array.from(content[2]).length>65,locale);
 }
 assert(cover.tr[2].includes('Geçmişi, bugünü ve geleceği tek bir zamanda'));
+assert(cover.tr[0].startsWith('Xirabreşk'));
+assert(cover.tr[2].includes('Xirabreşk’te (Göbeklitepe)'));
