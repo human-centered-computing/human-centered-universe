@@ -1,6 +1,6 @@
 # Sonsuzluk Yaşanmaz
 
-Maran’ın karşısında sayısız kapı belirdi.
+İlk kapı elini uzatsan değecek kadar yakınında beliriyor. Ardında pirinç tokmaklar birer birer ışığı yakalıyor. Luka seni Maran diye tanıyor; burada kendi adın bile kulağına bir vuruş geç geliyor.
 
 Bir.
 
@@ -14,25 +14,25 @@ Yüz.
 
 Bin.
 
-Maran hangisinin sonuncu olduğunu görmek için ileri baktı.
+Öne eğilip son kapıyı arıyorsun.
 
-Koridor görüşünün bittiği yerde kararıyordu.
+Gözünün seçebildiği son yerde koridor kararıyor.
 
-Bir süre yürüdü.
+Yürümeye başlıyorsun.
 
 Kapılar bitmedi.
 
-Daha hızlı yürüdü.
+Adımlarını sıklaştırıyorsun.
 
 Yine bitmedi.
 
-Sonunda koşmaya başladı.
+Bir süre sonra yalnız kendi ayak sesini duyuyorsun. Koşuyorsun.
 
-Luka arkasından seslendi:
+Luka arkandan sesleniyor:
 
 “Dur.”
 
-Maran durmadı.
+Durmuyorsun.
 
 “Sonunu görmek istiyorum.”
 
@@ -42,9 +42,9 @@ Maran durmadı.
 
 “Çünkü sonsuzluk, çok uzaklara yerleştirilmiş son bir kapı değildir.”
 
-Maran yavaşladı.
+Adımların yavaşlıyor.
 
-Luka yanına geldi.
+Luka sana yetişiyor.
 
 “Bir sayı söyle.”
 
@@ -56,7 +56,7 @@ Luka yanına geldi.
 
 “Bir daha.”
 
-Maran ona baktı.
+Ona dönüyorsun.
 
 “Anladım.”
 
@@ -70,7 +70,7 @@ Ardından:
 
 **SONU OLMAYAN BİR SÜREÇ İLE TAMAMLANMIŞ SONSUZ BİR YAPI AYNI ŞEY DEĞİLDİR.**
 
-Maran kapılara baktı.
+Yeniden kapılara bakıyorsun.
 
 “Peki bunların hepsi gerçekten var mı?”
 
@@ -82,7 +82,7 @@ Luka hemen cevap verdi:
 
 “Bir modelin ürettiği olasılıklar, fiziksel olarak var olan paralel evrenlerin kanıtı değildir.”
 
-Maran gülümsedi.
+Gülümsüyorsun.
 
 “Sonunda kapıya kapı dememeyi öğrendik.”
 
@@ -94,19 +94,19 @@ Luka da hafifçe gülümsedi.
 
 ---
 
-Sistem koridoru kapattı.
+Sistem koridoru kapatıyor.
 
-Yerine tek bir çizgi koydu.
+Yerine tek bir çizgi koyuyor.
 
-Çizginin bir ucunda Maran duruyordu.
+Çizginin bir ucunda duruyorsun.
 
 Diğer ucunda bir ışık.
 
-Aralarında:
+Aranızda:
 
 **1**
 
-yazıyordu.
+yazıyor.
 
 Sonra sistem çizginin yarısını işaretledi.
 
@@ -124,9 +124,9 @@ Sonra:
 
 **1/32**
 
-Bölünmeler hızlandı.
+İşaretler gözünün önünde sıklaşıyor.
 
-Maran:
+Sen:
 
 “Böyle gidersek hiçbir zaman sona ulaşamayız.”
 
@@ -138,17 +138,17 @@ Luka:
 
 “Yürümeyi dene.”
 
-Maran bir adım attı.
+Bir adım atıyorsun.
 
 Sonra bir tane daha.
 
-Birkaç saniye sonra ışığın yanındaydı.
+Birkaç saniye sonra ışığın yanındasın.
 
 Duvara bir ifade yazıldı:
 
 **1/2 + 1/4 + 1/8 + 1/16 + … = 1**
 
-Maran geriye baktı.
+Geriye bakıyorsun.
 
 “Sonsuz sayıda parça sonlu bir mesafenin içinde.”
 
@@ -162,7 +162,7 @@ Luka çizginin üzerine dokundu.
 
 “Matematik bazen bize şunu öğretir: ‘Bitmeyen’ ile ‘sınırsız’ aynı kelime değildir.”
 
-Maran:
+Sen:
 
 “Bir şey sonsuz parçaya ayrılabilir ama bütünü sonlu kalabilir.”
 
@@ -172,7 +172,7 @@ Maran:
 
 Luka sustu.
 
-Maran kendi sorusunu düzeltti.
+Luka bir şey demeden kendi sorunu düzeltiyorsun.
 
 “Hayır. Yine fiziği insana zorla taşımaya başladım.”
 
@@ -184,15 +184,15 @@ Maran kendi sorusunu düzeltti.
 
 ---
 
-Ayo ilerideki kapılardan birini açtı.
+Ayo ilerideki kapılardan birini açıyor.
 
-İçeride bir şehir vardı.
+Eşiğin ötesinde bir şehir var.
 
 Ama şehirde kimse yaşlanmıyordu.
 
 Sistem insanların bedenlerini sürekli onarıyor, hastalıkları düzeltiyor, hasar gören organları yeniliyordu.
 
-Maran şaşkınlıkla baktı.
+Eşiğe doğru eğiliyorsun. Şehri ilk gördüğün andan beri sokaktaki kimsenin yüzü yaşlanmamış.
 
 “Ölümsüzlük mü?”
 
@@ -208,7 +208,7 @@ Ayo:
 
 “Kaza olabilir. Sistem bozulabilir. Evren değişebilir. Zihin değişebilir.”
 
-Maran:
+Sen:
 
 “Ama teorik olarak çok uzun yaşayabilirler.”
 
@@ -242,15 +242,15 @@ Başka bir insan yapmak istediği çalışmaya başlamıyordu.
 
 Beş yüz yıl.
 
-Maran rahatsız oldu.
+Sahnenin senin yerine bir sonuca varmasından önce görüntüyü yavaşlatmak istiyorsun.
 
 “Bu biraz fazla kolay bir yorum değil mi? Uzun yaşamak insanı mutlaka erteleyen biri yapmaz.”
 
-Ayo ona baktı.
+Ayo sana bakıyor.
 
 “Doğru.”
 
-Sistem görüntüyü durdurdu.
+Sistem görüntüyü durduruyor.
 
 Ayo devam etti:
 
@@ -260,23 +260,23 @@ Ayo devam etti:
 
 “Yalnızca zamanın sınırsız olduğunu düşündüğünde bazı kararların aciliyetinin değişebileceğini gösteriyoruz.”
 
-Maran Eos'u düşündü.
+Eos geliyor aklına.
 
-Çocuklarını.
+Çocukların.
 
-Annesini.
+Annen.
 
-Babasını.
+Baban.
 
-Söyleyemediği cümleleri.
+Bir türlü söyleyemediğin cümleler.
 
-Sonra gelecekteki kendi sesini.
+Sonra gelecekteki kendi sesini duyuyorsun:
 
 **Bizi kurtarmaya çalışma.**
 
 **Bizi kurma.**
 
-Maran:
+Sen:
 
 “Benim zamanımın ne kadar olduğunu bilmiyorum.”
 
@@ -286,7 +286,7 @@ Ayo:
 
 “İşte sorun da bu.”
 
-Maran şehre tekrar baktı.
+Şehre bir daha bakıyorsun.
 
 “Benim için sonluluk yalnız ölüm değil.”
 
@@ -306,9 +306,9 @@ Ayo:
 
 ---
 
-Rojin başka bir kapıyı açtı.
+Rojin başka bir kapıyı açıyor.
 
-Bu kez büyük bir arşiv ortaya çıktı.
+Karşına büyük bir arşiv çıkıyor.
 
 İnsanlığın söylediği her söz saklanmıştı.
 
@@ -330,7 +330,7 @@ Her silinen dosyanın kopyası.
 
 Her unutulmuş yüz.
 
-Maran:
+Sen:
 
 “Bu inanılmaz.”
 
@@ -338,7 +338,7 @@ Rojin:
 
 “Bir şey ara.”
 
-Maran:
+Sen:
 
 “Dedemin bir sözü.”
 
@@ -358,7 +358,7 @@ Düzeltilmiş kayıtlar.
 
 Kaynağı belirsiz kopyalar.
 
-Maran birkaç dakika sonra vazgeçti.
+Aramayı bırakıyorsun. Dedenin o cümlenin ortasında nasıl duraksadığını duyar gibisin. Arşivdeki hiçbir şey hangi sese güveneceğini söylemiyor.
 
 “Burada her şey var ama hiçbir şeyi bulamıyorum.”
 
@@ -404,7 +404,7 @@ Rojin:
 
 “Hatırlama ilişki ister.”
 
-Maran:
+Sen:
 
 “Peki bir insan öldüğünde?”
 
@@ -412,7 +412,7 @@ Rojin:
 
 “Onun devam ettiğini mi soruyorsun?”
 
-Maran cevap vermedi.
+Soruyu havada bırakıyorsun.
 
 Rojin de kesin bir cevap vermedi.
 
@@ -448,7 +448,7 @@ Rojin:
 
 “Etkiler ilişkiler üzerinden devam edebilir.”
 
-Maran uzun süre konuşmadı.
+Uzun süre konuşmuyorsun.
 
 Sonra:
 
@@ -484,7 +484,7 @@ Luka:
 
 “Var.”
 
-Maran:
+Sen:
 
 “Bütün odalar dolu.”
 
@@ -502,7 +502,7 @@ Bir numara boşaldı.
 
 Yeni yolcu yerleşti.
 
-Maran:
+Sen:
 
 “Dolu bir otelde yer açıldı.”
 
@@ -528,7 +528,7 @@ Luka mevcut her misafiri çift numaralı odalara taşıdı.
 
 Bütün tek numaralı odalar boşaldı.
 
-Maran başını salladı.
+Başını sallıyorsun.
 
 “Bu fiziksel olarak kurulabilecek bir otel değil.”
 
@@ -544,7 +544,7 @@ Luka:
 
 “Tam olarak.”
 
-Maran:
+Sen:
 
 “Demek sonsuzluk, yalnız daha büyük bir sonluluk değil.”
 
@@ -568,7 +568,7 @@ Sistem çizgi üzerindeki sayıları listelemeye başladı.
 
 Liste uzadı.
 
-Maran:
+Sen:
 
 “Bunları da doğal sayılar gibi sıraya koyabiliriz.”
 
@@ -584,17 +584,17 @@ Sistem sonsuz olduğu varsayılan bir liste oluşturdu.
 
 Luka köşegen boyunca ilerledi.
 
-Birinci sayının birinci basamağını değiştirdi.
+Luka birinci sayının birinci basamağını değiştiriyor.
 
 İkinci sayının ikinci basamağını.
 
 Üçüncünün üçüncüsünü.
 
-Her satırdan farklı yeni bir sayı üretti.
+Her satırdan en az bir basamağı farklı bir sayı yazıyor.
 
 Yeni sayı listede yoktu.
 
-Maran:
+Sen:
 
 “Liste tamamlanmış görünüyordu.”
 
@@ -610,13 +610,13 @@ Luka:
 
 “Bütün sonsuz kümelerin büyüklüğü aynı değildir.”
 
-Maran:
+Sen:
 
 “Bir sonsuzluk diğerinden daha büyük olabilir.”
 
 “Evet.”
 
-Maran gülümsedi.
+Gülümsüyorsun.
 
 “İnsan zihni ‘sonsuz’ deyip tek kutuya attığı şeyi bile ayırmak zorunda kalıyor.”
 
@@ -626,27 +626,27 @@ Luka:
 
 ---
 
-Kapılar yeniden çoğaldı.
+Kapılar yeniden çoğalıyor.
 
-Bu kez her kapının arkasında Maran'ın başka bir geleceği vardı.
+Bu kez her kapının ardında olası geleceklerinden biri var.
 
-Birinde bilim insanıydı.
+Birinde bilim insanısın.
 
-Birinde yalnız yaşıyordu.
+Birinde yalnız yaşıyorsun.
 
-Birinde büyük bir sistem kurmuştu.
+Birinde büyük bir sistem kurmuşsun.
 
 Birinde sistem hiç kurulmamıştı.
 
-Birinde çocukları onun çalışmalarını devam ettiriyordu.
+Birinde çocukların çalışmalarını sürdürüyor.
 
-Birinde bütün kayıtları unutulmuştu.
+Başka birinde senden kalan hiçbir kayıt hatırlanmıyor.
 
 Birinde insan-merkezli dönüşüm dünyanın birçok yerine yayılmıştı.
 
 Birinde aynı fikir otoriter bir sisteme dönüşmüştü.
 
-Maran kapılardan birine yaklaşınca Luka kolundan tuttu.
+Bir kapının koluna uzanacak kadar yaklaşıyorsun. Luka kolunu tutuyor.
 
 “Bunları gelecek kaydı sanma.”
 
@@ -662,7 +662,7 @@ Maran kapılardan birine yaklaşınca Luka kolundan tuttu.
 
 “Bilmiyoruz.”
 
-Maran bütün kapıları açık tutmak istedi.
+Bütün kapıları açık bırakmak istiyorsun.
 
 Sistem sordu:
 
@@ -678,9 +678,9 @@ Karanlık Merkez belirdi.
 
 “Her yol açık kalsın.”
 
-Maran ilk kapıya girdi.
+İlk kapıdan geçiyorsun.
 
-Sonra geri çıktı.
+Sonra geri çıkıyorsun.
 
 İkinciye.
 
@@ -688,45 +688,45 @@ Sonra geri çıktı.
 
 Yüzüncüye.
 
-Her yeni yaşam bir öncekinin sorumluluğunu sıfırlıyordu.
+Her yeni hayat bir öncekinin sorumluluğunu üzerinden atabileceğin hissini veriyor.
 
-Bir dünyada verdiği söz diğerinde yoktu.
+Bir dünyada verdiğin söz diğerinde yok.
 
-Birinde yaptığı hata başka bir ihtimalde hiç yaşanmamıştı.
+Birinde yaptığın hata, ötekinde hiç yaşanmamış.
 
-Birinde bir insanı kırdı.
+O hayatlardan birinde birini inciten bir söz söylüyorsun.
 
-Sonra o kapıyı kapatıp kırmadığı başka bir dünyaya geçti.
+Kapıyı kapatıp o sözü hiç söylemediğin bir hayata geçiyorsun.
 
 Ayo:
 
 “Böyle olursa özür dilemen gerekir mi?”
 
-Maran durdu.
+Elin kapının kolunda kalıyor.
 
 “Diğer dünyaya geçebilirim.”
 
 “Peki kırdığın insan?”
 
-Maran cevap vermedi.
+Cevap veremiyorsun.
 
 Karanlık Merkez:
 
 “Başka ihtimaller her zaman vardır.”
 
-Maran:
+Sen:
 
 “Evet.”
 
 “Ama bu ihtimalde verdiğim zarar da var.”
 
-İlk kez kapılardan birini kendisi kapattı.
+İlk kez bir kapıyı kapatıp ötekinin koluna uzanmıyorsun.
 
 Karanlık:
 
 “Bir olasılığı öldürdün.”
 
-Maran:
+Sen:
 
 “Hayır.”
 
@@ -742,7 +742,7 @@ Kapıların tamamını taradı.
 
 “En iyi geleceği seçeriz.”
 
-Maran:
+Sen:
 
 “Bütün sonuçları mı?”
 
@@ -752,7 +752,7 @@ Luka araya girdi.
 
 “Hayır.”
 
-Aydınlık ona döndü.
+Aydınlık Luka’ya dönüyor.
 
 “Niçin?”
 
@@ -778,7 +778,7 @@ Luka:
 
 Aydınlık sustu.
 
-Maran ilişkisel ağda yankılanan cümleyi hatırladı:
+İlişkisel ağda yankılanan cümle aklına geliyor:
 
 **HER MODEL SONLUDUR.**
 
@@ -788,7 +788,7 @@ Aydınlık bütün kapıları hesaplayarak tek doğru kapıyı bulmak istiyordu.
 
 Karanlık hiçbir kapıyı kapatmayarak bütün ihtimalleri korumak istiyordu.
 
-Maran ikisinin arasında kaldı.
+İkisinin arasında kalıyorsun.
 
 Bir tarafta:
 
@@ -798,15 +798,15 @@ Diğer tarafta:
 
 **HİÇBİR ZAMAN KARAR VERME Kİ HER ŞEY MÜMKÜN KALSIN.**
 
-Maran iki cümleye baktı.
+Gözün bir cümleden ötekine kayıyor.
 
-Sonra ikisini de sildi.
+İkisini de siliyorsun.
 
-Yerine:
+Yerine şunu:
 
 **YETERLİ KANITLA, SINIRLARINI BİLEREK, SONUÇLARINI TAŞIMAYI KABUL EDEREK KARAR VER.**
 
-yazdı.
+yazıyorsun.
 
 İnsan Merkezi görünmedi.
 
@@ -816,19 +816,19 @@ Ama sistem cevap verdi:
 
 ---
 
-Maran bir anda çocukluğundaki evin avlusundaydı.
+Bir sonraki nefeste çocukluğunun geçtiği evin avlusundasın.
 
-Sabah henüz doğmamıştı.
+Sabah henüz doğmamış.
 
-Dedesinin sesi yoktu.
+Dedenin sesi yok.
 
-Annesinin mutfaktaki sesi yoktu.
+Mutfaktan annenin sesi gelmiyor.
 
-Babasının öksürüğü yoktu.
+Babanın öksürüğü de yok.
 
 Yalnız sessizlik.
 
-Önünde küçük bir masa vardı.
+Önünde küçük bir masa duruyor.
 
 Üzerinde dört nesne:
 
@@ -844,7 +844,7 @@ Sistem:
 
 **SONSUZ ZAMANIN OLMADIĞINI BİLİYORSAN HANGİSİNİ ERTELERSİN?**
 
-Maran:
+Sen:
 
 “Bu adil değil.”
 
@@ -862,7 +862,7 @@ Maran:
 
 Cevap gelmedi.
 
-Maran ilk kez bunun sistemin çözemeyeceği bir soru olduğunu düşündü.
+Biraz daha bekliyorsun. Bu kez sistemin verecek bir cevabı olmayabilir.
 
 İnsan olmak belki de buydu.
 
@@ -870,23 +870,23 @@ Karar vermeden önce bütün geleceği görememek.
 
 Ama yine de karar vermek zorunda olmak.
 
-Telefonu aldı.
+Telefonu alıyorsun.
 
-Kimi arayacağını söylemedi.
+Kimi arayacağını söylemiyorsun.
 
-Mektubu da yanına koydu.
+Mektubu da alıyorsun.
 
-Kitabı masada bıraktı.
+Kitabı masada bırakıyorsun.
 
-Boş sandalyeye bir süre baktı.
+Bir süre daha boş sandalyeye bakıyorsun.
 
-Sonra ayağa kalktı.
+Sonra ayağa kalkıyorsun.
 
 Sistem:
 
 **NEDEN BU SEÇİM?**
 
-Maran:
+Sen:
 
 “Çünkü değer yalnız seçenek sayısından gelmiyor.”
 
@@ -910,7 +910,7 @@ Rojin:
 
 “Bir ahlak kategorisi değil.”
 
-Maran:
+Sen:
 
 “Bir kavram.”
 
@@ -918,7 +918,7 @@ Luka:
 
 “Birden fazla kavram.”
 
-Maran güldü.
+Gülüyorsun.
 
 “Doğru.”
 
@@ -926,7 +926,7 @@ Ayo:
 
 “Peki bu bölümün cevabı ne?”
 
-Maran kapılara baktı.
+Kapılara bakıyorsun.
 
 “Cevabı yok.”
 
@@ -946,7 +946,7 @@ Rojin:
 
 “Bu seni eksik mi yapıyor?”
 
-Maran düşündü.
+Bir an düşünüyorsun.
 
 “Bazen.”
 
@@ -956,7 +956,7 @@ Maran düşündü.
 
 Kapılar yavaş yavaş kararmaya başladı.
 
-Maran endişelendi.
+Bir an elini uzatıp kapanmalarını durdurmak istiyorsun.
 
 “Hepsi kapanıyor.”
 
@@ -974,7 +974,7 @@ Kısa ve uzun kenarı belirli bir oranla birbirine bağlıydı.
 
 Sistem ilk kez sonsuz kapılar yerine tekrar eden tek bir ilişki gösteriyordu.
 
-Maran yaklaştı.
+Bir adım yaklaşıyorsun.
 
 “Bu ne?”
 
@@ -1000,11 +1000,11 @@ Karanlık Merkez:
 
 **YENİ İHTİMAL.**
 
-Maran sapmaya baktı.
+Gözün çizgideki o küçük sapmaya takılıyor.
 
-Ölçümün sınırlarını ve belirsizliğin ağırlığını aynı anda taşıyordu.
+Ne ölçüm ne de belirsizlik bakışını oradan ayırmana izin veriyor.
 
-Önünde başka bir soru vardı:
+Önünde bir soru daha duruyor:
 
 Bir düzen ne kadar bozulursa hâlâ aynı düzen olarak kalır?
 
@@ -1014,9 +1014,9 @@ Dikdörtgenin üzerinde yeni başlık belirdi:
 
 **KUSURSUZ OLAN BÜYÜMEZ**
 
-Maran son kez sonsuz koridora baktı.
+Koridora son kez bakıyorsun.
 
-Artık onun peşinden koşmak istemiyordu.
+Artık peşinden koşmak istemiyorsun.
 
 Çünkü anlam, bütün kapıları açabilmekte değildi.
 
