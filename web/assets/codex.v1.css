@@ -77,3 +77,71 @@
   .codex-reader .mast button, .codex-reader .mast select { min-height: 34px }
   .codex-entry .top-actions select { min-width: 0; max-width: 100% }
 }
+
+.book:not(.wide-tool) .leaf, .story-folio-leaf { touch-action: pan-y pinch-zoom }
+.codex-intro body, body.intro-open { background: var(--codex-room) }
+.codex-intro :is(.topbar,.mode-nav,.app-shell,body > footer),
+body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden }
+.vibration-intro.is-leaving { animation: none; pointer-events: none }
+.vibration-intro::after { content: ""; position: absolute; inset: 0; z-index: 50;
+  background: var(--codex-room); opacity: 0; pointer-events: none; transition: opacity 580ms ease }
+.vibration-intro.is-leaving::after { opacity: 1 }
+.codex-arrival > main { animation: codex-arrive 420ms ease-out both }
+@keyframes codex-arrive { from { opacity: 0; transform: translateY(5px) } to { opacity: 1; transform: none } }
+@media (prefers-reduced-motion: reduce) {
+  .vibration-intro::after { transition: none }
+  .codex-arrival > main { animation: none }
+}
+
+/* Typeset prose as continuous book paragraphs, keeping speech and quotations separate. */
+.codex-reader .leaf.opening .body p,
+.codex-reader .leaf:not(.end-leaf) .body p {
+  margin: 0 0 .57em;
+  line-height: 1.57;
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.codex-reader .leaf .body .novel-prose + .novel-prose { text-indent: 1.18em }
+.codex-reader .leaf .body blockquote { margin-block: .28em .95em }
+.codex-reader .leaf.opening .body blockquote + .novel-prose::first-letter,
+.codex-reader .leaf.opening .body p:first-child::first-letter { font-size: 3em; line-height: .9 }
+@media(max-width:550px) {
+  .codex-reader .leaf:not(.end-leaf) .body p { line-height: 1.47; margin-block-end: .48em }
+}
+
+/* The first leaf is a title plate; the next leaves are plain novel pages. */
+.codex-reader .leaf.frontispiece {
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 48% 47%,#fff1d0,transparent 73%),var(--codex-paper);
+}
+.frontispiece::before {
+  content: "";
+  position: absolute;
+  inset: clamp(10px,2.4dvh,26px);
+  border: 3px double #a4734f;
+  border-radius: 2px;
+  pointer-events: none;
+  opacity: .72;
+}
+.frontispiece .rubric { color: #71402d; letter-spacing: .21em; padding-block: .18em .42em }
+.frontispiece-mark { width: min(100%,245px); color: #894f34 }
+.frontispiece-mark svg { width: 100%; max-height: 25dvh; margin-block: clamp(1px,1dvh,9px) }
+.codex-reader .frontispiece h1 {
+  font: 400 clamp(1.45rem,min(4.6vw,5.2dvh),3.2rem)/1.07 var(--codex-serif);
+  max-width: 13ch;
+  text-wrap: balance;
+  margin-block: .1em .44em;
+}
+.frontispiece .frontispiece-place {
+  border-block-start: 1px solid #ad805e9c;
+  padding-block-start: .42em;
+  padding-inline: 1.15em;
+  font: italic 1rem/1.3 var(--codex-serif);
+  color: #70452d;
+  margin: 0;
+}
+.frontispiece .folio { margin-block-start: .45em; padding-block-start: .2em }
+@media(max-height:480px) { .frontispiece-mark svg { max-height: 18dvh } }

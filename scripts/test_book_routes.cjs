@@ -65,3 +65,123 @@ for(const [locale, content] of Object.entries(cover)) {
 assert(cover.tr[2].includes('Geçmişi, bugünü ve geleceği tek bir zamanda'));
 assert(cover.tr[0].startsWith('Xirabreşk'));
 assert(cover.tr[2].includes('Xirabreşk’te (Göbeklitepe)'));
+
+// Execute the real settings handlers against synthetic state. The reset must leave the
+// embedded leaf, retain the locale, and not carry stale page, iframe or fragment state.
+const settings=app.slice(app.indexOf('function replaceReaderLocation('),app.indexOf('function render(){'));
+function actions({locale='tr',story='BRG-0002',frame=true,approved=true}={}){
+ const local=[],parent=[],removed=[],callbacks={};
+ const record={readIds:new Set([story,'HUM-0011']),storyId:story,locale,data:{origin_node:'BRG-0002'},choiceLog:['keep'],observerRaw:{HUMAN:34,LIGHT:33,DARK:33}};
+ let saves=0,renders=0;
+ const location={href:'https://example.invalid/hcu/?mode=settings&story='+story+'&lang='+locale+'&bookView=1&page=9#old',replace:value=>local.push(value)};
+ const world={location,URL,URLSearchParams,state:record,bookView:frame,bookLocales:new Set(['en','tr','de','ar','ku','es','ja','zh-CN']),
+  window:{parent:{location:{replace:value=>parent.push(value)}},confirm:()=>approved,scrollTo(){}},modeButtons:[],
+  app:{},t:(key,fallback)=>fallback,document:{getElementById:id=>({addEventListener:(_,cb)=>{callbacks[id]=cb}})},
+  saveObserver:()=>{saves++},setUrl(){},render:()=>{renders++},localStorage:{removeItem:key=>removed.push(key)}};
+ vm.runInNewContext(chunk+'\n'+settings+'\nrenderSettings()',world);
+ return {record,local,parent,removed,callbacks,saves:()=>saves,renders:()=>renders};
+}
+for(const language of ['en','tr','de','ar','ku','es','ja','zh-CN','fr']){
+ for(const frame of [true,false]){
+  const t=actions({locale:language,frame});
+  t.callbacks['reset-entire-journey']();
+  const navigated=frame?t.parent:t.local;
+  assert.equal(navigated.length,1);
+  assert.equal((frame?t.local:t.parent).length,0);
+  const target=new URL(navigated[0]);
+  assert.equal(target.pathname,'/hcu/');
+  assert.deepEqual(Object.fromEntries(target.searchParams),{mode:'read',story:'BRG-0002',lang:language,intro:'1'});
+  assert.equal(target.hash,'');
+  assert.equal(t.removed.length,8);
+  assert(!t.removed.includes('hcu.lang'));
+ }
+}
+const cancelled=actions({approved:false});
+cancelled.callbacks['reset-entire-journey']();
+assert.deepEqual([cancelled.removed.length,cancelled.parent.length,cancelled.local.length],[0,0,0]);
+for(const story of ['BRG-0002','BRG-0012']){
+ const t=actions({story});
+ t.callbacks['restart-current-story']();
+ const target=new URL(t.parent[0]);
+ assert.equal(target.pathname,'/hcu/first-vibration-book.html');
+ if(story==='BRG-0002') assert.equal(target.searchParams.get('page'),'1');
+ else assert.equal(target.searchParams.get('context'),story);
+ assert(!target.searchParams.has('bookView'));
+ assert(!t.record.readIds.has(story));
+ assert(t.record.readIds.has('HUM-0011'));
+ assert.deepEqual(t.record.choiceLog,['keep']);
+ assert.equal(t.record.observerRaw.HUMAN,34);
+ assert.equal(t.saves(),1);
+ assert.equal(t.removed.length,0);
+}
+const fallback=actions({locale:'fr',frame:false});
+fallback.callbacks['restart-current-story']();
+assert.equal(fallback.renders(),1);
+assert.equal(fallback.local.length,0);
+console.log('Settings actions verified: top-level reset, cancellation, locale and score preservation.');
+
+const stage=intro.slice(intro.indexOf('  function introExitUrl('),intro.indexOf('  function pillars()'));
+const exit=vm.runInNewContext(stage+'\nintroExitUrl',{URL,URLSearchParams});
+for(const lang of ['en','tr','de','ar','ku','es','ja','zh-CN']){
+  const url=new URL(exit('https://example.invalid/hcu/?mode=read&story=BRG-0002&intro=1&lang='+lang));
+  assert.equal(url.pathname,'/hcu/first-vibration-book.html');
+  assert.deepEqual(Object.fromEntries(url.searchParams),{lang,handoff:'1'});
+}
+assert.equal(new URL(exit('https://example.invalid/hcu/?mode=read&story=BRG-0002&intro=1&lang=fr')).search,'?mode=read&story=BRG-0002&lang=fr');
+assert.deepEqual(shell('?mode=read&intro=1&lang=tr'),['codex-intro']);
+const gesture=fs.readFileSync(root+'assets/book-gestures.v1.js','utf8');
+const moves=[];
+const handlers={};
+const mock={window:{},document:{documentElement:{clientWidth:390}}};
+vm.runInNewContext(gesture,mock);
+const {direction,bind}=mock.window.HCUPageGestures;
+assert.equal(direction(-65,5,200),1);
+assert.equal(direction(65,5,200),-1);
+assert.equal(direction(-65,5,200,true),-1);
+assert.equal(direction(-65,60,200),0);
+assert.equal(direction(-33,5,200),0);
+assert.equal(direction(-70,5,900),0);
+const container={addEventListener:(key,cb)=>{handlers[key]=cb}};
+bind(container,move=>moves.push(move));
+function swipe(opts={}){
+  const {type='touch',x=250,blocked=false,cancel=false,multi=false}=opts;
+  handlers.pointerdown({pointerType:type,isPrimary:true,pointerId:7,target:{closest:()=>blocked},clientX:x,clientY:123,timeStamp:0});
+  if(cancel)handlers.pointercancel();
+  if(multi)handlers.pointerdown({pointerType:'touch',isPrimary:false,pointerId:8,target:{}});
+  handlers.pointerup({pointerId:7,clientX:x-80,clientY:127,timeStamp:200});
+}
+swipe(); swipe({type:'mouse'}); swipe({x:10}); swipe({blocked:true}); swipe({cancel:true}); swipe({multi:true});
+assert.deepEqual(moves,[1]);
+console.log('Touch gestures and direct intro-to-book handoff verified.');
+const audioSource=book.slice(book.indexOf('function compiledNarrationUrl('),book.indexOf('function refreshRecording('));
+const compiled=vm.runInNewContext(audioSource+'\ncompiledNarrationUrl',{URL});
+const ghRecording={language:'tr',chapters:[{id:'BRG-0002',file:'./BRG-0002.mp3',engine:'Piper'}]};
+const reader='https://example.invalid/hcu/first-vibration-book.html?lang=tr';
+assert.equal(compiled(ghRecording,'tr',reader),'https://example.invalid/hcu/assets/audio/tr/BRG-0002.mp3');
+assert.equal(compiled(ghRecording,'en',reader),null);
+assert.equal(compiled(null,'tr',reader),null);
+assert.equal(compiled({language:'tr',chapters:[{id:'BRG-0002',file:'https://example.invalid/external.mp3'}]},'tr',reader),null);
+assert(book.indexOf('if(source){\n  try{await narration.play();}') < book.indexOf('spoken=[data[locale].title'));
+console.log('Book prefers the matching published GitHub recording over browser speech.');
+const typer=book.slice(book.indexOf('const blockParts='),book.indexOf('function repaginate('));
+const prose=vm.runInNewContext(typer+'\nnovelBlocks');
+const samples=[
+ '> “En yoğun karanlık.”',
+ 'Aydınlık, titreşimi bütünüyle göremiyordu. Çünkü aralarında henüz bir mesafe yoktu. Yine de ona doğru yöneldi.',
+ 'Merak böyle doğdu.',
+ '“Ne gördün?”',
+ '“Bir olasılık.”',
+ '### Yeni bir bölüm',
+ 'Karanlık yaklaştı.',
+ 'Karanlık eskisinden farklı bir boşlukta yürürken aydınlığın sesinin o kadar uzaktan bile duyulabildiğini fark etti.'
+];
+const grouped=Array.from(prose(samples,'tr'));
+assert.equal(grouped.join(' ').replace(/\s+/g,' '),samples.join(' ').replace(/\s+/g,' '));
+assert(grouped.some(x=>x.includes('yöneldi. Merak böyle doğdu.')));
+assert(grouped.includes('“Ne gördün?”')&&grouped.includes('“Bir olasılık.”'));
+assert(grouped.includes('### Yeni bir bölüm')&&grouped.includes('> “En yoğun karanlık.”'));
+assert(grouped.length<samples.length);
+console.log('Novel typography keeps words and separate dialogue, merging short prose only.');
+assert(book.includes("classList.add('title-leaf','frontispiece')"));
+assert(css.includes('.frontispiece::before'));
+assert(book.includes('frontispiece-place'));
