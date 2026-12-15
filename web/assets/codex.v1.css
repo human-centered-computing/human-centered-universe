@@ -1,0 +1,79 @@
+/* The same binding, ink, and parchment for the threshold and every folio. */
+:root {
+  --codex-ink: #36251d;
+  --codex-accent: #783f2d;
+  --codex-copper: #aa7651;
+  --codex-edge: #694638;
+  --codex-desk: #241b20;
+  --codex-cream: #f6e4bd;
+  --codex-serif: "Iowan Old Style", Georgia, serif;
+  --codex-paper: radial-gradient(ellipse at 40% 8%, #fff4d8, transparent 80%),
+    repeating-linear-gradient(8deg, #8051370a 0 1px, transparent 1px 6px), #ead1a5;
+  --codex-room: radial-gradient(ellipse at 50% 0, #50312e, transparent 72%), #241b20;
+}
+.codex-routing :is(.topbar, .mode-nav, body > footer, .loading-card) { display: none }
+.codex-entry body, .codex-reader { background: var(--codex-room); color: var(--codex-cream) }
+.codex-entry .topbar { position: static; z-index: auto; max-width: 1190px; margin: auto;
+  padding: 12px clamp(13px,4vw,34px); background: transparent; border: 0; box-shadow: none; backdrop-filter: none }
+.codex-entry .brand { color: var(--codex-cream) }
+.codex-entry #live-status { display: none }
+.codex-entry .brand strong { font-family: var(--codex-serif); font-size: clamp(.9rem,2.3vw,1.44rem) }
+.codex-entry .mode-nav { display: none }
+.codex-entry .app-shell { max-width: 1190px; padding: 10px clamp(14px,3.9vw,39px) 36px }
+.codex-entry .top-actions, .codex-reader .mast-tools { gap: 6px }
+.codex-entry :is(.top-actions select,.github-link),
+.codex-reader :is(.mast button,.mast select,nav > button) { background: #362630; color: #fff0d0; border: 1px solid #9d7157; border-radius: 2px; min-height: 40px }
+.codex-entry .universe-entrance { background: var(--codex-paper); border: 1px solid var(--codex-copper);
+  border-radius: 5px; color: var(--codex-ink); box-shadow: 0 0 0 5px #503330,0 0 0 6px #876044,0 22px 42px #130b12c4 }
+.codex-entry .entrance-text { padding: clamp(27px,5vw,62px); background: transparent }
+.codex-entry .entrance-text h1 { max-width: 11ch; font: 400 clamp(2.3rem,5.15vw,5rem)/1 var(--codex-serif) }
+.codex-entry .entrance-description { font: 400 clamp(1.04rem,1.7vw,1.24rem)/1.58 var(--codex-serif); color: #4f372a }
+.codex-entry .entrance-text .edition-kicker { letter-spacing: .1em; color: var(--codex-accent);
+  border-top: 3px double var(--codex-copper); padding-top: .72em; width: fit-content }
+.codex-entry .entrance-art { padding: clamp(12px,3.6vw,45px);
+  background: radial-gradient(ellipse at 50% 46%,#fff2cb,transparent 66%),linear-gradient(115deg,#dfb683,#e9cc9f 63%,#d7ad7d) }
+.codex-entry .entrance-art svg { max-height: 490px }
+.codex-entry .entrance-actions a { min-height: 44px }
+.codex-entry .entrance-actions .cover-read { display: inline-flex; gap: .6em; align-items: center;
+  background: #603727; border-color: #603727; color: #fff5dc }
+.codex-entry .entrance-actions .cover-read:hover { background: #804a33 }
+.codex-entry .codex-reference { margin-block-start: clamp(22px,4vw,45px); background: var(--codex-paper);
+  border: 1px solid var(--codex-copper); box-shadow: 0 0 0 3px #51372d; border-radius: 4px; color: var(--codex-ink) }
+.codex-entry :is(.cover-index,.entrance-centers) { background: transparent; border: 0; color: var(--codex-ink);
+  margin: 0; padding: clamp(17px,3.2vw,36px) }
+.codex-entry .entrance-centers { border-block-start: 3px double #a77650 }
+.codex-entry .entrance-centers p { color: var(--codex-ink) }
+.codex-entry .entrance-centers .seal-dark { color: #65475f }
+.codex-entry .entrance-centers .seal-light { color: #365748 }
+.codex-entry .entrance-centers .seal-human { color: #873f29 }
+.codex-entry body > footer { border-color: #8f685388; color: #f1d9b7 }
+.codex-reader .book { background: var(--codex-edge) }
+.codex-reader .leaf, .codex-reader .book.wide-tool .tool-leaf { background: var(--codex-paper); color: var(--codex-ink) }
+.codex-reader .mast { border-block-end: 3px double #b98661 }
+.codex-reader .book-home { color: var(--codex-cream); letter-spacing: .12em }
+.codex-reader .bookmarks button:nth-child(n) { border-color: #a87655; background: #603f34; color: #fff1ce }
+.codex-reader .bookmarks button[aria-pressed=true] { background: #efd9ac; color: var(--codex-ink) }
+.codex-reader :is(.mast button,nav > button):hover:not(:disabled) { background: #634239 }
+.book-view .reader-layout { display: block }
+.book-view :is(.reader-card,.side-card) { background: transparent; border: 0; box-shadow: none; padding: 0; margin-block-end: 18px; color: var(--codex-ink) }
+.book-view .reader-card :is(.story-heading h1,.work-heading h2) { color: var(--codex-ink) }
+.book-view .reader-card .story-content { background: transparent; border: 0; box-shadow: none; padding: clamp(8px,2vw,24px) 0; color: var(--codex-ink) }
+.book-view :is(.story-profile,.connection,.observer-choice,.editorial-leaves) { background: #fff0cd72; border-color: #a67a52; color: var(--codex-ink) }
+.book-view :is(.story-kicker,.editorial-leaves h2,.observer-choice strong) { color: var(--codex-accent) }
+.book-view :is(.story-profile,.connection,.observer-choice) small { color: #5a4030 }
+.book-view :is(.story-projects,.story-agora) { background: #fff0cd50; color: var(--codex-ink) }
+.book-view :is(.story-projects,.story-agora) a { color: #5b3325 }
+.origin-setup { background: var(--codex-paper); color: var(--codex-ink) }
+.origin-setup-card { border-block: 3px double var(--codex-copper); padding-block: 1.15rem }
+@media (max-width: 720px) {
+  .codex-entry .entrance-text { border-inline-end: 0; border-block-end: 1px solid var(--codex-copper) }
+  .codex-entry .entrance-text h1 { max-width: 14ch }
+  .codex-entry .entrance-art svg { max-height: 320px }
+  .codex-entry .entrance-actions { gap: 8px }
+}
+@media (max-width: 510px) {
+  .codex-reader .mast { display: grid; grid-template-columns: minmax(0,1fr); gap: 6px }
+  .codex-reader .mast-tools { justify-content: flex-start }
+  .codex-reader .mast button, .codex-reader .mast select { min-height: 34px }
+  .codex-entry .top-actions select { min-width: 0; max-width: 100% }
+}

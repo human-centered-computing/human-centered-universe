@@ -540,7 +540,7 @@ function mountStoryFolio(content){
 }
 const entranceCopy={
   en:["Göbekli Tepe · The first leaf","Before there was time, there was a vibration.","Light filled everything. Then it opened a space for darkness. Between the two, among the stones of Göbekli Tepe, the human story begins. Read where a connection takes you, not where a timeline tells you to go.","Open the first leaf","Continue reading","Open the story atlas","Three ways to look","What might we be missing?","What becomes clearer?","Whose life changes?"],
-  tr:["Göbeklitepe · İlk yaprak","Zamandan önce bir titreşim vardı.","Her yer aydınlıktı. Sonra aydınlığın içinde karanlığa yer açıldı. İkisinin arasında, Göbeklitepe’nin taşları arasında, insanın hikâyesi başlar. Bu kitapta bir çağdan ötekine tarihlerle değil, hikâyelerin birbirine açtığı kapılarla geçersin.","İlk yaprağı aç","Okumaya devam et","Hikâye atlasını aç","Üç ayrı bakış","Neyi gözden kaçırıyoruz?","Ne daha açık görünüyor?","Kimin hayatı değişiyor?"],
+  tr:["Göbeklitepe · İlk yaprak","Zamandan önce bir titreşim vardı.","Her yer aydınlıktı. Sonra düzenin içinde bir olasılık doğdu. Onun açtığı aralıkta karanlık ilk kez aydınlığın içinde görünür oldu. İkisi birbirinden ayrılırken Göbeklitepe’nin taşları ortaya çıktı. Şimdi o taşların arasında duruyorsun. Bir çağdan ötekine takvimle değil, hikâyelerin birbirine açtığı kapılardan geçeceksin. Kuantum zamanında hikâyeni okumaya başla.","İlk yaprağı aç","Okumaya devam et","Hikâye atlasını aç","Üç ayrı bakış","Neyi gözden kaçırıyoruz?","Ne daha açık görünüyor?","Kimin hayatı değişiyor?"],
   de:["Göbekli Tepe · Das erste Blatt","Vor der Zeit war eine Schwingung.","Licht erfüllte alles. Dann öffnete sich darin ein Raum für die Dunkelheit. Zwischen beiden, inmitten der Steine von Göbekli Tepe, beginnt die Geschichte des Menschen. Hier führen Verbindungen weiter, keine Zeitleiste.","Das erste Blatt öffnen","Weiterlesen","Geschichtenatlas öffnen","Drei Betrachtungsweisen","Was übersehen wir?","Was wird klarer?","Wessen Leben verändert sich?"],
   es:["Göbekli Tepe · La primera hoja","Antes del tiempo hubo una vibración.","La luz lo llenaba todo. Después se abrió un espacio para la oscuridad. Entre ambas, entre las piedras de Göbekli Tepe, empieza la historia humana. Sigue las conexiones entre relatos, no el orden de las fechas.","Abre la primera hoja","Sigue leyendo","Abre el atlas de relatos","Tres miradas","¿Qué se nos escapa?","¿Qué se vuelve más claro?","¿La vida de quién cambia?"],
   fr:["Göbekli Tepe · Le premier feuillet","Avant le temps, il y eut une vibration.","La lumière emplissait tout. Puis elle fit place à l’obscurité. Entre les deux, parmi les pierres de Göbekli Tepe, commence l’histoire humaine. Suivez les liens entre les récits, pas l’ordre des dates.","Ouvrir le premier feuillet","Continuer à lire","Ouvrir l’atlas des récits","Trois regards","Qu’est-ce qui nous échappe ?","Qu’est-ce qui devient plus clair ?","La vie de qui change ?"],
@@ -595,14 +595,14 @@ function renderHome(){
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
     </section>
-    <section class="cover-index" aria-labelledby="cover-index-title">
+    <div class="codex-reference"><section class="cover-index" aria-labelledby="cover-index-title">
       <h2 id="cover-index-title">${escapeHtml(contents)}</h2>
       <ol>${entries.map(([label,href],i)=>`<li><a href="${href}"><span aria-hidden="true">${["Ⅰ","Ⅱ","Ⅲ"][i]}</span>${escapeHtml(label)} <b aria-hidden="true">↗</b></a></li>`).join("")}</ol>
     </section>
     <section class="entrance-centers" aria-labelledby="entrance-centers-title">
       <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>
       <ul>${centers.map((center,i)=>`<li class="seal-${center.toLowerCase()}"><span>${["Ⅰ","Ⅱ","Ⅲ"][i]}</span><h3>${escapeHtml(centerLabel(center))}</h3><p>${escapeHtml(questions[i])}</p></li>`).join("")}</ul>
-    </section>`;
+    </section></div>`;
   app.querySelector(".entry-button")?.addEventListener("click",event=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
     event.preventDefault();
@@ -668,7 +668,7 @@ function renderSettings(){
     const url=new URL(location.href); url.searchParams.set("mode","read"); url.searchParams.set("story",state.data.origin_node||"BRG-0002"); url.searchParams.set("intro","1"); url.searchParams.set("lang",state.locale); location.replace(url);
   });
 }
-function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
+function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; document.documentElement.classList.toggle("codex-entry",state.mode==="home"&&!bookView); if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
 
 function displayLanguageName(code){
   try { return new Intl.DisplayNames(["en"],{type:"language"}).of(code) || code; } catch { return code; }
@@ -701,6 +701,7 @@ async function boot(){
     location.replace(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
     return;
   }
+  document.documentElement.classList.remove("codex-routing");
   render();
 }
-boot().catch(error=>{ console.error(error); app.innerHTML=`<section class="empty-card">${escapeHtml(error.message)}</section>`; });
+boot().catch(error=>{ document.documentElement.classList.remove("codex-routing"); console.error(error); app.innerHTML=`<section class="empty-card">${escapeHtml(error.message)}</section>`; });
