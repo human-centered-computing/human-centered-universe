@@ -324,7 +324,7 @@ Maran continued:
 
 “Then what is it?”
 
-**“Treating other people's consequences as if they were also inside your own decision space.”**
+**“You’re closing the door. The people left without water are on the other side.”**
 
 Dark:
 

@@ -904,7 +904,7 @@ Aydınlık:
 
 Maran:
 
-“Son kararı her durumda tek başına insan da vermez.”
+“İnsanı merkeze almak, hükmü tek bir kişiye vermek değil. Sistem bir seçenek gösterebilir, hatta önceden belirlediğimiz güvenlik sınırında durabilir. Ama sonucu kimin gerekçelendireceği ve kimin itiraz edebileceği belirsiz kalamaz.”
 
 Aydınlık:
 

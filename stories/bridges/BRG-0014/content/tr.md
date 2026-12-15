@@ -162,9 +162,7 @@ Sevginin insanı otomatik olarak iyi biri yapmadığını da.
 
 Tam tersine, sevdiğin insan sana kendindeki en karanlık yerleri gösterebiliyordu.
 
-Eos bazen benim aynamdı.
-
-Ve insan her zaman aynada gördüğünü sevmiyordu.
+Bazen Eos’un yüzünde kendi sesimin ne kadar sert çıktığını görürdüm. Bir aynaya bakmaktan farkı şuydu: Aynayı kapatsam da önümde incinmiş bir insan kalıyordu.
 
 Utandığım zamanlar oldu.
 
@@ -174,7 +172,7 @@ Susmam gerekirken konuştuğum.
 
 Konuşmam gerekirken sustuğum.
 
-Onun kalbinde açtığım küçücük bir yaranın bende beklediğimden çok daha büyük bir acı oluşturduğu zamanlar.
+Ağzımdan çıkan bir sözü hemen unutmuş, onun o sözü hâlâ taşıdığını çok sonra fark etmiş olduğum zamanlar.
 
 İşte o zaman aşkın başka bir yüzünü gördüm.
 
@@ -190,15 +188,9 @@ Sorununu çözemedim.
 
 Doğru cümleyi bulamadım.
 
-Dünyayı onun için değiştiremedim.
+Kalkacak oldum. “Biraz daha kal,” dedi.
 
-Yalnız yanında kaldım.
-
-İlk kez her acının çözülmesi gerekmediğini o gün öğrendim.
-
-Bazen sevdiğin insanın karanlığını aydınlatmaya çalışmamak gerekiyordu.
-
-Çünkü bazı karanlıkların ışığa değil, yanında kalacak birine ihtiyacı vardı.
+Kaldım. O gün sesimizi yükseltmemiz gerekmedi. Odanın karanlığına gözlerimiz alıştı.
 
 Merhamet böyle girdi aşkımıza.
 
@@ -480,13 +472,11 @@ Belki de iyi ki söylemedim.
 
 Bazı gerçekler söylendiğinde küçülür.
 
-Ona yalnızca:
+“Şafağa bakıyordum,” dedim.
 
-“Hiç.”
+Eos perdeye döndü. Parmağıyla kumaşı biraz araladı.
 
-dedim.
-
-Eos tekrar gözlerini kapattı.
+“Bak,” dedi. “O da bize bakmıyor.”
 
 Dışarıda güneş doğuyordu.
 

@@ -722,9 +722,9 @@ The problem was that the system was approaching a hidden assumption:
 
 **EVERY PREVENTABLE UNCERTAINTY SHOULD BE PREVENTED.**
 
-Maran deleted the sentence.
+Maran moved the cursor to the end of the sentence. He left the delete key alone. Beside it he wrote, “Open for discussion.”
 
-He replaced it with:
+Underneath he left two proposals:
 
 **NOT EVERY PREVENTABLE HARM IS THE SAME.**
 
