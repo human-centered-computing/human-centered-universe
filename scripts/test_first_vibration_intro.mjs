@@ -115,3 +115,18 @@ console.log("OK: First Vibration preview, 100-point normalization and idempotent
 const dial=[...first.markup.matchAll(/data-dial-hour="(\d+)" transform="rotate\((\d+) 100 100\)"/g)];
 assert.deepEqual(dial.map(match=>Number(match[1])),[12,1,2,3,4,5,6,7,8,9,10,11]);
 assert.deepEqual(dial.map(match=>Number(match[2])),Array.from({length:12},(_,i)=>i*30));
+
+const displayLabels = {
+  tr: ["Aydınlık Merkez", "Karanlık Merkez", "İnsan Merkezi"],
+  en: ["Light Center", "Dark Center", "Human Center"],
+  ku: ["Navenda Ronahiyê", "Navenda Tarîtiyê", "Navenda Mirov"],
+  ar: ["مركز النور", "مركز الظلام", "مركز الإنسان"],
+};
+for (const [lang, expected] of Object.entries(displayLabels)) {
+  const view = runIntro(new Map(), "&intro=1&lang=" + lang);
+  const found = [...view.markup.matchAll(/data-origin-center="(?:LIGHT|DARK|HUMAN)"><strong>([^<]+)/g)].map(m => m[1]);
+  assert.deepEqual(found, expected, lang);
+  assert.doesNotMatch(view.markup, /Göbekli|Xerawreşk|Girê Miraza/i, lang);
+}
+assert.doesNotMatch(source, /Göbekli|Xerawreşk|Girê Miraza/i, "Changing language after starting must not reintroduce a site name");
+console.log("OK: localized center names replace site names in the animation.");
