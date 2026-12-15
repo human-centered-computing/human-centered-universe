@@ -1,22 +1,22 @@
 # Kusursuz Olan Büyümez
 
-Maran’ın önünde iki şekil belirdi.
+Avucunun çizgilerine taş tozu dolmuş. Elini silmeye kalmadan önünde iki şekil yükseliyor. Yanındakiler seni Maran diye tanıyor. Burada ilk mesele adın değil, ayağını nereye basacağın.
 
-Biri çemberdi.
+Biri çember.
 
 Diğeri dörtgen.
 
-Nereden geldiklerini bilmiyordu.
+Nereden geldiklerini bilmiyorsun.
 
-Başka bir gözlem alanının devamı gibi de görünmüyorlardı.
+Birbirini izleyen sahnelerden birinin devamı değiller.
 
-Sanki başka gözlem alanlarında beliren bazı sorular, burada başka bir biçimde yeniden karşısına çıkmıştı.
+Başka gözlem alanlarında karşına çıkan sorular burada yeniden, başka bir biçimde önünde beliriyor sanki.
 
-Çember genişledi.
+Çember genişliyor.
 
-Toprak yükseldi.
+Toprak yükseliyor.
 
-Taşlar bir halka boyunca belirmeye başladı.
+Taşlar bir halka boyunca beliriyor.
 
 Bir.
 
@@ -26,29 +26,29 @@ Bir.
 
 Dört.
 
-Çevrede on iki T biçimli dikilitaşı çağrıştıran bir düzen oluştu.
+Çevrede on iki T biçimli dikilitaşı çağrıştıran bir düzen oluşuyor.
 
-Merkezde ise diğerlerinden daha büyük iki taş yükseldi.
+Ortada daha büyük iki taş yükseliyor.
 
-Maran çevresine baktı.
+Taşları sayabilecek kadar yavaş dönüyorsun.
 
 “Göbekli Tepe.”
 
-Elena’nın sesi geldi:
+Elena’nın sesi geliyor:
 
 “Bir modeli görüyorsun.”
 
 “Gerçek kazı alanının kendisini değil.”
 
-Sistem görüntünün üzerine küçük bir uyarı yerleştirdi:
+Görüntünün üstüne bir uyarı düşüyor:
 
 **MODEL / YORUM DEĞİL**
 
-Luka çemberi inceledi.
+Luka çemberi inceliyor.
 
 “On iki.”
 
-Maran gökyüzüne baktı.
+Başını kaldırıyorsun. Gökyüzünde sana hangi çağda olduğunu söyleyen hiçbir şey yok.
 
 “On iki ay?”
 
@@ -56,7 +56,7 @@ Elena hemen:
 
 “Dur.”
 
-Maran güldü.
+Gülüyorsun.
 
 “Daha soruyu bitirmedim.”
 
@@ -74,7 +74,7 @@ Elena’nın görüntüsü taşların arasında belirdi.
 
 “Sonra ihtimalleri ayır.”
 
-Maran:
+Sen:
 
 “Yani on iki yalnızca on iki.”
 
@@ -96,7 +96,7 @@ Duvarlar yön veriyordu.
 
 Bir alan diğerinden ayrılıyordu.
 
-Maran:
+Sen:
 
 “Karahantepe.”
 
@@ -120,7 +120,7 @@ Luka:
 
 “Bu da onu ölçmeyi kolaylaştırıyor.”
 
-Maran iki yapıya baktı.
+Gözün iki yapı arasında gidip geliyor.
 
 Çember.
 
@@ -140,7 +140,7 @@ Sistem:
 
 “Gelişmiş derken hangi ölçüt?”
 
-Maran gülümsedi.
+Gülümsüyorsun.
 
 “Alan kullanımı mı?”
 
@@ -160,7 +160,7 @@ Sistem soruyu değiştirdi:
 
 **HANGİSİ DAHA KUSURSUZ?**
 
-Bu kez Maran:
+Bu kez sen:
 
 “Bu daha da kötü.”
 
@@ -238,7 +238,7 @@ Luka başını salladı.
 
 “Bunların çoğu gerekli.”
 
-Maran:
+Sen:
 
 “Evet.”
 
@@ -246,7 +246,7 @@ Aydınlık:
 
 “Öyleyse sorun nedir?”
 
-Maran henüz bilmiyordu.
+Dümdüz sokaklara bakıyorsun. Neyi kolaylaştırdıkları belli; neyi dışarıda bıraktıklarına henüz ad koyamıyorsun.
 
 ---
 
@@ -320,7 +320,7 @@ ve
 
 **DÖRTGEN**
 
-Maran ortalarına geçti.
+İki modelin arasında duruyorsun.
 
 Aydınlık:
 
@@ -348,7 +348,7 @@ Elena:
 
 “Taşları kendi felsefenize tanık yapmayın.”
 
-Maran bu cümleyi sevdi.
+Bu cümle aklında kalıyor.
 
 “Peki onları hiç kullanamayacak mıyız?”
 
@@ -362,7 +362,7 @@ Maran bu cümleyi sevdi.
 
 “Ama Neolitik insanların senin bugün verdiğin anlamı kesin olarak taşıdığını iddia etmeden.”
 
-Maran:
+Sen:
 
 “Yani yine kapı.”
 
@@ -374,23 +374,23 @@ Elena:
 
 ---
 
-Sistem Göbekli Tepe modelini yeniden açtı.
+Sistem Göbekli Tepe modelini yeniden açıyor.
 
 Çevredeki taşlar.
 
 Merkezde iki büyük T biçimli dikilitaş.
 
-Maran çemberin merkezine girdi.
+Çemberin ortasına giriyorsun. Burada ayağının altındaki taş daha soğuk.
 
-Çevredeki taşların hepsi ona dönük görünüyordu.
+Çevredeki taşlar sana dönükmüş gibi geliyor.
 
-Sonra sistem merkezi kaldırdı.
+Sonra sistem iki merkez taşını modelden çıkarıyor.
 
 İki büyük taş kayboldu.
 
-Çember hâlâ oradaydı.
+Çember hâlâ orada.
 
-Ama Maran bir eksiklik hissetti.
+Yine de bir eksiklik hissediyorsun.
 
 Sistem sordu:
 
@@ -408,7 +408,7 @@ Rojin:
 
 “Çevredeki parçaların birbirleriyle ilişkisi.”
 
-Maran:
+Sen:
 
 “Ve görünmese bile merkezi mümkün kılan ilişki.”
 
@@ -416,7 +416,7 @@ Sistem:
 
 **MERKEZ BİR NESNE MİDİR?**
 
-Maran zihnindeki cümleyi hatırladı:
+Aklına bir cümle geliyor:
 
 **İNSAN MERKEZ DEĞİLDİR.**
 
@@ -432,15 +432,15 @@ Maran zihnindeki cümleyi hatırladı:
 
 Karahantepe modeli açıldı.
 
-Bu kez Maran dörtgen yapının içine girdi.
+Bu kez dörtgen yapının içine giriyorsun.
 
-Bir köşeye geçti.
+Bir köşede duruyorsun.
 
-Diğer köşeyi görebiliyordu.
+Karşı köşeyi görebiliyorsun.
 
-Duvarlar ona yerini söylüyordu.
+Duvarlar nerede durduğunu belli ediyor.
 
-Dörtgenin ortasında durdu.
+Dörtgenin ortasına geçiyorsun.
 
 Sistem:
 
@@ -458,7 +458,7 @@ Ayo:
 
 “İçerisi ile dışarısı arasındaki ayrım.”
 
-Maran:
+Sen:
 
 “Ve bir şeyin nerede başlayıp nerede bittiğini söyleyebilmek.”
 
@@ -466,7 +466,7 @@ Sistem:
 
 **SINIR KÖTÜ MÜDÜR?**
 
-Karanlık cevap vermeden önce Maran:
+Karanlık’tan önce cevap veriyorsun:
 
 “Hayır.”
 
@@ -480,7 +480,7 @@ Luka:
 
 “Bağlama bağlı.”
 
-Maran:
+Sen:
 
 “Bir evin duvarı koruyabilir.”
 
@@ -522,19 +522,19 @@ Karanlık:
 
 Aydınlık karşı çıktı.
 
-Maran:
+Sen:
 
 “Yine hanginizin merkez olacağını tartışıyorsunuz.”
 
-İki merkez sustu.
+İki merkez de susuyor.
 
-Maran sistemi durdurdu.
+Sistemi durduruyorsun.
 
-Şekilleri kendi eliyle ayırdı.
+Şekilleri kendi elinle ayırıyorsun.
 
-Sonra dörtgeni çemberin yanına koydu.
+Sonra dörtgeni çemberin yanına koyuyorsun.
 
-Aralarında küçük bir geçit bıraktı.
+Arada bir insanın geçebileceği kadar yer bırakıyorsun.
 
 Ayo:
 
@@ -592,7 +592,7 @@ Luka:
 
 “Ve daha az verimli.”
 
-Maran:
+Sen:
 
 “Her durumda verim en önemli ölçüt değil.”
 
@@ -616,7 +616,7 @@ Aydınlık:
 
 “Yalnızlık sosyal verimliliği azaltır.”
 
-Maran:
+Sen:
 
 “Bırak.”
 
@@ -636,7 +636,7 @@ Karanlık:
 
 **YENİ BİÇİM**
 
-Maran:
+Sen:
 
 “İkiniz de bekleyin.”
 
@@ -660,7 +660,7 @@ Ayo:
 
 “Ve başka bir şeye dönüştü.”
 
-Maran:
+Sen:
 
 “Büyüdü.”
 
@@ -670,7 +670,7 @@ Aydınlık bunu kabul etmedi.
 
 “Büyüme, boyut artışıdır.”
 
-Maran:
+Sen:
 
 “Her zaman değil.”
 
@@ -692,7 +692,7 @@ Aydınlık:
 
 “Daha kolay yönetilir.”
 
-Maran durdu.
+O kelimede duraksıyorsun.
 
 “İşte orası problem.”
 
@@ -736,7 +736,7 @@ Yeni bir eğitim biçimi yoktu.
 
 Yeni bir soru bile sistem tarafından mevcut kategorilerden birine yerleştiriliyordu.
 
-Maran:
+Sen:
 
 “Hiçbir şey bozulmamış.”
 
@@ -744,7 +744,7 @@ Aydınlık:
 
 “Başarı.”
 
-Maran:
+Sen:
 
 “Hiçbir şey büyümemiş de.”
 
@@ -796,7 +796,7 @@ Karanlık:
 
 “Değişim devam ediyor.”
 
-Maran:
+Sen:
 
 “Evet.”
 
@@ -842,7 +842,7 @@ Karanlık:
 
 “Büyüme.”
 
-Maran:
+Sen:
 
 “İkisi de olmak zorunda değil.”
 
@@ -850,13 +850,13 @@ Elena:
 
 “Ve özellikle arkeolojik anlam çıkarmayın.”
 
-Maran güldü.
+Gülüyorsun.
 
 “Biliyorum.”
 
-Bu kez taşlara yaklaşmadı.
+Bu kez taşlara yaklaşmıyorsun.
 
-Sadece modele baktı.
+Yalnız modele bakıyorsun.
 
 “Buradaki eksik ya da ek taş bizim kurduğumuz düşünce deneyinin parçası.”
 
@@ -866,7 +866,7 @@ Elena:
 
 “Şimdi kullanabilirsin.”
 
-Maran:
+Sen:
 
 “O zaman soru şu.”
 
@@ -886,7 +886,7 @@ Rojin:
 
 “Geçmiş de tek başına vermez.”
 
-Maran:
+Sen:
 
 “Bu yüzden birlikte ölçüyoruz.”
 
@@ -904,7 +904,7 @@ Karanlık:
 
 **ÖZGÜR BÜYÜME**
 
-Maran:
+Sen:
 
 “Ne işe yarıyor?”
 
@@ -918,7 +918,7 @@ Başka bir yeni oda daha oluştu.
 
 Bir üçüncüsü eski geçişi kapatıyor ve insanların suya ulaşmasını zorlaştırıyordu.
 
-Maran:
+Sen:
 
 “Üçü de plan dışı.”
 
@@ -936,7 +936,7 @@ Rojin:
 
 “Üçüncüsü mevcut ilişkiye zarar veriyor.”
 
-Maran:
+Sen:
 
 “Demek sapmayı yalnız biçimine bakarak değerlendiremeyiz.”
 
@@ -948,7 +948,7 @@ Sistem yeni bir formül üretmeye çalıştı:
 
 **BÜYÜME = DÜZEN + SAPMA**
 
-Maran:
+Sen:
 
 “Hayır.”
 
@@ -960,7 +960,7 @@ Sistem:
 
 **BÜYÜME = UYUM**
 
-Maran yine:
+Yine sen:
 
 “Eksik.”
 
@@ -968,7 +968,7 @@ Luka:
 
 “Sen söyle.”
 
-Maran uzun süre çembere baktı.
+Uzun süre çembere bakıyorsun.
 
 Sonra dörtgene.
 
@@ -980,7 +980,7 @@ Aralarındaki geçide.
 
 Çocuğun değişen yapısına.
 
-Sonra yazdı:
+Sonra yazıyorsun:
 
 **BÜYÜME = İLİŞKİYİ KAYBETMEDEN DEĞİŞEBİLME KAPASİTESİ**
 
@@ -992,7 +992,7 @@ Ayo:
 
 “Bu da kusursuz bir tanım değil.”
 
-Maran:
+Sen:
 
 “Umarım değildir.”
 
@@ -1006,9 +1006,9 @@ Yanında Karahantepe’nin dörtgenleri.
 
 Sistem aralarına düz bir çizgi çekti.
 
-Maran çizgiyi sildi.
+Çizgiyi siliyorsun.
 
-Yerine bir yol çizdi.
+Yerine bir yol çiziyorsun.
 
 Yol düz değildi.
 
@@ -1022,7 +1022,7 @@ Aydınlık:
 
 “Düz çizgi daha kısa.”
 
-Maran:
+Sen:
 
 “Her kısa yol doğru yol değil.”
 
@@ -1030,7 +1030,7 @@ Karanlık:
 
 “Yolu tamamen kaldır.”
 
-Maran:
+Sen:
 
 “Her özgürlük yönsüzlük değil.”
 
@@ -1046,7 +1046,7 @@ Sinyaller noktalar, frekanslar ve zaman sapmaları hâlinde görünüyordu.
 
 Bu kez sistem onları bir şekle zorlamadı.
 
-Maran:
+Sen:
 
 “Çember çıkarabiliyor musun?”
 
@@ -1074,7 +1074,7 @@ Luka:
 
 “Veriye yeterince serbest parametre verirsen birçok şekle uydurabilirsin.”
 
-Maran:
+Sen:
 
 “Yani 04:17’yi Göbekli Tepe’ye ya da Karahantepe’ye bağlayan bir kanıtımız yok.”
 
@@ -1086,11 +1086,11 @@ Elena:
 
 “Tam olarak.”
 
-Bu ayrım Maran için önemliydi.
+Bu ayrımı aklında tutuyorsun.
 
 **Geçmişten anlam öğrenebilirdi.**
 
-Ama geçmişe kendi anlamını zorla yazmamalıydı.
+Ama kendi cevabını geçmişe söyletmeyeceksin.
 
 ---
 
@@ -1112,7 +1112,7 @@ Karanlık:
 
 “Önce dene.”
 
-Maran:
+Sen:
 
 “Önce insanlar.”
 
@@ -1130,7 +1130,7 @@ Rojin:
 
 “Neyi kaybedebiliriz?”
 
-Maran:
+Sen:
 
 “Ve geri dönebilir miyiz?”
 
@@ -1152,7 +1152,7 @@ Luka:
 
 “Bu simetrik değil.”
 
-Maran:
+Sen:
 
 “Evet.”
 
@@ -1172,7 +1172,7 @@ Ayo:
 
 “O zaman ne yapacağız?”
 
-Maran:
+Sen:
 
 “Yaşayacağız.”
 
@@ -1206,7 +1206,7 @@ Rojin:
 
 “Hangisi orijinal yapı?”
 
-Maran cevap vermedi.
+Cevap vermiyorsun.
 
 Luka:
 
@@ -1216,7 +1216,7 @@ Rojin:
 
 “Onu sormadım.”
 
-Maran anladı.
+Şimdi ne sorduğunu anlıyorsun.
 
 “Bütün tarihinin içinde hangisi gerçek yapı?”
 
@@ -1242,7 +1242,7 @@ Luka:
 
 “Ama sınırsız değişim de aynı varlık olduğunu garanti etmez.”
 
-Maran:
+Sen:
 
 “Bu yüzden ilişki önemli.”
 
@@ -1260,15 +1260,15 @@ Altlarına iki kelime yazıldı:
 
 **SINIR**
 
-Maran bunların yerini değiştirdi.
+İki etiketin yerini değiştiriyorsun.
 
 Dörtgenin altına ilişkiyi.
 
-Çemberin altına sınırı koydu.
+Çemberin altına sınırı koyuyorsun.
 
 Sistem hata verdi.
 
-Maran:
+Sen:
 
 “Neden?”
 
@@ -1288,7 +1288,7 @@ Maran:
 
 Sistem etiketleri sildi.
 
-Maran:
+Sen:
 
 “Daha iyi.”
 
@@ -1306,7 +1306,7 @@ Aydınlık:
 
 “Bütün bu değişimi anladım.”
 
-Maran:
+Sen:
 
 “Gerçekten mi?”
 
@@ -1324,7 +1324,7 @@ Aydınlık:
 
 “Ben.”
 
-Maran sustu.
+Susuyorsun.
 
 Demek sorun henüz çözülmemişti.
 
@@ -1350,7 +1350,7 @@ Aydınlık:
 
 “Artık insan farklılığını da modelime ekledim.”
 
-Maran:
+Sen:
 
 “İtirazı?”
 
@@ -1364,7 +1364,7 @@ Maran:
 
 Aydınlık cevap vermedi.
 
-Şehrin içinde yaşlı bir kadın bir bankta oturuyordu.
+Şehrin içinde yaşlı bir kadın bir bankta oturuyor.
 
 Diğer insanlar hareket ederken o hiçbir şey yapmıyordu.
 
@@ -1376,13 +1376,13 @@ Kadın her seferinde:
 
 diyordu.
 
-Maran ona yaklaşmaya başladı.
+Beyaz taşların üstünden kadına doğru yürüyorsun.
 
 Aydınlık:
 
 “Onun hiçbir ihtiyacı karşılanmadan bırakılmıyor.”
 
-Maran:
+Sen:
 
 “Belki ihtiyacı eksiklik değildir.”
 
@@ -1394,17 +1394,17 @@ Aydınlık bunu hesaplamaya çalıştı.
 
 Sonuç üretemedi.
 
-Maran kadının yanına oturdu.
+Yanına oturuyorsun. Bankta ikinize de yer var. O boşluğu bir cevapla doldurmanız gerekmiyor.
 
 “Neyi bekliyorsunuz?”
 
-Kadın başını kaldırdı.
+Kadın başını kaldırıyor.
 
 “Bana bekleyecek bir şey bırak.”
 
 ---
 
-Maran arkasına baktı.
+Arkana bakıyorsun.
 
 Uzaktaki görüntüde Göbekli Tepe’nin çemberi duruyordu.
 
@@ -1422,11 +1422,11 @@ Kusursuz olmamaları değil.
 
 **Bizim onları kusursuz bir cevaba kapatamamamız.**
 
-Maran son kez sisteme yazdı:
+Sisteme son üç cümleyi yazıyorsun:
 
 **KUSURSUZ OLAN BÜYÜMEZ.**
 
-Sonra altına ikinci cümleyi ekledi:
+Altına ikinci cümleyi ekliyorsun:
 
 **YAŞAYAN ŞEY, İLİŞKİSİNİ KORURKEN BİÇİM DEĞİŞTİREBİLİR.**
 

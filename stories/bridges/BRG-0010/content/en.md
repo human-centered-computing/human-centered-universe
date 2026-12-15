@@ -1,22 +1,22 @@
 # What Is Perfect Does Not Grow
 
-Two shapes appeared before Maran.
+Dust catches in the creases of your palm. You’ve scarcely brushed it away when two shapes rise in front of you. The others know you as Maran. Here, what matters first is where you put your foot.
 
-One was a circle.
+One is a circle.
 
-The other was a quadrilateral.
+The other is a quadrilateral.
 
-He did not know where they had come from.
+You don’t know where they've come from.
 
-They did not appear to belong to a fixed sequence of scenes.
+Neither seems to follow a fixed sequence of scenes.
 
-It was as if questions visible in other observation fields had become visible again here in another form.
+Questions you encountered in other observation fields seem to be taking shape again in front of you.
 
-The circle expanded.
+The circle expands.
 
-The ground rose.
+The ground rises.
 
-Stones began to appear along a ring.
+Stones begin to appear along a ring.
 
 One.
 
@@ -26,29 +26,29 @@ Three.
 
 Four.
 
-A configuration evoking twelve surrounding T-shaped pillars formed.
+You count twelve shapes that evoke T-shaped pillars.
 
-At the center, two larger pillars rose.
+At the center, two larger pillars rise.
 
-Maran looked around.
+You turn slowly enough to count the stones.
 
 “Göbekli Tepe.”
 
-Elena's voice answered:
+You hear Elena’s voice:
 
 “You are seeing a model.”
 
 “Not the excavation itself.”
 
-The system placed a warning over the image:
+A warning appears over the image:
 
 **MODEL / NOT INTERPRETATION**
 
-Luka studied the circle.
+Luka studies the circle.
 
 “Twelve.”
 
-Maran looked toward the sky.
+You look up. The sky gives you nothing to date it by.
 
 “Twelve months?”
 
@@ -56,7 +56,7 @@ Elena interrupted immediately:
 
 “Stop.”
 
-Maran smiled.
+You smile.
 
 “I had not finished the question.”
 
@@ -74,7 +74,7 @@ Elena's image appeared among the stones.
 
 “Then separate the possible interpretations.”
 
-Maran said:
+You say:
 
 “So twelve is only twelve.”
 
@@ -96,7 +96,7 @@ Walls gave direction.
 
 One area was separated from another.
 
-Maran said:
+You say:
 
 “Karahantepe.”
 
@@ -122,7 +122,7 @@ Luka said:
 
 “That also makes it easier to measure.”
 
-Maran looked at the two structures.
+Your eyes move from one structure to the other.
 
 Circle.
 
@@ -140,7 +140,7 @@ Luka answered:
 
 “What do you mean by advanced?”
 
-Maran smiled.
+You smile.
 
 “Use of space?”
 
@@ -160,7 +160,7 @@ The system changed the question:
 
 **WHICH IS MORE PERFECT?**
 
-Maran answered:
+You answer:
 
 “That is even worse.”
 
@@ -238,7 +238,7 @@ Luka nodded.
 
 “Much of that is necessary.”
 
-Maran said:
+You say:
 
 “Yes.”
 
@@ -246,7 +246,7 @@ Light asked:
 
 “Then what is the problem?”
 
-Maran did not yet know.
+You look at the straight streets. You can see what they make easier, but you can’t yet name what they leave out.
 
 ---
 
@@ -316,7 +316,7 @@ and
 
 **QUADRILATERAL**
 
-Maran stood between them.
+You stand between them.
 
 Light said:
 
@@ -344,7 +344,7 @@ Elena said:
 
 “Do not make the stones witnesses to your philosophy.”
 
-Maran liked the sentence.
+You hold on to that sentence.
 
 “Then can we not use them at all?”
 
@@ -358,7 +358,7 @@ Maran liked the sentence.
 
 “But without claiming that Neolithic people necessarily gave them the meaning you give them today.”
 
-Maran said:
+You say:
 
 “So it is a door again.”
 
@@ -376,9 +376,9 @@ The surrounding stones.
 
 Two large T-shaped pillars at the center.
 
-Maran stepped into the middle of the circle.
+You step into the middle of the ring; the stone beneath your shoe is colder here.
 
-The surrounding stones appeared to turn toward him.
+The surrounding stones seem to turn toward you.
 
 Then the system removed the center.
 
@@ -386,7 +386,7 @@ The two large pillars disappeared.
 
 The circle remained.
 
-Yet Maran felt an absence.
+And still you feel an absence.
 
 The system asked:
 
@@ -404,7 +404,7 @@ Rojin said:
 
 “The relation among the surrounding parts.”
 
-Maran added:
+You add:
 
 “And the relationship that makes a center possible even when it is not visible.”
 
@@ -412,7 +412,7 @@ The system asked:
 
 **IS THE CENTER AN OBJECT?**
 
-Maran remembered a sentence:
+You remember a sentence:
 
 **THE HUMAN IS NOT THE CENTER.**
 
@@ -428,15 +428,15 @@ Maran remembered a sentence:
 
 The Karahantepe model appeared.
 
-This time Maran entered the quadrilateral space.
+This time you step into the quadrilateral space.
 
-He stood at one corner.
+You stop in one corner.
 
-He could see the opposite one.
+You can see the opposite one.
 
-The walls told him where he was.
+The walls tell you where you are.
 
-He moved to the center.
+You move to the middle.
 
 The system asked:
 
@@ -454,7 +454,7 @@ Ayo:
 
 “The distinction between inside and outside.”
 
-Maran:
+You:
 
 “And the ability to say where something begins and where it ends.”
 
@@ -462,7 +462,7 @@ The system asked:
 
 **IS A BOUNDARY BAD?**
 
-Before Dark could answer, Maran said:
+You answer before Dark can:
 
 “No.”
 
@@ -476,7 +476,7 @@ Luka:
 
 “It depends on context.”
 
-Maran said:
+You say:
 
 “A wall of a home can protect.”
 
@@ -518,19 +518,19 @@ Dark said:
 
 Light objected.
 
-Maran said:
+You say:
 
 “You are arguing again over which one of you owns the center.”
 
-Both became silent.
+Both fall silent.
 
-Maran stopped the system.
+You stop the system.
 
-He separated the shapes.
+You pull the shapes apart.
 
-Then he placed the quadrilateral beside the circle.
+Then you set the quadrilateral beside the circle.
 
-A small passage remained between them.
+You leave just enough room between them for a person to walk through.
 
 Ayo asked:
 
@@ -588,7 +588,7 @@ Luka replied:
 
 “And less efficient.”
 
-Maran said:
+You say:
 
 “Efficiency is not always the most important criterion.”
 
@@ -610,7 +610,7 @@ Light said:
 
 “Solitude reduces social efficiency.”
 
-Maran said:
+You say:
 
 “Leave the child alone.”
 
@@ -628,7 +628,7 @@ Dark said:
 
 **NEW FORM**
 
-Maran said:
+You say:
 
 “Both of you wait.”
 
@@ -650,7 +650,7 @@ Ayo answered:
 
 “And it became something else.”
 
-Maran said:
+You say:
 
 “It grew.”
 
@@ -660,7 +660,7 @@ Light rejected this.
 
 “Growth is an increase in size.”
 
-Maran answered:
+You answer:
 
 “Not always.”
 
@@ -682,7 +682,7 @@ Light said:
 
 “Easier to govern.”
 
-Maran stopped.
+You pause at that word.
 
 “That is where the problem begins.”
 
@@ -726,7 +726,7 @@ No new form of education.
 
 Even new questions were classified under existing categories.
 
-Maran said:
+You say:
 
 “Nothing has broken.”
 
@@ -734,7 +734,7 @@ Light said:
 
 “Success.”
 
-Maran said:
+You say:
 
 “Nothing has grown either.”
 
@@ -784,7 +784,7 @@ Dark said:
 
 “Change continues.”
 
-Maran answered:
+You answer:
 
 “Yes.”
 
@@ -830,7 +830,7 @@ Dark:
 
 “Growth.”
 
-Maran said:
+You say:
 
 “It does not have to be either.”
 
@@ -838,13 +838,13 @@ Elena added:
 
 “And do not derive archaeological meaning from it.”
 
-Maran smiled.
+You smile.
 
 “I know.”
 
-This time he did not approach the stones.
+This time you leave the stones alone.
 
-He looked only at the model.
+You look only at the model.
 
 “The missing or additional stone is part of our thought experiment.”
 
@@ -854,7 +854,7 @@ Elena said:
 
 “Now you can use it.”
 
-Maran said:
+You say:
 
 “Then the question is this.”
 
@@ -874,7 +874,7 @@ Rojin said:
 
 “The past alone cannot answer.”
 
-Maran said:
+You say:
 
 “That is why we measure together.”
 
@@ -892,7 +892,7 @@ Dark said:
 
 **FREE GROWTH**
 
-Maran asked:
+You ask:
 
 “What does it do?”
 
@@ -906,7 +906,7 @@ It was empty.
 
 A third blocked an old passage and made access to water harder.
 
-Maran said:
+You say:
 
 “All three are outside the plan.”
 
@@ -924,7 +924,7 @@ Rojin:
 
 “The third harms an existing relationship.”
 
-Maran said:
+You say:
 
 “So we cannot evaluate deviation only by its form.”
 
@@ -936,7 +936,7 @@ The system tried to create a formula:
 
 **GROWTH = ORDER + DEVIATION**
 
-Maran said:
+You say:
 
 “No.”
 
@@ -948,7 +948,7 @@ The system tried:
 
 **GROWTH = HARMONY**
 
-Maran said:
+You say:
 
 “Incomplete.”
 
@@ -956,7 +956,7 @@ Luka said:
 
 “Then you say it.”
 
-Maran looked at the circle for a long time.
+You look at the circle for a long time.
 
 Then the quadrilateral.
 
@@ -968,7 +968,7 @@ The passage between them.
 
 The child's changing shape.
 
-Then he wrote:
+Then you write:
 
 **GROWTH = THE CAPACITY TO CHANGE WITHOUT LOSING RELATIONSHIP**
 
@@ -980,7 +980,7 @@ Ayo said:
 
 “That is not a perfect definition either.”
 
-Maran answered:
+You answer:
 
 “I hope not.”
 
@@ -994,9 +994,9 @@ Beside it were Karahantepe-like quadrilateral spaces.
 
 The system drew a straight line between them.
 
-Maran erased the line.
+You erase the line.
 
-He drew a path.
+You draw a path instead.
 
 It was not straight.
 
@@ -1010,7 +1010,7 @@ Light said:
 
 “A straight line is shorter.”
 
-Maran answered:
+You answer:
 
 “Not every shorter path is the right path.”
 
@@ -1018,7 +1018,7 @@ Dark said:
 
 “Remove the path completely.”
 
-Maran answered:
+You answer:
 
 “Not every freedom is directionlessness.”
 
@@ -1034,7 +1034,7 @@ Signals appeared as points, frequencies, and clock deviations.
 
 This time the system did not force them into a shape.
 
-Maran asked:
+You ask:
 
 “Can you produce a circle?”
 
@@ -1062,7 +1062,7 @@ Luka said:
 
 “With enough free parameters, you can fit many shapes to the data.”
 
-Maran said:
+You say:
 
 “So we have no evidence linking 04:17 to Göbekli Tepe or Karahantepe.”
 
@@ -1078,7 +1078,7 @@ The distinction mattered.
 
 **He could learn meaning from the past.**
 
-But he should not force his own answer into the past.
+But you will not make the past give you your own answer.
 
 ---
 
@@ -1100,7 +1100,7 @@ Dark said:
 
 “Try first.”
 
-Maran said:
+You say:
 
 “People first.”
 
@@ -1118,7 +1118,7 @@ Rojin:
 
 “What might be lost?”
 
-Maran:
+You:
 
 “And can we reverse it?”
 
@@ -1140,7 +1140,7 @@ Luka said:
 
 “It is not symmetrical.”
 
-Maran answered:
+You answer:
 
 “Yes.”
 
@@ -1160,7 +1160,7 @@ Ayo asked:
 
 “Then what do we do?”
 
-Maran answered:
+You answer:
 
 “We live in it.”
 
@@ -1194,7 +1194,7 @@ Rojin asked:
 
 “Which one is the original structure?”
 
-Maran did not answer.
+You don’t answer.
 
 Luka said:
 
@@ -1204,7 +1204,7 @@ Rojin replied:
 
 “That was not my question.”
 
-Maran understood.
+Now you hear what she is asking.
 
 “Which form is the real structure across its entire history?”
 
@@ -1230,7 +1230,7 @@ Luka said:
 
 “But unlimited change does not guarantee continuity either.”
 
-Maran answered:
+You answer:
 
 “That is why relation matters.”
 
@@ -1248,7 +1248,7 @@ Under them:
 
 **BOUNDARY**
 
-Maran switched the labels.
+You swap the labels.
 
 Relation under the quadrilateral.
 
@@ -1256,7 +1256,7 @@ Boundary under the circle.
 
 The system returned an error.
 
-Maran asked:
+You ask:
 
 “Why?”
 
@@ -1276,7 +1276,7 @@ Maran asked:
 
 The system deleted the labels.
 
-Maran said:
+You say:
 
 “Better.”
 
@@ -1292,7 +1292,7 @@ Light said:
 
 “I understand the problem of change now.”
 
-Maran asked:
+You ask:
 
 “Do you?”
 
@@ -1310,7 +1310,7 @@ Light answered:
 
 “I do.”
 
-Maran became silent.
+You fall silent.
 
 The problem was not solved.
 
@@ -1336,7 +1336,7 @@ Light said:
 
 “I have now added human difference to my model.”
 
-Maran asked:
+You ask:
 
 “Objection?”
 
@@ -1350,7 +1350,7 @@ Maran asked:
 
 Light did not answer.
 
-An old woman sat alone on a bench.
+An old woman sits alone on a bench.
 
 Everyone else was moving.
 
@@ -1360,13 +1360,13 @@ Each time she answered:
 
 “Nothing.”
 
-Maran approached her.
+You cross the white pavement toward her.
 
 Light said:
 
 “None of her needs are unmet.”
 
-Maran answered:
+You answer:
 
 “Perhaps her need is not an absence.”
 
@@ -1378,17 +1378,17 @@ Light tried to calculate it.
 
 No result.
 
-Maran sat beside the woman.
+You sit beside her. There’s room on the bench. Neither of you needs to fill it with an answer.
 
 “What are you waiting for?”
 
-She raised her head.
+She raises her head.
 
 “Leave me something to wait for.”
 
 ---
 
-Maran looked back.
+You look back.
 
 In the distance stood the Göbekli Tepe circle.
 
@@ -1406,7 +1406,7 @@ Not that they were imperfect.
 
 **That we could not close them into a perfect answer.**
 
-Maran entered three final sentences:
+You enter three final sentences:
 
 **WHAT IS PERFECT DOES NOT GROW.**
 
