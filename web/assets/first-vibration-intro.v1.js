@@ -78,7 +78,7 @@
   function shouldOpen() {
     const params = new URLSearchParams(location.search);
     if (!params.has("story") && !params.has("mode") && params.get("intro") !== "1") return false;
-    if (window.parent!==window&&params.get("bookView")==="1") return false;
+    if (params.get("bookView")==="1"&&typeof window!=="undefined"&&window.parent!==window) return false;
     const story = params.get("story") || ORIGIN_ID;
     if (params.has("mode") && params.get("mode") !== "read") return false;
     const completed = localStorage.getItem(INTRO_KEY_V2) || localStorage.getItem(INTRO_KEY_V1);
