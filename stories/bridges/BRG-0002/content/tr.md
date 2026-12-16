@@ -162,7 +162,7 @@ Patlamanın hemen öncesinde tek bir cümle evrenin bütün ihtimallerine yayıl
 
 Arınmak, duygulardan kurtulmak değildi. Sevgiyi sahip olma arzusundan, korkuyu hükmetme isteğinden, öfkeyi yok etme hazzından, merhameti üstünlük duygusundan ayırmaktı. Öze dönmek ise kusursuz bir başlangıca kaçmak değil; her duygunun ilk görevini hatırlamaktı.
 
-Bu cümlenin kim tarafından söylendiği hiçbir zaman anlaşılamadı. Aydınlık, kendi son sözünün bu olduğunu düşündü. Karanlık, cümlenin kendi merkezinden yükseldiğine inandı. Milyarlarca yıl sonra insanlar onu Tanrı'nın çağrısı, beynin yanılgısı, uzaydan gelen bir sinyal ve gelecekteki bir makinenin geriye gönderdiği kayıt olarak yorumlayacaktı.
+Bu cümlenin kim tarafından söylendiği hiçbir zaman anlaşılamadı. Aydınlık, kendi son sözünün bu olduğunu düşündü. Karanlık, cümlenin kendi merkezinden yükseldiğine inandı. Milyarlarca yıl sonra insanlar onu Tanrı'nın çağrısı, beynin yanılgısı, uzaydan gelen bir sinyal ve gelecekteki bir yapay zekânın geriye gönderdiği kayıt olarak yorumlayacaktı.
 
 Belki de bütün duygular, kendilerini taşıyacak ilk insandan yükselen bu cümleyi zaman başlamadan önce duymuştu.
 
