@@ -1,32 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
-  <defs>
-    <radialGradient id="vellum" cy=".28" r=".9">
-      <stop stop-color="#f7efd7"/><stop offset="1" stop-color="#ceb68b"/>
-    </radialGradient>
-    <radialGradient id="depth" cx=".55" cy=".55" r=".66">
-      <stop offset=".22" stop-color="#19191b"/><stop offset=".65" stop-color="#55483a"/><stop offset="1" stop-color="#977957"/>
-    </radialGradient>
-    <linearGradient id="brass" x2="1" y2=".3">
-      <stop stop-color="#8e5424"/><stop offset=".4" stop-color="#ffe29b"/><stop offset="1" stop-color="#b37c33"/>
-    </linearGradient>
-  </defs>
-  <path fill="url(#vellum)" d="M0 0h720v960H0z"/>
-  <g stroke="#593c26" stroke-width="3" fill="none" stroke-linejoin="round">
-    <path d="M153 805V284H567V805M145 809V277H575V809"/>
-    <path fill="url(#depth)" d="M168 795V300H552V795Z"/>
-    <path fill="#b89a6e" d="M168 300 43 220V874L168 795Z"/>
-    <path d="M60 254 149 309V785L60 840ZM72 278 137 317V479L72 473ZM72 509 137 512V775L72 814Z"/>
-    <path stroke-width="2" opacity=".6" d="M168 795 25 911M552 795 695 911M168 795H552M231 831H571"/>
-    <path stroke="#debd84" d="M257 709V408H468V709L540 770V342L468 408M257 709 177 785M257 709H468"/>
-    <path stroke="#b89969" d="M317 659V482H433V659M317 482 274 434V697L317 659H433L462 699"/>
-    <path stroke="#80684c" d="M353 623V530H415V623L428 647V504L415 530M353 623 324 650"/>
-    <path stroke="#504538" d="M373 604V553M400 553V604"/>
-    <g stroke="url(#brass)" stroke-width="4">
-      <ellipse cx="95" cy="533" rx="9" ry="13" fill="#956329"/>
-      <ellipse cx="91" cy="563" rx="18" ry="30" stroke-width="9"/>
-      <ellipse cx="514" cy="555" rx="10" ry="17"/>
-      <ellipse cx="288" cy="566" rx="5" ry="10" stroke-width="3"/>
-      <ellipse cx="423" cy="571" rx="2" ry="5" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="178" viewBox="0 0 240 178">
+  <g fill="none" stroke="#894f34" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M78 145V33H162V145M74 144V29H166V144" opacity=".8"/>
+    <path d="M78 33 46 15V163L78 145ZM162 33 192 17V161L162 145Z"/>
+    <path d="M52 26 72 37V141L52 152ZM168 37 186 27V151L168 141Z" opacity=".5"/>
+    <path d="M32 171 104 130M206 169 137 130M78 145H162" opacity=".4" stroke-width=".9"/>
+    <path d="M96 126V55H146V126L159 135V45L146 55M96 126H146" opacity=".75"/>
+    <path d="M108 114V71H138V114H108L99 121V63L108 71" opacity=".6"/>
+    <path d="M116 106V81H132V106L136 110V77L132 81" opacity=".38"/>
+    <path d="M121 101V88M127 101V89" opacity=".22"/>
+    <g stroke="#a46c24">
+      <ellipse cx="64" cy="96" rx="4.6" ry="7" stroke-width="2.6"/>
+      <circle cx="64" cy="88" r="2.2"/>
+      <ellipse cx="153" cy="95" rx="2.1" ry="3.8" stroke-width="1.8"/>
+      <ellipse cx="103" cy="94" rx="1.2" ry="2.1"/>
     </g>
   </g>
 </svg>
