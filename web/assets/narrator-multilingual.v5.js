@@ -1,6 +1,6 @@
 (() => {
   const app = document.getElementById("app");
-  if (!app) return;
+  if (!app || document.documentElement.classList.contains("book-companion")) return;
 
   let player = null;
   let audio = null;

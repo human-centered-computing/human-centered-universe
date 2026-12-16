@@ -2,7 +2,7 @@
   const app = document.getElementById("app");
   const synth = window.speechSynthesis;
   const supported = !!(synth && window.SpeechSynthesisUtterance);
-  if (!app) return;
+  if (!app || document.documentElement.classList.contains("book-companion")) return;
 
   let panel = null;
   let blocks = [];
