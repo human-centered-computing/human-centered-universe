@@ -70,6 +70,9 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert.equal(copies.pop(),p);
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi Gemini’ye yapıştır.");
   assert.equal(el("copyStory").textContent,"Hikâye metnini kopyala");
+  assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
+  assert.match(el("inlineRules").textContent,/bir insan inceler/);
+  assert.equal(el("rules").href,undefined);
   assert.equal(el("downloadStory").textContent,"Hikâyeyi dosya olarak indir");
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
   assert(el("prepared").hidden);assert(el("copyGuide").disabled);

@@ -37,6 +37,18 @@
     fr:["Brouillon enregistré dans ce navigateur.","Copier le texte de l’histoire","Télécharger l’histoire comme fichier","Prépare le texte pour Gemini.","Copie le texte préparé.","Ouvre Gemini et colle le texte toi-même.","Copié. Colle maintenant le texte dans Gemini.","Impossible de copier. Sélectionne le texte et copie-le manuellement ou télécharge l’histoire."],
     ru:["Черновик сохранён в этом браузере.","Копировать текст истории","Скачать историю файлом","Подготовь текст для Gemini.","Скопируй подготовленный текст.","Открой Gemini и самостоятельно вставь текст.","Скопировано. Теперь вставь текст в Gemini.","Не удалось скопировать. Выдели и скопируй текст вручную или скачай историю."]
   };
+  const localRules={
+    en:["This draft is only in this browser on this device, not in an account, on a server or on GitHub. Downloading saves a separate file. Clearing the draft does not affect your Downloads or clipboard. Nothing is sent automatically.","Write the story yourself. Only share the prepared text if you choose to, and remove personal data first. A human reviews the story before it is published."],
+    tr:["Taslak yalnızca bu cihazdaki tarayıcıda saklanır; hesabına, sunucuya veya GitHub’a kaydedilmez. İndirirsen ayrı bir dosya oluşur. Taslağı silmek indirdiklerini veya panonu silmez. Hiçbir şey otomatik gönderilmez.","Hikâyeni kendin yaz. Hazırlanan metni ancak sen istersen paylaş; önce kişisel bilgileri çıkar. Yayımdan önce hikâyeyi bir insan inceler."],
+    de:["Der Entwurf bleibt nur in diesem Browser auf diesem Gerät, nicht in einem Konto, auf einem Server oder auf GitHub. Beim Herunterladen entsteht eine separate Datei. Löschen betrifft weder Downloads noch Zwischenablage. Nichts wird automatisch gesendet.","Schreibe selbst. Teile den vorbereiteten Text nur, wenn du möchtest, und entferne vorher personenbezogene Daten. Vor der Veröffentlichung prüft ein Mensch die Geschichte."],
+    ar:["المسودة في متصفح هذا الجهاز فقط، وليست في حساب أو على خادم أو في GitHub. التنزيل يحفظ ملفًا منفصلًا. مسح المسودة لا يمس التنزيلات أو الحافظة. لا يُرسل شيء تلقائيًا.","اكتب القصة بنفسك. لا تشارك النص المُجهّز إلا باختيارك، واحذف البيانات الشخصية أولًا. يراجع إنسان القصة قبل نشرها."],
+    ku:["Pêşnivîs tenê di geroka vê amûrê de ye, ne di hesabê te de, ne li serverê û ne li GitHub. Daxistin pelekî cuda tomar dike. Jêbirin bandorê li pelên daxistî an clipboardê nake. Tiştek bixweber nayê şandin.","Çîrokê bi xwe binivîse. Tenê heke bixwazî nivîsa amadekirî parve bike; berê daneyên kesane derxe. Berî weşandinê mirovek çîrokê vedikole."],
+    es:["El borrador está solo en el navegador de este dispositivo, no en una cuenta, en un servidor ni en GitHub. Descargar crea un archivo separado. Borrar el borrador no afecta a las descargas ni al portapapeles. No se envía nada automáticamente.","Escribe la historia tú mismo. Comparte el texto preparado solo si quieres y quita antes los datos personales. Una persona revisa la historia antes de publicarla."],
+    ja:["下書きはこの端末のブラウザーにだけ保存され、アカウント、サーバー、GitHubには保存されません。ダウンロードすると別ファイルになります。下書きを消してもダウンロード済みのファイルやクリップボードには影響しません。自動送信はありません。","物語は自分で書きましょう。共有する場合は事前に個人情報を取り除いてください。公開前に人が物語を確認します。"],
+    "zh-CN":["草稿只保存在此设备的浏览器，不会保存到账户、服务器或 GitHub。下载会另存一个文件。清除草稿不会影响下载文件或剪贴板。不会自动发送任何内容。","请自己写故事。只有你愿意时才分享准备好的文字，并先删除个人信息。故事发表前由人工审阅。"],
+    fr:["Le brouillon reste dans le navigateur de cet appareil, pas dans un compte, sur un serveur ou sur GitHub. Le téléchargement crée un fichier séparé. Effacer le brouillon ne touche ni aux téléchargements ni au presse-papiers. Rien n’est envoyé automatiquement.","Écris toi-même ton histoire. Ne partage le texte préparé que si tu le souhaites, et retire d’abord les données personnelles. Une personne relit l’histoire avant sa publication."],
+    ru:["Черновик хранится только в браузере этого устройства, не в аккаунте, на сервере или GitHub. При скачивании создаётся отдельный файл. Удаление черновика не затрагивает загрузки или буфер обмена. Ничего не отправляется автоматически.","Напиши историю самостоятельно. Делись подготовленным текстом, только если хочешь, и сначала удали персональные данные. Перед публикацией историю проверяет человек."]
+  };
   const paths=["dark-center","light-center","human-center"];
   const guideBase="https://github.com/human-centered-computing/nextagora/blob/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/home/";
   const repository="https://github.com/human-centered-computing/human-centered-universe";
@@ -60,7 +72,7 @@
   Array.from($("nextSteps").children).forEach((step,i)=>{step.textContent=next[3+i];});
   $("guide").textContent=handoff[0];$("copyGuide").textContent=handoff[1];
   $("handoffWarning").textContent=handoff[2];$("rules").textContent=handoff[3];
-  $("rules").href=repository+"/blob/main/"+rulesPath(locale);
+  $("privacy").textContent=localRules[locale][0];$("inlineRules").textContent=localRules[locale][1];
   const guideUrls=paths.map(path=>guideBase+path+"/README.md");
   const makePackage=()=>[
     "STORY LAB — Human-written source and book preparation request",
