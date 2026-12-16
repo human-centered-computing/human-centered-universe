@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,19 +89,40 @@
   "localized": {
     "tr": {
       "title": "Boşluk",
-      "summary": "Dosyanın eksik olduğu söylendiğinde önce sayfaları sayardım.",
+      "summary": "Dosya tamamlandı görünüyor, ama insan hâlâ bekliyor. Bu kez boşluğa ‘tamamlandı’ yazmadan sorumlu kişiyi aramaya dönüyorsun.",
       "link_notes": {
         "WRK-0013": "Boşluk ve eksik kayıt"
       },
       "subtitle": "Anlamsız bırakılan zaman, çalışanın hevesini ve yaratıcılığını tüketir."
     },
     "en": {
-      "title": "Emptiness",
-      "summary": "A standalone memory of work, institutional power, and emptiness.",
+      "title": "The Blank",
+      "summary": "The file looks complete, but the person is still waiting. This time you look for someone who can act before writing another ‘complete’.",
       "subtitle": "Time emptied of meaning drains a worker’s drive and creativity."
     },
     "de": {
-      "title": "Raum"
+      "title": "Die Leerstelle"
+    },
+    "ar": {
+      "title": "الفراغ"
+    },
+    "ku": {
+      "title": "Valahî"
+    },
+    "es": {
+      "title": "El hueco"
+    },
+    "fr": {
+      "title": "Le Blanc"
+    },
+    "ja": {
+      "title": "空欄"
+    },
+    "zh-CN": {
+      "title": "空白"
+    },
+    "ru": {
+      "title": "Пустое место"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "24fa156a62a0ae0f0cc56f63af53cc37ab6342d3",
+      "en": "464dd0bd310750e47d0229797eec5d8231f1954f",
+      "de": "c2ac4e408d03402ed4111b052667a049a8f5f85a"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "6a4a0fec8ad2890026c7b065d94123e879a2d7cc",
+    "draft_turkish_sha256": "d5b424131325d626464e9679ed2be16e09fda26db5e77e6832f1cc75b185abfe",
+    "draft_content_sha256": {
+      "tr": "d5b424131325d626464e9679ed2be16e09fda26db5e77e6832f1cc75b185abfe",
+      "en": "0e9b20b526db7f225b606ca3df7264ee8f4dfd866df48afb7017867a00402902",
+      "de": "721e2b636a19d77455c30d28f51697be9307aac23b400197dcaa24e8ee958f31",
+      "ar": "2f9f28c31de0ed89283051c9510d2e5c8dc8298eaed497d673b88af50d67e529",
+      "ku": "b9306c1cc95b00ce8cc44a19a9ab109ec1c73cebfd202d8453f201104d511855",
+      "es": "ffc3301086f50b4a96d7c0af177bb02c0b5fd65c650f510b6506f0b1d06f8cf2",
+      "fr": "5546901dc7bad36066c0d00e3fb11526ec44099e96c4f7d0b0d2aaa0b03c24c9",
+      "ja": "22f2f61080e2326301993927791ba369d244129d28b4009e32eba240aad0714d",
+      "zh-CN": "7fa881f79d7f6a20f371444f2b897ff2b46e404f77604dc5d2a14bc35967b790",
+      "ru": "2a0af171a4074727c98428fddd00ea9709d0ef2bee533574a2ce944d85aa8c83"
     }
   }
 }
