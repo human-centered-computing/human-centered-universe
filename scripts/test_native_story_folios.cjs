@@ -20,7 +20,7 @@ for(const story of registry.stories){
 }
 const book=read('web/first-vibration-book.html');
 assert(!read('web/assets/app.js').includes('mountStoryFolio'), 'Retired nested story pager remains');
-assert.equal(select(registry,'BRG-0004','tr').artPath,'./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png');
+assert.equal(select(registry,'BRG-0004','tr').artPath,'./assets/images/stories/BRG-0004/threshold.svg');
 assert.equal(select(registry,'BRG-0006','tr').artPath,'./assets/images/stories/BRG-0006/threshold.svg');
 const mockArt={active_reader_languages:['en'],stories:[{id:'BRG-0007',content:{en:'# Verified art slot\n\nContent.'},book_opening_art:'./assets/images/stories/BRG-0007/threshold.svg'}]};
 assert.equal(select(mockArt,'BRG-0007','en').artPath,mockArt.stories[0].book_opening_art);
