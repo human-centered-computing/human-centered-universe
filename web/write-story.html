@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Write your story</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#24332a;color:#fff0cf;font:1rem/1.5 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,3rem)}a{color:inherit}header a,button{display:inline-block;margin:.25rem 0;padding:.65rem .85rem}h1{font:clamp(1.9rem,6vw,3.25rem) Georgia,serif;margin:.5rem 0}fieldset,details,.paper{margin:1rem 0;padding:1rem;border:1px solid #b9a17b;border-radius:.45rem;min-inline-size:0}label{display:block;font-weight:600;margin:.8rem 0 .2rem}input,select,textarea,button{font:inherit;max-width:100%}input,select,textarea{background:#fff7e7;color:#2c241c;border:1px solid #795f45;border-radius:.3rem;padding:.65rem;width:100%}textarea{min-height:12rem;resize:vertical}button{color:#271d14;background:#eed9ae;border:1px solid #a28b69;border-radius:.35rem;cursor:pointer}button.primary{background:#f4dda6;border:2px solid #fff0cd;font-weight:700}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #e5a944;outline-offset:3px}.actions{display:flex;gap:.5rem;flex-wrap:wrap}.paper{color:#30261e;background:#f3e5c8;font:1.12rem/1.65 Georgia,serif;padding:clamp(1rem,4vw,2.5rem);white-space:pre-wrap;overflow-wrap:anywhere}.paper h2{margin:0;white-space:normal}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}summary{cursor:pointer}#status{min-height:1.5em}#preview[hidden]{display:none}
+*{box-sizing:border-box}body{margin:0;background:#24332a;color:#fff0cf;font:1rem/1.5 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,3rem)}a{color:inherit}header a,button{display:inline-block;margin:.25rem 0;padding:.65rem .85rem}h1{font:clamp(1.9rem,6vw,3.25rem) Georgia,serif;margin:.5rem 0}fieldset,details,.paper{margin:1rem 0;padding:1rem;border:1px solid #b9a17b;border-radius:.45rem;min-inline-size:0}label{display:block;font-weight:600;margin:.8rem 0 .2rem}input,select,textarea,button{font:inherit;max-width:100%}input,select,textarea{background:#fff7e7;color:#2c241c;border:1px solid #795f45;border-radius:.3rem;padding:.65rem;width:100%}textarea{min-height:12rem;resize:vertical}button{color:#271d14;background:#eed9ae;border:1px solid #a28b69;border-radius:.35rem;cursor:pointer}button.primary{background:#f4dda6;border:2px solid #fff0cd;font-weight:700}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #e5a944;outline-offset:3px}.paper{color:#30261e;background:#f3e5c8;font:1.12rem/1.65 Georgia,serif;padding:clamp(1rem,4vw,2.5rem);white-space:pre-wrap;overflow-wrap:anywhere}.paper h2{margin:0;white-space:normal}pre{user-select:text;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}summary{cursor:pointer}#status{min-height:1.5em}#preview[hidden]{display:none}
 </style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><p id="privacy"></p></header>
@@ -15,9 +15,11 @@
 <label id="bodyLabel" for="storyBody"></label><textarea id="storyBody" maxlength="100000"></textarea>
 <p id="status" role="status" aria-live="polite"></p>
 </fieldset>
-<article id="preview" class="paper" hidden tabindex="-1"><h2 id="previewTitle"></h2><div id="previewBody"></div></article>
-<section id="handoff" hidden><ol id="nextSteps"><li></li><li></li><li></li></ol><button type="button" id="guide" class="primary"></button><div id="prepared" hidden><p id="handoffWarning"></p><button type="button" id="copyGuide"></button><p id="copyStatus" role="status" aria-live="polite"></p><pre id="prompt" tabindex="0"></pre><ul id="sources"></ul></div></section>
-<div class="actions"><button id="showPreview" type="button"></button><button id="copyStory" type="button"></button><button id="downloadStory" type="button"></button><button id="clearDraft" type="button"></button></div>
+<section id="handoff" hidden>
+<p id="handoffWarning"></p><button type="button" id="guide" class="primary"></button>
+<p id="copyStatus" role="status" aria-live="polite"></p><pre id="prompt" tabindex="0" hidden></pre>
+</section>
+<article id="preview" class="paper" hidden><h2 id="previewTitle"></h2><div id="previewBody"></div></article>
 <details><summary id="rules"></summary><p id="inlineRules"></p></details>
 <noscript>This on-device editor needs JavaScript.</noscript>
 </main>

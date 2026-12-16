@@ -2,7 +2,7 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const vm=require("node:vm");
 const source=fs.readFileSync("web/assets/story-draft.v1.js","utf8");
-const setup=(query,storage=new Map(),fail=false)=>{
+const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   const elements=new Map();
   function el(id){
     if(!elements.has(id))elements.set(id,{
@@ -19,7 +19,7 @@ const setup=(query,storage=new Map(),fail=false)=>{
     document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol())},
     window:{confirm:()=>true},location:{search:query},URLSearchParams,
     Option:function(name,value){this.name=name;this.value=value;},
-    navigator:{clipboard:{writeText:async text=>copies.push(text)}},
+    navigator:{clipboard:{writeText:async text=>{if(clipboardFail)throw Error("clipboard unavailable");copies.push(text);}}},
     localStorage:{
       getItem:k=>storage.get(k),
       removeItem:k=>storage.delete(k),
@@ -52,12 +52,12 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert.equal(el("handoff").hidden,false);
   assert.equal(el("previewBody").textContent,original);
   assert.equal(el("previewBody").children.length,0);
-  assert.equal(el("guide").textContent,"Hikâye oluşturma metnini hazırla");
-  assert.equal(el("prepared").hidden,true);
+  assert.equal(el("guide").textContent,"Hikâyeleştir");
+  assert.equal(el("preview").hidden,false);
   assert.equal(el("prompt").textContent,"");
-  el("guide").hooks.click();
-  assert.equal(el("prepared").hidden,false);
-  const p=el("prompt").textContent;
+  await el("guide").hooks.click();
+  assert.equal(el("prompt").hidden,true);
+  const p=copies.pop();
   const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
   assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original,prior_story_context:"BRG-0007"});
   assert.match(p,/only after the author explicitly confirms/i);
@@ -66,26 +66,31 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert.match(p,/falsifiable real-world test/);
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
-  await el("copyGuide").hooks.click();
-  assert.equal(copies.pop(),p);
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi Gemini’ye yapıştır.");
-  assert.equal(el("copyStory").textContent,"Hikâye metnini kopyala");
   assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
   assert.match(el("inlineRules").textContent,/bir insan inceler/);
   assert.equal(el("rules").href,undefined);
-  assert.equal(el("downloadStory").textContent,"Hikâyeyi dosya olarak indir");
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
-  assert(el("prepared").hidden);assert(el("copyGuide").disabled);
+  assert(el("prompt").hidden);assert.equal(el("copyStatus").textContent,"");
   el("storyBody").value=original;el("storyBody").hooks.input();
   const again=setup("?lang=tr",storage);
   assert.equal(again.el("storyBody").value,original);
   assert.equal(again.el("storyLanguage").value,"ku");
-  again.el("clearDraft").hooks.click();
-  assert.equal(storage.size,0);
-  assert(again.el("handoff").hidden);
-  const failure=setup("?lang=en",new Map(),true);
+  again.el("storyTitle").value="";again.el("storyTitle").hooks.input();
+  again.el("storyBody").value="";again.el("storyBody").hooks.input();
+  assert(again.el("handoff").hidden);assert(again.el("preview").hidden);
+  const failure=setup("?lang=en",new Map(),true,true);
   failure.el("storyTitle").value="Local title";failure.el("storyTitle").hooks.input();
   assert.match(failure.el("status").textContent,/storage is unavailable/);
+  failure.el("storyBody").value=original;failure.el("storyBody").hooks.input();
+  await failure.el("guide").hooks.click();
+  assert.equal(failure.el("prompt").hidden,false);
+  assert.match(failure.el("copyStatus").textContent,/Clipboard unavailable/);
+  const standalone=failure.el("prompt").textContent;
+  assert.equal(JSON.parse(standalone.slice(standalone.lastIndexOf("\n\n")+2)).story,original);
+  assert(!standalone.includes("prior_story_context\""));
+  assert.equal(failure.el("storyBody").value,original);
+  assert.equal((fs.readFileSync("web/write-story.html","utf8").match(/<button\b/g)||[]).length,1);
   assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
   assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
   const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
