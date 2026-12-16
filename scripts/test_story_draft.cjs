@@ -1,0 +1,75 @@
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const vm=require("node:vm");
+const source=fs.readFileSync("web/assets/story-draft.v1.js","utf8");
+const setup=(query,storage=new Map(),fail=false)=>{
+  const elements=new Map();
+  function el(id){
+    if(!elements.has(id))elements.set(id,{
+      textContent:"",value:"",hidden:false,open:false,hooks:{},options:[],children:[],
+      addEventListener(event,handler){this.hooks[event]=handler;},
+      add(item){this.options.push(item);},
+      append(item){this.children.push(item);},focus(){}
+    });
+    return elements.get(id);
+  }
+  let copies=[];
+  const root={};
+  vm.runInNewContext(source,{
+    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol())},
+    window:{confirm:()=>true},location:{search:query},URLSearchParams,
+    Option:function(name,value){this.name=name;this.value=value;},
+    navigator:{clipboard:{writeText:async text=>copies.push(text)}},
+    localStorage:{
+      getItem:k=>storage.get(k),
+      removeItem:k=>storage.delete(k),
+      setItem:(k,v)=>{if(fail)throw Error("quota");storage.set(k,v);}
+    }
+  });
+  return {el,root,copies,storage};
+};
+(async()=>{
+  const locales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
+  const titles=new Set();
+  for (const locale of locales){
+    const app=setup("?lang="+locale);
+    titles.add(app.el("heading").textContent);
+    assert.equal(app.root.lang,locale);
+    assert.equal(app.root.dir,locale==="ar"?"rtl":"ltr");
+    assert.equal(app.el("storyLanguage").options.length,10);
+    assert(app.el("handoff").hidden);
+    assert.equal(app.el("prompt").textContent,"");
+  }
+  assert.equal(titles.size,10);
+  assert.equal(setup("?lang=unsupported").root.lang,"en");
+  const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
+  assert.match(el("back").href,/lang=tr.*BRG-0007/);
+  el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
+  assert(el("handoff").hidden);
+  const original="Birinci satır.\n\n<img src=x onerror=alert(1)>\nÇîrok.";
+  el("storyLanguage").value="ku";el("storyLanguage").hooks.change();
+  el("storyBody").value=original;el("storyBody").hooks.input();
+  assert.equal(el("handoff").hidden,false);
+  assert.equal(el("previewBody").textContent,original);
+  assert.equal(el("previewBody").children.length,0);
+  const p=el("prompt").textContent;
+  const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
+  assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original});
+  assert.match(p,/only after the author explicitly confirms/i);
+  for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
+  assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
+  await el("copyGuide").hooks.click();
+  assert.equal(copies.pop(),p);
+  const again=setup("?lang=tr",storage);
+  assert.equal(again.el("storyBody").value,original);
+  assert.equal(again.el("storyLanguage").value,"ku");
+  again.el("clearDraft").hooks.click();
+  assert.equal(storage.size,0);
+  assert(again.el("handoff").hidden);
+  const failure=setup("?lang=en",new Map(),true);
+  failure.el("storyTitle").value="Local title";failure.el("storyTitle").hooks.input();
+  assert.match(failure.el("status").textContent,/storage is unavailable/);
+  assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
+  assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
+  console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
+})().catch(error=>{console.error(error);process.exitCode=1;});
