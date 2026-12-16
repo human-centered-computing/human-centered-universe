@@ -7,7 +7,12 @@ const book=fs.readFileSync(root+'first-vibration-book.html','utf8');
 const intro=fs.readFileSync(root+'assets/first-vibration-intro.v1.js','utf8');
 const chunk=app.slice(app.indexOf('const bookAnchors='),app.indexOf('function setStory'));
 const url=vm.runInNewContext(chunk+'\nreadingBookUrl',{URL,location:{href:'https://example.invalid/human-centered-universe/?mode=read'}});
-for(const lang of ['en','tr','de','ar','ku','es','ja','zh-CN']){
+const usesBook=vm.runInNewContext(chunk+'\nusesBook',{bookLocales:new Set()});
+for(const lang of ['fr','ru']){
+  assert(usesBook('BRG-0002',lang));
+  assert(!usesBook('HUM-0009',lang));
+}
+for(const lang of ['en','tr','de','ar','ku','es','ja','zh-CN','fr','ru']){
   const main=new URL(url('BRG-0002',lang,{page:'11'}));
   assert.equal(main.pathname,'/human-centered-universe/first-vibration-book.html');
   assert.equal(main.searchParams.get('lang'),lang);
@@ -26,7 +31,7 @@ assert(app.includes('params.get("intro")!=="1"&&!bookView'));
 assert(book.includes("searchParams.set('bookView','1')"));
 assert(book.includes('settings:9,story:10'));
 assert(intro.includes('closeIntro({reload:true});'));
-console.log('Book route matrix passed: eight languages, folio, chapter, choice, and intro handoff.');
+console.log('Book route matrix passed: ten origin languages, folio, chapter, choice, and intro handoff.');
 
 // Initial paint must not expose a second application toolbar on the cover or in a book leaf.
 const index=fs.readFileSync(root+'index.html','utf8');
@@ -74,7 +79,7 @@ function actions({locale='tr',story='BRG-0002',frame=true,approved=true}={}){
  const record={readIds:new Set([story,'HUM-0011']),storyId:story,locale,data:{origin_node:'BRG-0002'},choiceLog:['keep'],observerRaw:{HUMAN:34,LIGHT:33,DARK:33}};
  let saves=0,renders=0;
  const location={href:'https://example.invalid/hcu/?mode=settings&story='+story+'&lang='+locale+'&bookView=1&page=9#old',replace:value=>local.push(value)};
- const world={location,URL,URLSearchParams,state:record,bookView:frame,bookLocales:new Set(['en','tr','de','ar','ku','es','ja','zh-CN']),
+ const world={usesBook:(id,locale)=>world.bookLocales.has(locale)||usesBook(id,locale),location,URL,URLSearchParams,state:record,bookView:frame,bookLocales:new Set(['en','tr','de','ar','ku','es','ja','zh-CN']),
   window:{parent:{location:{replace:value=>parent.push(value)}},confirm:()=>approved,scrollTo(){}},modeButtons:[],
   app:{},t:(key,fallback)=>fallback,document:{getElementById:id=>({addEventListener:(_,cb)=>{callbacks[id]=cb}})},
   saveObserver:()=>{saves++},setUrl(){},render:()=>{renders++},localStorage:{removeItem:key=>removed.push(key)}};
@@ -114,7 +119,7 @@ for(const story of ['BRG-0002','BRG-0012']){
  assert.equal(t.saves(),1);
  assert.equal(t.removed.length,0);
 }
-const fallback=actions({locale:'fr',frame:false});
+const fallback=actions({locale:'fr',story:'HUM-0009',frame:false});
 fallback.callbacks['restart-current-story']();
 assert.equal(fallback.renders(),1);
 assert.equal(fallback.local.length,0);
@@ -154,9 +159,13 @@ swipe(); swipe({type:'mouse'}); swipe({x:10}); swipe({blocked:true}); swipe({can
 assert.deepEqual(moves,[1]);
 console.log('Touch gestures and direct intro-to-book handoff verified.');
 const audioSource=book.slice(book.indexOf('function compiledNarrationUrl('),book.indexOf('function refreshRecording('));
-const compiled=vm.runInNewContext(audioSource+'\ncompiledNarrationUrl',{URL});
+const compiled=vm.runInNewContext(audioSource+'\ncompiledNarrationUrl',{URL,data:{tr:{source_sha256:'current'}}});
 const ghRecording={language:'tr',chapters:[{id:'BRG-0002',file:'./BRG-0002.mp3',engine:'Piper'}]};
 const reader='https://example.invalid/hcu/first-vibration-book.html?lang=tr';
+assert.equal(compiled(ghRecording,'tr',reader),null);
+ghRecording.chapters[0].source_sha256='old';
+assert.equal(compiled(ghRecording,'tr',reader),null);
+ghRecording.chapters[0].source_sha256='current';
 assert.equal(compiled(ghRecording,'tr',reader),'https://example.invalid/hcu/assets/audio/tr/BRG-0002.mp3');
 assert.equal(compiled(ghRecording,'en',reader),null);
 assert.equal(compiled(null,'tr',reader),null);

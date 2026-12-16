@@ -185,10 +185,13 @@ function bookToolUrl(mode){
   return url.href;
 }
 function setMode(mode){
-  if(mode==="read"&&state.storyId&&bookLocales.has(state.locale)&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
+  if(mode==="read"&&state.storyId&&usesBook(state.storyId,state.locale)&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
   if(bookTools.has(mode)&&bookLocales.has(state.locale)&&!bookView){location.assign(bookToolUrl(mode));return;}
   state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
 const bookAnchors=new Set(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"]);
+function usesBook(id,locale){
+  return bookLocales.has(locale)||(id==="BRG-0002"&&["fr","ru"].includes(locale));
+}
 function readingBookUrl(id, locale, {hash="", page=""}={}){
   const url=new URL("./first-vibration-book.html",location.href);
   url.searchParams.set("lang",locale);
@@ -204,7 +207,7 @@ function readingBookUrl(id, locale, {hash="", page=""}={}){
 }
 function setStory(id,{record=true}={}){
   if(!storyById(id)) return;
-  if(!bookView&&bookLocales.has(state.locale)){location.assign(readingBookUrl(id,state.locale));return;}
+  if(!bookView&&usesBook(id,state.locale)){location.assign(readingBookUrl(id,state.locale));return;}
   state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
   if(record) recordPath(id);
   modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
@@ -634,7 +637,7 @@ function renderSettings(){
     </div></section>`;
   document.getElementById("restart-current-story")?.addEventListener("click",()=>{
     state.readIds.delete(state.storyId); saveObserver();
-    if(bookLocales.has(state.locale)){
+    if(usesBook(state.storyId,state.locale)){
       replaceReaderLocation(readingBookUrl(state.storyId,state.locale,{page:"1"}));
       return;
     }
@@ -714,7 +717,7 @@ async function boot(){
     location.replace(bookToolUrl(state.mode));
     return;
   }
-  const useBook=state.mode==="read"&&bookLocales.has(state.locale)&&
+  const useBook=state.mode==="read"&&usesBook(state.storyId,state.locale)&&
     params.get("intro")!=="1"&&!bookView;
   if(useBook){
     location.replace(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
