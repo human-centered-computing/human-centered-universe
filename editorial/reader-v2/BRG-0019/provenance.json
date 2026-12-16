@@ -1,0 +1,36 @@
+{
+  "story_id": "BRG-0019",
+  "edition_variant": "reader-v2",
+  "status": "incomplete_locale_drafts",
+  "scope": "Inactive editorial manuscripts only. No publication, audio, canonical or live book changes.",
+  "original_story_credit": "Murat DELEN",
+  "human_reviewed": false,
+  "translation_human_reviewed": false,
+  "method": "AI-assisted literary translation draft directly from the exact archived Turkish edition.",
+  "translation_source": {
+    "commit": "3315b04d8b8aebd6cdd7b8b4119c998a3fbd7d7b",
+    "path": "editorial/reader-v2/BRG-0019/tr.md",
+    "git_blob": "56cf5ae00098c95e606e2390d8d0048ee98704c0"
+  },
+  "translation_blobs": {
+    "en": "0b0e2f8f79baee5dc189d4f313c0121d3c05cba4"
+  },
+  "coverage": {
+    "complete": [
+      "tr",
+      "en"
+    ],
+    "planned": [
+      "de",
+      "ar",
+      "ku",
+      "es",
+      "ja",
+      "zh-CN",
+      "fr",
+      "ru"
+    ],
+    "markdown_blocks": 115,
+    "separators": 6
+  }
+}
