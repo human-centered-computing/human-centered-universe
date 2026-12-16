@@ -1,0 +1,134 @@
+{
+  "story_id": "LGT-0001",
+  "edition": "reader-v2",
+  "scope": "inactive editorial review only; nothing in the live registry, published reader, prior locales, or audio is changed",
+  "creator": "Murat Delen",
+  "credit_note": "The original story and authorship remain Murat Delen's; these files are AI-assisted editorial and translation drafts, not the creator's original prose or human-reviewed replacements.",
+  "editorial_source": {
+    "locale": "tr",
+    "github_commit": "df38340255530cf1dd146a326a2c947de586c87f",
+    "path": "editorial/reader-v2/LGT-0001/tr.md",
+    "git_blob_sha1": "74bc65e5ffa22c4a68fdc878f090948b5671eb59",
+    "content_sha256": "035b5d1fae2bb273a0c4bcf430f248878d75e160d6c2863920d1a772a38e6556"
+  },
+  "public_pre_rewrite_source": {
+    "github_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "turkish_path": "stories/light/LGT-0001/content/tr.md",
+    "turkish_blob": "6209eb25568ddda701c71b6e3c94001ecf11b567",
+    "english_path": "stories/light/LGT-0001/content/en.md",
+    "english_blob": "1afc9d9b3d78cdd5065f52dae590e3116686ffb0"
+  },
+  "validation_note": "Structural checks on each draft: 23 scenes, one reflection threshold, three numbered questions, one further prompt, and the unresolved final line. Linguistic human review remains pending in all ten languages.",
+  "locales": {
+    "tr": {
+      "git_blob_sha1": "74bc65e5ffa22c4a68fdc878f090948b5671eb59",
+      "content_sha256": "035b5d1fae2bb273a0c4bcf430f248878d75e160d6c2863920d1a772a38e6556",
+      "source_language": "tr",
+      "status": "ai_assisted_editorial_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "en": {
+      "git_blob_sha1": "6375eb4f53ef01f15c39e5e6d26ecde3c301fe24",
+      "content_sha256": "60725991f8dac9e3ba2d9bda3268a57913fffc31b0b6c6b51a2dbbf573be2a0d",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "de": {
+      "git_blob_sha1": "7fb57e4857cfc0eb4be8b429470e7d24e679f8ed",
+      "content_sha256": "5cad60224c977780cb81424cc0707620896bcd2b0e807e9c4198e0248d06d7f9",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "fr": {
+      "git_blob_sha1": "3410a2cabb148184ceaacc2b94cb073d1aa5e78b",
+      "content_sha256": "fbb3b3d47ab724b6f1f7e01dd1fab569b372068e750e008a7c05923788fcc5bf",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "es": {
+      "git_blob_sha1": "0773242d2e53e2677134728173b76860285efea9",
+      "content_sha256": "47a811367149da24d3d8ee4b890f7630efd8836aeda4dac718991c70718c88d0",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "ru": {
+      "git_blob_sha1": "512e0a76c1c944fe7af09e976edacac5c7599688",
+      "content_sha256": "e8781d26414708c20df553df02939926c52cfe130cbd3bc70f1c977a895b5f7d",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "ja": {
+      "git_blob_sha1": "49bb90229b1217268b0d3f9f9b08a8e865b62cff",
+      "content_sha256": "f6452999fede70da55b8fba9344bba804659fc99c03511f1c29dac3440aa103a",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "zh-CN": {
+      "git_blob_sha1": "1d47c73936f7348243dcb206fa7f6af329b60261",
+      "content_sha256": "cab5fd9f6ecbe0a00bea4813c366bd98dd33cb01300a5a97f4d7df5204f12fbc",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "ar": {
+      "git_blob_sha1": "5eb7e243ac05fa431e05f027ad075abad517cf59",
+      "content_sha256": "8ea7c506bb61ae36806e9b6a38d789126dae969c50b62d67c77cc10f27db742d",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    },
+    "ku": {
+      "git_blob_sha1": "145b428fc79b1e6eaf91149f5900a4efe802ef56",
+      "content_sha256": "02fe277d4932aa70d286bf4798b06967b975d442347fa18db83931a87888be4a",
+      "source_language": "tr",
+      "status": "machine_translation_draft",
+      "human_reviewed": false,
+      "scene_count": 23,
+      "numbered_reflection_questions": 3,
+      "additional_final_reflection_question": true,
+      "unresolved_closing_preserved": true
+    }
+  }
+}
