@@ -1,0 +1,16 @@
+{
+  "story_id": "BRG-0016",
+  "edition_variant": "reader-v2",
+  "original_story_author": "Murat DELEN (as credited in the exact source)",
+  "translations": {
+    "source_commit": "7cd39fcccac054f421c94acf5a8366b044845dc1",
+    "source_path": "editorial/reader-v2/BRG-0016/tr.md",
+    "source_git_blob": "dd6d975284c90c949772359008027615212c3c6e",
+    "status": "unreviewed_ai_translation_drafts",
+    "human_reviewed": false,
+    "locales": [
+      "en"
+    ]
+  },
+  "scope": "Inactive editorial drafts only; no publication, audio or reader metadata changes."
+}
