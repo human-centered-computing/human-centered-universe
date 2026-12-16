@@ -16,7 +16,8 @@
     "en": "0b0e2f8f79baee5dc189d4f313c0121d3c05cba4",
     "de": "c225b78623b7ebae98905693978f25b569ba29b6",
     "fr": "31099747ea3e82383ade8b198c4a4eba125f07e3",
-    "es": "5ca7800fcd915bef66ad7f525dc2454769ab7a33"
+    "es": "5ca7800fcd915bef66ad7f525dc2454769ab7a33",
+    "ru": "b3b5245d09efdb8dc217700d79642d2bf0639fe9"
   },
   "coverage": {
     "complete": [
@@ -24,14 +25,14 @@
       "de",
       "en",
       "es",
-      "fr"
+      "fr",
+      "ru"
     ],
     "planned": [
       "ar",
       "ku",
       "ja",
-      "zh-CN",
-      "ru"
+      "zh-CN"
     ],
     "markdown_blocks": 115,
     "separators": 6
