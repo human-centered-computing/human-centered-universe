@@ -1,0 +1,55 @@
+{
+  "story_id": "HUM-0006",
+  "title": "Bilişsel Uzantı: Bunu Nereden Biliyoruz?",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0006/content/tr.md",
+  "source_blob": "d748dbc04ccbeb0042142f2bbccd98c38d246227",
+  "source_sha256": "c197ce215cad5e13b777e4b1981a9fc583ab0a8ca47033d68a9c31172210b045",
+  "draft_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+  "scene_breaks": 5,
+  "section_headings": 0,
+  "canonical_center_weights": {
+    "HUMAN": 42,
+    "LIGHT": 38,
+    "DARK": 20
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "keep_human_responsibility",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 2,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "demand_explainability",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "investigate_unknown_pattern",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 2,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0005",
+    "BRG-0013",
+    "BRG-0017",
+    "BRG-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed.",
+  "license": "CC-BY-SA-4.0"
+}

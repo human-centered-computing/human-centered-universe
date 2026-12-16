@@ -1,0 +1,58 @@
+{
+  "story_id": "HUM-0011",
+  "title": "İnsan Merkezli Toplumsal Zekâ — Biz Hâlâ İnsan mıyız?",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0011/content/tr.md",
+  "source_blob": "e247074257508874cb1647f3fbb475f7ca5b71a0",
+  "source_sha256": "71389ab155a4c44ed1be1724590310099720b4dde62f049bc56bd99ae486a880",
+  "draft_sha256": "e95b4135a0cf3f107c5022c306b001def4752fa8971750c85b2d190defe86fb2",
+  "scene_breaks": 0,
+  "section_headings": 9,
+  "canonical_center_weights": {
+    "HUMAN": 35,
+    "LIGHT": 31,
+    "DARK": 34
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "human_live_authority",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 3
+      },
+      "connected_story": "COM-0005"
+    },
+    {
+      "key": "light_accountable_collective",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 3
+      },
+      "connected_story": "HUM-0006"
+    },
+    {
+      "key": "dark_new_existence",
+      "effects": {
+        "HUMAN": 5,
+        "LIGHT": 3,
+        "DARK": 10
+      },
+      "connected_story": "BRG-0009"
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0010",
+    "HUM-0006",
+    "BRG-0009",
+    "COM-0005",
+    "BRG-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed."
+}

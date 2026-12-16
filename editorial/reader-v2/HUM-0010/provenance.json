@@ -1,0 +1,57 @@
+{
+  "story_id": "HUM-0010",
+  "title": "İnsan Merkezli Kuantum — Henüz Olmamış Bir Hatıra",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0010/content/tr.md",
+  "source_blob": "4eca8e54d7a944091b58f3d4db1b802d3a08c70b",
+  "source_sha256": "84c7b1611b8fb73d5e60ddaf1faa850e226cfded0a13e0b9cc1ede653d0798a5",
+  "draft_sha256": "9f5f0ebd1970cd6f58f402b4c789a0fc3799a0eee77a4cfd986398faa418d82d",
+  "scene_breaks": 10,
+  "section_headings": 0,
+  "canonical_center_weights": {
+    "HUMAN": 35,
+    "LIGHT": 34,
+    "DARK": 31
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "hear_the_unrecorded_person",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0007"
+    },
+    {
+      "key": "test_the_reviewer",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0009"
+    },
+    {
+      "key": "trace_the_unexplained_connection",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 2,
+        "DARK": 10
+      },
+      "connected_story": "BRG-0002"
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0009",
+    "HUM-0006",
+    "HUM-0007",
+    "BRG-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed."
+}

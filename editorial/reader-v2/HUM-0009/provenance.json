@@ -1,0 +1,56 @@
+{
+  "story_id": "HUM-0009",
+  "title": "Alkış Sustuktan Sonra",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0009/content/tr.md",
+  "source_blob": "f1712e25edd8c25ca6420d58146bf74991dd4cd0",
+  "source_sha256": "f1edc67a4fc3eab6b64b95da546d464e9836b1970cfba3a4dfc3e78b684012f6",
+  "draft_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+  "scene_breaks": 0,
+  "section_headings": 11,
+  "canonical_center_weights": {
+    "HUMAN": 35,
+    "LIGHT": 33,
+    "DARK": 32
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "accept_joy_share_credit",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0008"
+    },
+    {
+      "key": "let_success_be_corrected",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0007"
+    },
+    {
+      "key": "leave_the_fourth_line_open",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 2,
+        "DARK": 10
+      },
+      "connected_story": "BRG-0002"
+    }
+  ],
+  "canonical_link_targets": [
+    "BRG-0002",
+    "HUM-0008",
+    "HUM-0007"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed."
+}

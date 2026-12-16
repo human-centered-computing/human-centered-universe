@@ -1,0 +1,55 @@
+{
+  "story_id": "HUM-0004",
+  "title": "Altıncı Duyu: Kararı İnsan Verir",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0004/content/tr.md",
+  "source_blob": "740483a5f9e7041edf7c1584d73bb22326ffd40b",
+  "source_sha256": "2dc6e784e25bf203be18538c252e072fafe1a393f7d2a9974ec93b47345b9af0",
+  "draft_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+  "scene_breaks": 0,
+  "section_headings": 1,
+  "canonical_center_weights": {
+    "HUMAN": 45,
+    "LIGHT": 40,
+    "DARK": 15
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "keep_final_decision_human",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "demand_explainable_evidence",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "investigate_beyond_five_senses",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 3,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0001",
+    "BRG-0013",
+    "BRG-0017",
+    "BRG-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed.",
+  "license": "CC-BY-SA-4.0"
+}

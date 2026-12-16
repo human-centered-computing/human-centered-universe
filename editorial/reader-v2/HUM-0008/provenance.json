@@ -1,0 +1,53 @@
+{
+  "story_id": "HUM-0008",
+  "title": "On Üçüncü Çentik",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0008/content/tr.md",
+  "source_blob": "205791e80c325a9d2a16708f1e6a028585de8901",
+  "source_sha256": "1a7f2769ea95a7156a38589385f123ac6846bb6cb951ace5f5c814460f4ba0db",
+  "draft_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+  "scene_breaks": 0,
+  "section_headings": 6,
+  "canonical_center_weights": {
+    "HUMAN": 40,
+    "LIGHT": 35,
+    "DARK": 25
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "see_the_person_first",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 2,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "make_the_failure_traceable",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "protect_the_right_not_to_be_measured",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 2,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "BRG-0002",
+    "HUM-0007",
+    "HUM-0004"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed."
+}

@@ -1,0 +1,55 @@
+{
+  "story_id": "HUM-0007",
+  "title": "İnsan Kalmayı Öğrenmek",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0007/content/tr.md",
+  "source_blob": "d7dc68ac1da45518b87e36caba67ddb3b5ab7c04",
+  "source_sha256": "a697165667e2a8512eef96d92f6eea37fbacad2d6e3539061daa48632926646f",
+  "draft_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+  "scene_breaks": 11,
+  "section_headings": 1,
+  "canonical_center_weights": {
+    "HUMAN": 55,
+    "LIGHT": 25,
+    "DARK": 20
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "preserve_meaningful_agency",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 3,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "delegate_when_verifiable",
+      "effects": {
+        "HUMAN": 3,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "redesign_lifelong_learning",
+      "effects": {
+        "HUMAN": 7,
+        "LIGHT": 4,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0006",
+    "HUM-0004",
+    "BRG-0015",
+    "BRG-0017"
+  ],
+  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed.",
+  "license": "CC-BY-SA-4.0"
+}
