@@ -50,6 +50,53 @@
     "BRG-0017",
     "BRG-0002"
   ],
-  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed.",
-  "license": "CC-BY-SA-4.0"
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. No independent review; not canonical publication.",
+  "license": "CC-BY-SA-4.0",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "ae3985bc73284f120fb5dab7ce57b6d4ae81c83534cbe31a09da73a0cdaf4647",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "ea71bb6d416d1cc830585532fbf9703ba9f9d604c4e9d4c142cf3751f1d003fb",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "b614d7759a1261444ea4d7737e49ba0ceac33933d1e500e529834b1b058cb324",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "6367a668bbbad792809d4c3999ce43edf8071988eed6ad5c55d159aafb34a8a7",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "e6b3bf6d5eb0eb32362b0cddbf7730db52f86e1f847ba5db709fa1c33dae39ad",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "cd55709c95136d892aca399e3715810bf38b5d6babdda4f25119df084540c885",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "136d0c25c6444f23a0a153ed19852753e0e5b81323f7d9b4ca6edcfa042bd296",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "db56236785e52c22bcc302dc958b67a15d2378fc2da2603eb7d8b829e2cfdd0e",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "5743afb5e969848f0d793d92804ae1bb07b60f104f6fce86c9d27e5e84332b1a",
+      "sha256": "c7dd871ccb9df7aa4e9e04dc7e13ae8935f7a8b4951f04ae5bab6be979ee2d60",
+      "human_reviewed": false
+    }
+  }
 }
