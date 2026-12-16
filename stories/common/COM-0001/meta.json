@@ -16,55 +16,65 @@
     "relational ethics",
     "contestability and responsibility"
   ],
-  "summary": "Light and Dark make competing claims over safety and freedom. Maran rejects both a fixed midpoint and a third ruling power, redefining the Human Center as a relational decision method that preserves valuable capacities while limiting domination, keeping evidence, consent, responsibility and contestability visible.",
+  "summary": "At the crossing between Light and Dark, you decide what to protect, who bears the cost, and how someone left outside can get a closed door reopened.",
   "translations": {
     "en": {
       "status": "canonical",
-      "human_reviewed": true
+      "human_reviewed": false
     },
     "tr": {
       "status": "reviewed",
-      "human_reviewed": true
+      "human_reviewed": false
     },
     "de": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "es": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "fr": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "it": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "revision": "previous_edition"
     },
     "pt": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "revision": "previous_edition"
     },
     "ru": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "zh-CN": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ja": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ar": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ku": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "hero_image": {
@@ -124,7 +134,7 @@
   "localized": {
     "tr": {
       "title": "Savaş Alanını Eve Çevirin",
-      "summary": "Aydınlık ve Karanlık güvenlik ile özgürlük üzerinden üstünlük kurmaya çalışırken Maran hem sabit orta yolu hem de üçüncü bir egemen gücü reddeder. İnsan Merkezi'ni; değerli kapasiteleri korurken tahakkümü sınırlayan, kanıtı, rızayı, sorumluluğu ve itiraz hakkını görünür tutan ilişkisel bir karar yöntemi olarak yeniden tanımlar.",
+      "summary": "Aydınlık ile Karanlık arasindaki geçitte neyi koruyacağına, bedeli kimin taşıyacağına ve dışarıda kalanin kapanan bir kapıyı nasıl yeniden açtırabileceğine karar veriyorsun.",
       "link_notes": {
         "LGT-0001": "Aydınlık'ın güvenlik, öngörü ve koruma kapasitesi kronolojik bir öncül değil, İnsan Merkezli karar yönteminin girdilerinden biri olarak yankılanır.",
         "DRK-0001": "Karanlık'ın ihtimal, özgürlük ve dönüşüm kapasitesi önce-sonra ilişkisi kurmadan ilişkisel yöntemin diğer girdisi olarak yankılanır.",
@@ -134,16 +144,13 @@
       }
     },
     "de": {
-      "title": "Verwandelt das Schlachtfeld in ein Zuhause",
-      "summary": "Vor Maran erschienen gleichzeitig zwei Welten."
+      "title": "Verwandelt das Schlachtfeld in ein Zuhause"
     },
     "es": {
-      "title": "Convierte el campo de batalla en un hogar",
-      "summary": "Dos mundos aparecieron al mismo tiempo ante Maran."
+      "title": "Convierte el campo de batalla en un hogar"
     },
     "fr": {
-      "title": "Transformez le champ de bataille en foyer",
-      "summary": "Deux mondes apparurent en même temps devant Maran."
+      "title": "Transformez le champ de bataille en foyer"
     },
     "it": {
       "title": "Trasforma il campo di battaglia in una casa",
@@ -154,24 +161,61 @@
       "summary": "Diante de Maran, dois mundos apareceram ao mesmo tempo."
     },
     "ru": {
-      "title": "Преврати поле боя в дом",
-      "summary": "Перед Мараном одновременно появились два мира."
+      "title": "Превратите поле боя в дом"
     },
     "zh-CN": {
-      "title": "把战场变成家",
-      "summary": "Maran 面前同时出现了两个世界。"
+      "title": "把战场变成家"
     },
     "ja": {
-      "title": "戦場を家に変える",
-      "summary": "Maran の前に、二つの世界が同時に現れた。"
+      "title": "戦場を帰る場所に"
     },
     "ar": {
-      "title": "حوّلوا ساحة الحرب إلى بيت",
-      "summary": "ظهر أمام ماران عالمان في الوقت نفسه."
+      "title": "حوّلوا ساحة الحرب إلى بيت"
     },
     "ku": {
-      "title": "Qada Şerê Bike Mal",
-      "summary": "Li ber Maran du cîhan di heman demê de xuya bûn."
+      "title": "Qada Şerê Bike Mal"
     }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led literary adaptation of the original story by Murat Delen; nine literary drafts derive from the exact Turkish working text. No locale of this revision has independent human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "en": "cec59c7432748f90b1feee3f07930d29ea3e446a",
+      "tr": "e726f2721328b0d2df4f20f2d2048485b4e0ae16",
+      "de": "233cd5b6715b5d922e29e21998ff5826e38c7502",
+      "es": "20e37f947482015423772d4b4a9f501a73a1a8f2",
+      "fr": "9588a299cb9a1a9f140c17f71d0991605c802e64",
+      "ru": "f7a69c04956885fbba4a1a8eecd96a984c0ad81e",
+      "zh-CN": "1691b8a6d27d21bc598db308a3d75bcbd8e37838",
+      "ja": "5bc897aea9d65965ae397cd5462a341b80597100",
+      "ar": "2d925abd984306d174427b0ac82a4998cb65c728",
+      "ku": "ab6103731b40467385e5bf029eda87a1c5158adc",
+      "it": "fcc7756f0050ce6d9c44c2371355f0eebb6c042b",
+      "pt": "0f07f39c6b2d78c0a7bead371021f9f6479a34c0"
+    },
+    "draft_turkish_sha256": "209774e809b0ea8c595c68e50ebac97bc7eac721678da25658fe9be5058ff84a",
+    "draft_content_sha256": {
+      "en": "782b0ce160963a97a983c3c1ef2dc654cefe9556c9a9a7ad6be895b246ddf082",
+      "tr": "209774e809b0ea8c595c68e50ebac97bc7eac721678da25658fe9be5058ff84a",
+      "de": "5c5e70d7821921ded87785d93da515fab3b45603c7dd7f40d35cdc92951024ea",
+      "es": "536e0bf3bf61dd20091611a27bffce0cb76d44a22a1d124840672ce04496354f",
+      "fr": "55c7201e710729d7b5e8d278f2a316103a6cc87f33ee90585b8b300071595749",
+      "ru": "c45e575d551b34a3714bd3e1a62388c3488c1a418d060cb10447038febc708d4",
+      "zh-CN": "5abed9e7af0ce1e5b65c066e32b19f91cc6edf89ec67a8a1c97ce00b87f088f4",
+      "ja": "eda2ad5cfae0881d7ff1208828bf9f48fc348d6d5b776984a751b18e82680b48",
+      "ar": "4add74698408341d936d63449826a6a7e89e3c131624e8c66de66e6ec41176dc",
+      "ku": "b998a098d44f16aeb7416de706db0522ab67c94b7aa01fc22fadb5506bea7e29"
+    },
+    "legacy_locales": [
+      "it",
+      "pt"
+    ],
+    "legacy_audio_locales": [
+      "en",
+      "tr"
+    ]
   }
 }
