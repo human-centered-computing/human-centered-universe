@@ -6,7 +6,7 @@ Durum: İnsan incelemesi bekleyen editoryal v2; yayımdaki metin veya çeviri ka
 - Tarihsel kaynak Git blobu: `58faac69e986ae4d7e734189ee3ea10beae23091`.
 - [Bu çalışma için sabitlenen ana dal karşılaştırması](https://github.com/human-centered-computing/human-centered-universe/blob/ccd13ae18312daa50b39a0bab8e920dae27124f0/stories/bridges/BRG-0005/content/tr.md): `58faac69e986ae4d7e734189ee3ea10beae23091`. Aynı özgün Türkçe blob.
 
-## Translation drafts (8/10, including Turkish)
+## Translation drafts (10/10, including Turkish)
 
 The Turkish draft is the source for this specific editorial revision (SHA-256 above). The versions below are machine-assisted proposals, not human-reviewed translations or the live story. They preserve the source's 22 blocks and require linguistic/semantic review before promotion. No modification of the canonical story, audio, observer choices, or deployed reader is implied.
 
@@ -19,3 +19,5 @@ The Turkish draft is the source for this specific editorial revision (SHA-256 ab
 | zh-CN | [zh-CN](zh-CN.md) | `83463167fb6f84bf2c7331cb79fcca8148a427a8cba5499abe56b7fb83a52b36` |
 | fr | [fr](fr.md) | `4ea7f4f96763018f69c2c63079b05f5a0116dee75d34b901d6f57c076f3626fe` |
 | ru | [ru](ru.md) | `a2f55cca80d022f4a44e1b8d987e37b5ab04200461ff78ca6610d588f8500380` |
+| ar | [ar](ar.md) | `941c653f4b1517aefab496da960f0d09e26d43b506cb8b9b043ea71dd2ff1b4e` |
+| ku | [ku](ku.md) | `0069e5be79ef2b2144585c7ba406ee36e06d029052bbf8d9ff6598a211be060e` |
