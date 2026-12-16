@@ -26,7 +26,7 @@ for lang in policy['active_reader_languages']:
     page.append(b);count+=n
   if page: pages.append(page)
   assert [b for p in pages for b in p]==blocks
-  data[lang]={'status':meta['translations'][lang]['status'],'source_sha256':hashlib.sha256(source.encode()).hexdigest(),
+  data[lang]={'authors':registry['BRG-0002'].get('authors',[]),'status':meta['translations'][lang]['status'],'source_sha256':hashlib.sha256(source.encode()).hexdigest(),
    'title':title.lstrip('# '),'pages':pages,
    'choices':[{'label':c['labels'].get(lang,c['labels']['en']),'effects':c['effects'],'target':c['branch']['target'],'title':c['branch']['heading'].get(lang,c['branch']['heading']['en']),'outcome':c['branch']['outcome'].get(lang,c['branch']['outcome']['en']),'cta':c['branch']['cta'].get(lang,c['branch']['cta']['en'])} for c in meta['observer_choices']],
    'links':[{'target':l['target'],'label':linked_title(l['target'],lang),'type':l['type'],'note':meta['localized'][lang].get('link_notes',{}).get(l['target'],l['note'])} for l in meta['links']],

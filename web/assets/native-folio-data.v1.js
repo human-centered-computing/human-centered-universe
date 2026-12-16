@@ -1,6 +1,14 @@
 /* Pure adapter: one exact story and language, no HTML execution or silent fallback. */
 (() => {
   const STORY_ID=/^[A-Z]{3}-[0-9]{4}$/;
+  function coverAuthor(authors) {
+    const names=(Array.isArray(authors)?authors:[])
+      .filter(author=>typeof author?.github==="string"&&author.github.trim()&&Array.isArray(author.roles)&&author.roles.includes("original-author"))
+      .map(author=>author.github.trim().toLowerCase()==="muratdelen"?"Murat DELEN":
+        typeof author.name==="string"?author.name.trim():"")
+      .filter(Boolean);
+    return [...new Set(names)].join(", ");
+  }
   function select(registry, id, locale) {
     if (!STORY_ID.test(id) || !registry.active_reader_languages?.includes(locale)) return null;
     const story=registry.stories?.find(item=>item.id===id);
@@ -29,11 +37,11 @@
       name:item.name,url:item.github_url,description:item.description?.[locale]||""
     }));
     return {
-      id, locale, title, pages:[blocks], artPath,
+      id, locale, title, pages:[blocks], artPath, authors:story.authors,
       status:story.translations?.[locale]?.status,
       choices:[], notes, sources, incoming:[], editorial_echoes:[], links, projects,
       provenance:story.source_language,
     };
   }
-  window.HCUNativeFolioData={select};
+  window.HCUNativeFolioData={select,coverAuthor};
 })();

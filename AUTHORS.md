@@ -35,6 +35,10 @@ A person may be credited as an author when they make a substantial original crea
 
 Translation, editing, software development, review, illustration, narration, research, cultural review, and other contributions are important but may be recorded primarily in `CONTRIBUTORS.md` unless the contribution also qualifies as authorship.
 
+## Story cover bylines
+
+When creating a story, record each original creator in [the story authorship registry](stories/authorship.json) with the verified GitHub login, the creator-approved public profile name, and the `original-author` role. Keep that creation credit when an editor or translator updates the story. The reader uses the recorded public name, not commit authors or a live GitHub lookup. The account `muratdelen` has the approved cover form **Murat DELEN**. If no creator is recorded, the cover omits the byline.
+
 ## Attribution principles
 
 Authorship and contribution credit should be:
