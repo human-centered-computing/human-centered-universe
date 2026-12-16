@@ -130,7 +130,7 @@ Navbera wan nêzîkî hev bû.
 
 Kenji birûyên xwe teng kir.
 
-“Çavkaniya wê tune.”
+“Ez nikarim çavkaniya wê bibînim.”
 
 Elena got: “Çi wate?”
 
@@ -464,9 +464,9 @@ Aroha li tarîtiyê nihêrî.
 
 “Di xewnê de jimar tune bû. Lê dema şiyar bûm min dizanî.”
 
-Kenji amûra tomarkirinê vekir.
+Kenji amûra tomarkirinê vekir. Kawa hat ser masê û bi perçeyekî qumaşî kefa destê xwe ya şil zuwa kir. Got ku li gorî saeta wî ji mêj ve ji çaran û bîst deqeyan derbas bûye. Wê gavê kesî nedizanî ka kîjan saet rast e.
 
-Di 04:17 de sê lêdan hatibûn tomarkirin.
+Li gorî saeta amûrê bi xwe, di saet 04:17 de sê lêdan hatibûn tomarkirin.
 
 Bi navberên heman.
 
@@ -518,13 +518,11 @@ Elena dane yên ku salan berhev kiribû bi çavek din xwend. Fikirî dîtin ne t
 
 Amara dema vegeriya bernameya lêkolînê guherand. Êdî tenê mêjiyê takekesî lêkolîn nekir; dest pê kir şablonên hemdem ên tirs, şîn û hevgirtinê di navbera mirovan de jî lêkolîn bike.
 
-Kenji sê lêdan neşoşt.
+Kenji tomarên sê lêdanan jê nebirin.
 
-Di foldera “xeletiya pîvanê” de jî nehişt.
+Wan neavêt peldanka “xeletiya pîvanê” jî.
 
-Tenê navê dosyayê kir:
-
-**0417**
+Wî navê dosyeyê kir **0417**. Li binê wê du rêz nivîsîn. Dema ku amûrê nîşan dabû. Lerza ku digotin di hewşê de hîs kiribûn. Ya pêşîn ji dosyeyê, ya duyemîn ji gotinên Amara nivîsandibû. Tenê ji ber ku her du li kêleka hev bûn, nedihat wê wateyê ku ew heman tişt bûn.
 
 Lucía dest pê kir ji herêmên cuda yên cîhanê tomarên xewnên anonîm berhev bike.
 
@@ -672,7 +670,7 @@ Ji nav tarîtiyê pirsek dawî bilind bû:
 
 Maran şiyar bû.
 
-Vê carê li saetê nenihêrî.
+Vê carê li saetê nenihêrî. Derket hewşê. Kevirê ku Kawa di bin masê de asê kiribû dîsa sist bûbû. Maran xwar bû û kevir dîsa ber bi cihê wî ve dehf da. Kawa ji derî derket û qedehek danî ser masê. Vê carê mase neleqiya.
 
 ---
 
