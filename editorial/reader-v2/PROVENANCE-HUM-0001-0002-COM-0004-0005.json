@@ -1,0 +1,245 @@
+{
+  "scope": "Inactive Turkish reader-protagonist candidates only; human editorial review and exact revision approval pending. Not canonical or deployed.",
+  "canonical_base_commit": "d7a9a36a1f713e9c609433ed4ab7694affd0d3d2",
+  "note": "No author/creator name newly asserted. Legacy sources, content flags, interactions and score metadata remain unchanged. All scenes are fiction and not evidence of actual outcomes.",
+  "drafts": [
+    {
+      "id": "HUM-0001",
+      "file": "HUM-0001/tr.md",
+      "sha256": "7eb95f647437ec8cd9fc384522276e84b59727d7fa1621913cec094ecff58c6a",
+      "word_count": 1024,
+      "story_id": "HUM-0001",
+      "title": "Tapetum Sentinel: Gecede Açılan Göz",
+      "source_canonical_locale": "en",
+      "adapted_from_locale": "tr",
+      "canonical_tr_human_reviewed": true,
+      "authorship": "No named creator asserted: no author/creator entry exists in canonical story metadata.",
+      "source_artifacts": {
+        "reviewed_turkish": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0001/content/tr.md",
+          "git_blob": "5264b987c36f0f98bf9dec7b7ed00047771fd7c7"
+        },
+        "metadata": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0001/meta.json",
+          "git_blob": "0c0f7df35deb10bd9154092b5eb3f5c3842a7508"
+        },
+        "analysis": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0001/analysis.json",
+          "git_blob": "6afcc908f5bffb37e3aa1abe2334242980bdd445"
+        }
+      },
+      "unchanged_center_weights": {
+        "HUMAN": 35,
+        "LIGHT": 34,
+        "DARK": 31
+      },
+      "unchanged_choice_effects": [
+        {
+          "id": "keep_human_judgment",
+          "label_tr": "Kritik değerlendirmeyi insan operatörde tut.",
+          "effects": {
+            "HUMAN": 10,
+            "LIGHT": 4,
+            "DARK": 3
+          }
+        },
+        {
+          "id": "demand_verification",
+          "label_tr": "Bir tespiti kabul etmeden önce ham ve iyileştirilmiş görüntünün doğrulanmasını iste.",
+          "effects": {
+            "HUMAN": 4,
+            "LIGHT": 10,
+            "DARK": 2
+          }
+        },
+        {
+          "id": "investigate_uncertainty",
+          "label_tr": "Belirsiz sinyali elemek yerine araştır.",
+          "effects": {
+            "HUMAN": 4,
+            "LIGHT": 3,
+            "DARK": 10
+          }
+        }
+      ],
+      "story_arc": [
+        "Night blackout; raw versus enhanced visual",
+        "Light: quality gate and retain raw data",
+        "Dark: doubtful silhouette, differing profiles, express uncertainty",
+        "Human: 7-B recheck, rescue team and child, headlights not a fire",
+        "Board autonomy boundary",
+        "Other domains and final repeated question"
+      ],
+      "review_required": [
+        "Human source/derivative selection",
+        "Separate review of changes to structure and reader agency; no claim of live tests",
+        "Any later localization, audio regeneration, publication and mounting consent handled separately"
+      ]
+    },
+    {
+      "id": "HUM-0002",
+      "file": "HUM-0002/tr.md",
+      "sha256": "e721fdab5672efdd3397ea770cdfc9f5c6581893ac0c271a29a4934da018ff15",
+      "word_count": 1041,
+      "story_id": "HUM-0002",
+      "title": "İnsan Merkezli Avukat Sistemi: Kararı Kim Verecek?",
+      "source_canonical_locale": "en",
+      "adapted_from_locale": "tr",
+      "canonical_tr_human_reviewed": true,
+      "authorship": "No named creator asserted: no author/creator entry exists in canonical story metadata.",
+      "source_artifacts": {
+        "reviewed_turkish": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0002/content/tr.md",
+          "git_blob": "3e23b0d6752b3ef345942fb328aee1364323cc50"
+        },
+        "metadata": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0002/meta.json",
+          "git_blob": "5c5f1c535a91bea0224f36750f2815ec7c06e99d"
+        },
+        "analysis": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/human/HUM-0002/analysis.json",
+          "git_blob": "9ee95c1302d1e8ca8d86c6e95351c87cd927101d"
+        }
+      },
+      "unchanged_center_weights": {
+        "HUMAN": 42,
+        "LIGHT": 35,
+        "DARK": 23
+      },
+      "unchanged_choice_effects": [
+        {
+          "id": "retain_professional_responsibility",
+          "label_tr": "Nihai hukuki değerlendirme ve sorumluluğu avukatta tut.",
+          "effects": {
+            "HUMAN": 10,
+            "LIGHT": 4,
+            "DARK": 2
+          }
+        },
+        {
+          "id": "verify_every_source",
+          "label_tr": "Kullanımdan önce her hukuki kaynak ve içtihadın doğrulanmasını iste.",
+          "effects": {
+            "HUMAN": 4,
+            "LIGHT": 10,
+            "DARK": 2
+          }
+        },
+        {
+          "id": "explore_contradictions",
+          "label_tr": "Strateji seçmeden önce çelişkileri ve alternatif yorumları araştır.",
+          "effects": {
+            "HUMAN": 4,
+            "LIGHT": 3,
+            "DARK": 10
+          }
+        }
+      ],
+      "story_arc": [
+        "Late night before hearing; contradictory witness statements",
+        "Light: chronology, legal questions, absent verified source",
+        "Dark: three broad strategies and costly volume of alternatives",
+        "Human: client’s account, explained evidence, confidentiality and authority",
+        "Review: ‘applicable’ does not mean aligned with client’s story",
+        "Ayşe retains final decision; AI acknowledges no responsibility"
+      ],
+      "review_required": [
+        "Human source/derivative selection",
+        "Separate review of changes to structure and reader agency; no claim of live tests",
+        "Any later localization, audio regeneration, publication and mounting consent handled separately"
+      ]
+    },
+    {
+      "id": "COM-0004",
+      "file": "COM-0004/tr.md",
+      "sha256": "cf6e9e114a1e17aae686ccf8b2581db3c220347de605f36617e9b4f3141ac6b7",
+      "word_count": 881,
+      "title": "Açık Ağın Mimarları",
+      "source_canonical_locale": "en",
+      "adapted_from_locale": "tr",
+      "prior_locale_status": {
+        "status": "reviewed",
+        "human_reviewed": true
+      },
+      "source_artifacts": {
+        "reviewed_turkish": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0004/content/tr.md",
+          "git_blob": "f269e0afdbf689cb92d8d1a458fbd30fd978aae2"
+        },
+        "metadata": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0004/meta.json",
+          "git_blob": "778e3d566e30230cfa1ba115510b81b4a7e5aeef"
+        },
+        "analysis": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0004/analysis.json",
+          "git_blob": "d65db137f40a046fa5a0a4e0e8668965c5326890"
+        }
+      },
+      "frozen_editorial_center_weights": {
+        "HUMAN": 55,
+        "LIGHT": 25,
+        "DARK": 20
+      },
+      "unmodified_reader_interaction": {
+        "key": "network_architect",
+        "threshold": "⧉",
+        "type": "textarea",
+        "world_seed": true,
+        "label_tr": "Ağın Mimarı",
+        "prompt_tr": "Gerçek bir problem etrafında kendinizi kalıcı merkeze koymadan bir ağ kurun.",
+        "placeholder_tr": "Problemi kim yaşıyor, kim biliyor, kim etkileniyor, kim katkı sunuyor, kim itiraz edebilir?"
+      },
+      "coverage": [
+        "Five worlds: midwife/consent, farmers/local knowledge, Lejla court/score, Ayo child/radio, Rojin musician/meaning",
+        "Distributed relation vs central command/isolation; failures and contributorship preserved",
+        "Right not to share, contextual adaptation, replaceable architect, next boundary question; reader threshold"
+      ]
+    },
+    {
+      "id": "COM-0005",
+      "file": "COM-0005/tr.md",
+      "sha256": "d8b114f139f943f2faf806a32db3926b98cd356068a65c393c6776c641bf230f",
+      "word_count": 1079,
+      "title": "İnsan Hiçbir Sistemin Hammaddesi Değildir",
+      "source_canonical_locale": "en",
+      "adapted_from_locale": "tr",
+      "prior_locale_status": {
+        "status": "reviewed",
+        "human_reviewed": true
+      },
+      "source_artifacts": {
+        "reviewed_turkish": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0005/content/tr.md",
+          "git_blob": "77b40e543d95904148f3dca53ae66cac496ae5c5"
+        },
+        "metadata": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0005/meta.json",
+          "git_blob": "59be701d4bf68c328bf2cc9874c6f6b53a191750"
+        },
+        "analysis": {
+          "url": "https://github.com/human-centered-computing/human-centered-universe/blob/d7a9a36a1f713e9c609433ed4ab7694affd0d3d2/stories/common/COM-0005/analysis.json",
+          "git_blob": "3b567c360d87fcf126be9ccdd8e8f15238f22973"
+        }
+      },
+      "frozen_editorial_center_weights": {
+        "HUMAN": 75,
+        "LIGHT": 15,
+        "DARK": 10
+      },
+      "unmodified_reader_interaction": {
+        "key": "non_negotiable_boundary",
+        "threshold": "◆",
+        "type": "textarea",
+        "world_seed": true,
+        "label_tr": "Değişmemesi Gereken",
+        "prompt_tr": "Verimlilik artsa bile bir sistemin aşmaması gereken İnsan Merkezli sınırı belirleyin.",
+        "placeholder_tr": "Ne korunmalı: onur, rıza, itiraz, mahremiyet, hesap verebilirlik, onarım, çoğulluk?"
+      },
+      "coverage": [
+        "Eight cases: labor surveillance, ICU/economic worth, school, welfare error, coerced consent, profiling, housing harm, imposed cultural model",
+        "Protected values distinct from local application; child and language rights, proportionate review, hiring and research consent",
+        "Contest and review as sustaining mechanism; human agency not supremacy over nature; reader threshold"
+      ]
+    }
+  ]
+}
