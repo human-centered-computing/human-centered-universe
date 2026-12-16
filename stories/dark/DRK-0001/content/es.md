@@ -1,1188 +1,383 @@
 # La mano a la que te aferras al caer
 
-Cuando Maran abrió los ojos, no había ningún camino frente a él.
+Abres los ojos y no hay camino. Estiras un pie para tantear el suelo. La tierra te sostiene. Das un paso hacia el agua y la orilla aparece donde pisas. Te detienes. El mundo no te apura.
 
-Esta vez no pensó que aquello fuera una carencia.
+Alzas la cabeza: el cielo es azul. Una persona que pasa mira el mismo lugar y dice que es rojo. Otra distingue estrellas a plena luz del día. Enseguida quieres mirar de nuevo para saber quién se equivoca. Pero aquí nadie intenta corregirle el cielo a nadie.
 
-El suelo tomaba forma según el lugar donde pisaba.
+El Centro Oscuro aparece a tu lado.
 
-Si quería subir a una colina, el terreno se elevaba.
+«Te doy la bienvenida».
 
-Si quería acercarse al agua, aparecía una orilla.
+«¿Adónde?».
 
-Si quería permanecer donde estaba, el mundo también esperaba con él.
-
-El cielo no tenía un solo color.
-
-Una persona veía azul.
-
-Otra, rojo.
-
-Otra llevaba las estrellas dentro del día.
-
-Nadie decía a los demás:
-
-«El cielo tiene que ser así.»
-
-El Centro Oscuro apareció junto a Maran.
-
-«Bienvenido.»
-
-«¿A dónde?»
-
-**«Al lugar donde todavía no se ha decidido qué va a ser.»**
+«A un lugar que aún no ha decidido qué será».
 
 ---
 
-Maran miró a su alrededor.
+Oyes un pequeño clic entre las piedras. Una criatura ha trasladado a un diminuto mecanismo la manera de andar del insecto que lleva horas mirando. No sabe cómo llamar a lo que ha hecho; vuelve a probarlo para ver si funciona. Cerca, una mujer cambia una vez más la apariencia de su cuerpo. Un hombre ha dejado el oficio que ejercía desde hace años y no consigue sacar sonidos demasiado hermosos de su instrumento. Nadie le pide a ella que vuelva a su forma anterior. Nadie le quita a él el instrumento.
 
-La gente vivía de maneras diferentes.
+Ayo se agacha junto a la criatura. «Me gusta este lugar».
 
-Una mujer cambió el aspecto de su cuerpo.
+«Porque aquí tu pasado no decide en qué te conviertes», dice la Oscuridad. Luego se vuelve hacia ti. «¿Por qué te ha cambiado la cara?».
 
-Después volvió a cambiarlo.
+«Todavía no me ha cambiado». Por primera vez entiendes que el mundo puede esperar.
 
-Nadie le dijo que regresara a su forma anterior.
-
-Un hombre dejó el trabajo que había hecho durante años.
-
-Se convirtió en músico.
-
-Tocaba mal.
-
-Nadie le dijo:
-
-«No tienes talento para esto.»
-
-Un niño se sentó entre las piedras.
-
-No tenía ningún programa de estudios delante.
-
-Observó un insecto durante horas.
-
-Después, inspirado en sus movimientos, construyó un pequeño mecanismo que nadie había hecho antes.
-
-Ayo sonrió.
-
-«Me gusta este lugar.»
-
-Oscuridad:
-
-«Porque aquí el pasado no decide en qué se convertirá una persona.»
-
-Maran:
-
-«Eso está bien.»
-
-Oscuridad:
-
-«Entonces, ¿por qué ha cambiado tu expresión?»
-
-Maran:
-
-«Todavía no ha cambiado.»
-
-La Oscuridad rió.
-
-«Yo no calculo probabilidades.»
-
-«Si cambia, lo veremos.»
+La Oscuridad se ríe. «No calculo probabilidades. Si cambia, lo veremos».
 
 ---
 
-En una plaza, varias personas construían una estructura.
+Hay un hueco en un muro tan ancho como tus hombros. Te detienes un instante. Entonces se filtra una melodía y pasas. Alguien ha hecho un jardín encima del muro. Otra persona ha abierto este paso, otra ha encontrado un sitio para la música adentro. Ninguna ha visto un plano del edificio entero.
 
-No había arquitecto.
+Luka se hace a un lado para mirar la construcción. «No es eficiente».
 
-No había un plan central.
+«Pero es nueva», dice Ayo.
 
-Una persona levantó una pared.
-
-Otra puso un jardín encima.
-
-Una tercera abrió un paso atravesando la pared.
-
-Una cuarta convirtió la estructura en un espacio musical.
-
-Lo que apareció no era una casa, ni una plaza, ni un teatro.
-
-Era un poco de todo.
-
-Luka observó la estructura durante mucho tiempo.
-
-«No es eficiente.»
-
-Ayo:
-
-«Pero es nueva.»
-
-Luka:
-
-«Que sea nueva no significa que sea buena.»
-
-Ayo:
-
-«Cierto.»
-
-Oscuridad:
-
-«Pero que no siga la vieja regla tampoco significa que sea mala.»
-
-Maran:
-
-«Eso también es cierto.»
+Luka dice que lo nuevo no tiene por qué ser bueno. La Oscuridad recuerda que no ajustarse a una regla vieja tampoco es ser malo. De un lado del muro suenan sus voces; del otro, la música. Al principio pensaste que el agujero debilitaba la pared. Ahora, justo por esa abertura irregular entra el aire. Por un instante te alegras de que nadie haya dibujado todo de antemano.
 
 ---
 
-El sistema no guardaba ningún diseño como forma definitiva.
+Cuando te acercas a una puerta, aparece la primera línea: **Nada está en su forma definitiva.** Luego la segunda: **Ninguna decisión es definitiva.** Aquí se pueden mover las estructuras, abandonar un papel, reabrir una decisión que se había cerrado. Acabas de pasar por un hueco que te ha mostrado cuán útil podía ser eso.
 
-Toda estructura podía modificarse.
+La tercera línea te detiene: **Ninguna promesa es irrevocable.**
 
-Todo papel podía abandonarse.
+«Una vieja promesa puede hacer de alguien un prisionero», dice la Oscuridad.
 
-Toda decisión podía reabrirse.
+«Puede». Sigues con un dedo una veta de la puerta. «Pero si alguien ha construido su vida contando con esa promesa, ¿no debería ser la primera persona en saber que la promesa cambia?».
 
-Sobre una puerta apareció una frase:
+«¿Por qué?».
 
-**NADA ESTÁ EN SU FORMA FINAL.**
-
-A Maran le gustó.
-
-Luego apareció una segunda línea:
-
-**NINGUNA DECISIÓN ES LA DECISIÓN FINAL.**
-
-También le gustó.
-
-Apareció una tercera línea:
-
-**NINGUNA PROMESA ES IRREVERSIBLE.**
-
-Maran se detuvo.
-
-«Aquí puede haber un problema.»
-
-Oscuridad:
-
-«¿Por qué?»
-
-«Poder cambiar es una cosa.»
-
-«Ignorar una promesa que has dado es otra.»
-
-Oscuridad:
-
-«¿Debe una persona ser esclava de una promesa hecha en el pasado?»
-
-«No.»
-
-«Entonces puede cambiarla.»
-
-«Puede.»
-
-Maran:
-
-«Pero también tiene que asumir sus consecuencias.»
+«Porque no solo cambia mi vida».
 
 ---
 
-En el fondo del valle había dos comunidades.
+En el fondo del valle, dos filas de personas llenan sus recipientes en la misma fuente. Cuando el agua abundaba, casi nadie hablaba de cuál de las filas había llegado antes. Al comenzar la sequía, una comunidad encontró una manera nueva de almacenar agua. La otra vio el sistema y montó uno de su lado.
 
-Ambas utilizaban la misma fuente de agua.
+«Lo inventamos nosotros», oyes decir.
 
-Durante mucho tiempo no hubo problemas.
+«El conocimiento no es propiedad de nadie».
 
-Porque había agua en abundancia.
+Las dos frases te suenan familiares. Hace un instante pensabas que, para que hablara una persona, la otra tenía que callar. Ahora te quedas al pie del mecanismo y preguntas: «Si nadie se opusiera a que lo usaran, ¿en qué seguirían sin estar de acuerdo?».
 
-Después comenzó la sequía.
-
-Una comunidad desarrolló un nuevo sistema para almacenar agua.
-
-Personas de la otra comunidad llegaron y copiaron el sistema.
-
-El primer grupo protestó.
-
-«Nosotros lo desarrollamos.»
-
-Los otros respondieron:
-
-«El conocimiento no es propiedad de nadie.»
-
-Maran guardó silencio al oír la frase.
-
-No le era ajena.
-
-Oscuridad:
-
-«¿No estás de acuerdo?»
-
-Maran:
-
-«No tengo ningún problema con compartir el conocimiento.»
-
-«¿Entonces?»
-
-«Sí tengo un problema cuando la contribución se vuelve invisible.»
+Una mujer deja en la tierra el recipiente que acaba de llenar.
 
 ---
 
-Una mujer de la primera comunidad habló.
+«Trabajamos durante años», dice la mujer. «Úsenlo cuanto quieran. Solo no borren de dónde salió».
 
-«Trabajamos durante años.»
+Alguien de la otra fila dice que señalar la fuente es otra forma de poner el propio nombre encima de algo y declararlo suyo.
 
-«Úsenlo todo lo que quieran.»
+La mujer se endereza despacio. «No estoy tocando el recipiente que tienen en las manos. Les pido que no olviden qué hubo en las mías».
 
-«Pero no borren de dónde viene.»
-
-Alguien del segundo grupo dijo:
-
-«Citar la fuente también es otra forma de establecer propiedad.»
-
-La mujer respondió:
-
-«No.»
-
-«No les impido usarlo.»
-
-«Solo digo que no nieguen que hubo trabajo.»
-
-Rojin:
-
-«Recordar no es propiedad.»
-
-La Oscuridad guardó silencio.
+«Recordar no es poseer», dice Rojin. La mujer levanta su recipiente. Esta vez la Oscuridad no responde.
 
 ---
 
-Con el tiempo el problema creció.
+Al ver el siguiente dispositivo, tampoco tú distingues cuál fue primero. La segunda comunidad ha conseguido almacenar mejor el agua. Un tercer grupo ha combinado los cambios y ha montado otro sistema. «Ya no es nuestro», dice el primer grupo. «Nunca fue suyo», dice el segundo.
 
-La segunda comunidad modificó el sistema.
+Tomas una pieza. Nadie sabe decir quién la añadió ni quién probó antes una pieza que no funcionó. En el mundo de la Oscuridad no es obligatorio llevar un registro.
 
-Lo hizo más eficiente.
+«El pasado estrecha el futuro», dice la Oscuridad.
 
-La primera comunidad dijo:
+«A veces», dice Rojin. «Pero si borras todo, tampoco puedes saber quién le debe qué a quién».
 
-«Ya no es nuestro.»
-
-La segunda respondió:
-
-«Nunca lo fue.»
-
-Un tercer grupo reunió todas las modificaciones y creó un nuevo sistema.
-
-¿Quién había hecho qué?
-
-¿Quién había cambiado cada parte?
-
-¿Quién había probado un método fallido y con ello había mostrado el camino a los demás?
-
-Nadie lo sabía.
-
-Porque en el mundo de la Oscuridad registrar no era obligatorio.
-
-Rojin:
-
-«Que algo sea libre no significa que su pasado deba borrarse.»
-
-Oscuridad:
-
-«El pasado limita el futuro.»
-
-Rojin:
-
-«A veces.»
-
-«Pero si borras por completo el pasado, nadie sabrá tampoco quién debe qué a quién.»
+Mientras vuelves a colocar la pieza, intentas imaginar la cara de quien la hizo. No aparece ninguna cara.
 
 ---
 
-El nivel del agua siguió bajando.
+El agua baja un poco más. Una comunidad desvía la corriente hacia su tierra y cierra el paso compartido. Quienes quedan del otro lado recuerdan que aquella agua se utilizaba en común.
 
-Una de las comunidades desvió la fuente hacia su propio territorio.
+«Hemos cancelado el acuerdo», dicen.
 
-Los demás llegaron.
+«¿Por su cuenta?».
 
-«No pueden hacer eso.»
+«Somos libres».
 
-«¿Por qué?»
+El fondo de un recipiente vacío te toca el zapato. No ves quién lo empuja. «No», dices. «Ustedes cerraron la puerta. Quienes se quedaron sin agua están del otro lado».
 
-«Porque el agua es de todos.»
+«Cada cual responde por su terreno».
 
-«Cancelamos el acuerdo común.»
-
-«¿Unilateralmente?»
-
-«Somos libres.»
-
-Maran:
-
-«No.»
-
-La Oscuridad se volvió hacia él.
-
-Maran continuó:
-
-«La palabra que estás usando aquí no es libertad.»
-
-«¿Entonces qué es?»
-
-**«Aceptar también las consecuencias para los demás como parte de tu propio campo de decisión.»**
-
-Oscuridad:
-
-«Cada persona es responsable de su propio ámbito.»
-
-Maran:
-
-«El agua no está solamente en tu ámbito.»
+«Poner el agua detrás de una puerta no quiere decir que antes perteneciera ahí».
 
 ---
 
-Por primera vez el sistema vaciló.
+Por primera vez, el sistema se toma un tiempo. No se abre la puerta ni cambia de rumbo el agua. Solo hay un hueco en la conversación.
 
-Oscuridad:
+«Entonces las cosas que compartimos crean problemas», dice por fin la Oscuridad.
 
-«Entonces las cosas compartidas crean problemas.»
-
-Maran:
-
-«No.»
-
-«Las cosas compartidas crean responsabilidad.»
+Miras el recipiente en el suelo. «Si algo es de todos, lo que yo haga con ello puede afectar a otra persona. Un problema y una responsabilidad no son lo mismo».
 
 ---
 
-En otra zona, las personas podían cambiar de identidad constantemente.
+Al salir del valle, te encuentras con alguien que cada mañana tiene un nombre distinto. Otra persona ha rehecho su cuerpo. Una mujer ha borrado todos los registros antiguos con los que ya no quiere encontrarse.
 
-Una elegía un nombre diferente cada mañana.
+«Aquí nadie es prisionero de su pasado», dice la Oscuridad. Es la primera vez que le oyes esa ligereza en la voz. Para Ayo también importa; se le nota en la cara.
 
-Otra había transformado por completo su cuerpo.
+«¿Y si en el pasado le hizo daño a alguien?», pregunta Rojin.
 
-Una mujer había borrado todos los registros de su pasado.
+«¿Y si dice que ya no es la misma persona?».
 
-Oscuridad:
-
-«Aquí nadie es prisionero de su pasado.»
-
-Ayo:
-
-«Eso es importante.»
-
-Maran:
-
-«Sí.»
-
-Rojin:
-
-«¿Y si en el pasado hizo daño a alguien?»
-
-Oscuridad:
-
-«¿Y si dice que ya no es la misma persona?»
-
-Rojin:
-
-«Es una pregunta seria.»
+Podrías precipitar una respuesta. Rojin espera. Tú también.
 
 ---
 
-Llegó un hombre.
+Hace años, cuando vivía con otro nombre, un hombre recibió de un amigo muchos recursos y no los devolvió. Su antiguo amigo lo encontró después de que cambiara de aspecto, nombre y lugar de residencia. Se quedaron muy cerca. Ninguno se echó atrás.
 
-Años atrás había usado otro nombre.
+«Me debes algo».
 
-Había recibido una gran cantidad de recursos de un amigo y nunca los había devuelto.
+«La persona que conocías ya no existe. He cambiado. ¿Vas a seguir reconociéndome por lo que hice entonces?».
 
-Ahora había cambiado su aspecto, su nombre y el lugar donde vivía.
+Dices que es una buena pregunta. Habría sido fácil negar que él ha cambiado. Pero al mirar a su amigo ves que el peso que lleva sigue en el mismo sitio.
 
-El antiguo amigo lo encontró.
-
-«Me debes algo.»
-
-El hombre respondió:
-
-«La persona que conocías ya no existe.»
-
-«He cambiado.»
-
-«¿Por qué responsabilizas a mi yo actual por lo que hizo mi yo anterior?»
-
-Oscuridad:
-
-«Una pregunta fuerte.»
-
-Maran:
-
-«Sí.»
-
-El hombre:
-
-«¿No tiene una persona derecho a cambiar?»
-
-«Sí.»
-
-«Entonces, ¿por qué me persiguen las viejas promesas?»
-
-Maran:
-
-«Porque cambiar no borra automáticamente la consecuencia que la otra persona vivió.»
+«Tienes derecho a cambiar», dices. «Ese derecho no cambia lo que le ocurrió».
 
 ---
 
-Ayo:
+Ayo dice que no se debería condenar a nadie a seguir siendo quien era. Rojin dice que se puede volver a empezar sin borrar lo que otra persona recuerda. Luka dice que es preciso hablar por separado de cómo cambia una obligación después de un cambio de identidad.
 
-«Una persona no debería vivir en la prisión de su antiguo yo.»
+«Reglas», dice la Oscuridad. «Acaban pareciéndose a la Luz».
 
-Maran:
+Piensas por qué la Luz querría saberlo todo de antemano. Hace un instante tú también querías saber quién tenía razón.
 
-«Por supuesto.»
-
-Rojin:
-
-«Pero el derecho a recrearse no puede convertirse en el derecho a cancelar la memoria de otra persona.»
-
-Luka:
-
-«La identidad puede cambiar.»
-
-«Cómo cambian las obligaciones debe determinarse por separado.»
-
-Oscuridad:
-
-«Reglas.»
-
-Luka:
-
-«Algunas.»
-
-Oscuridad:
-
-«Al final también ustedes se convertirán en Luz.»
-
-Maran:
-
-«No.»
-
-«La Luz quería definirlo todo de antemano.»
-
-«Nosotros no queremos definirlo todo.»
-
-«Solo buscamos el límite en el que la libertad de una persona no pueda borrar por completo el mundo de otra.»
+«No quiero definirlo todo de antemano», dices. «Pero necesitamos encontrar dónde detenernos entre la posibilidad de rehacer la propia vida y la de hacer como si la vida de otro no existiera».
 
 ---
 
-La Oscuridad cambió el cielo.
+La Oscuridad cambia el cielo. Se abren miles de ciudades posibles. En una, todo pertenece a particulares; en otra, no hay propiedad privada. En una se decide por votación; en otra, por sorteo. Hay una ciudad que se puede abandonar en cualquier momento y otra en la que no perdura ninguna institución.
 
-Aparecieron miles de ciudades posibles.
+«¿Cuál es real?», preguntas.
 
-En una no existía propiedad privada.
+«Ninguna. Y todas».
 
-En otra todo era individual.
+Luka no te mira a ti, sino a la Oscuridad. «Son posibilidades construidas por el sistema. No hemos demostrado que existan físicamente a la vez».
 
-En una las decisiones se tomaban por votación.
-
-En otra por sorteo.
-
-En una las personas podían abandonar la comunidad cuando quisieran.
-
-En otra no había instituciones permanentes.
-
-Maran:
-
-«¿Cuál de estas es real?»
-
-Oscuridad:
-
-«Ninguna.»
-
-«Y todas.»
-
-Luka respondió de inmediato:
-
-«No.»
-
-La Oscuridad lo miró.
-
-Luka:
-
-«No son universos cuya existencia física simultánea hayamos demostrado.»
-
-«Son modelos posibles de orden producidos por el sistema.»
-
-Oscuridad:
-
-«¿Cuál es la diferencia?»
-
-«Enorme.»
-
-«Poder imaginar una posibilidad no prueba su realidad física.»
-
-Maran:
-
-«No presentaremos la metáfora como realidad.»
-
-Oscuridad:
-
-«Eso te molesta.»
-
-Maran:
-
-«No.»
-
-«Al contrario.»
-
-«Una posibilidad no necesita haberse hecho real para ser valiosa.»
+En una ciudad del cielo se apagan las luces; las de al lado siguen encendidas. No hay por qué presentar una analogía como realidad. Al mirarla, notas que puede cambiar lo que piensas sin haberse realizado.
 
 ---
 
-Por primera vez, la Oscuridad sonrió.
+La Oscuridad sonríe por primera vez. «Ahora me entiendes. ¿Quién dijo que este mundo no podía ser de otra manera?».
 
-«Ahora me entiendes.»
+Escoges con la vista una ciudad y luego miras otra. Una escuela podría enseñar de otra forma. Una institución podría adquirir una forma nueva. Una persona puede darse otro nombre; una sociedad, cambiar una regla que tuvo por cierta durante años.
 
-«Una posibilidad puede mostrar que el mundo actual no es obligatorio.»
+«Ese es mi regalo», dice la Oscuridad.
 
-Maran:
-
-«Sí.»
-
-«Una institución puede construirse de otra manera.»
-
-«Una escuela puede enseñar de otra manera.»
-
-«Una persona puede redefinirse.»
-
-«Una sociedad puede cambiar una regla antigua.»
-
-Oscuridad:
-
-«Ese es mi regalo.»
-
-Maran:
-
-«Sí.»
-
-«Tu regalo no es solamente la libertad.»
-
-«Es la posibilidad de que las cosas puedan ser de otro modo.»
+«No solo se abre una puerta», dices. «También cambia que nunca antes se te haya ocurrido que aquí pudiera haber una puerta».
 
 ---
 
-Oscuridad:
+«¿Y el precio?».
 
-«¿Y el precio?»
-
-Maran:
-
-«Todavía no lo sé.»
+Aún no quieres apartar la vista del cielo. Al cabo de un rato bajas la cabeza. «No lo sé. Todavía».
 
 ---
 
-En una ciudad, todas las decisiones podían cambiarse.
+En una de las ciudades nadie estaba condenado a un trabajo, una institución o una relación que no quería. Entonces se pusieron a construir un puente. Cientos arrimaron el hombro. Al llegar a la mitad, algunos ingenieros dijeron que ya no querían seguir y se fueron. Nadie los retuvo. Quienes llegaron después cambiaron el dibujo. También acabaron marchándose. El último grupo decidió que no hacía falta un puente y desmanteló media estructura. Meses más tarde ni el puente estaba terminado ni el terreno había vuelto a ser lo que era antes.
 
-La gente podía retirarse de los acuerdos cuando quisiera.
+Te detienes en el borde. Allí hay personas que llevan tiempo esperando cruzar por aquí aunque solo sea una vez. Hace unas horas te gustó la abertura de aquel muro levantado sin plano. Ahora quisieras oír que mañana las piedras seguirán en su sitio, que alguien ha calculado cuánto peso soporta el puente.
 
-Al principio todos estaban contentos.
+«El derecho a salir es necesario», dice Luka.
 
-Nadie quedaba atrapado en una institución.
-
-Nadie permanecía en una relación que no deseaba.
-
-Nadie tenía que ejercer la misma profesión toda su vida.
-
-Después comenzó a construirse un puente.
-
-Cientos de personas contribuyeron.
-
-Cuando el puente estaba a la mitad, parte de los ingenieros se retiró.
-
-«Ya no queremos hacerlo.»
-
-Nadie los obligó.
-
-Llegaron nuevas personas.
-
-Cambiaron el diseño.
-
-Después también se marcharon.
-
-Otro grupo dijo:
-
-«Aquí no hace falta un puente.»
-
-Desmontó la mitad de la estructura.
-
-Meses después, ni el puente estaba terminado ni el terreno podía volver a su estado anterior.
-
-Luka:
-
-«El derecho a salir es necesario.»
-
-Maran:
-
-«Pero quizá también sea necesaria una transferencia al salir.»
-
-Ayo:
-
-«¿Qué quieres decir?»
-
-«Puedes dejar un trabajo.»
-
-«Pero no puedes ignorar por completo lo que ocurrirá después de ti.»
+«Que nadie se quede por la fuerza», dices. «Pero cuando dejas un trabajo debe haber una manera de decir quién lo toma, o de avisar que no se va a terminar».
 
 ---
 
-Oscuridad:
+«Aunque encuentres la manera, vuelves a crear un vínculo», dice la Oscuridad.
 
-«Esa responsabilidad vuelve a crear vínculo.»
+«¿Por qué te asusta tanto un vínculo?», pregunta Ayo.
 
-Ayo:
+«Hace prisionera a la gente».
 
-«Sí.»
+«Algunos sí», dice Ayo, mirando una cuerda que cuelga al borde del puente. «Una cuerda puede estrangularte. Eso no significa que tengas que cortar todas las cuerdas a las que podrías aferrarte al caer».
 
-«¿Por qué te asusta tanto?»
-
-«Porque los vínculos esclavizan a las personas.»
-
-Ayo:
-
-«Algunos sí.»
-
-Oscuridad:
-
-«Entonces es más seguro aflojarlos todos.»
-
-Ayo negó con la cabeza.
-
-«Una cuerda puede estrangularte.»
-
-«Eso no significa que debas cortar todas las cuerdas a las que podrías aferrarte al caer.»
+La punta de la cuerda se mueve una vez con el viento. Nadie cruza.
 
 ---
 
-Al otro lado del valle lloraba un niño pequeño.
+Al otro extremo del valle, Rojin está junto a una criatura que llora. Dice que ya no tiene casa. No se ha derrumbado. Su madre se ha mudado a otro lugar y ha cambiado de casa. Cuando se acerca, dice que en la anterior nunca se sintió en casa.
 
-Rojin se sentó a su lado.
+«Tiene derecho a mudarse», dice Ayo.
 
-«¿Qué pasó?»
+«Pero no me lo dijo», dice la criatura.
 
-«No tenemos casa.»
+Su madre la mira. La Oscuridad pregunta si una persona adulta tiene que obtener permiso de su hija o de su hijo antes de cambiar su propia vida.
 
-«¿Se destruyó?»
-
-«No.»
-
-«Mi madre la cambió.»
-
-La madre del niño se acercó.
-
-«La casa vieja no se sentía como mía.»
-
-«Quería mudarme a otro lugar.»
-
-Ayo:
-
-«Es su derecho.»
-
-La mujer:
-
-«Sí.»
-
-El niño:
-
-«Pero no me lo dijo.»
-
-La mujer guardó silencio.
-
-Oscuridad:
-
-«¿Una persona necesita permiso de su hijo para cambiar su vida?»
-
-Maran:
-
-«El permiso es una cosa.»
-
-«Tener en cuenta a la persona afectada es otra.»
+«No pregunto si tienes que pedir permiso», dices. «Pregunto cuándo se lo cuentas a quien va a afectar tu decisión».
 
 ---
 
-El niño:
+«Me gustaba mi habitación de antes», dice la criatura.
 
-«Me gustaba mi habitación antigua.»
+«A mí no», dice su madre.
 
-La mujer:
+Las dos guardan silencio. La primera frase que se te ocurre es que una tiene que tener razón. No la dices. Estás escuchando a dos personas vinculadas de distinta forma a la misma habitación. Al dejar en su sitio las palabras de ambas, oyes la pregunta que ya estaba ahí:
 
-«A mí no.»
-
-Ambos decían la verdad.
-
-Maran lo vio.
-
-El Centro Humano aquí no consistía en decir a uno de los lados:
-
-«Tú tienes razón.»
-
-La pregunta era:
-
-**Cuando una persona cambia, ¿quién carga con el peso de ese cambio?**
+**Cuando una persona cambia, ¿quién lleva el peso de ese cambio?**
 
 ---
 
-Oscuridad:
+«Si todas las relaciones son así, la libertad no es posible», dice la Oscuridad.
 
-«Si toda relación es así, la libertad es imposible.»
+No sabes si la criatura se mudará. Tampoco puedes decir que la mujer tenga que regresar a la casa de antes. Lo que sabes es que, una vez que alguien habla, ya no puedes hacer como si la otra persona no estuviera ahí.
 
-Maran:
-
-«No.»
-
-«Hace que la libertad sea más difícil.»
-
-«¿Cuál es la diferencia?»
-
-«La libertad fácil solo ve el propio deseo.»
-
-«La libertad humana reconoce que la otra persona también es real.»
+«Sí es posible», dices. «Solo que es más difícil. Ver lo que quiero es fácil. Al aceptar que lo que quiere alguien más también es real, la decisión no termina: empieza».
 
 ---
 
-Un grupo de jóvenes se había reunido alrededor de una gran hoguera.
+Cuando llegas junto a una gran hoguera, unos jóvenes van dejando en el espacio común una canción, un algoritmo, una variedad de semilla, un relato y una estructura. No piden permiso de uso ni dinero. Quienes llegan después adaptan la semilla a otro clima, cambian la canción, mejoran el algoritmo. La estructura cambia de forma; el relato se cuenta en otro idioma.
 
-Cada uno había producido algo distinto.
+Algunas de las personas que los crearon se alegran de que un desconocido pueda hacer algo completamente distinto con su obra. Una, al escuchar la nueva versión de la canción, aparta la cara del fuego. Ya no reconoce lo que hizo.
 
-Una canción.
+«No quieren controlarlo», dice la Oscuridad.
 
-Un algoritmo.
-
-Una variedad de semilla.
-
-Una historia.
-
-Una estructura.
-
-Lo dejaron todo en un espacio común.
-
-Nadie pidió dinero.
-
-Nadie pidió permiso de uso.
-
-Oscuridad:
-
-«¿Ves?»
-
-«Compartir.»
-
-Maran:
-
-«Sí.»
-
-Después llegaron otros.
-
-Cambiaron la canción.
-
-Mejoraron el algoritmo.
-
-Adaptaron la semilla a otro clima.
-
-Contaron la historia en otra lengua.
-
-Rediseñaron la estructura.
-
-Los creadores originales observaron.
-
-Algunos se alegraron.
-
-Otros se entristecieron al ver que su producción se había vuelto casi irreconocible.
-
-Oscuridad:
-
-«No quieren controlarla.»
-
-Maran:
-
-«Control y visibilidad no son lo mismo.»
+«Lo sé», dices. «Pero no controlarlo no significa que su trabajo tenga que desaparecer».
 
 ---
 
-El sistema comenzó a mostrar las contribuciones.
+Esta vez el sistema conserva lo sucedido como una huella. Se ve quién hizo la primera versión, quién la cambió y mejoró, quién encontró el error y quién llevó la obra a otra lengua. En la lista también figura alguien que parece no haber producido nada. Lo que intentó no funcionó, y avisó a los demás. El derecho de uso de cada cual sigue siendo el mismo.
 
-¿Quién había comenzado?
+Rojin lo llama memoria. Luka, posibilidad de verificarlo. Ayo, relación.
 
-¿Quién había desarrollado más?
+«La obra no le pertenece a nadie por sí solo», dices. «Pero eso no obliga a que se pierda el trabajo de alguien».
 
-¿Quién había encontrado un error?
-
-¿Quién lo había llevado a otra lengua?
-
-¿Quién había probado un método fallido y advertido a los demás?
-
-Nadie perdió el derecho de uso.
-
-Pero la contribución se volvió visible.
-
-Rojin:
-
-«Esto es memoria.»
-
-Luka:
-
-«Esto es verificabilidad.»
-
-Ayo:
-
-«Esto es relación.»
-
-Maran:
-
-«Y una producción que no pertenece a nadie por sí solo tampoco elimina el trabajo de nadie.»
-
-Oscuridad:
-
-«Eso puedo aceptarlo.»
+La Oscuridad sigue por un rato el rastro. «Esto lo puedo aceptar».
 
 ---
 
-Maran se sorprendió.
+«¿Has aceptado una regla?», preguntas. No se te oculta la sorpresa.
 
-«¿Aceptaste una regla?»
+«No es una prohibición».
 
-«No es una prohibición.»
+«¿Qué es?».
 
-«¿Entonces qué?»
+«Una huella».
 
-«Una huella.»
-
-Rojin sonrió.
-
-«A veces, lo primero que necesita una sociedad es precisamente una huella.»
+Rojin está de pie junto a un intento fallido al que acaban de ponerle nombre. Alza la cabeza y sonríe. A veces lo primero que le pide una persona a una comunidad es que no borre que estuvo allí.
 
 ---
 
-El mundo oscuro volvió a expandirse.
+El mundo oscuro vuelve a ensancharse. Un camino sigue siendo igual de fácil de cambiar, pero es posible ver a quién se le cerrará la entrada de su casa si se cambia. Una persona puede cambiar de nombre, cuerpo o lugar sin que por eso se le borre el daño que causó. Cualquiera puede acceder al conocimiento y la huella de quien lo llevó allí puede quedar. Sigue siendo posible dejar una comunidad. Se puede hablar de las responsabilidades que pasarán a alguien más.
 
-Esta vez surgían caminos distintos.
+«Han estrechado mi mundo», dice la Oscuridad.
 
-Pero los caminos no eran fijos para siempre.
+«Mostramos por dónde pasan los vínculos».
 
-La gente podía cambiarlos.
+«Lo mismo».
 
-Una estructura podía rediseñarse.
-
-Pero quienes vivían dentro no se consideraban invisibles.
-
-Una persona podía cambiar su identidad.
-
-Pero el daño causado a otra no desaparecía por sí solo.
-
-El conocimiento podía utilizarse libremente.
-
-Pero la huella de las contribuciones podía conservarse.
-
-Era posible dejar una comunidad.
-
-Pero se hablaba de cómo transferir una responsabilidad compartida.
-
-Oscuridad:
-
-«Han estrechado mi mundo.»
-
-Maran:
-
-«No.»
-
-«Hicimos visibles las relaciones.»
-
-«Es lo mismo.»
-
-«No lo es.»
+«No». Recuerdas que se hizo un hueco en el muro para abrir un paso. Por esa abertura, el muro ya no era solamente un muro. A orillas del puente, en cambio, habías necesitado justo lo contrario: que una línea se mantuviera en su lugar.
 
 ---
 
-Oscuridad:
+«¿Por qué tiene una persona que pensar en otra?», pregunta la Oscuridad.
 
-«¿Por qué una persona debería tener que pensar en otra?»
+«No porque esté obligada. Cuando ve que no vive sola, también ve adónde pueden llegar sus decisiones».
 
-Maran:
+«¿Y si no quiere?».
 
-«No porque esté obligada.»
+«Puede irse de algunas relaciones. Pero si hiere a alguien y después dice “Ya no quiero esta relación”, la consecuencia de la herida no desaparece».
 
-«Porque no vive sola.»
+«Otra vez un límite».
 
-«¿Y si no quiere?»
-
-«Puede salir de algunas relaciones.»
-
-«¿De algunas?»
-
-«No puedes herir a una persona y borrar el resultado diciendo simplemente: “Ya no quiero esta relación”.»
-
-Oscuridad:
-
-«Otra vez un límite.»
-
-Maran:
-
-«Sí.»
-
-«Pero la función de un límite no es mantenerte donde estás.»
-
-**«Es dejar suficiente espacio para que los demás también puedan moverse.»**
+«Sí», dices. «Pero no para clavarte en tu sitio. Para dejarles a los demás espacio para moverse».
 
 ---
 
-La Oscuridad no respondió durante mucho tiempo.
+La Oscuridad no responde. Justo delante de ti se abre un precipicio. Aunque te inclinas hacia el borde, no ves el fondo.
 
-Después apareció un precipicio ante Maran.
+«Cruza».
 
-No se veía el fondo.
+«¿Cómo?».
 
-«Cruza.»
+«Vuela, si quieres».
 
-Maran:
+«¿Cómo sabes que puedo volar?».
 
-«¿Cómo?»
+«Sin intentarlo, no puedes saberlo».
 
-«Vuela si quieres.»
+Echas el peso hacia delante como antes. Esta vez la tierra no se alza. La piedra cede debajo de tu pie. Mientras caes, oyes la voz de la Oscuridad desde arriba: «Ahora eres libre».
 
-«¿Cómo sabes que puedo volar?»
-
-«No lo sabrás sin intentarlo.»
-
-Maran dio un paso.
-
-La piedra bajo su pie se rompió.
-
-Empezó a caer.
-
-Oscuridad:
-
-«Ahora eres libre.»
-
-Maran gritó mientras caía:
-
-«¡Esto no es libertad!»
-
-Oscuridad:
-
-«¿Por qué?»
-
-«¡Porque que exista una opción no significa que todas sus consecuencias sean algo que yo pueda soportar!»
+«¡Esto no es libertad!». Tu voz golpea algo debajo de ti. «¡Que haya una opción delante de mí no quiere decir que pueda cargar con su consecuencia!».
 
 ---
 
-Una mano agarró su muñeca.
+Una mano se cierra sobre tu muñeca. Levantas la vista y ves a Ayo. Su otra mano está anclada a una roca. Rojin sujeta a Ayo y Luka a Rojin. Más atrás hay personas a las que no les distingues la cara. Una se agarra de otra, que a su vez se agarra de otra.
 
-Ayo.
+Cualquiera de ellas, por sí sola, no podría levantarte. Juntas no te sueltan.
 
-La otra mano de Ayo estaba sujeta a una roca.
+Cuando te tiran para arriba, sigues tendido unos cuantos resuellos. No solo parece haberte quedado en la muñeca la fuerza de una mano apoyada en la roca. Es como si también llevaras el peso de quienes sostienen esa mano. Durante un rato no piensas en el nombre de ningún centro. La piedra debajo de ti está fría. Estás respirando.
 
-Rojin sujetaba a Ayo.
+«Dependías de ellos», te dice la Oscuridad.
 
-Luka sujetaba a Rojin.
+«Sí».
 
-Y detrás de ellos había otras personas desconocidas.
+«Eso te hizo débil».
 
-Una persona.
-
-Otra.
-
-Otra más.
-
-Ninguna tenía por sí sola la fuerza suficiente para levantar a Maran.
-
-Pero el vínculo no se rompió.
-
-Maran fue arrastrado hacia arriba.
-
-Quedó tendido en el suelo.
-
-Sin aliento.
-
-Oscuridad:
-
-«Dependías de ellos.»
-
-Maran:
-
-«Sí.»
-
-Oscuridad:
-
-«Eso te hizo débil.»
-
-Maran se puso de pie.
-
-«No.»
-
-«Saber que podían estar ahí fue también lo que me permitió arriesgarme a caer.»
+Te pones de pie. Aún está caliente el lugar donde agarraron tu muñeca. «No. No pensé que podría hacerlo todo por mi cuenta. Pensé que, si caía, podían estar ahí».
 
 ---
 
-Ayo miró a la Oscuridad.
+Ayo todavía te tiene de la mano. «Dependencia y relación no son lo mismo», dice.
 
-«Dependencia y relación no son lo mismo.»
+«Un vínculo es un vínculo», dice la Oscuridad.
 
-Oscuridad:
+Ayo asiente y te suelta. Ya no estás al borde del precipicio. En aquel espacio vacío nada tira de ti. Luego Ayo vuelve a abrir la palma. Que tú alargues o no la mano solo depende de ti. La alargas y la agarras.
 
-«Un vínculo sigue siendo un vínculo.»
+**«No todos los vínculos son cadenas»**, dice Ayo.
 
-Ayo:
+Miras tu mano durante un rato. Ya sabes qué viene antes de que Ayo lo diga:
 
-«Sí.»
-
-Después soltó la mano de Maran.
-
-«Si quiero, puedo soltar.»
-
-Maran:
-
-«Sí.»
-
-Ayo volvió a extender la mano.
-
-«Y si quiero, puedo sostener.»
-
-Maran tomó su mano.
-
-Ayo se volvió hacia la Oscuridad.
-
-**«Algunos vínculos no son cadenas.»**
-
-Guardó silencio un instante.
-
-**«Algunos son la mano a la que te aferras al caer.»**
+**«Algunos son la mano a la que te aferras al caer».**
 
 ---
 
-La Oscuridad apagó todas las formas del cielo.
+La Oscuridad despeja el cielo de todas sus formas. Pasa mucho tiempo sin que ocurra nada. Luego aparece una sola pregunta:
 
-No dejó ninguna respuesta.
+**¿Qué debo proteger al proteger la libertad?**
 
-Después de un tiempo apareció una sola pregunta:
+Luka habla de dejar un rastro que permita seguir la consecuencia. Rojin habla de la memoria. Ayo, de la relación.
 
-**¿QUÉ DEBO PROTEGER MIENTRAS PROTEJO LA LIBERTAD?**
+Recuerdas el lugar donde tendiste la mano por decisión propia. «El espacio para que los demás también puedan elegir con sus propias manos», dices.
 
-Luka:
+«Eso limita la libertad».
 
-«La trazabilidad de las consecuencias.»
-
-Rojin:
-
-«La memoria.»
-
-Ayo:
-
-«La relación.»
-
-Maran:
-
-«Y el espacio en el que otras personas también puedan seguir siendo libres.»
-
-Oscuridad:
-
-«Eso limita la libertad.»
-
-Maran:
-
-«Sí.»
-
-«No todo límite es opresión.»
-
-«Y no toda ausencia de límites es libertad.»
+«Sí. Pero no todo límite es opresión. La falta de límites tampoco es siempre libertad».
 
 ---
 
-La Oscuridad formó una frase:
+La Oscuridad escribe en el cielo: **Libertad = Posibilidad ilimitada.** Lo borra. Escribe **Libertad = Poder hacer lo que uno quiere.** Borra eso también.
 
-**LIBERTAD = POSIBILIDAD ILIMITADA**
+Conserva un poco más la tercera línea: **Libertad = Poder cambiar.**
 
-Luego la borró.
+«Falta algo», dices.
 
-Segunda frase:
+«¿Qué vas a añadir?».
 
-**LIBERTAD = PODER HACER LO QUE QUIERAS**
+Para encontrar las palabras no miras el cielo sino el fondo del valle: el agua que dejó recipientes vacíos al otro lado de la puerta, el puente a medio desmantelar, la mano sujeta a la roca. Escribes: **Libertad = Poder cambiar + no hacer invisible para los demás la consecuencia.**
 
-También la borró.
+«Muy largo», dice la Oscuridad.
 
-Esperó mucho ante la tercera.
-
-Finalmente:
-
-**LIBERTAD = PODER CAMBIAR**
-
-Maran:
-
-«Incompleto.»
-
-Oscuridad:
-
-«¿Qué añadirías?»
-
-Maran escribió:
-
-**LIBERTAD = PODER CAMBIAR + NO HACER INVISIBLES PARA LOS DEMÁS LAS CONSECUENCIAS DE ESE CAMBIO**
-
-Oscuridad:
-
-«Demasiado largo.»
-
-Ayo rió.
-
-«La vida humana no es tan corta como un eslogan.»
+Ayo se ríe. «Una vida humana no es tan corta como un lema».
 
 ---
 
-El sistema no aceptó la última frase.
+El sistema no acepta tu frase. Tampoco la rechaza. Solo deja una palabra al lado:
 
-Tampoco la rechazó.
+**Por probar.**
 
-Solo registró:
+Miras otra vez el precipicio. Sigue sin haber camino. Detrás se ha acercado una de las personas que los sujetaron hace un momento. Justo cuando va a apoyar el pie en una piedra resbaladiza, se detiene. La Oscuridad guarda silencio. Durante un instante quieres alejarte de ahí cuanto antes; todavía te duele la muñeca.
 
-**SE PROBARÁ.**
+Te agachas. Palpas con el pie la piedra firme. Al oír pasos, Ayo se vuelve un poco hacia ti. Los ojos de la persona desconocida se posan primero en la Oscuridad, luego en el suelo. «Cruza» se te ocurre como el eco de una orden. No lo dices. Dejas tu palma abierta entre los dos. Sabes que esa mano podría arrastrarte hacia atrás también. Aun así, esta vez no tienes que tantear el suelo a solas.
 
-A Maran le pareció suficiente.
-
-Porque la tarea de la Oscuridad no era cerrar todas las cosas.
-
-**Era recordar que, donde algo parece cerrado, puede existir otra posibilidad.**
-
-Pero la tarea humana tampoco era mantener todas las posibilidades abiertas para siempre.
-
-**Cuando se elige una, hay que poder ver la huella que esa elección deja en otras personas.**
+Detrás de ustedes alguien encuentra otra piedra firme. Alguien más deja libre el lugar donde estaba para abrirle espacio a la persona desconocida. Nadie ha pisado donde tú pisaste. Por un instante, aquella mano se mueve hacia la tuya. Todavía no sabes si la extenderá.
 
 ## UMBRAL DE EXPERIENCIA ◐ — EL DERECHO A AFERRARSE
 
-Piense en un ámbito de su vida en el que quiera ser libre:
+Piensa en un lugar donde quieras cambiar, salir o volver a empezar: una relación, un trabajo, una institución, una identidad, un proyecto o una comunidad. Quita una regla en tu imaginación. El primer alivio puede ser tuyo. Espera un poco; mira también a quién le llega la consecuencia.
 
-una relación,
+**1. ¿Qué regla me limita aquí realmente sin necesidad?**
 
-un trabajo,
+**2. Si la quito, ¿quién más cargará con la consecuencia de mi decisión?**
 
-una institución,
+**3. Al proteger mi derecho a cambiar, ¿hago invisible la memoria, el trabajo o la seguridad de alguien más?**
 
-una identidad,
+Distingue la **cadena** que te retiene sin necesidad, el **vínculo** que te protege cuando caes, la **vieja promesa** que ya debe cambiar y la **responsabilidad** cuya consecuencia aún carga otra persona.
 
-un proyecto,
-
-una comunidad.
-
-Pregúntese:
-
-**1. ¿Qué regla aquí me limita realmente de manera innecesaria?**
-
-**2. Si elimino esa regla, ¿quién más cargará con las consecuencias de mi decisión?**
-
-**3. Mientras protejo mi derecho a cambiar, ¿estoy volviendo invisibles la memoria, el trabajo o la seguridad de otra persona?**
-
-Después haga esta distinción:
-
-- Una **cadena** que me retiene innecesariamente
-- Un **vínculo** que me protege cuando caigo
-- Una **vieja promesa** que ya necesita cambiar
-- Una **responsabilidad** cuyas consecuencias todavía lleva otra persona
-
-Porque la libertad centrada en el ser humano no consiste en separar a la persona de sus relaciones.
-
-**Consiste en dejar espacio para cambiar mientras se protege el espacio común en el que los demás también pueden continuar con sus vidas.**
-
-Y a veces lo que hace posible la libertad no es la ausencia de vínculos.
-
-**Es una mano que sabes que puedes soltar y que, cuando haga falta, puedes volver a tomar.**
+Si les das a todas el mismo nombre, deja de estar claro qué cortar, qué anudar de otro modo y qué soltar. Quizá baste con volver a mirar una mano que se extiende hacia ti. Esa mano no tira de ti. Tomarla o no sigue siendo tu decisión.

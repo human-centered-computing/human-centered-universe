@@ -1,954 +1,288 @@
 # Düşerken Tutunduğun El
 
-Maran gözlerini açtığında önünde yol yoktu.
+Gözlerini açtığında önünde yol yoktu. Ayağını uzatıp toprağı yokladın. Toprak tuttu. Suya doğru bir adım attın; kıyı, bastığın yerde belirdi. Durdun. Dünya seni aceleye getirmedi.
 
-Bu kez bunun bir eksiklik olduğunu düşünmedi.
+Başını kaldırdığında gökyüzü maviydi. Yanından geçen biri aynı yere bakıp kırmızı dedi. Bir başkası gündüz ışığında yıldızları seçebiliyordu. Hemen göğe yeniden bakıp hanginizin yanıldığını anlamak istedin. Ama orada kimse göğü başkasına düzeltmeye çalışmıyordu.
 
-Toprak, adım attığı yere göre biçimleniyordu.
-
-Bir tepeye çıkmak isterse yükseliyor.
-
-Suya yaklaşmak isterse kıyı oluşuyor.
-
-Durduğu yerde kalmak isterse dünya da onunla birlikte bekliyordu.
-
-Gökyüzünün tek bir rengi yoktu.
-
-Bir insan mavi görüyordu.
-
-Diğeri kırmızı.
-
-Bir başkası yıldızları gündüzün içinde taşıyordu.
-
-Hiçbiri diğerine:
-
-“Gökyüzü böyle olmak zorunda.”
-
-demiyordu.
-
-Karanlık Merkez Maran’ın yanında belirdi.
+Karanlık Merkez yanı başında belirdi.
 
 “Hoş geldin.”
 
 “Nereye?”
 
-**“Henüz ne olacağına karar verilmemiş yere.”**
+“Henüz ne olacağına karar verilmemiş bir yere.”
 
 ---
 
-Maran çevresine baktı.
+Taşların arasında küçük bir tıkırtı duydun. Bir çocuk, saatlerdir izlediği böceğin yürüyüşünü küçücük bir düzeneğe geçirmişti. Yaptığına ne ad verileceğini bilmiyordu; çalışıp çalışmadığını anlamak için yeniden deniyordu. Yakında bir kadın bedeninin görünüşünü bir kez daha değiştirdi. Yıllardır yaptığı işi bırakan bir adam, elindeki çalgıdan pek güzel sesler çıkaramıyordu. Kimse kadını eski hâline dönmeye çağırmadı. Kimse adamdan çalgısını almadı.
 
-İnsanlar farklı biçimlerde yaşıyordu.
+Ayo çocuğun yanına çömeldi. “Burayı sevdim.”
 
-Bir kadın bedeninin görünüşünü değiştirdi.
+“Çünkü burada neye dönüşeceğine geçmişin karar vermez,” dedi Karanlık. Sonra sana döndü. “Yüzün niye değişti?”
 
-Sonra yeniden değiştirdi.
+“Henüz değişmedi,” dedin. İlk kez, dünyanın bunu bekleyebileceğini anladın.
 
-Kimse ona eski hâline dönmesini söylemedi.
-
-Bir adam yıllardır yaptığı işi bıraktı.
-
-Bir müzisyen oldu.
-
-Kötü çalıyordu.
-
-Kimse:
-
-“Bunun için yeteneğin yok.”
-
-demedi.
-
-Bir çocuk taşların arasına oturdu.
-
-Önünde hiçbir ders programı yoktu.
-
-Bir böceği saatlerce izledi.
-
-Sonra böceğin hareketlerinden esinlenerek daha önce kimsenin yapmadığı küçük bir mekanizma kurdu.
-
-Ayo gülümsedi.
-
-“Burayı sevdim.”
-
-Karanlık:
-
-“Çünkü burada insanın neye dönüşeceğine geçmişi karar vermez.”
-
-Maran:
-
-“Bu iyi.”
-
-Karanlık:
-
-“Öyleyse neden yüzün değişti?”
-
-Maran:
-
-“Henüz değişmedi.”
-
-Karanlık güldü.
-
-“Ben olasılık hesaplamıyorum.”
-
-“Değişirse görürüz.”
+Karanlık güldü. “Ben olasılık hesaplamıyorum. Değişirse görürüz.”
 
 ---
 
-Bir meydanda insanlar yapı inşa ediyordu.
+Bir duvarda omuzların kadar geniş bir delik vardı. Önünde bir an durdun. Sonra içinden bir ezgi sızdı, geçtin. Duvarın üstüne biri bahçe yapmıştı. Bir başkası bu geçidi açmış, bir başkası da içeride müziğe yer bulmuştu. Hiçbiri yapının bütünü için bir çizim görmemişti.
 
-Mimar yoktu.
+Luka köşeye çekilip yapıya baktı. “Verimli değil.”
 
-Merkezi plan yoktu.
+“Ama yeni,” dedi Ayo.
 
-Bir kişi duvar yaptı.
-
-Bir başkası duvarın üzerine bahçe yerleştirdi.
-
-Üçüncüsü duvarı delerek geçit açtı.
-
-Dördüncüsü yapıyı bir müzik alanına çevirdi.
-
-Ortaya çıkan şey ne evdi ne meydan ne de tiyatro.
-
-Hepsinden birazdı.
-
-Luka uzun süre yapıya baktı.
-
-“Verimli değil.”
-
-Ayo:
-
-“Fakat yeni.”
-
-Luka:
-
-“Yeni olması iyi olduğu anlamına gelmez.”
-
-Ayo:
-
-“Doğru.”
-
-Karanlık:
-
-“Fakat eski kurala uymaması kötü olduğu anlamına da gelmez.”
-
-Maran:
-
-“Bu da doğru.”
+Luka yeninin iyi demek olmadığını söyledi. Karanlık eski kurala uymamanın da kötü demek olmadığını hatırlattı. Duvarın bir yanında ikisinin sesi, öbür yanında müzik vardı. Başta deliğin duvarı zayıflattığını düşünmüştün. Şimdi tam o biçimsiz açıklıktan içeri hava giriyordu. Bir an, burayı kimsenin baştan çizmemiş olmasına sevindin.
 
 ---
 
-Sistem hiçbir tasarımı son biçim olarak kaydetmiyordu.
+Bir kapıya yaklaştığında ilk satır belirdi: **Hiçbir şey son hâlinde değildir.** Sonra ikincisi: **Hiçbir karar son karar değildir.** Burada bir yapı yerinden oynatılabiliyor, bir rol bırakılabiliyor, kapanmış karar geri açılabiliyordu. Geçtiğin delik az önce bunun ne kadar işe yarayabildiğini göstermişti.
 
-Her yapı değiştirilebilirdi.
+Üçüncü satır gelince durdun: **Hiçbir söz geri dönülemez değildir.**
 
-Her rol terk edilebilirdi.
+“Eski bir söz insanı tutsak edebilir,” dedi Karanlık.
 
-Her karar yeniden açılabilirdi.
-
-Bir kapının üzerinde şu cümle belirdi:
-
-**HİÇBİR ŞEY SON HÂLİNDE DEĞİLDİR.**
-
-Maran bunu sevdi.
-
-Sonra ikinci satır geldi:
-
-**HİÇBİR KARAR SON KARAR DEĞİLDİR.**
-
-Bunu da sevdi.
-
-Üçüncü satır belirdi:
-
-**HİÇBİR SÖZ GERİ DÖNÜLEMEZ DEĞİLDİR.**
-
-Maran durdu.
-
-“Burada problem çıkabilir.”
-
-Karanlık:
+“Edebilir.” Kapının ahşabındaki çizgiyi parmağınla yokladın. “Ama o sözün üstüne hayatını kuran biri varsa, sözün değiştiğini ilk onun duyması gerekmez mi?”
 
 “Neden?”
 
-“Çünkü değişebilmek başka.”
-
-“Verdiğin sözü yok sayabilmek başka.”
-
-Karanlık:
-
-“Bir insan geçmişte verdiği sözün kölesi mi olmalı?”
-
-“Hayır.”
-
-“Öyleyse değiştirebilir.”
-
-“Değiştirebilir.”
-
-Maran:
-
-“Ama sonuçlarını da taşıması gerekir.”
+“Çünkü değişen yalnız benim hayatım değildir.”
 
 ---
 
-Vadinin aşağısında iki topluluk vardı.
+Vadinin dibinde, iki sıra insan aynı kaynaktan kaplarını dolduruyordu. Su çokken sıraların hangisinin önce geldiği pek konuşulmazdı. Kuraklık başlayınca bir topluluk suyu biriktirmenin yeni bir yolunu bulmuştu. Öteki topluluktan gelenler düzeni görüp kendi taraflarında da kurmuştu.
 
-İkisi de aynı su kaynağını kullanıyordu.
+“Bunu biz geliştirdik,” diyen bir ses duydun.
 
-Uzun süre hiçbir sorun çıkmamıştı.
+“Bilgi kimsenin mülkü değil.”
 
-Çünkü su boldu.
+İki cümle de kulağına tanıdık geldi. Birinin konuşabilmesi için diğerinin susması gerektiğini düşünüyordun az önce. Şimdi düzeneğin başında durup, “Kullanmanıza kimse karşı çıkmasa, geriye anlaşmazlık olarak ne kalır?” diye sordun.
 
-Sonra kuraklık başladı.
-
-Bir topluluk suyu depolamak için yeni bir sistem geliştirdi.
-
-Diğer topluluktan insanlar gelip sistemi kopyaladı.
-
-İlk grup itiraz etti.
-
-“Bunu biz geliştirdik.”
-
-Diğerleri:
-
-“Bilgi kimsenin mülkü değildir.”
-
-Maran bunu duyunca sessiz kaldı.
-
-Cümle ona yabancı değildi.
-
-Karanlık:
-
-“Katılmıyor musun?”
-
-Maran:
-
-“Bilginin paylaşılmasıyla sorunum yok.”
-
-“Öyleyse?”
-
-“Katkının görünmez hâle gelmesiyle var.”
+Bir kadın doldurduğu kabı toprağa bıraktı.
 
 ---
 
-İlk topluluktan bir kadın konuştu.
+“Yıllarca çalıştık,” dedi kadın. “İstediğiniz kadar kullanın. Ama nereden geldiğini silmeyin.”
 
-“Yıllarca çalıştık.”
+Karşı sıradan biri, kaynak belirtmenin de bir şeyin üstüne adını yazıp sahip çıkmak olduğunu söyledi.
 
-“İstediğiniz kadar kullanın.”
+Kadın yavaşça doğruldu. “Sizin elinizdeki kaba dokunmuyorum. Benim elimde neler olduğunu unutmayın, diyorum.”
 
-“Fakat nereden geldiğini silmeyin.”
-
-Diğer gruptan biri:
-
-“Kaynak belirtmek de sahiplik kurmanın başka biçimi.”
-
-Kadın:
-
-“Hayır.”
-
-“Ben kullanmanızı engellemiyorum.”
-
-“Yalnızca emeğin var olduğunu inkâr etmeyin diyorum.”
-
-Rojin:
-
-“Hatırlamak mülkiyet değildir.”
-
-Karanlık sessiz kaldı.
+Rojin, “Hatırlamak mülkiyet değildir,” dedi. Kadın kabını kaldırdı. Karanlık bu kez cevap vermedi.
 
 ---
 
-Bir süre sonra mesele büyüdü.
+Sonraki düzeneği gördüğünde hangisinin ilk olduğunu sen de ayırt edemedin. İkinci topluluk suyu daha iyi depolamayı başarmıştı. Üçüncü bir grup değişiklikleri birleştirip başka bir sistem kurmuştu. “Artık bizim değil,” dedi ilk grup; “Hiçbir zaman sizin değildi,” dedi ikincisi.
 
-İkinci topluluk sistemi değiştirdi.
+Bir parçayı eline aldın. Kimin eklediğini, ondan önce kimin işe yaramayan bir parça denediğini kimse söyleyemedi. Karanlık dünyada kayıt zorunlu değildi.
 
-Daha verimli hâle getirdi.
+“Geçmiş, geleceği daraltır,” dedi Karanlık.
 
-İlk topluluk:
+“Bazen,” dedi Rojin. “Ama hepsini silince, kim kime ne borçlu, onu da bilemiyorsun.”
 
-“Artık bizim değil.”
-
-dedi.
-
-İkinci topluluk:
-
-“Hiçbir zaman sizin değildi.”
-
-dedi.
-
-Üçüncü bir grup bütün değişiklikleri bir araya getirerek yeni bir sistem oluşturdu.
-
-Kim neyi yapmıştı?
-
-Kim hangi parçayı değiştirmişti?
-
-Kim başarısız denemeyi yaparak diğerlerine yol göstermişti?
-
-Kimse bilmiyordu.
-
-Çünkü Karanlık dünyada kayıt zorunlu değildi.
-
-Rojin:
-
-“Bir şeyin özgür olması, geçmişinin silinmesi gerektiği anlamına gelmez.”
-
-Karanlık:
-
-“Geçmiş geleceği sınırlar.”
-
-Rojin:
-
-“Bazen.”
-
-“Ama geçmişi tamamen silersen kimse kime ne borçlu olduğunu da bilemez.”
+Elindeki parçayı yerine koyarken onu yapan kişinin yüzünü hayal etmeye çalıştın. Yüz gelmedi.
 
 ---
 
-Suyun seviyesi daha da düştü.
+Su biraz daha çekildi. Topluluklardan biri akışı kendi toprağına çevirdi, ortak geçidi kapattı. Öte yanda duranlar suyun birlikte kullanıldığını hatırlattı.
 
-Topluluklardan biri kaynağın yönünü kendi alanına çevirdi.
+“Anlaşmayı iptal ettik,” dediler.
 
-Diğerleri geldi.
-
-“Bunu yapamazsınız.”
-
-“Neden?”
-
-“Çünkü su hepimizin.”
-
-“Ortaklık sözleşmesini iptal ettik.”
-
-“Tek taraflı olarak mı?”
+“Tek başınıza mı?”
 
 “Özgürüz.”
 
-Maran:
+Kuru kaplardan birinin dibi ayakkabına değdi. Kimin ittiğini görmedin. “Hayır,” dedin. “Kapıyı siz kapattınız. Susuz kalanlar kapının öte yanında.”
 
-“Hayır.”
+“Her insan kendi alanından sorumlu.”
 
-Karanlık ona döndü.
-
-Maran devam etti:
-
-“Burada kullandığın kelime özgürlük değil.”
-
-“Ne?”
-
-**“Kapıyı sen kapatıyorsun. Susuz kalanlar o kapının öte yanında.”**
-
-Karanlık:
-
-“Her insan kendi alanından sorumludur.”
-
-Maran:
-
-“Su yalnız senin alanında değil.”
+“Suyu bir kapının arkasına alınca su daha önce oraya ait olmuş olmuyor.”
 
 ---
 
-Sistem ilk kez duraksadı.
+Sistem ilk kez bekledi. Ne kapı açıldı ne su yön değiştirdi. Yalnız, konuşmanın içinde bir boşluk oldu.
 
-Karanlık:
+“O hâlde ortak şeyler sorun yaratıyor,” dedi Karanlık sonunda.
 
-“O hâlde ortak şeyler sorun yaratıyor.”
-
-Maran:
-
-“Hayır.”
-
-“Ortak şeyler sorumluluk yaratıyor.”
+Yerde duran kaba baktın. “Ortak olan bir şey varsa, ben ne yaparsam yapayım bir başkasına değebilir. Sorunla sorumluluk aynı şey değil.”
 
 ---
 
-Başka bir alanda insanlar kimliklerini sürekli değiştirebiliyordu.
+Vadiden ayrıldığında her sabah başka adı olan biriyle karşılaştın. Bir başkası bedenini yeniden kurmuştu. Bir kadın artık karşısına çıkmasını istemediği bütün eski kayıtları silmişti.
 
-Bir kişi her sabah farklı bir isim seçiyordu.
+“Burada kimse geçmişinin mahkûmu değil,” dedi Karanlık. Bunu söyleyişinde ilk defa bir hafiflik duydun. Ayo için de önemliydi; yüzünden anladın.
 
-Bir başkası bedenini tamamen değiştirmişti.
-
-Bir kadın geçmişinden kalan bütün kayıtlarını silmişti.
-
-Karanlık:
-
-“Burada kimse geçmişinin mahkûmu değil.”
-
-Ayo:
-
-“Bu önemli.”
-
-Maran:
-
-“Evet.”
-
-Rojin:
-
-“Peki geçmişte birine zarar verdiyse?”
-
-Karanlık:
+“Peki geçmişte birine zarar verdiyse?” diye sordu Rojin.
 
 “Artık aynı insan olmadığını söylüyorsa?”
 
-Rojin:
-
-“Bu soru ciddi.”
+Cevabı aceleye getirebilirdin. Rojin bekledi. Sen de bekledin.
 
 ---
 
-Bir adam geldi.
-
-Yıllar önce başka bir isim kullanmıştı.
-
-Bir arkadaşından büyük miktarda kaynak almış ve geri vermemişti.
-
-Şimdi görünüşünü, ismini ve yaşadığı yeri değiştirmişti.
-
-Eski arkadaşı onu buldu.
+Bir adam, yıllar önce başka bir adla yaşarken bir arkadaşından yüklü miktarda kaynak almış, geri vermemişti. Eski arkadaşı onu görünüşü, adı ve yaşadığı yer değiştikten sonra buldu. İkisi de birbirine iyice yaklaştı; ikisi de geri çekilmedi.
 
 “Bana borcun var.”
 
-Adam:
+“Tanıdığın kişi artık yok. Ben değiştim. Beni hâlâ eskiden yaptığım şeyle mi tanıyacaksın?”
 
-“Senin tanıdığın kişi artık yok.”
+Sorunun iyi bir soru olduğunu söyledin. Adamın değiştiğini inkâr etmek kolay bir yol olurdu. Ama arkadaşına baktığında onun taşıdığı yük de aynı yerdeydi.
 
-“Ben değiştim.”
-
-“Geçmişteki ben yüzünden bugünkü beni neden sorumlu tutuyorsun?”
-
-Karanlık:
-
-“Güçlü bir soru.”
-
-Maran:
-
-“Evet.”
-
-Adam:
-
-“İnsan değişebilme hakkına sahip değil mi?”
-
-“Var.”
-
-“Öyleyse eski sözler neden beni takip ediyor?”
-
-Maran:
-
-“Çünkü değişmek, diğer insanın yaşadığı sonucu otomatik olarak silmez.”
+“Değişme hakkın var,” dedin. “O hak, onun başına geleni değiştirmiş olmuyor.”
 
 ---
 
-Ayo:
+Ayo, insanın eski hâline mahkûm edilmemesi gerektiğini söyledi. Rojin, başkasının hatırladığını silmeden de yeniden başlayabileceğini. Luka, kimliğin değişmesiyle yükümlülüğün nasıl değişeceğinin ayrıca konuşulması gerektiğini.
 
-“İnsan eski hâlinin hapishanesinde yaşamamalı.”
+“Kurallar,” dedi Karanlık. “Sonunda Aydınlık’a benziyorsunuz.”
 
-Maran:
+Aydınlık’ın nasıl olur da her şeyi baştan bilmek isteyebileceğini düşündün. Bir an önce sen de kimin haklı olduğunu bilmek istemiştin.
 
-“Kesinlikle.”
-
-Rojin:
-
-“Ama kendini yeniden yaratma hakkı, başkasının hafızasını iptal etme hakkı olamaz.”
-
-Luka:
-
-“Kimlik değişebilir.”
-
-“Yükümlülüklerin nasıl değişeceği ayrıca belirlenmeli.”
-
-Karanlık:
-
-“Kurallar.”
-
-Luka:
-
-“Bazıları.”
-
-Karanlık:
-
-“Sonunda siz de Aydınlık oluyorsunuz.”
-
-Maran:
-
-“Hayır.”
-
-“Aydınlık her şeyi önceden tanımlamak istiyordu.”
-
-“Biz her şeyi tanımlamak istemiyoruz.”
-
-“Yalnızca bir insanın özgürlüğünün başka bir insanın dünyasını tamamen silemediği sınırı arıyoruz.”
+“Her şeyi önceden tanımlamak istemiyorum,” dedin. “Ama birinin kendi hayatını yeniden kurmasıyla, diğerinin hayatını yok sayması arasında nerede duracağımızı bulmamız gerekiyor.”
 
 ---
 
-Karanlık gökyüzünü değiştirdi.
+Karanlık göğü değiştirdi. Yukarıda binlerce olası şehir açıldı. Birinde her şey kişilerindi; birinde özel mülkiyet yoktu. Birinde oyla, birinde kurayla karar veriliyordu. İnsanların istediği zaman ayrıldığı bir şehir, kalıcı hiçbir kurumun bulunmadığı bir başkası vardı.
 
-Binlerce olası şehir belirdi.
+“Hangisi gerçek?” diye sordun.
 
-Birinde hiç özel mülkiyet yoktu.
+“Hiçbiri. Ve hepsi.”
 
-Birinde her şey bireyseldi.
+Luka sana değil, Karanlık’a baktı. “Bunlar sistemin kurduğu ihtimaller. Aynı anda fiziksel olarak var olduklarını kanıtlamadık.”
 
-Birinde kararlar oyla alınıyordu.
-
-Birinde kura ile.
-
-Birinde insanlar istedikleri anda topluluktan ayrılabiliyordu.
-
-Birinde hiçbir kalıcı kurum bulunmuyordu.
-
-Maran:
-
-“Bunların hangisi gerçek?”
-
-Karanlık:
-
-“Hiçbiri.”
-
-“Ve hepsi.”
-
-Luka hemen:
-
-“Hayır.”
-
-Karanlık ona baktı.
-
-Luka:
-
-“Bunlar fiziksel olarak aynı anda var olduğunu kanıtladığımız evrenler değil.”
-
-“Bunlar sistemin ürettiği olası düzen modelleri.”
-
-Karanlık:
-
-“Fark ne?”
-
-“Çok büyük.”
-
-“Bir ihtimali düşünebilmemiz, onun fiziksel gerçekliğini kanıtlamaz.”
-
-Maran:
-
-“Benzetmeyi gerçeklik diye sunmayacağız.”
-
-Karanlık:
-
-“Bu seni rahatsız ediyor.”
-
-Maran:
-
-“Hayır.”
-
-“Tam tersine.”
-
-“İhtimalin değerli olması için gerçek olmuş olması gerekmiyor.”
+Gökte bir şehrin ışıkları söndü; yanındakiler yanmaya devam etti. Bir benzetmeyi gerçek diye sunmaya gerek yoktu. Ona bakarken, gerçekleşmeden de düşünceni değiştirebildiğini fark ettin.
 
 ---
 
-Karanlık ilk kez gülümsedi.
+Karanlık ilk kez gülümsedi. “Şimdi beni anlıyorsun. Bu dünyanın başka türlü olamayacağını kim söyledi?”
 
-“Şimdi beni anlıyorsun.”
+Şehirlerden birini gözünle seçtin, bir diğerine geçtin. Bir okul çocuklara başka türlü öğretebilir. Bir kurum yeni bir biçim alabilir. Bir insan kendini yeniden adlandırabilir; bir toplum yıllardır doğru sandığı bir kuralı değiştirebilir.
 
-“Bir ihtimal, mevcut dünyanın zorunlu olmadığını gösterebilir.”
+“Armağanım bu,” dedi Karanlık.
 
-Maran:
-
-“Evet.”
-
-“Bir kurum başka türlü kurulabilir.”
-
-“Bir okul başka türlü öğretebilir.”
-
-“Bir insan kendisini yeniden tanımlayabilir.”
-
-“Bir toplum eski bir kuralı değiştirebilir.”
-
-Karanlık:
-
-“İşte benim armağanım bu.”
-
-Maran:
-
-“Evet.”
-
-“Senin armağanın özgürlük değil yalnızca.”
-
-“Başka türlü olabilme ihtimali.”
+“Bir kapının açılması kadar,” dedin, “karşında kapı olabileceğini daha önce hiç düşünmemiş olman da değişiyor.”
 
 ---
-
-Karanlık:
 
 “Peki bedeli?”
 
-Maran:
-
-“Henüz bilmiyorum.”
+Henüz göğü bırakmak istemedin. Bir süre sonra başını eğdin. “Bilmiyorum. Henüz.”
 
 ---
 
-Bir şehirde bütün kararlar değiştirilebilir durumdaydı.
+Şehirlerden birinde insanlar hiç istemedikleri bir işe, kuruma ya da ilişkiye mahkûm değildi. Sonra bir köprü yapmaya başladılar. Yüzlerce kişi el verdi. Yarıya geldiklerinde bazı mühendisler artık devam etmek istemediklerini söyleyip ayrıldı. Kimse onları tutmadı. Gelenler çizimi değiştirdi. Onlar da gitti. Son grup köprünün gereksiz olduğuna karar verip yapının yarısını söktü. Aylar sonra ne köprü bitmişti ne de arazi eski hâline dönmüştü.
 
-İnsanlar istedikleri an anlaşmalardan çekilebiliyordu.
+Kenarında durdun. Buradan karşıya bir kez geçmeyi bekleyenler vardı. Birkaç saat önce, plansız yükselen duvarın açıklığı hoşuna gitmişti. Burada ise taşların yarın da aynı yerde kalacağını, köprünün yükünü birinin hesapladığını duymak istedin.
 
-Başlangıçta herkes mutluydu.
+“Çıkış hakkı gerekli,” dedi Luka.
 
-Kimse bir kuruma hapsolmuyordu.
-
-Kimse istemediği bir ilişkide tutulmuyordu.
-
-Kimse ömür boyu aynı mesleği yapmak zorunda değildi.
-
-Sonra bir köprü yapılmaya başlandı.
-
-Yüzlerce insan katkı verdi.
-
-Köprü yarıya geldiğinde mühendislerin bir kısmı ayrıldı.
-
-“Artık yapmak istemiyoruz.”
-
-Kimse onları zorlamadı.
-
-Yeni insanlar geldi.
-
-Tasarımı değiştirdiler.
-
-Sonra onlar da ayrıldı.
-
-Başka bir grup:
-
-“Burada köprüye gerek yok.”
-
-dedi.
-
-Yapının yarısını söktü.
-
-Aylar sonra ne köprü tamamlanmıştı ne de alan eski hâline dönebilmişti.
-
-Luka:
-
-“Çıkış hakkı gerekli.”
-
-Maran:
-
-“Ama çıkışın devri de gerekli olabilir.”
-
-Ayo:
-
-“Yani?”
-
-“Bir işi bırakabilirsin.”
-
-“Ama senden sonra ne olacağını tamamen yok sayamazsın.”
+“Kimseyi zorla tutmayalım,” dedin. “Ama elindeki işi bırakırken, onu kimin devralacağını veya artık bitmeyeceğini söylemenin bir yolu olmalı.”
 
 ---
 
-Karanlık:
+“Bir yol bulsan da yine bağ kurmuş olursun,” dedi Karanlık.
 
-“Bu sorumluluk yine bağ yaratıyor.”
+Ayo, “Bağdan niye bu kadar korkuyorsun?” diye sordu.
 
-Ayo:
+“İnsanları esir eder.”
 
-“Evet.”
+“Bazısı eder,” dedi Ayo. Köprünün kenarında sarkıp duran bir ipe baktı. “Bir ip seni boğabilir. Bu, düşerken tutunabileceğin bütün ipleri kesmek zorunda olduğun anlamına gelmez.”
 
-“Bundan neden bu kadar korkuyorsun?”
-
-“Çünkü bağlar insanları esir eder.”
-
-Ayo:
-
-“Bazıları eder.”
-
-Karanlık:
-
-“Öyleyse hepsini gevşetmek daha güvenli.”
-
-Ayo başını salladı.
-
-“Bir ipin seni boğması mümkündür.”
-
-“Bu, düşerken tutunabileceğin bütün ipleri kesmen gerektiği anlamına gelmez.”
+İpin ucu rüzgârda bir kez kıpırdadı. Kimse karşıya geçmedi.
 
 ---
 
-Vadinin başka tarafında küçük bir çocuk ağlıyordu.
+Vadinin öbür ucunda Rojin, ağlayan bir çocuğun yanında oturuyordu. Söylediğine göre evleri artık yoktu. Yıkılmamıştı. Annesi başka bir yere taşınmış, evi değiştirmişti. Kadın yanlarına geldiğinde eski evde kendini hiç evinde hissetmediğini söyledi.
 
-Rojin yanına oturdu.
+“Taşınmak sizin hakkınız,” dedi Ayo.
 
-“Ne oldu?”
+“Ama bana söylemedi,” dedi çocuk.
 
-“Evimiz yok.”
+Annesi çocuğa baktı. Karanlık, bir yetişkinin kendi hayatını değiştirmeden önce çocuğundan izin almak zorunda olup olmadığını sordu.
 
-“Yıkıldı mı?”
-
-“Hayır.”
-
-“Annem değiştirdi.”
-
-Çocuğun annesi yaklaştı.
-
-“Eski ev bana ait hissettirmiyordu.”
-
-“Başka bir yere taşınmak istedim.”
-
-Ayo:
-
-“Bu hakkınız.”
-
-Kadın:
-
-“Evet.”
-
-Çocuk:
-
-“Ama bana söylemedi.”
-
-Kadın sustu.
-
-Karanlık:
-
-“Bir insan hayatını değiştirmek için çocuğundan izin almak zorunda mı?”
-
-Maran:
-
-“İzin başka şey.”
-
-“Etkilenen insanı hesaba katmak başka.”
+“İzin isteyip istemeyeceğini sormuyorum,” dedin. “Bu karardan etkilenen birine ne zaman haber verdiğini soruyorum.”
 
 ---
 
-Çocuk:
+Çocuk, “Ben eski odamı seviyordum,” dedi.
 
-“Ben eski odamı seviyordum.”
+Annesi, “Ben sevmiyordum,” dedi.
 
-Kadın:
-
-“Ben sevmiyordum.”
-
-İkisi de doğru söylüyordu.
-
-Maran bunu gördü.
-
-İnsan Merkezi burada taraflardan birine:
-
-“Sen haklısın.”
-
-demek değildi.
-
-Soru şuydu:
+İkisi de sustu. İlk gelen cümle, birinin haklı olması gerektiğiydi. Onu söylemedin. Aynı odaya farklı biçimde bağlanmış iki insanı dinliyordun. İkisinin de sözü yerinde kalınca, orada zaten bulunan soruyu duydun:
 
 **Bir insan değişirken, değişimin yükünü kim taşıyor?**
 
 ---
 
-Karanlık:
+“Her ilişki böyleyse özgürlük mümkün değil,” dedi Karanlık.
 
-“Her ilişki böyleyse özgürlük imkânsız.”
+Çocuğun taşınıp taşınmayacağını bilmiyordun. Annesinin eski eve dönmesi gerektiğini de söyleyemezdin. Bildiğin, biri konuştuğunda ötekinin artık yok sayılamadığıydı.
 
-Maran:
-
-“Hayır.”
-
-“Özgürlüğü daha zor yapıyor.”
-
-“Fark ne?”
-
-“Kolay özgürlük, yalnız kendi isteğini görür.”
-
-“İnsan özgürlüğü başkasının da gerçek olduğunu kabul eder.”
+“Mümkün,” dedin. “Yalnızca eskisinden zor. Benim istediğimi görmek kolay. Bir başkasının isteğinin de gerçek olduğunu kabul edince karar bitmiyor, başlıyor.”
 
 ---
 
-Bir grup genç büyük bir ateşin çevresinde toplanmıştı.
+Büyük bir ateşin yanına geldiğinde gençler ortak alana bir şarkı, bir algoritma, bir tohum türü, bir hikâye ve bir yapı bırakıyordu. Kullanım izni ya da para istemediler. Sonradan gelenler tohumu başka iklime uyarladı, şarkıyı değiştirdi, algoritmayı geliştirdi. Yapının biçimi değişti; hikâye başka bir dilde anlatıldı.
 
-Her biri farklı bir şey üretmişti.
+Kimi üreten, tanımadığı birinin kendi yaptığından bambaşka bir şey çıkarışına sevindi. Biri de şarkının yeni biçimini dinlerken yüzünü ateşten çevirdi. Kendi yaptığını artık tanıyamıyordu.
 
-Bir şarkı.
+“Kontrol etmek istemiyorlar,” dedi Karanlık.
 
-Bir algoritma.
-
-Bir tohum türü.
-
-Bir hikâye.
-
-Bir yapı.
-
-Hepsini ortak alana bıraktılar.
-
-Kimse para istemedi.
-
-Kimse kullanım izni istemedi.
-
-Karanlık:
-
-“Görüyor musun?”
-
-“Paylaşım.”
-
-Maran:
-
-“Evet.”
-
-Bir süre sonra başkaları geldi.
-
-Şarkıyı değiştirdi.
-
-Algoritmayı geliştirdi.
-
-Tohumu başka iklime uyarladı.
-
-Hikâyeyi farklı bir dilde anlattı.
-
-Yapıyı yeniden tasarladı.
-
-İlk üreticiler bunu izledi.
-
-Bazıları sevindi.
-
-Bazıları kendi üretimlerinin tanınmaz hâle geldiğini görünce üzüldü.
-
-Karanlık:
-
-“Kontrol etmek istemiyorlar.”
-
-Maran:
-
-“Kontrol ile görünürlük aynı şey değil.”
+“Biliyorum,” dedin. “Ama kontrol etmemek, emeklerinin görünmemesi demek değil.”
 
 ---
 
-Sistem katkıları göstermeye başladı.
+Sistem bu kez olanları bir iz üzerinde tuttu. İlk yapan, değiştirip geliştiren, hatayı bulan ve başka dile taşıyan görünüyordu. Hiçbir şey üretmemiş gibi duran biri de listede vardı. Denediği şey olmamış, başkalarını uyarmıştı. Kimsenin kullanma hakkı azalmamıştı.
 
-Kim başlatmıştı?
+Rojin buna hafıza dedi. Luka doğrulanabilirlik, Ayo ilişki.
 
-Kim geliştirmişti?
+“İşin kendisi kimsenin tek başına değil,” dedin. “Ama öyle diye kimsenin emeği kaybolmak zorunda değil.”
 
-Kim hata bulmuştu?
-
-Kim başka dile aktarmıştı?
-
-Kim başarısız bir yöntem deneyerek diğerlerini uyarmıştı?
-
-Kimse kullanım hakkını kaybetmedi.
-
-Fakat katkı artık görünüyordu.
-
-Rojin:
-
-“Bu hafıza.”
-
-Luka:
-
-“Bu doğrulanabilirlik.”
-
-Ayo:
-
-“Bu ilişki.”
-
-Maran:
-
-“Ve kimsenin tek başına sahip olmadığı bir üretimin, kimsenin emeğini de yok etmemesi.”
-
-Karanlık:
-
-“Bunu kabul edebilirim.”
+Karanlık bir süre izleri takip etti. “Bunu kabul edebilirim.”
 
 ---
 
-Maran şaşırdı.
-
-“Kurala mı razı oldun?”
+“Kurala mı razı oldun?” diye sordun. Şaşırdığın belliydi.
 
 “Bu bir yasak değil.”
 
-“Ne?”
+“Nedir?”
 
 “İz.”
 
-Rojin gülümsedi.
-
-“Bazen toplumun ihtiyacı olan ilk şey tam da izdir.”
+Rojin, henüz adı yazılmış bir başarısız denemenin başında duruyordu. Başını kaldırıp gülümsedi. Bazen insanın bir topluluktan istediği ilk şey, orada bulunduğunun silinmemesiydi.
 
 ---
 
-Karanlık dünya yeniden genişledi.
+Karanlık dünya yeniden genişledi. Bir yol eskisi kadar kolay değişiyordu ama değişirse evinin önü kapanacak olanlar görülebiliyordu. İnsan adını, bedenini, yerini değiştirebiliyordu; verdiği zarar kendiliğinden silinmiyordu. Bilgiye isteyen el uzatabiliyor, onu oraya getirenlerin izi kalıyordu. Bir topluluktan çıkmak yine mümkündü. Başkasına geçecek sorumluluklar konuşulabiliyordu.
 
-Bu kez farklı yollar oluşuyordu.
+“Dünyamı daralttınız,” dedi Karanlık.
 
-Fakat yollar sonsuza kadar sabit değildi.
+“Bağların nereden geçtiğini gösterdik.”
 
-İnsanlar değiştirebiliyordu.
+“Aynı şey.”
 
-Bir yapı yeniden tasarlanabiliyordu.
-
-Ama içinde yaşayanlar görünmez sayılmıyordu.
-
-Bir insan kimliğini değiştirebiliyordu.
-
-Ama başkasına verdiği zarar kendiliğinden silinmiyordu.
-
-Bir bilgi özgürce kullanılabiliyordu.
-
-Ama katkının izi korunabiliyordu.
-
-Bir topluluktan ayrılmak mümkündü.
-
-Ama ortak bir sorumluluğun nasıl devredileceği konuşuluyordu.
-
-Karanlık:
-
-“Dünyamı daralttınız.”
-
-Maran:
-
-“Hayır.”
-
-“İlişkileri görünür yaptık.”
-
-“Bu aynı şey.”
-
-“Değil.”
+“Değil,” dedin. Bir zamanlar geçidin açılması için duvara bir delik açıldığını anımsadın. O açıklık, duvarın yalnız duvar olarak kalmamasını sağlamıştı. Köprünün kıyısında ise tam tersine, bir çizginin yerinde durmasına ihtiyacın olmuştu.
 
 ---
 
-Karanlık:
+“İnsan neden başkasını düşünmek zorunda olsun?” dedi Karanlık.
 
-“Bir insan neden başkasını düşünmek zorunda olsun?”
-
-Maran:
-
-“Zorunda olduğu için değil.”
-
-“Çünkü yalnız yaşamıyor.”
+“Zorunda olduğu için değil. Yalnız yaşamadığını görünce kararının nerelere gideceğini de görüyor.”
 
 “İstemiyorsa?”
 
-“Bazı ilişkilerden çıkabilir.”
+“Bazı ilişkilerden çıkabilir. Ama birini yaralayıp sonra ‘Artık bu ilişkiyi istemiyorum,’ deyince yaranın sonucu yok olmuyor.”
 
-“Bazılarından?”
+“Yine bir sınır.”
 
-“Bir insanı yaralayıp yalnızca ‘artık bu ilişkiyi istemiyorum’ diyerek sonucu silemez.”
-
-Karanlık:
-
-“Yine sınır.”
-
-Maran:
-
-“Evet.”
-
-“Fakat sınırın görevi seni olduğun yerde tutmak değil.”
-
-**“Başkalarının da hareket edebileceği kadar alan bırakmak.”**
+“Evet,” dedin. “Ama burada seni olduğun yere mıhlamak için değil. Başkalarına da hareket edecek yer bırakmak için.”
 
 ---
 
-Karanlık uzun süre cevap vermedi.
-
-Sonra Maran’ın önünde uçurum oluştu.
-
-Aşağısı görünmüyordu.
+Karanlık yanıt vermedi. Tam önünde bir uçurum açıldı. Yakına eğildiğin hâlde dibini göremedin.
 
 “Geç.”
-
-Maran:
 
 “Nasıl?”
 
@@ -958,243 +292,90 @@ Maran:
 
 “Denemeden bilemezsin.”
 
-Maran bir adım attı.
+Ağırlığını önceki gibi öne verdin. Bu kez toprak yükselmedi. Ayağının altındaki taş koptu. Düşerken yukarıdan Karanlık’ın sesini duydun: “Şimdi özgürsün.”
 
-Ayağının altındaki taş kırıldı.
-
-Düşmeye başladı.
-
-Karanlık:
-
-“Şimdi özgürsün.”
-
-Maran düşerken bağırdı:
-
-“Bu özgürlük değil!”
-
-Karanlık:
-
-“Neden?”
-
-“Çünkü seçenek olması, her seçeneğin taşıyabileceğim bir sonuç olduğu anlamına gelmiyor!”
+“Bu özgürlük değil!” Sesin aşağıda bir yere vurdu. “Önümde bir seçenek var diye onun sonucunu taşıyabileceğim sanılmasın!”
 
 ---
 
-Bir el bileğini tuttu.
+Bileğine bir el kapandı. Gözlerini kaldırınca Ayo’yu gördün. Öteki eli bir kayaya bağlıydı. Rojin Ayo’yu tutuyordu, Luka Rojin’i. Daha geride yüzünü seçemediğin insanlar vardı. Biri bir başkasına, o da bir ötekine tutunmuştu.
 
-Ayo.
+Biri tek başına olsa seni kaldıramazdı. Birlikte bırakmadılar.
 
-Ayo’nun diğer eli bir kayaya bağlıydı.
-
-Rojin Ayo’yu tutuyordu.
-
-Luka Rojin’i.
-
-Ve arkalarında tanımadıkları başka insanlar vardı.
-
-Bir insan.
-
-Bir başkası.
-
-Bir başkası.
-
-Hiçbirinin tek başına Maran’ı kaldıracak gücü yoktu.
-
-Fakat bağ kopmadı.
-
-Maran yukarı çekildi.
-
-Yere uzandı.
-
-Nefes nefeseydi.
-
-Karanlık:
-
-“Onlara bağımlıydın.”
-
-Maran:
+Yukarı çekildiğinde birkaç soluk yere serili kaldın. Bileğinde, kayaya dayanan bir elin gücü değil yalnızca, o eli tutanların ağırlığı da kalmış gibiydi. Bir süre merkezlerin adları aklına gelmedi. Altındaki taş soğuktu. Nefes alıyordun. Karanlık sana, “Onlara bağımlıydın,” dedi.
 
 “Evet.”
-
-Karanlık:
 
 “Bu seni zayıf yaptı.”
 
-Maran ayağa kalktı.
-
-“Hayır.”
-
-“Düşebilmeme izin veren şey de onların orada olabileceğini bilmekti.”
+Ayağa kalktın. Bileğinin tutulduğu yerde hâlâ sıcaklık vardı. “Hayır. Her şeyi tek başıma yapabileceğimi düşünmedim. Düşersem orada olabileceklerini düşündüm.”
 
 ---
 
-Ayo Karanlık’a baktı.
+Ayo elini hâlâ tutuyordu. “Bağımlılıkla ilişki aynı şey değil,” dedi.
 
-“Bağımlılık ile ilişki aynı şey değil.”
+“Bağ bağdır,” dedi Karanlık.
 
-Karanlık:
+Ayo başını salladı ve elini bıraktı. Artık uçurumun kenarında değildin. O boşlukta hiçbir şey seni çekmiyordu. Sonra Ayo avucunu yeniden açtı. Uzanıp uzanmamak sana kalmıştı. Uzanıp tuttun.
 
-“Bağ yine bağdır.”
+**“Bazı bağlar zincir değildir,”** dedi Ayo.
 
-Ayo:
-
-“Evet.”
-
-Sonra Maran’ın elini bıraktı.
-
-“İstersem bırakabilirim.”
-
-Maran:
-
-“Evet.”
-
-Ayo tekrar elini uzattı.
-
-“Ve istersem tutabilirim.”
-
-Maran elini tuttu.
-
-Ayo Karanlık’a döndü.
-
-**“Bazı bağlar zincir değildir.”**
-
-Bir an sustu.
+Bir süre eline baktın. Sonrasını, Ayo söylemeden de biliyordun:
 
 **“Bazıları düşerken tutunduğun eldir.”**
 
 ---
 
-Karanlık gökyüzündeki bütün şekilleri kapattı.
+Karanlık göğü bütün şekillerinden arındırdı. Uzun süre bir şey olmadı. Sonra tek bir soru belirdi:
 
-Hiçbir cevap bırakmadı.
+**Özgürlüğü korurken neyi korumalıyım?**
 
-Bir süre sonra yalnızca bir soru belirdi:
+Luka sonucun izinden söz etti. Rojin hafızadan. Ayo ilişkiden.
 
-**ÖZGÜRLÜĞÜ KORURKEN NEYİ KORUMALIYIM?**
-
-Luka:
-
-“Sonuçların izlenebilirliğini.”
-
-Rojin:
-
-“Hafızayı.”
-
-Ayo:
-
-“İlişkiyi.”
-
-Maran:
-
-“Ve başka insanların da özgür kalabilme alanını.”
-
-Karanlık:
+Biraz önce elini kendi isteğinle uzattığın yeri hatırladın. “Başkalarının da kendi elleriyle seçebileceği alanı,” dedin.
 
 “Bu özgürlüğü sınırlar.”
 
-Maran:
-
-“Evet.”
-
-“Her sınır baskı değildir.”
-
-“Her sınırsızlık da özgürlük değildir.”
+“Evet. Ama her sınır baskı değil. Sınırın hiç olmaması da her zaman özgürlük değil.”
 
 ---
 
-Karanlık bir cümle oluşturdu:
+Karanlık göğe **Özgürlük = Sınırsız ihtimal** yazdı. Sildi. **Özgürlük = İstediğini yapabilmek** yazdı. Onu da sildi.
 
-**ÖZGÜRLÜK = SINIRSIZ İHTİMAL**
+Üçüncüsünü biraz daha uzun tuttu: **Özgürlük = Değişebilmek.**
 
-Sonra sildi.
-
-İkinci cümle:
-
-**ÖZGÜRLÜK = İSTEDİĞİNİ YAPABİLMEK**
-
-Onu da sildi.
-
-Üçüncü cümlede uzun süre bekledi.
-
-Sonunda:
-
-**ÖZGÜRLÜK = DEĞİŞEBİLMEK**
-
-Maran:
-
-“Eksik.”
-
-Karanlık:
+“Eksik,” dedin.
 
 “Neyi ekleyeceksin?”
 
-Maran yazdı:
+Sözcük bulmak için göğe değil, vadinin dibine baktın: kapısının öte yanında boş kaplar kalan suya, yarısı sökülmüş köprüye, kayaya tutunan ele. Yazdın: **Özgürlük = Değişebilmek + sonucunu başkasına görünmez hâle getirmemek.**
 
-**ÖZGÜRLÜK = DEĞİŞEBİLMEK + SONUCUNU BAŞKASINA GÖRÜNMEZ HÂLE GETİRMEMEK**
+“Çok uzun,” dedi Karanlık.
 
-Karanlık:
-
-“Çok uzun.”
-
-Ayo güldü.
-
-“İnsan hayatı slogan kadar kısa değil.”
+Ayo güldü. “İnsan hayatı slogan kadar kısa değil.”
 
 ---
 
-Sistem son cümleyi kabul etmedi.
+Sistem cümleni kabul etmedi. Reddetmedi de. Yanına yalnızca bir kelime bıraktı:
 
-Reddetmedi de.
+**Sınanacak.**
 
-Yalnızca kaydetti:
+Uçuruma yeniden baktın. Yol hâlâ yoktu. Gerinizde, az önce sizi tutanlardan biri yaklaşmıştı. Tam ayağını kaygan taşa uzatırken durdu. Karanlık sustu. Bir an önce oradan uzaklaşmak istedin; bileğin hâlâ sızlıyordu.
 
-**SINANACAK.**
+Çömeldin. Ayağınla sağlam taşı aradın. Ayak sesini duyunca Ayo sana yan döndü. Yabancının gözleri önce Karanlık’ta, sonra yerdeydi. Bir emrin yankısı gibi “Geç,” demek geldi içinden. Demedin. Açık avucunu ikinizin arasında tuttun. O elin seni de geriye çekebileceğini biliyordun. Yine de bu kez toprağı tek başına yoklamak zorunda değildin.
 
-Maran bunu yeterli buldu.
-
-Çünkü Karanlık’ın görevi her şeyi kapatmak değildi.
-
-**Kapalı görünen yerde başka bir ihtimal bulunduğunu hatırlatmaktı.**
-
-Ama insanın görevi de bütün ihtimalleri sonsuza kadar açık tutmak değildi.
-
-**Birini seçtiğinde, o seçimin başka insanlarda bıraktığı izi görebilmekti.**
+Arkanızda biri başka bir sağlam taş buldu. Bir başkası kendi durduğu yeri boşaltıp yabancıya yer açtı. Hiçbirinin ayağı senin bastığın yerde değildi. Bir an, yabancının eli seninkine doğru kıpırdadı. Ama uzanıp uzanmayacağını daha bilmiyordun.
 
 ## DENEYİM EŞİĞİ ◐ — TUTUNMA HAKKI
 
-Hayatınızda özgür olmak istediğiniz bir alan düşünün:
+Değişmek, çekilmek ya da yeniden başlamak istediğin bir yer düşün: bir ilişki, iş, kurum, kimlik, proje ya da topluluk. Bir kuralı zihninde kaldır. İlk rahatlama sana ait olabilir. Biraz bekle; sonucun kime ulaştığına da bak.
 
-bir ilişki,
+**1. Burada hangi kural beni gerçekten gereksiz yere sınırlıyor?**
 
-bir iş,
+**2. Onu kaldırırsam kararımın sonucunu başka kim taşıyacak?**
 
-bir kurum,
+**3. Değişme hakkımı korurken bir başkasının hafızasını, emeğini veya güvenliğini görünmez kılıyor muyum?**
 
-bir kimlik,
+Seni gereksiz yere tutan **zinciri**; düştüğünde seni koruyan **bağı**; artık değişmesi gereken **eski sözü**; bir başkasının hâlâ sonucunu taşıdığı **sorumluluğu** ayır.
 
-bir proje,
-
-bir topluluk.
-
-Şu soruları sorun:
-
-**1. Buradaki hangi kural beni gerçekten gereksiz yere sınırlıyor?**
-
-**2. Bu kuralı kaldırırsam kararımın sonucunu başka kim taşıyacak?**
-
-**3. Değişme hakkımı korurken başkasının hafızasını, emeğini veya güvenliğini görünmez hâle getiriyor muyum?**
-
-Sonra şu ayrımı yapın:
-
-- Beni gereksiz yere tutan bir **zincir**
-- Düştüğümde beni koruyan bir **bağ**
-- Artık değişmesi gereken bir **eski söz**
-- Başka bir insanın hâlâ sonucunu taşıdığı bir **sorumluluk**
-
-Çünkü İnsan Merkezli özgürlük, insanı ilişkilerinden koparmak değildir.
-
-**İnsana değişebilme alanı bırakırken, başkalarının da kendi hayatlarını sürdürebileceği ortak alanı korumaktır.**
-
-Ve bazen özgürlüğü mümkün kılan şey bağın yokluğu değildir.
-
-**Bırakabileceğini bildiğin, fakat gerektiğinde yeniden tutabileceğin bir eldir.**
+Hepsini aynı adla çağırınca neyi kesmen, neyi başka türlü bağlaman, neyi bırakman gerektiği belli olmuyor. Belki de bunu anlamak için uzatılan bir ele yeniden bakmak yeter. O el seni çekmiyor. Tutup tutmamak hâlâ senin kararın.

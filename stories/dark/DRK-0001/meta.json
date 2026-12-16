@@ -17,27 +17,31 @@
     "identity and memory",
     "plural possibility"
   ],
-  "summary": "Maran enters a world where identities, institutions, knowledge and agreements can continuously change. Dark reveals the gift of possibility, but also the danger of freedom when consequences, memory, contribution and shared responsibility can be made invisible.",
+  "summary": "You step into a world where there is no road yet. A shared spring, an unfinished bridge, and a hand that catches your wrist make you look at where your freedom to change reaches other people.",
   "translations": {
     "en": {
       "status": "canonical",
-      "human_reviewed": true
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "tr": {
-      "status": "reviewed",
-      "human_reviewed": true
+      "status": "machine_draft",
+      "human_reviewed": false
     },
     "de": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "es": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "fr": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "it": {
       "status": "machine_draft",
@@ -49,23 +53,28 @@
     },
     "ru": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "zh-CN": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ja": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ar": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "ku": {
       "status": "machine_draft",
-      "human_reviewed": false
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "hero_image": {
@@ -139,7 +148,7 @@
   "localized": {
     "tr": {
       "title": "Düşerken Tutunduğun El",
-      "summary": "Maran kimliklerin, kurumların, bilginin ve anlaşmaların sürekli değişebildiği bir dünyaya girer. Karanlık ihtimalin armağanını görünür kılar; fakat sonuç, hafıza, katkı ve ortak sorumluluk görünmez olduğunda özgürlüğün nasıl başkalarının dünyasını silebildiğini de gösterir.",
+      "summary": "Yolun henüz oluşmadığı bir dünyaya adım atarsın. Ortak su, yarım kalmış bir köprü ve düşerken bileğine kapanan bir el, değişme hakkının başkalarına nerede değdiğini görmeni sağlar.",
       "link_notes": {
         "LGT-0001": "Karanlık'ın sınırsız ihtimali, Aydınlık'ın önlenebilir belirsizliği ortadan kaldırma çabasıyla karşıtlık kurar; özgürlük veya güvenlik mutlaklaştığında ikisi de tehlikeli hâle gelebilir.",
         "COM-0001": "Hafıza, görünür katkı, ortak sonuç ve ilişkisel sorumluluk kronolojik bir sıra varsaymadan İnsan Merkezi ile yankılanır.",
@@ -149,15 +158,15 @@
     },
     "de": {
       "title": "Die Hand, an der du dich beim Fallen festhältst",
-      "summary": "Als Maran die Augen öffnete, lag kein Weg vor ihm."
+      "summary": "Du trittst in eine Welt, in der es noch keinen Weg gibt. Eine gemeinsame Quelle, eine unvollendete Brücke und eine Hand, die dein Handgelenk packt, lassen dich sehen, wo deine Freiheit zur Veränderung andere Menschen berührt."
     },
     "es": {
       "title": "La mano a la que te aferras al caer",
-      "summary": "Cuando Maran abrió los ojos, no había ningún camino frente a él."
+      "summary": "Entras en un mundo donde aún no hay camino. Una fuente compartida, un puente a medio hacer y una mano que te agarra de la muñeca te hacen mirar dónde llega a los demás tu libertad para cambiar."
     },
     "fr": {
-      "title": "La main à laquelle tu t'accroches en tombant",
-      "summary": "Lorsque Maran ouvrit les yeux, aucun chemin ne s'étendait devant lui."
+      "title": "La main à laquelle tu t’accroches en tombant",
+      "summary": "Tu entres dans un monde où il n’y a pas encore de chemin. Une source partagée, un pont inachevé et une main qui saisit ton poignet te font voir où ta liberté de changer touche les autres."
     },
     "it": {
       "title": "La mano a cui ti aggrappi mentre cadi",
@@ -169,23 +178,83 @@
     },
     "ru": {
       "title": "Рука, за которую ты держишься, когда падаешь",
-      "summary": "Когда Маран открыл глаза, перед ним не было дороги."
+      "summary": "Ты вступаешь в мир, где дороги ещё нет. Общий источник, недостроенный мост и рука, которая ловит тебя за запястье, помогают увидеть, где твоя свобода меняться касается других."
     },
     "zh-CN": {
       "title": "坠落时你抓住的那只手",
-      "summary": "Maran 睁开眼睛时，面前没有道路。"
+      "summary": "你迈进一个尚未形成道路的世界。一处共用的泉眼、一座未完成的桥，以及坠落时抓住你手腕的那只手，让你看清改变自己的自由，会在哪里触及别人。"
     },
     "ja": {
       "title": "落ちるときにつかむ手",
-      "summary": "Maran が目を開けたとき、目の前に道はなかった。"
+      "summary": "まだ道のない世界に一歩を踏み出す。分かち合う泉、未完成の橋、落ちるあなたの手首をつかむ手。変わる自由がどこでほかの人に触れるのかを、あなたはそこで見る。"
     },
     "ar": {
-      "title": "اليد التي تتمسك بها وأنت تسقط",
-      "summary": "عندما فتح ماران عينيه، لم يكن أمامه طريق."
+      "title": "اليد التي تمسك بها وأنت تسقط",
+      "summary": "تخطو في عالم لم يتشكّل فيه الطريق بعد. يدعوك نبع مشترك وجسر غير مكتمل ويد تمسك معصمك وأنت تسقط إلى أن ترى أين تمسّ حرّيتك في التغيّر حياة الآخرين."
     },
     "ku": {
-      "title": "Desta ku Dema Dikevî Pê Digirî",
-      "summary": "Dema Maran çavên xwe vekir, li ber wî rê tune bû."
+      "title": "Destê ku dema dikevî pê digirî",
+      "summary": "Tu dikevî cîhaneke ku rê hîn lê pêk nehatiye. Kaniya hevpar, pireke nîvçêkirî û destê ku dema dikevî destê te digire nîşan didin ku azadiya te ya guherînê li ku derê digihîje kesên din."
+    },
+    "en": {
+      "title": "The Hand You Hold While Falling",
+      "summary": "You step into a world where there is no road yet. A shared spring, an unfinished bridge, and a hand that catches your wrist make you look at where your freedom to change reaches other people."
     }
+  },
+  "editorial_revision": {
+    "id": "reader-protagonist-v2",
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-protagonist revision of the previous Turkish source, followed by nine draft translations from one pinned Turkish text. English remains canonical for the repository language contract, not as an assertion of human review.",
+    "working_source_language": "tr",
+    "working_source_git_blob": "d9aca79d5a894ee950a0288214cb8715f160baec",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "en": "3c283b26e1996ebcb78837750e79ea3efa3dd1b7",
+      "tr": "25cd3b9b60607c416f832a6bcf71dd8936d3211a",
+      "de": "1a9f67f693676bb58fd6f1b88d40ab57e7b252ad",
+      "ar": "39d7c49d705b1c709e776f4c1b7f78dadaf075f8",
+      "ku": "2599aa895fb4ed9f6ee7dedc3cc7b734f4c6d79d",
+      "es": "ef04730bcfa8cb92db2b69fcfdfe6edf1fe59fa4",
+      "ja": "509c71dbf14882daa7b8141e79e53425641e2926",
+      "zh-CN": "a1bd47af2d21f5d47aa86f22d76d8bf1666064ba",
+      "fr": "91c200771c9ffe9b65e7b711634bc6c79e01603e",
+      "ru": "b413c5e585fd31d0ccfce47b5146844b6fd41ddf",
+      "it": "5b39acb46a45555efa6e3fd9598a3ebd9f9d93f8",
+      "pt": "05fd24e3b53ffa81fda8b616e037fe2299d59053"
+    },
+    "draft_content_git_blobs": {
+      "tr": "d9aca79d5a894ee950a0288214cb8715f160baec",
+      "en": "089db7a6c846c4a5e28484501c59d40bc720656e",
+      "ja": "1042fecf9045be1927a62151995108ef8ee291ce",
+      "zh-CN": "a7a1c7acdd12a441dd74da65715f1ff04ffcfb6f",
+      "es": "97b3bf22fb9535bf5536293b237b962137be62eb",
+      "fr": "1a52d95c1c2f736d79437bd9cf3ab84700dee6ca",
+      "de": "ccbceb5d9e2729172d0779979ae0e10a612bb4c2",
+      "ru": "1e4eb5dcb148337633de63ccbfcce75e43729db9",
+      "ar": "5a00e86e7bfc9cc234f5fcad04621710bd299119",
+      "ku": "f68584167ad9988160789f3c1a2132fd6f022c2d"
+    },
+    "draft_content_sha256": {
+      "en": "b13dc6851ea4fd7a9e9ce1e1aa7b08de115022c53b2b6fc0c743d447efd3b55b",
+      "tr": "97f395aecddfa6d4ae4e249a1c015ef246a0b9bd431f7c66366a024ec53acaaf",
+      "de": "970efe0d948673ddeea51c25385b2accf8e574cb5c0aae29b462acb788acffd7",
+      "ar": "f9687a7a35fd6a3e6e333a2aeed3c545723acba28037ec70c31fdc1c5c486e55",
+      "ku": "22de3d539cc9cab4b39e31b1bcaccc9ac738951730cd6102dd938429f73a1fee",
+      "es": "683467112ffe2ec066fd935932157fbd73692482345a4806955fbef39f934e00",
+      "ja": "9658e8db3a85617c63ae4383318cfd167e99af7dd5487a5bcea0fdb8db3949ec",
+      "zh-CN": "e7ac45b6fe62ae509ca04f3c1931f6dfd8f6aa499ba095f6a9e4684acee9a483",
+      "fr": "c3fadb9714b599076f528e16a9273c72e392ab669b1787b9df751ce15abe5855",
+      "ru": "db4a159e852b0a17ec0369bcbae395ebcfc1b929322214881b2a42d21deda8c1"
+    },
+    "structure_verified": {
+      "sections_including_experience_threshold": 31,
+      "numbered_reflection_questions": 3
+    },
+    "audio_status": "The old Turkish recording is stored as a historical asset but is not offered for this revision. Device voice is available when supported; no updated recording is claimed.",
+    "inactive_reading_editions": [
+      "it",
+      "pt"
+    ]
   }
 }

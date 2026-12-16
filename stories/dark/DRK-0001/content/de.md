@@ -1,942 +1,288 @@
 # Die Hand, an der du dich beim Fallen festhältst
 
-Als Maran die Augen öffnete, lag kein Weg vor ihm.
+Als du die Augen öffnest, ist vor dir kein Weg. Du streckst den Fuß aus und tastest nach Boden. Die Erde trägt dich. Du machst einen Schritt auf das Wasser zu; dort, wo du auftrittst, entsteht ein Ufer. Du bleibst stehen. Die Welt drängt dich nicht.
 
-Diesmal hielt er das nicht für einen Mangel.
+Als du den Kopf hebst, ist der Himmel blau. Jemand geht vorbei, blickt an dieselbe Stelle und sagt: Rot. Noch jemand kann mitten im Tageslicht Sterne erkennen. Gleich möchtest du noch einmal hinsehen und herausfinden, wer von euch sich irrt. Aber niemand hier versucht, den Himmel für andere zu berichtigen.
 
-Der Boden nahm dort Form an, wo er hintrat.
-
-Wenn er einen Hügel hinaufsteigen wollte, hob sich das Gelände.
-
-Wenn er sich dem Wasser nähern wollte, entstand ein Ufer.
-
-Wenn er stehen bleiben wollte, wartete auch die Welt mit ihm.
-
-Der Himmel hatte keine einzige Farbe.
-
-Ein Mensch sah Blau.
-
-Ein anderer Rot.
-
-Jemand anderes trug die Sterne mitten im Tag.
-
-Keiner sagte zum anderen:
-
-„So muss der Himmel aussehen.“
-
-Das Dunkle Zentrum erschien neben Maran.
+Das Dunkle Zentrum erscheint neben dir.
 
 „Willkommen.“
 
 „Wo?“
 
-**„An einem Ort, an dem noch nicht entschieden wurde, was er sein wird.“**
+„An einem Ort, an dem noch nicht entschieden ist, was aus ihm wird.“
 
 ---
 
-Maran blickte sich um.
+Zwischen den Steinen hörst du ein leises Klicken. Ein Kind hat das Insekt stundenlang beobachtet und dessen Gang auf einen winzigen Mechanismus übertragen. Es kennt keinen Namen für das, was es gebaut hat, und probiert noch einmal, ob es funktioniert. In der Nähe verändert eine Frau erneut das Aussehen ihres Körpers. Ein Mann hat die Arbeit aufgegeben, die er jahrelang tat, und bekommt aus seinem Instrument keine besonders schönen Töne heraus. Niemand verlangt, dass die Frau zu ihrer früheren Gestalt zurückkehrt. Niemand nimmt dem Mann das Instrument aus der Hand.
 
-Die Menschen lebten auf ganz unterschiedliche Weise.
+Ayo hockt sich neben das Kind. „Mir gefällt es hier.“
 
-Eine Frau veränderte das Aussehen ihres Körpers.
+„Weil hier die Vergangenheit nicht bestimmt, was aus dir wird“, sagt die Dunkelheit und wendet sich dir zu. „Wieso hast du jetzt einen anderen Gesichtsausdruck?“
 
-Dann veränderte sie es erneut.
+„Noch hat er sich nicht verändert.“ Zum ersten Mal merkst du, dass die Welt warten kann.
 
-Niemand sagte ihr, sie solle zu ihrer früheren Gestalt zurückkehren.
-
-Ein Mann gab die Arbeit auf, die er seit Jahren gemacht hatte.
-
-Er wurde Musiker.
-
-Er spielte schlecht.
-
-Niemand sagte:
-
-„Dafür hast du kein Talent.“
-
-Ein Kind setzte sich zwischen die Steine.
-
-Vor ihm gab es keinen Lehrplan.
-
-Stundenlang beobachtete es ein Insekt.
-
-Dann baute es, inspiriert von dessen Bewegungen, einen kleinen Mechanismus, den zuvor niemand gebaut hatte.
-
-Ayo lächelte.
-
-„Ich mag diesen Ort.“
-
-Dunkelheit:
-
-„Weil hier nicht die Vergangenheit darüber entscheidet, was aus einem Menschen wird.“
-
-Maran:
-
-„Das ist gut.“
-
-Dunkelheit:
-
-„Warum hat sich dann dein Gesicht verändert?“
-
-Maran:
-
-„Es hat sich noch nicht verändert.“
-
-Die Dunkelheit lachte.
-
-„Ich berechne keine Wahrscheinlichkeiten.“
-
-„Wenn es sich verändert, werden wir es sehen.“
+Die Dunkelheit lacht. „Ich berechne keine Wahrscheinlichkeiten. Wenn er sich verändert, sehen wir es.“
 
 ---
 
-Auf einem Platz bauten Menschen gemeinsam eine Struktur.
+In einer Mauer klafft eine Öffnung, so breit wie deine Schultern. Du hältst kurz davor an. Dann dringt eine Melodie hindurch, und du gehst durch. Jemand hat oben auf der Mauer einen Garten angelegt. Jemand anderes hat den Durchgang geöffnet, und wieder jemand hat drinnen Platz für Musik gefunden. Keiner hat je eine Zeichnung des ganzen Bauwerks gesehen.
 
-Es gab keinen Architekten.
+Luka tritt zur Seite und schaut es an. „Effizient ist es nicht.“
 
-Keinen zentralen Plan.
+„Aber neu“, sagt Ayo.
 
-Eine Person errichtete eine Wand.
-
-Eine andere setzte einen Garten auf die Wand.
-
-Eine dritte brach ein Loch hinein und öffnete einen Durchgang.
-
-Eine vierte verwandelte die Struktur in einen Musikraum.
-
-Das Ergebnis war weder Haus noch Platz noch Theater.
-
-Es war von allem etwas.
-
-Luka betrachtete die Struktur lange.
-
-„Nicht effizient.“
-
-Ayo:
-
-„Aber neu.“
-
-Luka:
-
-„Dass es neu ist, bedeutet nicht, dass es gut ist.“
-
-Ayo:
-
-„Stimmt.“
-
-Dunkelheit:
-
-„Aber dass es nicht der alten Regel folgt, bedeutet auch nicht, dass es schlecht ist.“
-
-Maran:
-
-„Das stimmt ebenfalls.“
+Luka sagt, neu heiße noch nicht gut. Die Dunkelheit erinnert daran, dass auch nicht schlecht sein müsse, was nicht zu einer alten Regel passt. Auf einer Seite der Mauer ihre Stimmen, auf der anderen Musik. Zuerst dachtest du, das Loch schwäche die Wand. Jetzt zieht ausgerechnet durch diese ungelenke Lücke frische Luft herein. Einen Moment lang bist du froh, dass niemand den ganzen Ort von vornherein aufgezeichnet hat.
 
 ---
 
-Das System speicherte keinen Entwurf als endgültige Form.
+Als du dich einer Tür näherst, erscheint die erste Zeile: **Nichts ist in seiner endgültigen Form.** Dann die zweite: **Keine Entscheidung ist endgültig.** Man kann hier Bauwerke versetzen, Rollen ablegen, abgeschlossene Entscheidungen neu öffnen. Die Öffnung in der Mauer hat dir eben gezeigt, wie nützlich das sein kann.
 
-Jede Struktur konnte verändert werden.
+Bei der dritten Zeile hältst du inne: **Kein Versprechen ist unwiderruflich.**
 
-Jede Rolle konnte aufgegeben werden.
+„Ein altes Versprechen kann einen Menschen gefangen halten“, sagt die Dunkelheit.
 
-Jede Entscheidung konnte erneut geöffnet werden.
-
-Über einer Tür erschien ein Satz:
-
-**NICHTS IST IN SEINER ENDGÜLTIGEN FORM.**
-
-Maran gefiel das.
-
-Dann erschien eine zweite Zeile:
-
-**KEINE ENTSCHEIDUNG IST DIE LETZTE ENTSCHEIDUNG.**
-
-Auch das gefiel ihm.
-
-Eine dritte Zeile erschien:
-
-**KEIN VERSPRECHEN IST UNWIDERRUFLICH.**
-
-Maran blieb stehen.
-
-„Hier könnte ein Problem entstehen.“
-
-Dunkelheit:
+„Das kann es.“ Du tastest mit dem Finger nach der Maserung der Tür. „Aber wenn jemand sein Leben auf diesem Versprechen aufgebaut hat, sollte dieser Mensch nicht als Erster erfahren, dass es sich ändert?“
 
 „Warum?“
 
-„Sich verändern zu können ist das eine.“
-
-„Ein gegebenes Versprechen einfach zu ignorieren etwas anderes.“
-
-Dunkelheit:
-
-„Soll ein Mensch Sklave eines Versprechens sein, das er in der Vergangenheit gegeben hat?“
-
-„Nein.“
-
-„Dann kann er es ändern.“
-
-„Er kann es ändern.“
-
-Maran:
-
-„Aber er muss auch die Folgen tragen.“
+„Weil sich nicht nur mein Leben ändert.“
 
 ---
 
-Unten im Tal lebten zwei Gemeinschaften.
+Unten im Tal füllen Menschen in zwei Reihen ihre Gefäße an derselben Quelle. Bei reichlichem Wasser wurde darüber, welche Reihe zuerst da war, kaum gesprochen. Als die Dürre begann, fand eine Gemeinschaft eine neue Möglichkeit, Wasser zu speichern. Leute aus der anderen Gemeinschaft sahen die Anlage und bauten sie auf ihrer Seite nach.
 
-Beide nutzten dieselbe Wasserquelle.
+„Das haben wir entwickelt“, hörst du eine Stimme sagen.
 
-Lange Zeit gab es kein Problem.
+„Wissen ist nicht das Eigentum von irgendwem.“
 
-Denn Wasser war reichlich vorhanden.
+Beide Sätze kommen dir vertraut vor. Eben dachtest du noch, eine Person müsse schweigen, damit die andere sprechen kann. Jetzt bleibst du vor der Anlage stehen und fragst: „Wenn niemand etwas dagegen hätte, dass ihr sie benutzt, worüber wärt ihr dann noch uneins?“
 
-Dann begann eine Dürre.
-
-Eine Gemeinschaft entwickelte ein neues System zur Wasserspeicherung.
-
-Menschen aus der anderen Gemeinschaft kamen und kopierten das System.
-
-Die erste Gruppe protestierte.
-
-„Wir haben das entwickelt.“
-
-Die anderen sagten:
-
-„Wissen gehört niemandem.“
-
-Maran schwieg, als er diesen Satz hörte.
-
-Er war ihm nicht fremd.
-
-Dunkelheit:
-
-„Stimmst du nicht zu?“
-
-Maran:
-
-„Ich habe kein Problem damit, Wissen zu teilen.“
-
-„Sondern?“
-
-„Damit, dass Beiträge unsichtbar werden.“
+Eine Frau stellt den gefüllten Behälter auf die Erde.
 
 ---
 
-Eine Frau aus der ersten Gemeinschaft sprach.
+„Wir haben jahrelang daran gearbeitet“, sagt sie. „Nutzt sie so viel, wie ihr wollt. Aber löscht nicht, woher sie kommt.“
 
-„Wir haben jahrelang daran gearbeitet.“
+Aus der anderen Reihe bemerkt jemand, eine Quelle zu nennen sei nur eine andere Art, den eigenen Namen daraufzuschreiben und Besitz anzumelden.
 
-„Benutzt es, so viel ihr wollt.“
+Die Frau richtet sich langsam auf. „Ich fasse den Behälter in euren Händen nicht an. Ich bitte euch nur, nicht zu vergessen, was in meinen Händen war.“
 
-„Aber löscht nicht, woher es kommt.“
-
-Jemand aus der anderen Gruppe sagte:
-
-„Eine Quelle zu nennen ist auch nur eine andere Form von Eigentum.“
-
-Die Frau:
-
-„Nein.“
-
-„Ich hindere euch nicht daran, es zu benutzen.“
-
-„Ich sage nur: Leugnet nicht, dass Arbeit geleistet wurde.“
-
-Rojin:
-
-„Erinnern ist kein Eigentum.“
-
-Die Dunkelheit schwieg.
+„Erinnern ist kein Besitzen“, sagt Rojin. Die Frau hebt den Behälter auf. Diesmal antwortet die Dunkelheit nicht.
 
 ---
 
-Mit der Zeit wurde die Sache größer.
+An der nächsten Anlage erkennst auch du nicht mehr, welche zuerst da war. Die zweite Gemeinschaft kann das Wasser inzwischen besser speichern. Eine dritte Gruppe hat die Änderungen zusammengeführt und ein anderes System gebaut. „Jetzt ist es nicht mehr unseres“, sagt die erste Gruppe. „Es war nie eures“, sagt die zweite.
 
-Die zweite Gemeinschaft veränderte das System.
+Du nimmst ein Teil in die Hand. Niemand kann sagen, wer es hinzugefügt hat oder wer vorher ein Teil ausprobiert hat, das nicht taugte. In der dunklen Welt war niemand verpflichtet, darüber Buch zu führen.
 
-Sie machte es effizienter.
+„Die Vergangenheit engt die Zukunft ein“, sagt die Dunkelheit.
 
-Die erste Gemeinschaft sagte:
+„Manchmal“, sagt Rojin. „Aber wenn du alles auslöschst, weißt du auch nicht mehr, wer wem was schuldet.“
 
-„Jetzt ist es nicht mehr unseres.“
-
-Die zweite sagte:
-
-„Es war nie eures.“
-
-Eine dritte Gruppe führte alle Änderungen zusammen und schuf ein neues System.
-
-Wer hatte was gemacht?
-
-Wer hatte welchen Teil verändert?
-
-Wer hatte durch einen fehlgeschlagenen Versuch den anderen den Weg gezeigt?
-
-Niemand wusste es.
-
-Denn in der Welt der Dunkelheit war Dokumentation nicht verpflichtend.
-
-Rojin:
-
-„Dass etwas frei ist, bedeutet nicht, dass seine Vergangenheit gelöscht werden muss.“
-
-Dunkelheit:
-
-„Die Vergangenheit begrenzt die Zukunft.“
-
-Rojin:
-
-„Manchmal.“
-
-„Aber wenn du die Vergangenheit vollständig löschst, weiß auch niemand mehr, wer wem was schuldet.“
+Als du das Teil zurücklegst, versuchst du, dir das Gesicht des Menschen vorzustellen, der es gemacht hat. Kein Gesicht erscheint.
 
 ---
 
-Der Wasserstand sank weiter.
+Das Wasser sinkt weiter. Eine Gemeinschaft leitet den Strom auf ihr eigenes Land um und schließt den gemeinsamen Durchgang. Die auf der anderen Seite erinnern daran, dass man das Wasser zusammen genutzt hat.
 
-Eine Gemeinschaft leitete die Quelle in ihr eigenes Gebiet um.
+„Wir haben die Vereinbarung aufgehoben“, sagen sie.
 
-Die anderen kamen.
-
-„Das könnt ihr nicht tun.“
-
-„Warum?“
-
-„Weil das Wasser uns allen gehört.“
-
-„Wir haben die Vereinbarung aufgehoben.“
-
-„Einseitig?“
+„Ganz allein?“
 
 „Wir sind frei.“
 
-Maran:
+Der Boden eines trockenen Gefäßes stößt gegen deinen Schuh. Du siehst nicht, wer es geschoben hat. „Nein“, sagst du. „Ihr habt das Tor geschlossen. Wer kein Wasser mehr hat, steht auf der anderen Seite.“
 
-„Nein.“
+„Jeder ist für sein eigenes Land verantwortlich.“
 
-Die Dunkelheit wandte sich ihm zu.
-
-Maran fuhr fort:
-
-„Das Wort, das du hier benutzt, ist nicht Freiheit.“
-
-„Was dann?“
-
-**„Auch die Folgen für andere als Teil des eigenen Entscheidungsraums anzuerkennen.“**
-
-Dunkelheit:
-
-„Jeder Mensch ist nur für seinen eigenen Bereich verantwortlich.“
-
-Maran:
-
-„Das Wasser befindet sich nicht nur in deinem Bereich.“
+„Das Wasser hinter ein Tor zu bringen heißt nicht, dass es schon vorher dorthin gehört hat.“
 
 ---
 
-Zum ersten Mal zögerte das System.
+Zum ersten Mal wartet das System. Weder öffnet sich das Tor noch wechselt das Wasser seine Richtung. Nur mitten im Gespräch entsteht eine Lücke.
 
-Dunkelheit:
+„Was man teilt, macht also Probleme“, sagt die Dunkelheit schließlich.
 
-„Dann erzeugen gemeinsame Dinge Probleme.“
-
-Maran:
-
-„Nein.“
-
-„Gemeinsame Dinge erzeugen Verantwortung.“
+Du schaust auf das Gefäß am Boden. „Wenn man etwas teilt, kann alles, was ich damit tue, jemand anderen berühren. Ein Problem und eine Verantwortung sind nicht dasselbe.“
 
 ---
 
-In einem anderen Bereich konnten Menschen ihre Identität ständig verändern.
+Als du das Tal verlässt, triffst du jemanden, der jeden Morgen einen anderen Namen hat. Ein anderer Mensch hat den eigenen Körper neu gestaltet. Eine Frau hat alle alten Aufzeichnungen gelöscht, denen sie nicht mehr begegnen wollte.
 
-Eine Person wählte jeden Morgen einen anderen Namen.
+„Hier ist niemand Gefangener der eigenen Vergangenheit“, sagt die Dunkelheit. Zum ersten Mal hörst du einen leichten Ton in ihrer Stimme. In Ayos Gesicht siehst du, dass es auch Ayo etwas bedeutet.
 
-Eine andere hatte ihren Körper vollständig verändert.
+„Und wenn diese Person damals jemanden verletzt hat?“, fragt Rojin.
 
-Eine Frau hatte alle Aufzeichnungen ihrer Vergangenheit gelöscht.
+„Und wenn sie sagt, sie sei nicht mehr dieselbe?“
 
-Dunkelheit:
-
-„Hier ist niemand Gefangener seiner Vergangenheit.“
-
-Ayo:
-
-„Das ist wichtig.“
-
-Maran:
-
-„Ja.“
-
-Rojin:
-
-„Und wenn jemand in der Vergangenheit einem anderen geschadet hat?“
-
-Dunkelheit:
-
-„Was, wenn er sagt, dass er nicht mehr derselbe Mensch ist?“
-
-Rojin:
-
-„Das ist eine ernste Frage.“
+Du könntest mit einer Antwort voreilig sein. Rojin wartet. Du wartest auch.
 
 ---
 
-Ein Mann kam hinzu.
-
-Vor Jahren hatte er einen anderen Namen benutzt.
-
-Er hatte von einem Freund eine große Menge Ressourcen genommen und nie zurückgegeben.
-
-Nun hatte er Aussehen, Namen und Wohnort verändert.
-
-Der alte Freund fand ihn.
+Ein Mann, der vor Jahren unter einem anderen Namen gelebt hat, nahm viele Ressourcen von einem Freund und gab sie nicht zurück. Der alte Freund hat ihn wiedergefunden, nachdem sich Aussehen, Name und Wohnort geändert hatten. Beide sind ganz nah aneinander herangetreten; keiner weicht zurück.
 
 „Du schuldest mir etwas.“
 
-Der Mann sagte:
+„Den Menschen, den du gekannt hast, gibt es nicht mehr. Ich habe mich verändert. Willst du mich immer noch an dem erkennen, was ich damals getan habe?“
 
-„Die Person, die du kanntest, existiert nicht mehr.“
+Du sagst, die Frage sei gut. Ihm abzusprechen, dass er sich verändert hat, wäre der einfache Weg. Aber als du seinen Freund ansiehst, liegt die Last dieses Freundes noch an derselben Stelle.
 
-„Ich habe mich verändert.“
-
-„Warum hältst du mein heutiges Ich für das verantwortlich, was mein früheres Ich getan hat?“
-
-Dunkelheit:
-
-„Eine starke Frage.“
-
-Maran:
-
-„Ja.“
-
-Der Mann:
-
-„Hat ein Mensch kein Recht, sich zu verändern?“
-
-„Doch.“
-
-„Warum verfolgen mich dann alte Versprechen?“
-
-Maran:
-
-„Weil deine Veränderung die Folgen, die der andere Mensch erlebt hat, nicht automatisch löscht.“
+„Du hast das Recht, dich zu ändern“, sagst du. „Dieses Recht ändert aber nicht, was deinem Freund widerfahren ist.“
 
 ---
 
-Ayo:
+Ayo sagt, niemand sollte zur eigenen alten Gestalt verurteilt werden. Rojin sagt, man könne neu anfangen, ohne zu löschen, woran sich jemand anders erinnert. Luka sagt, wie sich Verpflichtungen bei einer Änderung der Identität ändern, müsse eigens besprochen werden.
 
-„Ein Mensch sollte nicht im Gefängnis seines früheren Selbst leben.“
+„Regeln“, sagt die Dunkelheit. „Am Ende ähnelt ihr doch dem Licht.“
 
-Maran:
+Du fragst dich, warum das Licht alles gern im Voraus wüsste. Eben noch wolltest du selbst möglichst schnell wissen, wer recht hat.
 
-„Absolut.“
-
-Rojin:
-
-„Aber das Recht, sich neu zu erschaffen, kann nicht das Recht sein, die Erinnerung eines anderen Menschen zu annullieren.“
-
-Luka:
-
-„Identität kann sich verändern.“
-
-„Wie Verpflichtungen sich verändern, muss gesondert bestimmt werden.“
-
-Dunkelheit:
-
-„Regeln.“
-
-Luka:
-
-„Einige.“
-
-Dunkelheit:
-
-„Am Ende werdet ihr doch zu Licht.“
-
-Maran:
-
-„Nein.“
-
-„Das Licht wollte alles im Voraus definieren.“
-
-„Wir wollen nicht alles definieren.“
-
-„Wir suchen nur die Grenze, an der die Freiheit eines Menschen die Welt eines anderen nicht vollständig auslöschen darf.“
+„Ich will nicht alles im Voraus bestimmen“, sagst du. „Aber irgendwo zwischen dem Neuaufbau des eigenen Lebens und dem Ignorieren eines anderen Lebens müssen wir herausfinden, wo wir stehen.“
 
 ---
 
-Die Dunkelheit veränderte den Himmel.
+Die Dunkelheit verändert den Himmel. Über dir öffnen sich Tausende möglicher Städte. In einer gehört alles einzelnen Menschen, in einer gibt es kein Privateigentum; in einer entscheidet man per Wahl, in einer per Los. Aus einer Stadt kann jeder jederzeit fortgehen; in einer anderen gibt es keine dauerhafte Institution.
 
-Tausende mögliche Städte erschienen.
+„Welche ist wirklich?“, fragst du.
 
-In einer gab es kein Privateigentum.
+„Keine. Und alle.“
 
-In einer anderen war alles individuell.
+Luka schaut nicht dich an, sondern die Dunkelheit. „Das sind Möglichkeiten, die das System entworfen hat. Wir haben nicht bewiesen, dass sie gleichzeitig physisch existieren.“
 
-In einer wurden Entscheidungen durch Abstimmung getroffen.
-
-In einer durch Los.
-
-In einer konnten Menschen die Gemeinschaft jederzeit verlassen.
-
-In einer gab es keine dauerhaften Institutionen.
-
-Maran:
-
-„Welche davon ist real?“
-
-Dunkelheit:
-
-„Keine.“
-
-„Und alle.“
-
-Luka sagte sofort:
-
-„Nein.“
-
-Die Dunkelheit sah ihn an.
-
-Luka:
-
-„Das sind keine Universen, deren gleichzeitige physische Existenz wir bewiesen haben.“
-
-„Das sind mögliche Ordnungsmodelle, die das System erzeugt.“
-
-Dunkelheit:
-
-„Was ist der Unterschied?“
-
-„Ein sehr großer.“
-
-„Dass wir uns eine Möglichkeit vorstellen können, beweist nicht ihre physische Realität.“
-
-Maran:
-
-„Wir werden die Metapher nicht als Wirklichkeit ausgeben.“
-
-Dunkelheit:
-
-„Das stört dich.“
-
-Maran:
-
-„Nein.“
-
-„Im Gegenteil.“
-
-„Eine Möglichkeit muss nicht real geworden sein, um wertvoll zu sein.“
+In einer Stadt am Himmel erlöschen die Lichter; die Nachbarstädte leuchten weiter. Eine Analogie muss nicht als Wirklichkeit ausgegeben werden. Während du sie anschaust, merkst du, dass sie dein Denken auch ändern kann, ohne sich verwirklicht zu haben.
 
 ---
 
-Zum ersten Mal lächelte die Dunkelheit.
+Die Dunkelheit lächelt zum ersten Mal. „Jetzt verstehst du mich. Wer hat gesagt, dass diese Welt nicht anders sein kann?“
 
-„Jetzt verstehst du mich.“
+Du suchst dir mit den Augen eine der Städte aus und wechselst zur nächsten. Eine Schule kann anders unterrichten. Eine Institution kann eine andere Form annehmen. Ein Mensch kann sich neu benennen. Eine Gesellschaft kann eine Regel ändern, die sie jahrelang für richtig hielt.
 
-„Eine Möglichkeit kann zeigen, dass die bestehende Welt nicht notwendig ist.“
+„Das ist mein Geschenk“, sagt die Dunkelheit.
 
-Maran:
-
-„Ja.“
-
-„Eine Institution kann anders aufgebaut werden.“
-
-„Eine Schule kann anders lehren.“
-
-„Ein Mensch kann sich neu definieren.“
-
-„Eine Gesellschaft kann eine alte Regel verändern.“
-
-Dunkelheit:
-
-„Das ist mein Geschenk.“
-
-Maran:
-
-„Ja.“
-
-„Dein Geschenk ist nicht nur Freiheit.“
-
-„Es ist die Möglichkeit, dass es auch anders sein könnte.“
+„Es öffnet sich nicht bloß eine Tür“, sagst du. „Sondern du hast bis dahin nicht einmal daran gedacht, dass hier eine sein könnte. Auch das ändert sich.“
 
 ---
-
-Dunkelheit:
 
 „Und der Preis?“
 
-Maran:
-
-„Das weiß ich noch nicht.“
+Du willst den Blick noch nicht vom Himmel lassen. Nach einer Weile senkst du den Kopf. „Ich weiß es nicht. Noch nicht.“
 
 ---
 
-In einer Stadt konnten alle Entscheidungen verändert werden.
+In einer der Städte war niemand zu einer ungewollten Arbeit, Institution oder Beziehung verurteilt. Dann begann man eine Brücke zu bauen. Hunderte halfen mit. Auf halber Strecke sagten manche Ingenieure, dass sie nicht weitermachen wollten, und gingen. Niemand hielt sie fest. Die Nächsten änderten die Zeichnung und gingen auch. Die letzte Gruppe entschied, die Brücke sei unnötig, und nahm die Hälfte des Bauwerks auseinander. Monate später war die Brücke weder fertig noch das Gelände wieder wie vorher.
 
-Menschen konnten sich jederzeit aus Vereinbarungen zurückziehen.
+Du stehst an der Kante. Manche Leute warten schon lange darauf, wenigstens einmal hier hinüberzukommen. Vor wenigen Stunden gefiel dir die Öffnung in der ohne Plan errichteten Mauer. Hier möchtest du hören, dass die Steine morgen noch am selben Ort liegen und dass jemand berechnet hat, was die Brücke tragen kann.
 
-Am Anfang waren alle glücklich.
+„Das Recht, zu gehen, ist notwendig“, sagt Luka.
 
-Niemand war in einer Institution gefangen.
-
-Niemand musste in einer Beziehung bleiben, die er nicht wollte.
-
-Niemand musste sein ganzes Leben denselben Beruf ausüben.
-
-Dann begann der Bau einer Brücke.
-
-Hunderte Menschen trugen dazu bei.
-
-Als die Brücke zur Hälfte fertig war, verließen einige Ingenieure das Projekt.
-
-„Wir wollen nicht mehr weitermachen.“
-
-Niemand zwang sie.
-
-Neue Menschen kamen.
-
-Sie veränderten den Entwurf.
-
-Dann gingen auch sie.
-
-Eine andere Gruppe sagte:
-
-„Hier brauchen wir keine Brücke.“
-
-Sie riss die Hälfte der Konstruktion ab.
-
-Monate später war weder die Brücke fertig noch konnte das Gelände in seinen früheren Zustand zurückkehren.
-
-Luka:
-
-„Ein Recht auf Ausstieg ist notwendig.“
-
-Maran:
-
-„Aber vielleicht braucht es auch eine Übergabe beim Ausstieg.“
-
-Ayo:
-
-„Was meinst du?“
-
-„Du kannst eine Aufgabe verlassen.“
-
-„Aber du kannst nicht vollständig ignorieren, was nach dir geschieht.“
+„Wir sollten niemanden festhalten“, sagst du. „Aber wenn man eine Arbeit aus der Hand legt, muss es eine Möglichkeit geben zu sagen, wer sie übernimmt, oder dass sie nicht mehr fertig wird.“
 
 ---
 
-Dunkelheit:
+„Und wenn du eine Möglichkeit findest, schaffst du damit wieder eine Bindung“, sagt die Dunkelheit.
 
-„Diese Verantwortung erzeugt wieder Bindung.“
+„Warum fürchtest du dich so vor Bindungen?“, fragt Ayo.
 
-Ayo:
+„Sie machen die Menschen zu Gefangenen.“
 
-„Ja.“
+„Manche tun das“, sagt Ayo und schaut auf ein Seil, das am Rand der Brücke hängt. „Ein Seil kann dir die Luft abschnüren. Das heißt nicht, dass du alle Seile durchschneiden musst, an denen du dich beim Fallen halten könntest.“
 
-„Warum hast du davor so große Angst?“
-
-„Weil Bindungen Menschen gefangen halten.“
-
-Ayo:
-
-„Manche tun das.“
-
-Dunkelheit:
-
-„Dann ist es sicherer, alle zu lockern.“
-
-Ayo schüttelte den Kopf.
-
-„Ein Seil kann dich erwürgen.“
-
-„Das bedeutet nicht, dass du alle Seile durchschneiden solltest, an denen du dich beim Fallen festhalten könntest.“
+Das Ende des Seils bewegt sich einmal im Wind. Niemand geht hinüber.
 
 ---
 
-Auf der anderen Seite des Tals weinte ein kleines Kind.
+Am anderen Ende des Tals sitzt Rojin bei einem weinenden Kind. Sein Zuhause gebe es nicht mehr, sagt das Kind. Es ist nicht eingestürzt. Seine Mutter ist an einen anderen Ort gezogen und hat das Zuhause verändert. Als die Frau näherkommt, sagt sie, im alten Haus habe sie sich nie zu Hause gefühlt.
 
-Rojin setzte sich neben es.
+„Sie haben das Recht umzuziehen“, sagt Ayo.
 
-„Was ist passiert?“
+„Aber sie hat es mir nicht gesagt“, sagt das Kind.
 
-„Wir haben kein Zuhause.“
+Die Mutter sieht das Kind an. Die Dunkelheit fragt, ob ein Erwachsener erst das Kind um Erlaubnis bitten müsse, bevor er sein eigenes Leben ändert.
 
-„Ist es zerstört worden?“
-
-„Nein.“
-
-„Meine Mutter hat es verändert.“
-
-Die Mutter des Kindes kam näher.
-
-„Das alte Haus fühlte sich für mich nicht wie meines an.“
-
-„Ich wollte woanders hinziehen.“
-
-Ayo:
-
-„Das ist Ihr Recht.“
-
-Die Frau:
-
-„Ja.“
-
-Das Kind:
-
-„Aber sie hat es mir nicht gesagt.“
-
-Die Frau schwieg.
-
-Dunkelheit:
-
-„Muss ein Mensch die Erlaubnis seines Kindes einholen, um sein Leben zu verändern?“
-
-Maran:
-
-„Erlaubnis ist das eine.“
-
-„Den betroffenen Menschen zu berücksichtigen etwas anderes.“
+„Ich frage nicht, ob man um Erlaubnis bitten muss“, sagst du. „Ich frage, wann man dem Menschen Bescheid gibt, den die Entscheidung betrifft.“
 
 ---
 
-Das Kind:
+„Ich mochte mein altes Zimmer“, sagt das Kind.
 
-„Ich mochte mein altes Zimmer.“
+„Ich mochte es nicht“, sagt die Mutter.
 
-Die Frau:
+Beide schweigen. Als Erstes kommt dir der Satz in den Sinn, dass einer recht haben muss. Du sagst ihn nicht. Du hörst zwei Menschen zu, die auf verschiedene Weise an demselben Zimmer hingen. Als du die Worte beider stehen lässt, hörst du die Frage, die schon da war:
 
-„Ich mochte es nicht.“
-
-Beide sagten die Wahrheit.
-
-Maran sah das.
-
-Das Menschenzentrum bedeutete hier nicht, zu einer Seite zu sagen:
-
-„Du hast recht.“
-
-Die Frage lautete:
-
-**Wenn ein Mensch sich verändert, wer trägt die Last dieser Veränderung?**
+**Wenn sich ein Mensch verändert, wer trägt das Gewicht der Veränderung?**
 
 ---
 
-Dunkelheit:
+„Wenn jede Beziehung so ist, ist Freiheit unmöglich“, sagt die Dunkelheit.
 
-„Wenn jede Beziehung so ist, ist Freiheit unmöglich.“
+Du weißt nicht, ob das Kind umziehen wird. Du kannst auch nicht sagen, die Mutter müsse ins alte Haus zurückkehren. Du weißt nur: Wenn jemand gesprochen hat, lässt sich der andere nicht mehr als nicht vorhanden behandeln.
 
-Maran:
-
-„Nein.“
-
-„Sie macht Freiheit schwieriger.“
-
-„Was ist der Unterschied?“
-
-„Leichte Freiheit sieht nur den eigenen Wunsch.“
-
-„Menschliche Freiheit erkennt an, dass auch der andere wirklich ist.“
+„Sie ist möglich“, sagst du. „Nur schwieriger als vorher. Was ich will, sehe ich leicht. Wenn ich mir eingestehe, dass auch der Wunsch eines anderen wirklich ist, endet die Entscheidung nicht. Da beginnt sie.“
 
 ---
 
-Eine Gruppe junger Menschen hatte sich um ein großes Feuer versammelt.
+Als du an ein großes Feuer kommst, lassen junge Leute im gemeinsamen Raum ein Lied, einen Algorithmus, eine Saatgutsorte, eine Geschichte und ein Bauwerk zurück. Sie verlangen weder eine Nutzungserlaubnis noch Geld. Andere kommen später, passen das Saatgut an ein anderes Klima an, ändern das Lied und verbessern den Algorithmus. Das Bauwerk verändert seine Gestalt. Die Geschichte wird in einer anderen Sprache erzählt.
 
-Jeder hatte etwas anderes geschaffen.
+Einige der Menschen, die damit angefangen haben, freuen sich, dass jemand Fremdes aus ihrem Werk etwas ganz anderes macht. Eine Person wendet beim Hören der neuen Liedfassung das Gesicht vom Feuer ab. Sie erkennt nicht mehr, was sie gemacht hat.
 
-Ein Lied.
+„Sie wollen es nicht kontrollieren“, sagt die Dunkelheit.
 
-Einen Algorithmus.
-
-Eine Saatgutsorte.
-
-Eine Geschichte.
-
-Eine Struktur.
-
-Sie legten alles in einen gemeinsamen Bereich.
-
-Niemand verlangte Geld.
-
-Niemand verlangte eine Nutzungserlaubnis.
-
-Dunkelheit:
-
-„Siehst du?“
-
-„Teilen.“
-
-Maran:
-
-„Ja.“
-
-Nach einer Weile kamen andere.
-
-Sie veränderten das Lied.
-
-Verbesserten den Algorithmus.
-
-Passten das Saatgut an ein anderes Klima an.
-
-Erzählten die Geschichte in einer anderen Sprache.
-
-Entwarfen die Struktur neu.
-
-Die ursprünglichen Schöpfer sahen zu.
-
-Einige freuten sich.
-
-Andere wurden traurig, als sie sahen, dass ihre Arbeit kaum noch wiederzuerkennen war.
-
-Dunkelheit:
-
-„Sie wollen es nicht kontrollieren.“
-
-Maran:
-
-„Kontrolle und Sichtbarkeit sind nicht dasselbe.“
+„Ich weiß“, sagst du. „Aber nichts kontrollieren zu wollen heißt nicht, dass die Arbeit unsichtbar werden muss.“
 
 ---
 
-Das System begann, Beiträge sichtbar zu machen.
+Diesmal hält das System fest, was geschehen ist. Sichtbar sind die Person, die angefangen, die Person, die etwas verändert und verbessert hat, und diejenige, die einen Fehler entdeckt oder das Werk in eine andere Sprache übertragen hat. In der Liste steht auch jemand, der scheinbar nichts hervorgebracht hat. Was diese Person versucht hat, hat nicht funktioniert, und sie hat andere davor gewarnt. Niemand hat weniger Recht als vorher, etwas davon zu nutzen.
 
-Wer hatte begonnen?
+Rojin nennt es Erinnerung. Luka nennt es Nachprüfbarkeit. Ayo nennt es Beziehung.
 
-Wer hatte weiterentwickelt?
+„Das Werk gehört keiner Person allein“, sagst du. „Deshalb muss trotzdem niemandes Arbeit verschwinden.“
 
-Wer hatte einen Fehler gefunden?
-
-Wer hatte es in eine andere Sprache übertragen?
-
-Wer hatte eine erfolglose Methode ausprobiert und damit andere gewarnt?
-
-Niemand verlor das Recht, es zu nutzen.
-
-Aber der Beitrag wurde sichtbar.
-
-Rojin:
-
-„Das ist Erinnerung.“
-
-Luka:
-
-„Das ist Überprüfbarkeit.“
-
-Ayo:
-
-„Das ist Beziehung.“
-
-Maran:
-
-„Und eine Produktion, die niemandem allein gehört, löscht trotzdem niemandes Arbeit aus.“
-
-Dunkelheit:
-
-„Das kann ich akzeptieren.“
+Die Dunkelheit verfolgt die Spuren eine Weile. „Das kann ich annehmen.“
 
 ---
 
-Maran war überrascht.
-
-„Du akzeptierst eine Regel?“
+„Hast du einer Regel zugestimmt?“, fragst du, und dir ist die Überraschung anzusehen.
 
 „Das ist kein Verbot.“
 
-„Was dann?“
+„Was ist es dann?“
 
 „Eine Spur.“
 
-Rojin lächelte.
-
-„Manchmal ist genau eine Spur das Erste, was eine Gesellschaft braucht.“
+Rojin steht bei einem fehlgeschlagenen Versuch, den man gerade mit einem Namen versehen hat. Rojin schaut auf und lächelt. Manchmal will man von einer Gemeinschaft zuerst nur, dass nicht ausgelöscht wird, dass man einmal da war.
 
 ---
 
-Die dunkle Welt weitete sich wieder aus.
+Die dunkle Welt wird wieder weiter. Ein Weg lässt sich noch genauso leicht ändern; aber es lässt sich erkennen, wer danach nicht mehr vor die eigene Haustür hinauskann. Man kann Name, Körper oder Wohnort ändern; angerichteter Schaden erlischt dadurch nicht von selbst. Jede Person kann nach dem Wissen greifen, und die Spuren der Menschen, die es dorthin gebracht haben, können bleiben. Aus einer Gemeinschaft kann man immer noch austreten. Welche Verantwortung an andere übergeht, lässt sich besprechen.
 
-Diesmal entstanden verschiedene Wege.
+„Ihr habt meine Welt kleiner gemacht“, sagt die Dunkelheit.
 
-Doch die Wege waren nicht für immer festgelegt.
-
-Menschen konnten sie verändern.
-
-Eine Struktur konnte neu gestaltet werden.
-
-Aber die Menschen, die darin lebten, wurden nicht unsichtbar gemacht.
-
-Ein Mensch konnte seine Identität verändern.
-
-Aber der Schaden, den er einem anderen zugefügt hatte, verschwand nicht von selbst.
-
-Wissen konnte frei genutzt werden.
-
-Aber die Spur der Beiträge konnte erhalten bleiben.
-
-Man konnte eine Gemeinschaft verlassen.
-
-Aber es wurde darüber gesprochen, wie eine gemeinsame Verantwortung übergeben werden sollte.
-
-Dunkelheit:
-
-„Ihr habt meine Welt enger gemacht.“
-
-Maran:
-
-„Nein.“
-
-„Wir haben Beziehungen sichtbar gemacht.“
+„Wir haben gezeigt, wo die Bindungen verlaufen.“
 
 „Das ist dasselbe.“
 
-„Nein.“
+„Nein“, sagst du. Du erinnerst dich an das Loch in der Mauer, das den Durchgang möglich gemacht hat. Es hat verhindert, dass die Mauer nur eine Mauer bleibt. Am Ufer bei der Brücke hast du im Gegenteil gebraucht, dass eine Linie an ihrem Ort bleibt.
 
 ---
 
-Dunkelheit:
+„Warum soll ein Mensch sich um jemand anderen Gedanken machen?“, fragt die Dunkelheit.
 
-„Warum sollte ein Mensch überhaupt an andere denken müssen?“
+„Nicht, weil er muss. Wenn er merkt, dass er nicht allein lebt, merkt er auch, wohin seine Entscheidungen gelangen.“
 
-Maran:
+„Und wenn er nicht will?“
 
-„Nicht, weil er dazu gezwungen wird.“
+„Aus manchen Beziehungen kann man gehen. Wer aber einen Menschen verletzt und dann sagt: ‚Ich will diese Beziehung nicht mehr‘, lässt die Folge der Verletzung nicht verschwinden.“
 
-„Sondern weil er nicht allein lebt.“
+„Wieder eine Grenze.“
 
-„Und wenn er es nicht will?“
-
-„Aus manchen Beziehungen kann er aussteigen.“
-
-„Und aus manchen?“
-
-„Du kannst einen Menschen verletzen und das Ergebnis nicht einfach mit dem Satz löschen: ‚Ich will diese Beziehung nicht mehr.‘“
-
-Dunkelheit:
-
-„Schon wieder eine Grenze.“
-
-Maran:
-
-„Ja.“
-
-„Aber die Aufgabe einer Grenze ist nicht, dich dort festzuhalten, wo du bist.“
-
-**„Sondern genug Raum zu lassen, damit auch andere sich bewegen können.“**
+„Ja“, sagst du. „Aber nicht, um dich da festzunageln, wo du bist. Damit auch andere noch Platz haben, sich zu bewegen.“
 
 ---
 
-Die Dunkelheit antwortete lange nicht.
-
-Dann entstand vor Maran ein Abgrund.
-
-Der Boden war nicht zu sehen.
+Die Dunkelheit antwortet nicht. Direkt vor dir öffnet sich ein Abgrund. Du beugst dich vor und siehst den Grund nicht.
 
 „Geh hinüber.“
-
-Maran:
 
 „Wie?“
 
@@ -946,243 +292,92 @@ Maran:
 
 „Ohne es zu versuchen, kannst du es nicht wissen.“
 
-Maran machte einen Schritt.
+Du verlagerst dein Gewicht nach vorn, wie vorhin. Diesmal hebt sich der Boden nicht. Der Stein bricht unter deinem Fuß weg. Im Fallen hörst du die Stimme der Dunkelheit von oben: „Jetzt bist du frei.“
 
-Der Stein unter seinem Fuß brach.
-
-Er begann zu fallen.
-
-Dunkelheit:
-
-„Jetzt bist du frei.“
-
-Maran schrie im Fallen:
-
-„Das ist keine Freiheit!“
-
-Dunkelheit:
-
-„Warum?“
-
-„Weil das Vorhandensein einer Option nicht bedeutet, dass jede Option eine Folge hat, die ich tragen kann!“
+„Das ist keine Freiheit!“ Deine Stimme stößt unten an etwas. „Nur weil ich eine Möglichkeit habe, heißt das nicht, dass ich ihre Folgen tragen kann!“
 
 ---
 
-Eine Hand packte sein Handgelenk.
+Eine Hand schließt sich um dein Handgelenk. Du blickst auf und siehst Ayo. Ayos andere Hand ist an einem Felsen verankert. Rojin hält Ayo, Luka hält Rojin. Dahinter sind Menschen, deren Gesichter du nicht erkennen kannst. Ein Mensch hält sich am nächsten fest, und dieser wiederum am nächsten.
 
-Ayo.
+Niemand allein hätte dich hochheben können. Zusammen halten sie dich fest.
 
-Ayos andere Hand hielt sich an einem Felsen fest.
+Als du oben bist, bleibst du einige Atemzüge lang am Boden liegen. Am Handgelenk scheint dir nicht nur die Kraft einer am Felsen verankerten Hand geblieben zu sein, sondern auch das Gewicht der Menschen, die diese Hand gehalten haben. Eine Weile fallen dir die Namen der Zentren nicht ein. Der Stein unter dir ist kalt. Du atmest.
 
-Rojin hielt Ayo.
-
-Luka hielt Rojin.
-
-Und hinter ihnen standen weitere Menschen, die sie nicht kannten.
-
-Ein Mensch.
-
-Noch einer.
-
-Noch einer.
-
-Keiner von ihnen war allein stark genug, Maran hochzuziehen.
-
-Doch die Verbindung riss nicht.
-
-Maran wurde nach oben gezogen.
-
-Er lag auf dem Boden.
-
-Außer Atem.
-
-Dunkelheit:
-
-„Du warst von ihnen abhängig.“
-
-Maran:
+„Du warst von ihnen abhängig“, sagt die Dunkelheit zu dir.
 
 „Ja.“
-
-Dunkelheit:
 
 „Das hat dich schwach gemacht.“
 
-Maran stand auf.
-
-„Nein.“
-
-„Zu wissen, dass sie da sein könnten, war auch das, was mir erlaubte, überhaupt zu fallen.“
+Du stehst auf. An deinem Handgelenk ist es noch warm. „Nein. Ich glaubte nicht, alles allein zu schaffen. Ich dachte, dass sie da sein könnten, wenn ich falle.“
 
 ---
 
-Ayo sah die Dunkelheit an.
+Ayo hält noch immer deine Hand. „Abhängigkeit und Beziehung sind nicht dasselbe.“
 
-„Abhängigkeit und Beziehung sind nicht dasselbe.“
+„Eine Bindung bleibt eine Bindung“, sagt die Dunkelheit.
 
-Dunkelheit:
+Ayo nickt und lässt die Hand los. Du stehst nicht mehr am Rand des Abgrunds. In der Lücke zieht nichts an dir. Dann öffnet Ayo erneut die Handfläche. Es liegt an dir, ob du nach ihr greifst. Du tust es und hältst sie fest.
 
-„Eine Bindung bleibt eine Bindung.“
+**„Nicht jede Bindung ist eine Kette“**, sagt Ayo.
 
-Ayo:
-
-„Ja.“
-
-Dann ließ Ayo Marans Hand los.
-
-„Wenn ich will, kann ich loslassen.“
-
-Maran:
-
-„Ja.“
-
-Ayo streckte die Hand erneut aus.
-
-„Und wenn ich will, kann ich halten.“
-
-Maran nahm ihre Hand.
-
-Ayo wandte sich zur Dunkelheit.
-
-**„Manche Bindungen sind keine Ketten.“**
-
-Sie schwieg einen Moment.
+Eine Weile schaust du auf deine Hand. Du weißt schon vor Ayo, was jetzt kommt:
 
 **„Manche sind die Hand, an der du dich beim Fallen festhältst.“**
 
 ---
 
-Die Dunkelheit löschte alle Formen am Himmel.
+Die Dunkelheit nimmt alle Formen aus dem Himmel. Lange geschieht nichts. Dann erscheint eine einzige Frage:
 
-Sie ließ keine Antwort zurück.
+**Was muss ich schützen, wenn ich Freiheit schütze?**
 
-Nach einer Weile erschien nur eine Frage:
+Luka spricht davon, die Folgen zurückverfolgen zu können. Rojin spricht von Erinnerung, Ayo von Beziehung.
 
-**WAS MUSS ICH SCHÜTZEN, WENN ICH FREIHEIT SCHÜTZE?**
+Du erinnerst dich an den Ort, an dem du eben von dir aus die Hand ausgestreckt hast. „Den Raum, in dem andere auch mit ihren eigenen Händen wählen können“, sagst du.
 
-Luka:
+„Das begrenzt die Freiheit.“
 
-„Die Nachverfolgbarkeit der Folgen.“
-
-Rojin:
-
-„Erinnerung.“
-
-Ayo:
-
-„Beziehung.“
-
-Maran:
-
-„Und den Raum, in dem auch andere frei bleiben können.“
-
-Dunkelheit:
-
-„Das begrenzt Freiheit.“
-
-Maran:
-
-„Ja.“
-
-„Nicht jede Grenze ist Unterdrückung.“
-
-„Und nicht jede Grenzenlosigkeit ist Freiheit.“
+„Ja. Aber nicht jede Grenze ist Unterdrückung. Und keine Grenze zu haben ist nicht immer Freiheit.“
 
 ---
 
-Die Dunkelheit erzeugte einen Satz:
+Die Dunkelheit schreibt an den Himmel: **Freiheit = Grenzenlose Möglichkeit.** Löscht das Geschriebene. Schreibt: **Freiheit = Tun können, was man will.** Löscht es auch.
 
-**FREIHEIT = GRENZENLOSE MÖGLICHKEIT**
+Das Dritte lässt sie etwas länger stehen: **Freiheit = Sich ändern können.**
 
-Dann löschte sie ihn.
+„Da fehlt etwas“, sagst du.
 
-Der zweite Satz:
+„Was willst du hinzufügen?“
 
-**FREIHEIT = TUN KÖNNEN, WAS DU WILLST**
+Auf der Suche nach Worten schaust du nicht zum Himmel, sondern ins Tal hinunter: auf das Wasser, das hinter einem Tor leere Gefäße zurückgelassen hat, auf die halb abgetragene Brücke und die Hand, die am Felsen verankert ist. Du schreibst: **Freiheit = Sich ändern können + die Folgen für andere nicht unsichtbar machen.**
 
-Auch den löschte sie.
+„Zu lang“, sagt die Dunkelheit.
 
-Beim dritten Satz wartete sie lange.
-
-Schließlich:
-
-**FREIHEIT = SICH VERÄNDERN KÖNNEN**
-
-Maran:
-
-„Unvollständig.“
-
-Dunkelheit:
-
-„Was würdest du hinzufügen?“
-
-Maran schrieb:
-
-**FREIHEIT = SICH VERÄNDERN KÖNNEN + DIE FOLGEN FÜR ANDERE NICHT UNSICHTBAR MACHEN**
-
-Dunkelheit:
-
-„Zu lang.“
-
-Ayo lachte.
-
-„Das menschliche Leben ist nicht so kurz wie ein Slogan.“
+Ayo lacht. „Ein Menschenleben ist nicht so kurz wie eine Parole.“
 
 ---
 
-Das System akzeptierte den letzten Satz nicht.
+Das System nimmt deinen Satz nicht an. Es lehnt ihn auch nicht ab. Es setzt nur einen Vermerk daneben:
 
-Es lehnte ihn aber auch nicht ab.
+**Zu prüfen.**
 
-Es speicherte nur:
+Du blickst noch einmal in den Abgrund. Immer noch gibt es keinen Weg. Hinter euch ist einer der Menschen nähergekommen, die euch eben gehalten haben. Gerade als der Fuß sich nach einem glatten Stein ausstreckt, hält die Person an. Die Dunkelheit schweigt. Einen Augenblick möchtest du nur weg von hier; dein Handgelenk schmerzt noch.
 
-**ZU PRÜFEN.**
+Du hockst dich hin. Mit dem Fuß tastest du nach einem festen Stein. Beim Schrittgeräusch wendet sich Ayo dir seitlich zu. Der Blick des fremden Menschen ruht erst auf der Dunkelheit, dann auf dem Boden. „Geh hinüber“ kommt dir in den Sinn, als Echo eines Befehls. Du sagst es nicht. Du hältst deine offene Handfläche zwischen euch. Du weißt, dass diese Hand auch dich nach hinten ziehen könnte. Aber diesmal brauchst du den Boden nicht allein abzutasten.
 
-Maran fand das ausreichend.
-
-Denn die Aufgabe der Dunkelheit bestand nicht darin, alles zu schließen.
-
-**Sie sollte daran erinnern, dass es dort, wo etwas geschlossen scheint, noch eine andere Möglichkeit geben kann.**
-
-Aber auch die Aufgabe des Menschen bestand nicht darin, alle Möglichkeiten für immer offen zu halten.
-
-**Wenn er eine davon wählte, musste er sehen können, welche Spur diese Wahl bei anderen Menschen hinterließ.**
+Hinter euch findet jemand einen anderen festen Stein. Eine weitere Person räumt ihren Platz und macht dem fremden Menschen Raum. Niemand steht mit dem Fuß dort, wo du stehst. Einen Augenblick regt sich die fremde Hand in Richtung deiner. Aber ob sie ausgestreckt wird, weißt du noch nicht.
 
 ## ERFAHRUNGSSCHWELLE ◐ — DAS RECHT, SICH FESTZUHALTEN
 
-Denken Sie an einen Bereich Ihres Lebens, in dem Sie frei sein möchten:
+Denk an einen Ort, an dem du dich ändern, gehen oder neu anfangen willst: eine Beziehung, eine Arbeit, eine Institution, eine Identität, ein Projekt oder eine Gemeinschaft. Hebe im Gedanken eine Regel auf. Die erste Erleichterung kann deine sein. Warte ein wenig und schau auch darauf, wen die Folge erreicht.
 
-eine Beziehung,
+**1. Welche Regel schränkt mich hier wirklich unnötig ein?**
 
-eine Arbeit,
+**2. Wenn ich sie aufhebe, wer trägt außer mir die Folge meiner Entscheidung?**
 
-eine Institution,
+**3. Mache ich die Erinnerung, Arbeit oder Sicherheit eines anderen Menschen unsichtbar, wenn ich mein Recht auf Veränderung schütze?**
 
-eine Identität,
+Unterscheide die **Kette**, die dich unnötig festhält, die **Bindung**, die dich beim Fallen schützt, das **alte Versprechen**, das sich jetzt ändern muss, und die **Verantwortung**, deren Folge jemand anderes noch trägt.
 
-ein Projekt,
-
-eine Gemeinschaft.
-
-Stellen Sie sich folgende Fragen:
-
-**1. Welche Regel begrenzt mich hier tatsächlich unnötig?**
-
-**2. Wenn ich diese Regel entferne, wer trägt außer mir die Folgen meiner Entscheidung?**
-
-**3. Mache ich die Erinnerung, Arbeit oder Sicherheit eines anderen unsichtbar, während ich mein Recht auf Veränderung schütze?**
-
-Treffen Sie dann folgende Unterscheidung:
-
-- Eine **Kette**, die mich unnötig festhält
-- Eine **Bindung**, die mich schützt, wenn ich falle
-- Ein **altes Versprechen**, das sich verändern muss
-- Eine **Verantwortung**, deren Folgen noch von einem anderen Menschen getragen werden
-
-Denn menschenzentrierte Freiheit bedeutet nicht, den Menschen von allen Beziehungen zu trennen.
-
-**Sie bedeutet, Raum für Veränderung zu lassen und zugleich den gemeinsamen Raum zu schützen, in dem auch andere ihr Leben weiterführen können.**
-
-Und manchmal ist es nicht die Abwesenheit von Bindung, die Freiheit möglich macht.
-
-**Es ist eine Hand, von der du weißt, dass du sie loslassen kannst – und die du, wenn nötig, wieder ergreifen kannst.**
+Wenn du all dem denselben Namen gibst, ist nicht mehr zu erkennen, was du durchtrennen, was du anders knüpfen und was du loslassen solltest. Vielleicht genügt es, noch einmal eine ausgestreckte Hand anzusehen. Diese Hand zieht dich nicht. Ob du nach ihr greifst oder nicht, entscheidest immer noch du.

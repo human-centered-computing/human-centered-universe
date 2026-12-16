@@ -1,1176 +1,381 @@
 # The Hand You Hold While Falling
 
-When Maran opened his eyes, there was no road before him.
+When you open your eyes, there is no road ahead. You reach out with your foot to test the ground. It holds. You take a step toward the water; the shore appears where you set your foot. You stop. The world doesn't hurry you.
 
-This time, he did not think of that as a deficiency.
+When you look up, the sky is blue. Someone passing looks at the same patch and calls it red. Another person can pick out stars in daylight. You want to look again at once and find out which of you is wrong. But no one here is trying to correct the sky for anyone else.
 
-The ground took shape according to where he stepped.
-
-If he wanted to climb, a hill rose.
-
-If he wanted to approach water, a shore appeared.
-
-If he wanted to remain where he was, the world seemed to wait with him.
-
-The sky had no single color.
-
-One person saw blue.
-
-Another saw red.
-
-Another carried stars through daylight.
-
-None told the others:
-
-“The sky must be this way.”
-
-The Dark Center appeared beside Maran.
+The Dark Center appears beside you.
 
 “Welcome.”
 
-“Where?”
+“To where?”
 
-**“To the place where what comes next has not yet been decided.”**
-
----
-
-Maran looked around.
-
-People lived in radically different ways.
-
-A woman changed the appearance of her body.
-
-Then changed it again.
-
-No one told her to return to a previous form.
-
-A man abandoned the work he had done for years.
-
-He became a musician.
-
-He played badly.
-
-No one said:
-
-“You have no talent for this.”
-
-A child sat among the stones.
-
-There was no curriculum.
-
-The child watched an insect for hours.
-
-Then built a small mechanism inspired by its movements—something no one had made before.
-
-Ayo smiled.
-
-“I like this place.”
-
-Dark said:
-
-“Because here, the past does not decide what a person must become.”
-
-Maran:
-
-“That is good.”
-
-Dark:
-
-“Then why has your expression changed?”
-
-Maran:
-
-“It has not yet.”
-
-Dark laughed.
-
-“I do not calculate probabilities.”
-
-“If it changes, we will see.”
+“To a place that hasn't been decided yet.”
 
 ---
 
-In a square, people were building a structure.
+You hear a little ticking among the stones. A child has spent hours watching a beetle and put its walk into a tiny mechanism. The child has no name for it and is trying it again to see if it works. Nearby, a woman changes the appearance of her body one more time. A man who left the work he had done for years isn't getting much beauty out of the instrument in his hands. No one calls the woman back to her old form. No one takes the instrument from him.
 
-There was no architect.
+Ayo crouches beside the child. “I like it here.”
 
-No central plan.
+“Because, here, your past doesn't decide what you become,” Dark says. Then to you: “Why has your expression changed?”
 
-One person built a wall.
+“It hasn't yet,” you say. For the first time, you realize the world can wait.
 
-Another placed a garden on top.
-
-A third cut a passage through it.
-
-A fourth turned part of it into a music space.
-
-What emerged was not a house, square, or theater.
-
-It was a little of all three.
-
-Luka studied it for a long time.
-
-“It is inefficient.”
-
-Ayo:
-
-“But new.”
-
-Luka:
-
-“Being new does not make it good.”
-
-Ayo:
-
-“True.”
-
-Dark:
-
-“But failing to match an old rule does not make it bad either.”
-
-Maran:
-
-“That is also true.”
+Dark laughs. “I don't calculate probabilities. If it changes, we'll see.”
 
 ---
 
-The system recorded no design as final.
+There is a hole as wide as your shoulders in a wall. You stop before it. Then a tune slips through, and you go in. Someone has made a garden on top of the wall. Someone else opened this passage; another person found room for music inside. None of them has seen a plan for the whole building.
 
-Every structure could be changed.
+Luka steps aside to look at it. “Not efficient.”
 
-Every role could be abandoned.
+“But new,” Ayo says.
 
-Every decision could be reopened.
+Luka says that new doesn't mean good. Dark reminds Luka that breaking the old rule doesn't mean bad, either. On one side of the wall, their voices; on the other, music. At first, you thought the opening weakened the wall. Now air comes in through that very gap, awkward as it is. For a moment, you're glad no one drew up the whole place in advance.
 
-A sentence appeared on a door:
+---
 
-**NOTHING IS IN ITS FINAL FORM.**
+As you approach a door, its first line appears: **Nothing is in its final form.** Then a second: **No decision is final.** Here you can move a structure, walk out of a role, reopen a decision thought closed. The hole you just stepped through showed you what good that could do.
 
-Maran liked it.
+You stop at the third line: **No promise is irrevocable.**
 
-Then a second line appeared:
+“An old promise can hold a person captive,” Dark says.
 
-**NO DECISION IS THE FINAL DECISION.**
-
-He liked that too.
-
-A third appeared:
-
-**NO PROMISE IS IRREVERSIBLE.**
-
-Maran stopped.
-
-“That can become a problem.”
-
-Dark:
+“It can.” You run a finger along the grain of the door. “But if someone built a life around that promise, shouldn't they be the first to hear it's changed?”
 
 “Why?”
 
-“Because being able to change is one thing.”
-
-“Pretending a promise has no consequence is another.”
-
-Dark:
-
-“Should a person be enslaved by promises made in the past?”
-
-“No.”
-
-“Then they may change them.”
-
-“They may.”
-
-Maran:
-
-“But they must also carry the consequences.”
+“Because it isn't only my life that's changing.”
 
 ---
 
-In the valley below were two communities.
+At the bottom of the valley, two lines of people fill their vessels from the same spring. When water is plentiful, it hardly matters which line came first. After the drought began, one community found a new way to store water. People from the other saw how it worked and built one on their own side.
 
-Both depended on the same water source.
+“We developed it,” you hear someone say.
 
-For a long time there had been no conflict because water was abundant.
+“Knowledge isn't anyone's property.”
 
-Then drought began.
+Both sound familiar. A moment ago, you thought that one person would have to fall quiet before the other could speak. Now you ask, standing beside the apparatus, “If no one objected to your using it, what would you still disagree about?”
 
-One community developed a new storage system.
-
-People from the other copied it.
-
-The first group objected.
-
-“We developed this.”
-
-The others said:
-
-“Knowledge belongs to no one.”
-
-Maran became silent.
-
-The sentence was not unfamiliar.
-
-Dark:
-
-“Do you disagree?”
-
-Maran:
-
-“I have no problem with knowledge being shared.”
-
-“Then what?”
-
-“With contribution becoming invisible.”
+A woman puts the vessel she's filled down on the ground.
 
 ---
 
-A woman from the first community spoke.
+“We worked on it for years,” she says. “Use it as much as you like. Just don't erase where it came from.”
 
-“We worked for years.”
+Someone in the other line says naming a source is another way of putting your name on something and calling it yours.
 
-“Use it as much as you want.”
+The woman straightens slowly. “I'm not touching the vessel in your hands. I'm asking you not to forget what was in mine.”
 
-“But do not erase where it came from.”
-
-Someone from the other group said:
-
-“Citation is another form of ownership.”
-
-The woman answered:
-
-“No.”
-
-“I am not preventing you from using it.”
-
-“I am asking you not to deny that labor existed.”
-
-Rojin said:
-
-“Remembering is not ownership.”
-
-Dark became silent.
+“Remembering isn't owning,” Rojin says. The woman lifts her vessel. This time Dark doesn't answer.
 
 ---
 
-The dispute grew.
+When you see the next apparatus, you cannot tell which one came first either. The second community has learned to store the water better. A third group has brought the changes together and built another system. “It isn't ours anymore,” the first group says. “It never was yours,” says the second.
 
-The second community modified the system.
+You pick up a piece. No one knows who added it, or who tried an earlier piece that didn't work. In Dark's world, no one is required to keep a record.
 
-It became more efficient.
+“The past narrows the future,” Dark says.
 
-The first group said:
+“Sometimes,” Rojin says. “But erase it all and you won't know who owes what to whom.”
 
-“It is no longer ours.”
-
-The second answered:
-
-“It was never yours.”
-
-A third group combined all the modifications into something new.
-
-Who had done what?
-
-Who had changed which part?
-
-Who had failed in a way that helped others avoid the same mistake?
-
-No one knew.
-
-In Dark's world, recording contribution was not required.
-
-Rojin said:
-
-“Something being free does not mean its history must be erased.”
-
-Dark:
-
-“The past restricts the future.”
-
-Rojin:
-
-“Sometimes.”
-
-“But if you erase the past completely, no one knows what they owe to whom.”
+As you put the piece back, you try to picture the face of whoever made it. No face comes.
 
 ---
 
-The water level fell further.
+The water falls some more. One community turns the flow toward its own land and shuts the common gate. The people on the other side remind them the water has always been shared.
 
-One community redirected the source into its own area.
+“We canceled the agreement,” they say.
 
-The others came.
+“On your own?”
 
-“You cannot do this.”
+“We're free.”
 
-“Why?”
+The bottom of an empty vessel knocks against your shoe. You don't see who pushed it. “No,” you say. “You shut the gate. The people left without water are on the other side.”
 
-“Because the water belongs to all of us.”
+“Everyone is responsible for their own ground.”
 
-“We ended the sharing agreement.”
-
-“Unilaterally?”
-
-“We are free.”
-
-Maran:
-
-“No.”
-
-Dark turned to him.
-
-Maran continued:
-
-“The word you are using here is not freedom.”
-
-“Then what is it?”
-
-**“You’re closing the door. The people left without water are on the other side.”**
-
-Dark:
-
-“Each person is responsible for their own domain.”
-
-Maran:
-
-“The water is not only inside your domain.”
+“Putting the water behind a gate doesn't mean it belonged there in the first place.”
 
 ---
 
-For the first time, the system hesitated.
+The system waits for the first time. The gate doesn't open and the water doesn't turn. There's only a gap in the conversation.
 
-Dark:
+“So the things we share make trouble,” Dark says at last.
 
-“Then shared things create problems.”
-
-Maran:
-
-“No.”
-
-“Shared things create responsibility.”
+You look at the vessel on the ground. “When a thing is shared, whatever I do with it may touch someone else. Trouble and responsibility aren't the same thing.”
 
 ---
 
-Elsewhere, people could continuously change identity.
+When you leave the valley, you meet someone who has a different name every morning. Another person has remade their body. A woman has erased every old record she no longer wants to come across.
 
-One person chose a different name every morning.
+“No one here is a prisoner of their past,” Dark says. For the first time, you hear a lightness in the way Dark speaks. You can see in Ayo's face that this matters to Ayo too.
 
-Another had changed their body completely.
+“What if that person hurt someone in the past?” Rojin asks.
 
-A woman had deleted every record connected to her former life.
+“What if they say they're not the same person anymore?”
 
-Dark said:
-
-“No one here is a prisoner of their past.”
-
-Ayo:
-
-“That matters.”
-
-Maran:
-
-“Yes.”
-
-Rojin:
-
-“What if they harmed someone in the past?”
-
-Dark:
-
-“What if they claim they are no longer the same person?”
-
-Rojin:
-
-“That is a serious question.”
+You could hurry an answer. Rojin waits. You wait too.
 
 ---
 
-A man arrived.
-
-Years earlier he had used another name.
-
-He had taken a large amount of resources from a friend and never returned them.
-
-Now he had changed his appearance, name, and place of residence.
-
-The old friend found him.
+Years ago, when he lived under another name, a man took a great deal of resources from a friend without returning them. The friend found him after his appearance, name, and home had changed. The two drew near. Neither stepped back.
 
 “You owe me.”
 
-The man answered:
+“The person you knew is gone. I've changed. Are you still going to know me only by what I used to do?”
 
-“The person you knew no longer exists.”
+You say it's a good question. It would be easy to deny that he has changed. But when you look at the friend, the weight the friend carries is right where it was.
 
-“I changed.”
-
-“Why should my present self be responsible for my past self?”
-
-Dark:
-
-“A powerful question.”
-
-Maran:
-
-“Yes.”
-
-The man:
-
-“Does a human being not have the right to change?”
-
-“Yes.”
-
-“Then why do old promises follow me?”
-
-Maran:
-
-“Because your change does not automatically erase the consequence another person still carries.”
+“You have the right to change,” you say. “That right doesn't change what happened to your friend.”
 
 ---
 
-Ayo:
+Ayo says a person shouldn't be sentenced to remain who they were. Rojin says you can start over without erasing what someone else remembers. Luka says that a change of identity doesn't by itself settle how an obligation should change.
 
-“A person should not live in the prison of an old self.”
+“Rules,” Dark says. “In the end you sound like Light.”
 
-Maran:
+You think about what could make Light want to know everything in advance. A moment ago, you wanted to know which one of them was right.
 
-“Absolutely.”
-
-Rojin:
-
-“But the right to recreate yourself cannot become the right to cancel another person's memory.”
-
-Luka:
-
-“Identity can change.”
-
-“How obligations change must be handled separately.”
-
-Dark:
-
-“Rules.”
-
-Luka:
-
-“Some.”
-
-Dark:
-
-“In the end, you become Light.”
-
-Maran:
-
-“No.”
-
-“Light wanted to define everything in advance.”
-
-“We do not want to define everything.”
-
-“We are only looking for the boundary beyond which one person's freedom cannot completely erase another person's world.”
+“I don't want to define everything ahead of time,” you say. “But we have to find where to stand between someone making a life over and making someone else's life count for nothing.”
 
 ---
 
-Dark changed the sky.
+Dark changes the sky. Thousands of possible cities open overhead. In one, everything belongs to individuals; in another, there's no private property. One makes decisions by vote, another by lot. One lets people leave whenever they want; another has no lasting institution at all.
 
-Thousands of possible cities appeared.
+“Which one is real?” you ask.
 
-One had no private property.
+“None. And all of them.”
 
-One was entirely individual.
+Luka looks at Dark, not at you. “They're possibilities the system put together. We haven't proved they physically exist at once.”
 
-One made decisions by vote.
-
-Another by lottery.
-
-In one, people could leave the community whenever they wished.
-
-Another had no permanent institutions at all.
-
-Maran asked:
-
-“Which one is real?”
-
-Dark:
-
-“None.”
-
-“And all.”
-
-Luka immediately said:
-
-“No.”
-
-Dark looked at him.
-
-Luka:
-
-“These are not universes we have proved to exist physically at the same time.”
-
-“They are possible social models generated by the system.”
-
-Dark:
-
-“What is the difference?”
-
-“A very large one.”
-
-“Being able to imagine a possibility does not prove its physical existence.”
-
-Maran:
-
-“We will not present metaphor as reality.”
-
-Dark:
-
-“That bothers you.”
-
-Maran:
-
-“No.”
-
-“The opposite.”
-
-“A possibility does not need to have already become real in order to have value.”
+The lights go out in one city in the sky. The others shine on. There is no need to present an analogy as fact. Looking at it, you notice it can change your mind without ever having happened.
 
 ---
 
-For the first time, Dark smiled.
+Dark smiles for the first time. “Now you understand me. Who said this world couldn't be otherwise?”
 
-“Now you understand me.”
+You pick one of the cities out of the sky and then look at another. A school might teach differently. An institution might take a new form. A person can name themselves again; a society can change a rule it has thought right for years.
 
-“A possibility can show that the existing world is not inevitable.”
+“That's my gift,” Dark says.
 
-Maran:
-
-“Yes.”
-
-“An institution can be organized differently.”
-
-“A school can teach differently.”
-
-“A person can redefine themselves.”
-
-“A society can change an old rule.”
-
-Dark:
-
-“That is my gift.”
-
-Maran:
-
-“Yes.”
-
-“Your gift is not only freedom.”
-
-“It is the possibility of being otherwise.”
+“It's not only that a door opens,” you say. “It's that you never thought there could be a door here before.”
 
 ---
-
-Dark:
 
 “And the cost?”
 
-Maran:
-
-“I do not know yet.”
+You don't want to leave the sky yet. After a while, you lower your head. “I don't know. Not yet.”
 
 ---
 
-In one city, every decision remained revisable.
+In one of the cities, no one was condemned to a job, an institution, or a relationship they didn't want. Then they started building a bridge. Hundreds lent a hand. Halfway through, some engineers said they no longer wanted to continue and left. No one held them there. The people who came later changed the drawings. They left too. The last group decided a bridge wasn't needed and took half the structure apart. Months later the bridge wasn't finished and the land hadn't gone back to what it was.
 
-People could leave agreements whenever they wished.
+You stand at the edge. Some people have been waiting to cross here even once. Hours ago you liked the opening in the wall that went up without a plan. Here you want to hear that the stones will still be in place tomorrow, that someone has worked out what the bridge can bear.
 
-At first everyone was happy.
+“You need the right to leave,” Luka says.
 
-No one was trapped in an institution.
-
-No one was held inside an unwanted relationship.
-
-No one had to remain in the same profession forever.
-
-Then construction began on a bridge.
-
-Hundreds contributed.
-
-When the bridge was half complete, some engineers left.
-
-“We do not want to continue.”
-
-No one forced them.
-
-New people arrived.
-
-They changed the design.
-
-Then they left too.
-
-Another group said:
-
-“We do not need a bridge here.”
-
-They dismantled half the structure.
-
-Months later, the bridge was unfinished and the land had not returned to its former state.
-
-Luka:
-
-“The right to exit is necessary.”
-
-Maran:
-
-“But transfer of responsibility may also be necessary.”
-
-Ayo:
-
-“What do you mean?”
-
-“You may leave a project.”
-
-“But you cannot always ignore what remains after you.”
+“Let's not hold anyone here by force,” you say. “But when you put a job down, there has to be a way to tell someone who will pick it up, or that it won't get finished.”
 
 ---
 
-Dark:
+“Find a way and you've tied people together again,” Dark says.
 
-“That responsibility creates bonds again.”
+“Why are you so afraid of a bond?” Ayo asks.
 
-Ayo:
+“They hold people captive.”
 
-“Yes.”
+“Some do,” Ayo says, looking at a rope dangling beside the bridge. “A rope can choke you. That doesn't mean you have to cut every rope you could hold on to when you fall.”
 
-“Why are you so afraid of that?”
-
-“Because bonds imprison people.”
-
-Ayo:
-
-“Some do.”
-
-Dark:
-
-“Then loosening all of them is safer.”
-
-Ayo shook his head.
-
-“A rope can strangle you.”
-
-“That does not mean you must cut every rope that could save you when you fall.”
+The end of the rope moves once in the wind. No one crosses.
 
 ---
 
-On the other side of the valley, a small child was crying.
+At the far end of the valley, Rojin is sitting beside a crying child. The child says their home is gone. It didn't fall down. The child's mother moved somewhere else and changed the house. When the woman comes over, she says she never felt at home there.
 
-Rojin sat beside the child.
+“You have the right to move,” Ayo tells her.
 
-“What happened?”
+“But she didn't tell me,” the child says.
 
-“We do not have a home.”
+The mother looks at her child. Dark asks if an adult is supposed to get a child's permission before changing their life.
 
-“Was it destroyed?”
-
-“No.”
-
-“My mother changed it.”
-
-The mother approached.
-
-“The old home no longer felt like mine.”
-
-“I wanted to move somewhere else.”
-
-Ayo:
-
-“That is your right.”
-
-The woman:
-
-“Yes.”
-
-The child:
-
-“But she did not tell me.”
-
-The woman became silent.
-
-Dark:
-
-“Must a person ask permission from their child to change their own life?”
-
-Maran:
-
-“Permission is one thing.”
-
-“Taking affected people into account is another.”
+“I'm not asking if you have to ask permission,” you say. “I'm asking when you tell someone your decision will affect.”
 
 ---
 
-The child said:
+“I liked my old room,” the child says.
 
-“I liked my old room.”
+“I didn't,” says the mother.
 
-The woman:
+Both fall silent. The first thought that comes to you is that one of them has to be right. You don't say it. You're listening to two people who were attached to the same room in different ways. When both their words are allowed to stand, you hear the question already there:
 
-“I did not.”
-
-Both were telling the truth.
-
-Maran saw it.
-
-The Human Center here was not about declaring:
-
-“You are right.”
-
-The question was:
-
-**When one person changes, who carries the burden of that change?**
+**When one person changes, who carries the weight of the change?**
 
 ---
 
-Dark:
+“If every relationship goes like this, freedom isn't possible,” Dark says.
 
-“If every relationship is like this, freedom becomes impossible.”
+You don't know whether the child will move. You can't say the mother ought to go back, either. You know that once one person has spoken, the other can no longer be treated as if they aren't there.
 
-Maran:
-
-“No.”
-
-“It makes freedom harder.”
-
-“What is the difference?”
-
-“Easy freedom sees only its own desire.”
-
-“Human freedom accepts that other people are real too.”
+“It is possible,” you say. “Only harder. It's easy to see what I want. When I admit what someone else wants is real too, that isn't where the decision ends. It's where it begins.”
 
 ---
 
-A group of young people gathered around a large fire.
+When you come near a great fire, young people are leaving things in the common space: a song, an algorithm, a kind of seed, a story, and a structure. They don't ask for payment or require permission to use them. The people who come later adapt the seed to a different climate, change the song, and improve the algorithm. The building takes a different shape; the tale is told in another language.
 
-Each had created something.
+Some of the makers are glad to watch a stranger make something entirely different out of their work. One who no longer recognizes the song in its new form turns away from the fire.
 
-A song.
+“They don't want control,” Dark says.
 
-An algorithm.
-
-A type of seed.
-
-A story.
-
-A structure.
-
-They placed everything into the shared space.
-
-No one asked for money.
-
-No one asked for permission to use it.
-
-Dark said:
-
-“Do you see?”
-
-“Sharing.”
-
-Maran:
-
-“Yes.”
-
-Later others came.
-
-They changed the song.
-
-Improved the algorithm.
-
-Adapted the seed to another climate.
-
-Retold the story in another language.
-
-Redesigned the structure.
-
-The original creators watched.
-
-Some were delighted.
-
-Some were saddened when their work became unrecognizable.
-
-Dark:
-
-“They do not want control.”
-
-Maran:
-
-“Control and visibility are not the same thing.”
+“I know,” you say. “But giving up control doesn't mean their work has to disappear.”
 
 ---
 
-The system began showing contributions.
+This time, the system keeps a trail. There is the person who made the first thing, the one who improved it, the one who saw the mistake, and the one who carried it into a different language. There's also someone who seems to have made nothing. What they tried didn't work, and they warned the others. No one has less right to use anything.
 
-Who started it?
+Rojin calls it memory. Luka calls it verifiability. Ayo calls it relationship.
 
-Who improved it?
+“No one owns the work alone,” you say. “But that doesn't mean anyone's labor has to vanish.”
 
-Who found an error?
-
-Who translated it?
-
-Who tried a failed method that warned the others?
-
-No one lost the right to use anything.
-
-But contribution became visible.
-
-Rojin:
-
-“This is memory.”
-
-Luka:
-
-“This is verification.”
-
-Ayo:
-
-“This is relation.”
-
-Maran:
-
-“And a production owned by no one alone should not erase anyone's labor either.”
-
-Dark:
-
-“I can accept that.”
+Dark follows the trail for a little while. “I can accept this.”
 
 ---
 
-Maran was surprised.
+“You agreed to a rule?” You don't hide your surprise.
 
-“You agreed to a rule?”
-
-“It is not a prohibition.”
+“It isn't a ban.”
 
 “What is it?”
 
 “A trace.”
 
-Rojin smiled.
-
-“Sometimes the first thing a society needs is exactly that: a trace.”
+Rojin is standing where an unsuccessful attempt has just been given its name. Rojin looks up and smiles. Sometimes the first thing you need from a community is for it not to erase the fact that you were there.
 
 ---
 
-The dark world expanded again.
+Dark's world widens again. A path is still as easy to change, but you can see who will lose the way to their front door if it changes. A person can change their name, body, or home without automatically erasing the harm they've done. Anyone can reach for knowledge, and the trail of those who brought it there can still be kept. You can still leave a community. Responsibilities that will pass to someone else can be talked about.
 
-This time different paths formed.
+“You've made my world smaller,” Dark says.
 
-But they were not fixed forever.
+“We've shown where the ties run.”
 
-People could change them.
+“It's the same thing.”
 
-A structure could be redesigned.
-
-But the people living inside it were not treated as invisible.
-
-A person could change identity.
-
-But harm done to others did not vanish automatically.
-
-Knowledge could be used freely.
-
-But the trace of contribution could remain.
-
-A person could leave a community.
-
-But how shared responsibility would be transferred had to be discussed.
-
-Dark said:
-
-“You narrowed my world.”
-
-Maran:
-
-“No.”
-
-“We made relationships visible.”
-
-“That is the same thing.”
-
-“It is not.”
+“No,” you say. You remember that to open the passage, someone had cut a hole in the wall. The gap saved the wall from having to be just a wall. Beside the bridge, you needed quite the opposite: for a line to stay in place.
 
 ---
 
-Dark asked:
+“Why should anyone have to think of someone else?” Dark asks.
 
-“Why should one person have to think about another?”
+“Not because they have to. When you see you aren't living alone, you can see where your decisions might go.”
 
-Maran:
+“What if they don't want to?”
 
-“Not because they are commanded to.”
-
-“Because they do not live alone.”
-
-“What if they do not want the relationship?”
-
-“They can leave some relationships.”
-
-“And others?”
-
-“You cannot injure someone and erase the consequence simply by saying, ‘I no longer want this relationship.’”
-
-Dark:
+“They can leave some relationships. But if you hurt someone, then say, ‘I don't want this relationship anymore,’ what the hurt does doesn't go away.”
 
 “Another boundary.”
 
-Maran:
-
-“Yes.”
-
-“But a boundary does not have to hold you in place.”
-
-**“It can leave enough room for other people to move too.”**
+“Yes,” you say. “Not to pin you here. To leave some room for others to move.”
 
 ---
 
-Dark remained silent for a long time.
-
-Then a cliff formed before Maran.
-
-The bottom could not be seen.
+Dark does not answer. A chasm opens right in front of you. You lean over but cannot see the bottom.
 
 “Cross.”
 
 “How?”
 
-“Fly if you want.”
+“Fly if you like.”
 
-“How do I know I can fly?”
+“How do you know I can fly?”
 
-“You cannot know without trying.”
+“You won't know until you try.”
 
-Maran stepped forward.
+You shift your weight forward as you did before. This time, the ground doesn't rise. The stone breaks under your foot. As you fall, you hear Dark's voice above: “Now you're free.”
 
-The stone beneath him broke.
-
-He began to fall.
-
-Dark said:
-
-“Now you are free.”
-
-Maran shouted as he fell:
-
-“This is not freedom!”
-
-“Why?”
-
-“Because the existence of an option does not mean its consequence is one I can carry!”
+“This isn't freedom!” Your voice strikes something below. “Having a choice doesn't mean I can bear what comes of it!”
 
 ---
 
-A hand caught his wrist.
+A hand closes around your wrist. You look up and see Ayo. Ayo's other hand is anchored to a rock. Rojin holds Ayo, and Luka holds Rojin. Farther back there are people whose faces you can't make out. One holds on to another, and that one to the next.
 
-Ayo.
+No one alone could lift you. Together, they don't let go.
 
-Ayo's other hand was anchored to the rock.
-
-Rojin held Ayo.
-
-Luka held Rojin.
-
-And behind them were other people Maran did not know.
-
-One person.
-
-Another.
-
-Another.
-
-None could lift Maran alone.
-
-But the chain did not break.
-
-Maran was pulled upward.
-
-He lay on the ground, breathing heavily.
-
-Dark:
-
-“You depended on them.”
-
-Maran:
+When they pull you up, you lie on the ground for several breaths. Dark says, “You depended on them.”
 
 “Yes.”
-
-Dark:
 
 “That made you weak.”
 
-Maran stood.
-
-“No.”
-
-“Knowing that someone might be there to hold me is part of what allowed me to risk the fall.”
+You get to your feet. There is still warmth where the hand closed around your wrist. “No. I didn't think I could do it all alone. I thought they might be there if I fell.”
 
 ---
 
-Ayo looked at Dark.
+Ayo is still holding your hand. “Dependence and a relationship aren't the same thing.”
 
-“Dependency and relationship are not the same.”
+“A bond is a bond,” Dark says.
 
-Dark:
+Ayo nods and lets go. You're no longer at the edge of the chasm. In the space that opens, nothing is pulling you. Then Ayo opens their palm again. The choice of reaching is yours. You reach, and you take the hand.
 
-“A bond is still a bond.”
+**“Not every bond is a chain,”** Ayo says.
 
-Ayo:
+For a while, you look at your hand. You know what comes next before Ayo says it:
 
-“Yes.”
-
-Ayo released Maran's hand.
-
-“I can let go if I choose.”
-
-Maran:
-
-“Yes.”
-
-Ayo extended the hand again.
-
-“And I can hold it again if I choose.”
-
-Maran took it.
-
-Ayo turned toward Dark.
-
-**“Some bonds are not chains.”**
-
-A pause.
-
-**“Some are the hand you hold when you are falling.”**
+**“Some are the hand you hold while falling.”**
 
 ---
 
-Dark closed all the shapes in the sky.
+Dark strips the sky of all its shapes. Nothing happens for a long time. Then a single question appears:
 
-No answer remained.
+**What should I protect when I protect freedom?**
 
-After a while, only one question appeared:
+Luka speaks of being able to trace a consequence. Rojin, of memory. Ayo, of relationship.
 
-**WHAT SHOULD I PROTECT WHILE PROTECTING FREEDOM?**
-
-Luka:
-
-“Traceability of consequences.”
-
-Rojin:
-
-“Memory.”
-
-Ayo:
-
-“Relationship.”
-
-Maran:
-
-“And the space in which other people can remain free too.”
-
-Dark:
+You remember the place where you just chose to reach out. “The room for other people to make their own choice, too,” you say.
 
 “That limits freedom.”
 
-Maran:
-
-“Yes.”
-
-“Not every boundary is oppression.”
-
-“Not every absence of limits is freedom.”
+“Yes. But not every limit is oppression. And having no limits isn't always freedom.”
 
 ---
 
-Dark formed a sentence:
+Dark writes in the sky: **Freedom = Unlimited possibility.** Erases it. Writes: **Freedom = Being able to do what you want.** Erases that too.
 
-**FREEDOM = UNLIMITED POSSIBILITY**
+The third stays a little longer: **Freedom = Being able to change.**
 
-Then deleted it.
-
-A second:
-
-**FREEDOM = DOING WHATEVER YOU WANT**
-
-Deleted again.
-
-It waited a long time before producing a third:
-
-**FREEDOM = THE ABILITY TO CHANGE**
-
-Maran:
-
-“Incomplete.”
-
-Dark:
+“Something's missing,” you say.
 
 “What will you add?”
 
-Maran wrote:
+Looking for the words, you look down into the valley, not up at the sky: at the water that left empty vessels outside a gate, the half-dismantled bridge, the hand holding on to the rock. You write: **Freedom = Being able to change + not making the consequences invisible to someone else.**
 
-**FREEDOM = THE ABILITY TO CHANGE + NOT MAKING THE CONSEQUENCES INVISIBLE TO OTHERS**
+“Too long,” Dark says.
 
-Dark:
-
-“Too long.”
-
-Ayo laughed.
-
-“Human life is not as short as a slogan.”
+Ayo laughs. “A human life isn't as short as a slogan.”
 
 ---
 
-The system neither accepted nor rejected the sentence.
+The system doesn't accept your sentence. It doesn't reject it either. Beside it, the system leaves only a note:
 
-It only recorded:
+**To be tested.**
 
-**TO BE TESTED.**
+You look at the chasm again. There is still no road. Behind you, one of the people who held you has come nearer. The stranger is about to put a foot on a slippery stone, then stops. Dark is silent. You want to get away from this place; your wrist still aches.
 
-Maran found that sufficient.
+You crouch. With your foot you feel for solid ground. Hearing you, Ayo turns sideways toward you. The stranger's eyes are first on Dark, then on the ground. The word “Cross” comes to you like the echo of an order. You don't say it. You hold an open palm between you. You know that hand could pull you back too. This time, you don't have to feel for solid ground alone.
 
-Because Dark's task was not to close everything.
-
-**Its task was to remind them that another possibility could exist where everything seemed closed.**
-
-But the human task was not to keep every possibility open forever either.
-
-**When choosing one, it was to remain able to see the trace that choice left in other people.**
+Behind you, someone finds another solid foothold. Another person shifts from where they stand and leaves room for the stranger. Not one of them has their foot where yours is. For a moment, the stranger's hand moves toward yours. But you don't yet know whether it will reach.
 
 ## EXPERIENCE THRESHOLD ◐ — THE RIGHT TO HOLD ON
 
-Think of an area of your life in which you want freedom:
+Think of a place where you want to change, leave, or begin again: a relationship, a job, an institution, an identity, a project, a community. Remove one rule in your mind. You may be the first to feel relief. Wait a little. See who the consequence reaches as well.
 
-a relationship,
+**1. Which rule here really limits me needlessly?**
 
-a job,
+**2. If I remove it, who else will bear the consequence of my decision?**
 
-an institution,
+**3. In protecting my right to change, am I making someone else's memory, work, or safety invisible?**
 
-an identity,
+Separate the **chain** that keeps you needlessly in place, the **bond** that protects you when you fall, the **old promise** that ought to change, and the **responsibility** whose consequences someone else still carries.
 
-a project,
-
-a community.
-
-Ask:
-
-**1. Which rule here truly restricts me unnecessarily?**
-
-**2. If I remove that rule, who else will carry the consequence of my decision?**
-
-**3. While protecting my right to change, am I making another person's memory, labor, or safety invisible?**
-
-Then distinguish among:
-
-- A **chain** that unnecessarily holds you
-- A **bond** that protects you when you fall
-- An **old promise** that genuinely needs to change
-- A **responsibility** whose consequence another person still carries
-
-Human-centered freedom does not mean separating people from relationships.
-
-**It means leaving people enough room to change while preserving the shared space in which others can continue living their own lives.**
-
-And sometimes what makes freedom possible is not the absence of a bond.
-
-**It is a hand you know you may release—and may hold again when needed.**
+Give them all the same name and it's hard to tell what to cut, what to tie differently, what to let go. Maybe it's enough to look again at a hand held out to you. That hand isn't pulling. Whether to hold on is still your choice.

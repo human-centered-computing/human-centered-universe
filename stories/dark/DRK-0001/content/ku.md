@@ -1,1188 +1,381 @@
-# Desta ku Dema Dikevî Pê Digirî
+# Destê ku dema dikevî pê digirî
 
-Dema Maran çavên xwe vekir, li ber wî rê tune bû.
+Dema çavên xwe vekirin, li pêşiya te rê tune bû. Te lingê xwe dirêj kir û erd bi lingê xwe ceriband. Erd te girt. Te ber bi avê ve gavek avêt. Perav li cihê ku te pê lê kir xuya bû. Tu rawestiyayî. Cîhanê tu bi lez nekirî.
 
-Vê carê wî ev wekî kêmasî nedît.
+Dema te serê xwe rakir, ezman şîn bû. Kesek ji kêleka te derbas bû, li heman cihî nêrî û got sor e. Kesekî din di ronahiya rojê de stêrkên ezman ji hev cuda dikirin. Te xwest careke din li ezman binêrî û fam bikî kî ji we şaş dibîne. Lê li wir kes hewl nedida ku ezmanê yekî din rast bike.
 
-Erd li gor cihê ku gav dida şikl digirt.
+Navenda Tarî li kêleka te xuya bû.
 
-Heke dixwest derkeve ser gir, erd bilind dibû.
+«Bi xêr hatî.»
 
-Heke dixwest nêzî avê bibe, perav çêdibû.
+«Li ku?»
 
-Heke dixwest li cihê xwe bimîne, cîhan jî bi wî re disekiniya.
-
-Ezman ne bi yek rengî bû.
-
-Kesek şîn didît.
-
-Yekî din sor.
-
-Kesek din stêrk di nav rojê de dibînî.
-
-Tu kes ji yê din re nedigot:
-
-“Ezman divê wisa be.”
-
-Navenda Tarîtiyê li kêleka Maran xuya bû.
-
-“Bi xêr hatî.”
-
-“Li ku?”
-
-**“Li cihê ku hîn nehat biryardan dê çi bibe.”**
+«Li cihekî ku hê biryar nedaye dê çi bibe.»
 
 ---
 
-Maran li dora xwe nihêrî.
+Di nav keviran de te dengekî biçûk bihîst. Zarokekî meşa kêzikekê ku bi saetan lê temaşe kiribû veguhastibû alaveke pir biçûk. Wî nizanibû çi navî li tiştê ku çêkiribû bike; ji bo ku bizane dixebite yan na, ji nû ve diceriband. Li nêzîkê jinekê dîsa xuyanga laşê xwe guhart. Zilamekî karê ku bi salan dikir berdabû; dengên ku ji amûra wî ya muzîkê derdiketin ne ewqas xweş bûn. Kes ji jinê nexwest ku vegere rewşa xwe ya berê. Kes amûr ji destê zilam negirt.
 
-Mirov bi awayên cuda dijiyan.
+Ayo li kêleka zarok danişt. «Min ji vir hez kir.»
 
-Jinek şiklê laşê xwe guhert.
+Tarî got: «Ji ber ku li vir rabirdûya te biryar nade tu dê biguherî çi.» Paşê berê xwe da te. «Çima rûyê te guherî?»
 
-Paşê dîsa guhert.
+Te got: «Hê neguheriye.» Cara yekem te fam kir ku cîhan dikare li benda vê bimîne.
 
-Tu kes jê re negot vegere şiklê berê.
-
-Zilamek karê ku bi salan dikir hişt.
-
-Bû muzîkvan.
-
-Xerab dilîst.
-
-Tu kes jê re negot:
-
-“Ji bo vê jêhatîbûna te tune.”
-
-Zarokek di nav keviran de rûnişt.
-
-Li ber wî tu bernameya dersê tune bû.
-
-Saetan kêzikek temaşe kir.
-
-Paşê ji tevgera wê îlham girt û mekanîzmayek biçûk çêkir ku berê kesî çênekiribû.
-
-Ayo keniya.
-
-“Ez ji vir hez dikim.”
-
-Tarîtî:
-
-“Ji ber ku li vir borî biryar nade mirov dê bibe çi.”
-
-Maran:
-
-“Ev baş e.”
-
-Tarîtî:
-
-“Wê gavê çima rûyê te guherî?”
-
-Maran:
-
-“Hîn neguheriye.”
-
-Tarîtî keniya.
-
-“Ez îhtîmal hesab nakim.”
-
-“Heke biguhere, em ê bibînin.”
+Tarî kenî. «Ez îhtimalan hesab nakim. Heke biguhere, em ê bibînin.»
 
 ---
 
-Li meydanekê mirovan avahiyek ava dikir.
+Di dîwarekî de qulek bi firehiya milên te hebû. Tu kêliyekê li ber wê rawestiyayî. Paşê awazek ji qulê derket û tu derbas bûyî. Kesekî li ser dîwar baxek çêkiribû. Kesekî din derbasgeh vekiribû; kesekî din li hundir ji muzîkê re cih dîtibû. Tu yek ji wan nexşeya hemû avahiyê nedîtibû.
 
-Mîmar tune bû.
+Luka xwe kişand quncikekê û li avahiyê nêrî. «Ne bi berhem e.»
 
-Plana navendî tune bû.
+Ayo got: «Lê nû ye.»
 
-Kesek dîwarek çêkir.
-
-Yekî din li ser dîwarê baxçeyek danî.
-
-Yê sêyem dîwar qul kir û derbasgehek vekir.
-
-Yê çarem avahî kir qada muzîkê.
-
-Tiştê derket ne mal bû ne meydan ne jî şanogerîgeh.
-
-Ji her yekê hinek hebû.
-
-Luka demeke dirêj li avahiyê nihêrî.
-
-“Bikêrhatî nîne.”
-
-Ayo:
-
-“Lê nû ye.”
-
-Luka:
-
-“Nûbûna wê nayê wateya ku baş e.”
-
-Ayo:
-
-“Rast e.”
-
-Tarîtî:
-
-“Lê nebûna li gor qaîdeya kevn jî nayê wateya ku xerab e.”
-
-Maran:
-
-“Ev jî rast e.”
+Luka got ku nûbûn nayê wateya başbûnê. Tarî bi bîr xist ku ne li gorî qaîdeyeke kevn tevgerîn jî nayê wateya xirabiyê. Li aliyekî dîwar dengê her duyan bû, li aliyê din muzîk. Te di destpêkê de fikirîbû ku qul dîwar qels dike. Niha hewa ji heman vekirina bêşêwe dihat hundir. Kêliyekê tu kêfxweş bûyî ku kesî ev cih ji destpêkê nenexşandibû.
 
 ---
 
-Pergal tu sêwiran wekî şiklê dawî tomar nedikir.
+Dema tu nêzî deriyekî bûyî, rêza yekem xuya bû: **Tu tişt di şêweya xwe ya dawî de nîne.** Paşê ya duyem: **Tu biryar ne biryara dawî ye.** Li vir avahiyek dikare ji cihê xwe were guheztin, kesek dikare rolekê berde û biryareke girtî dîsa vebe. Qula ku tu jê derbas bûyî nîşan dabû ku ev çiqas dikare bi kêr be.
 
-Her avahî dikaribû biguhere.
+Dema rêza sêyem xuya bû tu rawestiyayî: **Tu soz tune ye ku mirov nikare jê vegere.**
 
-Her rol dikaribû were hiştin.
+Tarî got: «Sozeke kevn dikare mirov bike dîl.»
 
-Her biryar dikaribû dîsa were vekirin.
+«Dikare.» Te bi tiliya xwe xêza di dara derî de hîs kir. «Lê heke yekî jiyana xwe li ser wê sozê ava kiribe, gelo ne hewce ye ew berî her kesî bibihîze ku soz guheriye?»
 
-Li ser dergehek hevokek xuya bû:
+«Çima?»
 
-**TU TIŞT DI ŞIKLÊ XWE YÊ DAWÎ DE NÎNE.**
-
-Maran ji vê hez kir.
-
-Paşê rêza duyem hat:
-
-**TU BIRYAR BIRYARA DAWÎ NÎNE.**
-
-Ji vê jî hez kir.
-
-Rêza sêyem xuya bû:
-
-**TU SOZ BÊVEGER NÎNE.**
-
-Maran sekinî.
-
-“Li vir dikare pirsgirêk derkeve.”
-
-Tarîtî:
-
-“Çima?”
-
-“Guhertin tiştek e.”
-
-“Wekî ku soza dayî tune ye tevgerîn tiştek din e.”
-
-Tarîtî:
-
-“Mirov divê koleyê soza borî be?”
-
-“Na.”
-
-“Wê gavê dikare biguherîne.”
-
-“Dikare.”
-
-Maran:
-
-“Lê divê encamên wê jî hilgire.”
+«Ji ber ku ne tenê jiyana min diguhere.»
 
 ---
 
-Li jêrê geliyê du civak hebûn.
+Li binê geliyê du rêz mirov ji heman kaniyê firaxên xwe tijî dikirin. Dema av zêde bû, pir nedihat gotin ku kîjan rêz pêşî hatiye. Dema zuwabûn dest pê kir, komekê rêyeke nû ya kombûna avê dîtibû. Yên ji koma din alav dîtin û li aliyê xwe jî ava kirin.
 
-Her du jî heman çavkaniya avê bikar dianîn.
+Te dengek bihîst: «Me ev pêş xist.»
 
-Demeke dirêj tu pirsgirêk derneket.
+«Zanîn ne milkê kesî ye.»
 
-Ji ber ku av pir bû.
+Her du gotin ji te re nas dihatin. Hê berê te difikirî ku yek divê bêdeng bibe da ku yê din biaxive. Niha tu li ber alavê rawestiyayî û te pirsî: «Heke kes li hember bikaranîna we dernekeve, çi dê wek nakokî bimîne?»
 
-Paşê hişkesalî dest pê kir.
-
-Civakek pergala nû ya komkirina avê pêş xist.
-
-Mirovên ji civaka din hatin û pergala kopî kirin.
-
-Koma yekem li dijî derket.
-
-“Me ev pêş xist.”
-
-Yên din gotin:
-
-“Zanîn milkê tu kesî nîne.”
-
-Maran dema vê bihîst bêdeng ma.
-
-Hevok ji wî re xerîb nebû.
-
-Tarîtî:
-
-“Tu razî nî?”
-
-Maran:
-
-“Min bi parvekirina zanînê re pirsgirêk tune.”
-
-“Wê gavê?”
-
-“Min bi ku tevkari nexuya bibe re pirsgirêk heye.”
+Jinekê firaxa ku tijî kiribû danî ser erdê.
 
 ---
 
-Jinek ji civaka yekem axivî.
+Jinê got: «Me bi salan xebitî. Çiqas ku hûn dixwazin bi kar bînin. Lê cihê ku jê hatiye jê nebin.»
 
-“Me bi salan xebitî.”
+Yekî ji rêza li hember got ku gotina çavkaniyê jî mîna wê ye ku tu navê xwe li ser tiştekî binivîsî û bibêjî ya min e.
 
-“Çiqas dixwazin bikar bînin.”
+Jin hêdî rast bû. «Ez destê xwe nadim firaxa di destê we de. Ez dibêjim tiştên ku ji destê min derbas bûne ji bîr nekin.»
 
-“Lê ji ku hatiye jê nekin.”
-
-Kesek ji koma din got:
-
-“Nîşandana çavkaniyê jî awayek din a xwedîtî ye.”
-
-Jin:
-
-“Na.”
-
-“Ez nahêlim hûn bikar neynin.”
-
-“Tenê dibêjim xebata ku hatiye kirin înkar nekin.”
-
-Rojin:
-
-“Bîr anîn xwedîtî nîne.”
-
-Tarîtî bêdeng ma.
+Rojîn got: «Bi bîr anîn ne xwedîderketin e.» Jinê firaxa xwe rakir. Vê carê Tarî bersiv neda.
 
 ---
 
-Piştî demekê mesele mezin bû.
+Dema te alava din dît, te jî nikarî fam bikî kîjan pêşî bû. Koma duyem karîbû avê çêtir tomar bike. Koma sêyem guhertin li hev anîbûn û pergaleke din ava kiribû. Koma yekem got: «Êdî ne ya me ye.» Ya duyem got: «Tu carî ne ya we bû.»
 
-Civaka duyem pergala guhert.
+Te perçeyek girt destê xwe. Kesî nikarî bigota kî ew lê zêde kiriye, yan berî wê kî perçeyeke ku nexebitî ceribandiye. Li cîhana tarî tomarkirin mecbûrî nebû.
 
-Kire bikêrhatîtir.
+Tarî got: «Rabirdû paşerojê teng dike.»
 
-Civaka yekem got:
+Rojîn got: «Carinan. Lê dema tu hemûyan jê dibî, êdî nizanî kî çi deyndarê kê ye.»
 
-“Êdî ya me nîne.”
-
-Civaka duyem got:
-
-“Qet ya we nebû.”
-
-Komeke sêyem hemû guherînan li hev anî û pergala nû çêkir.
-
-Kî çi kiribû?
-
-Kî kîjan beş guhertibû?
-
-Kî ceribandineke serneketî kiribû û bi wê rê nîşanî yên din dabû?
-
-Kes nizane.
-
-Ji ber ku li cîhana Tarîtiyê tomar mecbûrî nebû.
-
-Rojin:
-
-“Azadbûna tiştekî nayê wateya ku borîya wê were jêbirin.”
-
-Tarîtî:
-
-“Borî dahatûyê sînordar dike.”
-
-Rojin:
-
-“Carinan.”
-
-“Lê heke borî bi tevahî jê bikî, kes nizanî kî ji kî re çi deyndar e.”
+Dema te perçe vegerand cihê xwe, te hewl da rûyê kesê ku çêkiribû bînî ber çavê xwe. Rûyek nehat.
 
 ---
 
-Asta avê zêdetir daket.
+Av hinekî din paş ve çû. Yek ji koman herikîna avê ber bi axa xwe ve vegerand û derbasgeha hevpar girt. Yên li aliyê din bi bîr xistin ku av bi hev re dihat bikaranîn.
 
-Civakek rêya çavkaniyê ber bi qada xwe ve guhert.
+Gotin: «Me peyman betal kir.»
 
-Yên din hatin.
+«Hûn bi tenê?»
 
-“Hûn nikarin wisa bikin.”
+«Em azad in.»
 
-“Çima?”
+Binê firaxeke zuwa li solê te ket. Te nedît kî ew dehf dabû. Te got: «Na. We derî girt. Yên bê av mane li aliyê din ê derî ne.»
 
-“Ji ber ku av ya me hemûyan e.”
+«Her mirov ji qada xwe berpirsiyar e.»
 
-“Me peymana hevpar betal kir.”
-
-“Yekalî?”
-
-“Em azad in.”
-
-Maran:
-
-“Na.”
-
-Tarîtî berê xwe da wî.
-
-Maran dom kir:
-
-“Peyva ku tu li vir bikar tînî azadî nîne.”
-
-“Wê gavê çi ye?”
-
-**“Encamên biryara xwe li ser kesên din jî di qada biryara xwe de qebûl kirin.”**
-
-Tarîtî:
-
-“Her mirov ji qada xwe berpirsiyar e.”
-
-Maran:
-
-“Av tenê di qada te de nîne.”
+«Dema hûn avê dixin pişt deriyekî, nayê wê wateyê ku av berê jî a wir bûye.»
 
 ---
 
-Pergal cara yekem sekinî.
+Pergal cara yekem sekinî. Ne derî vebû ne jî av berê xwe guhart. Tenê di nav axaftinê de valahiyek çêbû.
 
-Tarîtî:
+Tarî di dawiyê de got: «Wê demê tiştên hevpar pirsgirêkan derdixin.»
 
-“Wê gavê tiştên hevpar pirsgirêk çêdikin.”
-
-Maran:
-
-“Na.”
-
-“Tiştên hevpar berpirsiyarî çêdikin.”
+Te li firaxa li ser erdê nêrî. «Heke tiştekî hevpar hebe, ez çi bikim jî dikare bigihîje yekî din. Pirsgirêk û berpirsiyarî ne heman tişt in.»
 
 ---
 
-Li qada din mirovan dikaribûn nasnameya xwe her dem biguherînin.
+Dema tu ji geliyê derketî, rastî kesekî hatî ku her sibeh navekî din hebû. Kesekî din laşê xwe ji nû ve ava kiribû. Jinekê hemû tomarên kevn ên ku êdî nedixwest rastî wan were jê bibûn.
 
-Kesek her sibeh navek din hilbijart.
+Tarî got: «Li vir kes dîlê rabirdûya xwe nîne.» Cara yekem te di dengê wî de sivikahiyek bihîst. Te ji rûyê Ayo fam kir ku ji bo wî jî girîng bû.
 
-Kesek din laşê xwe bi tevahî guhertibû.
+Rojîn pirsî: «Heke di rabirdûyê de zirar dabê yekî din?»
 
-Jinek hemû tomarên borîya xwe jê kiribû.
+«Heke bibêje êdî ne heman mirov e?»
 
-Tarîtî:
-
-“Li vir kes girtiyê borîya xwe nîne.”
-
-Ayo:
-
-“Ev girîng e.”
-
-Maran:
-
-“Erê.”
-
-Rojin:
-
-“Heke di borî de zirar daye kesekî?”
-
-Tarîtî:
-
-“Heke bibêje êdî heman kes nîne?”
-
-Rojin:
-
-“Ev pirs cidî ye.”
+Te dikarî bi lez bersiv bidî. Rojîn li bendê ma. Tu jî li bendê mayî.
 
 ---
 
-Zilamek hat.
+Zilamekî sal berê, dema bi navekî din dijî, ji hevalekî xwe gelek çavkanî girtibûn û venegerandibûn. Hevalê wî yê berê, piştî ku şêwe, nav û cihê jiyana wî guherîbûn, ew dît. Her du gelek nêzî hev bûn; tu yek paş ve neçû.
 
-Salan berê navek din bikar dianî.
+«Tu deyndarê min î.»
 
-Ji hevalekî çavkaniyeke mezin standibû û nedabû paş.
+«Kesê ku te nas dikir êdî tune ye. Ez guherîm. Tu ê hê jî min bi tiştê ku min berê kir nas bikî?»
 
-Niha şiklê xwe, navê xwe û cihê jiyana xwe guhertibû.
+Te got ku ev pirseke baş e. Înkar kirina guherîna zilam rêyeke hêsan bû. Lê dema te li hevalê wî nêrî, barê ku wî hildigirt hê li cihê xwe bû.
 
-Hevalê kevn wî dît.
-
-“Tu ji min re deyndar î.”
-
-Zilam:
-
-“Kesê ku tu nas dikir êdî tune.”
-
-“Ez guherîm.”
-
-“Çima minê îroyîn ji bo minê borî berpirsiyar dikî?”
-
-Tarîtî:
-
-“Pirsek xurt.”
-
-Maran:
-
-“Erê.”
-
-Zilam:
-
-“Mirov mafê guherînê tune?”
-
-“Heye.”
-
-“Wê gavê çima sozên kevn min dişopînin?”
-
-Maran:
-
-“Ji ber ku guherîna te encama ku kesê din jiyaye xweber jê nake.”
+Te got: «Mafê te yê guherînê heye. Ew maf tiştê ku hatiye serê wî naguherîne.»
 
 ---
 
-Ayo:
+Ayo got ku divê mirov mehkûmî halê xwe yê berê nebe. Rojîn got ku mirov dikare bêyî ku bîranîna yekî din jê bibe ji nû ve dest pê bike. Luka got divê cuda were axaftin ka bi guherîna nasnameyê erk çawa diguhere.
 
-“Mirov divê di zindana xwe ya kevn de nejî.”
+Tarî got: «Qaîde. Di dawiyê de hûn dişibin Ronahiyê.»
 
-Maran:
+Te fikirî gelo Ronahî çawa dixwaze her tiştî ji destpêkê ve bizane. Hê kêliyek berê te jî dixwest bizanî kî li ser heq e.
 
-“Bêguman.”
-
-Rojin:
-
-“Lê mafê xwe dîsa afirandinê nikare bibe mafê betal kirina bîra kesekî din.”
-
-Luka:
-
-“Nasname dikare biguhere.”
-
-“Çawa erk jî biguherin divê cuda were diyarkirin.”
-
-Tarîtî:
-
-“Qaîde.”
-
-Luka:
-
-“Hin.”
-
-Tarîtî:
-
-“Di dawiyê de hûn jî dibin Ronahî.”
-
-Maran:
-
-“Na.”
-
-“Ronahî dixwest her tişt ji pêş ve pênase bike.”
-
-“Em naxwazin her tişt pênase bikin.”
-
-“Tenê em li sînorê digerin ku azadiya kesekî nikare cîhana kesekî din bi tevahî jê bike.”
+Te got: «Ez naxwazim her tiştî ji berê diyar bikim. Lê divê em bibînin em li ku disekinin, di navbera ji nû ve avakirina jiyana xwe û tunekirina jiyana yekî din de.»
 
 ---
 
-Tarîtî ezman guhert.
+Tarî ezman guhart. Li jor bi hezaran bajarên gengaz vebûn. Li yekê her tişt yê kesan bû; li yekê milkê taybet tune bû. Li yekê bi dengdanê, li yekê bi pişkê biryar didan. Li bajarekî mirov dikarîn kengî dixwestin derkevin; li yekî din tu sazîya mayînde tune bû.
 
-Bi hezaran bajarên gengaz xuya bûn.
+Te pirsî: «Kîjan rast e?»
 
-Li yekê tu milkê taybet tune bû.
+«Ne yek. Û hemû.»
 
-Li yekê her tişt ferdî bû.
+Luka li te nenêrî; li Tarî nêrî. «Ev îhtimalên ku pergalê ava kirine. Me îspat nekiriye ku hemû di heman demê de bi awayekî fîzîkî hene.»
 
-Li yekê biryar bi dengdanê dihatin dayîn.
-
-Li yekê bi kêşana qismeta.
-
-Li yekê mirovan dikaribûn her gav ji civakê derkevin.
-
-Li yekê tu sazîya domdar tune bû.
-
-Maran:
-
-“Kîjan rast e?”
-
-Tarîtî:
-
-“Tu yek.”
-
-“Û hemû.”
-
-Luka tavilê:
-
-“Na.”
-
-Tarîtî li wî nihêrî.
-
-Luka:
-
-“Ev ne gerdûnên ku me hebûna wan a fizîkî ya hevdem îspat kiriye ne.”
-
-“Ev modelên rêzê yên gengaz in ku pergal çêkiriye.”
-
-Tarîtî:
-
-“Cudahî çi ye?”
-
-“Pir mezin.”
-
-“Em dikarin îhtîmalek bifikirin, lê ev rastiya wê ya fizîkî îspat nake.”
-
-Maran:
-
-“Em benzetinê wekî rastiyê pêşkêş nakin.”
-
-Tarîtî:
-
-“Ev te aciz dike.”
-
-Maran:
-
-“Na.”
-
-“Berevajî.”
-
-“Ji bo ku îhtîmal qîmetdar be ne hewce ye berê rast bûbe.”
+Li ezman ronahiyên bajarekî vemirîn; yên li kêleka wî şewitîn. Ne hewce bû ku tu şibandinê wek rastiyê pêşkêş bikî. Dema tu lê dinêrî, te dît ku tiştek dikare bêyî ku pêk were ramana te biguherîne.
 
 ---
 
-Tarîtî cara yekem keniya.
+Tarî cara yekem bişirî. «Niha tu min fam dikî. Kî got ku ev cîhan nikare bi awayekî din be?»
 
-“Niha tu min fêm dikî.”
+Te bi çavê xwe bajarek hilbijart, paşê derbasî yê din bûyî. Dibistanek dikare bi awayekî din hînî zarokan bike. Saziyek dikare şêweyeke nû bistîne. Mirov dikare navê xwe ji nû ve hilbijêre; civakek dikare qaîdeya ku bi salan rast dizanî biguherîne.
 
-“Îhtîmal dikare nîşan bide cîhana heyî mecbûr nîne.”
+Tarî got: «Diyariya min ev e.»
 
-Maran:
-
-“Erê.”
-
-“Saziyek dikare bi awayek din were avakirin.”
-
-“Dibistan dikare bi awayek din hîn bike.”
-
-“Mirov dikare xwe dîsa pênase bike.”
-
-“Civak dikare qaîdeyek kevn biguherîne.”
-
-Tarîtî:
-
-“Ev diyariya min e.”
-
-Maran:
-
-“Erê.”
-
-“Diyariya te tenê azadî nîne.”
-
-“Îhtîmala ku tişt bi awayek din jî bibe.”
+Te got: «Ne tenê vekirina deriyekî diguhere. Ev jî diguhere ku tu qet nefikirîbû ku dibe li pêşiya te deriyek hebe.»
 
 ---
 
-Tarîtî:
+«Û bedelê wê?»
 
-“Bedel?”
-
-Maran:
-
-“Hîn nizanim.”
+Te hê nedixwest çavên xwe ji ezman bikşînî. Piştî demekê te serê xwe daxist. «Ez nizanîm. Hê na.»
 
 ---
 
-Li bajarekî hemû biryar dikaribûn biguherin.
+Li yek ji bajaran, mirov mehkûm nebûn ku di kar, sazî yan têkiliyeke ku nedixwestin de bimînin. Paşê wan dest bi çêkirina pirekê kir. Bi sedan kesan dest dan. Gava gihîştin nîvê, hin endezyaran gotin êdî naxwazin bidomînin û çûn. Kes ew negirtin. Yên hatin nexşe guhartin. Ew jî çûn. Koma dawî biryar da ku pira ne hewce ye û nîvê avahiyê hilweşand. Piştî çend mehan ne pir qediyabû, ne erd vegeriyabû rewşa xwe ya berê.
 
-Mirov dikaribûn her gav ji peymanan derkevin.
+Tu li kenarê wê rawestiyayî. Kes li wir li bendê bûn ku carekê derbasî aliyê din bibin. Çend saet berê qulê vekirî yê dîwara ku bê nexşe bilind bûbû li te xweş hatibû. Lê li vir te dixwest bibihîzî ku kevir dê sibê jî li heman cihî bimînin, ku yekî barê pirê hesab kiriye.
 
-Di destpêkê de herkes kêfxweş bû.
+Luka got: «Mafê derketinê hewce ye.»
 
-Kes di sazîyekê de girtî nebû.
-
-Kes di têkiliyek ku naxwaze de nehatibû girtin.
-
-Kes ne mecbûr bû heman pîşeyê temamê jiyana xwe bike.
-
-Paşê dest bi çêkirina pirekê kirin.
-
-Bi sedan kes tevkari kir.
-
-Dema pir nîvî bû, hinek endezyar derketin.
-
-“Êdî naxwazin bikin.”
-
-Kes wan neçar nekir.
-
-Mirovên nû hatin.
-
-Sêwiran guhertin.
-
-Paşê ew jî derketin.
-
-Komek din got:
-
-“Li vir pira pêdivî nîne.”
-
-Nîvê avahiyê hilweşand.
-
-Mehan paşê ne pir temam bû ne jî qad vegerîbû rewşa berê.
-
-Luka:
-
-“Mafê derketinê pêdivî ye.”
-
-Maran:
-
-“Lê dibe ku veguhastina berpirsiyariyê dema derketinê jî pêdivî be.”
-
-Ayo:
-
-“Yanî?”
-
-“Tu dikarî karek bihêlî.”
-
-“Lê nikarî bi tevahî çi piştî te dibe tune bihesibînî.”
+Te got: «Em kesî bi zorê negirin. Lê dema mirov karê di destê xwe de berdide, divê rêyek hebe ku bibêje kî dê wî karî bistîne, yan ku êdî dê neqede.»
 
 ---
 
-Tarîtî:
+Tarî got: «Heta ku tu rêyek bibînî, tu dîsa girêdanekê ava dikî.»
 
-“Ev berpirsiyarî dîsa girêdan çêdike.”
+Ayo pirsî: «Çima tu ji girêdanê ewqas ditirsî?»
 
-Ayo:
+«Mirovan dike dîl.»
 
-“Erê.”
+Ayo got: «Hin girêdan wisa ne.» Wî li benê ku li kêleka pirê daliqandibû nêrî. «Benek dikare te bifetisîne. Ev nayê wê wateyê ku divê tu hemû benên ku dema dikevî dikarî pê bigirî bibirî.»
 
-“Çima ewqas jê ditirsî?”
-
-“Ji ber ku girêdan mirovan dikin esîr.”
-
-Ayo:
-
-“Hin dikin.”
-
-Tarîtî:
-
-“Wê gavê hemûyan sist kirin ewletir e.”
-
-Ayo serê xwe hejand.
-
-“Benek dikare te bixeniqîne.”
-
-“Ev nayê wateya ku divê hemû benên ku dema dikevî pê bigirî bibirî.”
+Serê benî carekê di bayê de liviya. Kes derbas nebû.
 
 ---
 
-Li aliyê din ê geliyê zarokek biçûk digirî.
+Li aliyê din ê geliyê Rojîn li kêleka zarokekî digirî rûniştibû. Zarok got ku mala wan êdî tune ye. Nehilweşiyabû. Diya wî koçî cihekî din kiribû û mal guhartibû. Dema jin hat cem wan, got ku li mala kevn tu carî xwe wek li mala xwe hîs nekiribû.
 
-Rojin li kêleka wî rûnişt.
+Ayo got: «Koçkirin mafê we ye.»
 
-“Çi bû?”
+Zarok got: «Lê ji min re negot.»
 
-“Mala me tune.”
+Diya wî lê nêrî. Tarî pirsî gelo kesekî mezin berî guherandina jiyana xwe mecbûr e destûrê ji zarokê xwe bixwaze.
 
-“Hilweşiya?”
-
-“Na.”
-
-“Dayika min guhert.”
-
-Dayika zarokê nêzîk bû.
-
-“Mala kevn ji min re ne mîna ya min bû.”
-
-“Min dixwest biçim cihê din.”
-
-Ayo:
-
-“Ev mafê te ye.”
-
-Jin:
-
-“Erê.”
-
-Zarok:
-
-“Lê ji min re negot.”
-
-Jin bêdeng ma.
-
-Tarîtî:
-
-“Mirov divê ji zarokê xwe destûr bistîne ku jiyana xwe biguherîne?”
-
-Maran:
-
-“Destûr tiştek e.”
-
-“Kesê bandorbûyî hesibandin tiştek din e.”
+Te got: «Ez napirsim gelo wê destûr xwestiye yan na. Ez dipirsim wê kengî ji kesê ku ev biryar digihîjê re got.»
 
 ---
 
-Zarok:
+Zarok got: «Min ji odeya xwe ya kevn hez dikir.»
 
-“Min odeya xwe ya kevn hez dikir.”
+Diya wî got: «Min jê hez nedikir.»
 
-Jin:
+Her du bêdeng bûn. Gotina yekem a ku hat bîra te ev bû ku divê yek ji wan rast be. Te ew negot. Te guh dida du mirovan ku bi awayên cuda bi heman odeyê ve girêdayî bûn. Dema gotina her yekî li cihê xwe ma, te pirsa ku jixwe li wir bû bihîst:
 
-“Ez hez nedikirim.”
-
-Her du rast digotin.
-
-Maran ev dît.
-
-Navenda Mirovan li vir ne ev bû ku ji aliyekê re bibêje:
-
-“Tu rast î.”
-
-Pirs ev bû:
-
-**Dema mirovek diguhere, barê wê guherînê kî hilgire?**
+**Dema mirovek diguhere, kî barê guherînê hildigire?**
 
 ---
 
-Tarîtî:
+Tarî got: «Heke her têkilî wisa be, azadî ne gengaz e.»
 
-“Heke her têkilî wisa be, azadî ne gengaz e.”
+Te nizanibû gelo zarok dê koç bike yan na. Te jî nikarî bigota ku divê diya wî vegere mala kevn. Tiştê ku te dizanî ev bû: dema yek diaxivî, êdî nedibû yê din wek tunebûyî were hesibandin.
 
-Maran:
-
-“Na.”
-
-“Azadiyê zehmettir dike.”
-
-“Cudahî çi ye?”
-
-“Azadiya hêsan tenê daxwaza xwe dibîne.”
-
-“Azadiya mirovî qebûl dike kesê din jî rastîn e.”
+Te got: «Gengaz e. Tenê ji berê dijwartir e. Dîtina tiştê ku ez dixwazim hêsan e. Gava ez qebûl dikim ku daxwaza yekî din jî rast e, biryar naqede; nû dest pê dike.»
 
 ---
 
-Komek ciwan li dora agirê mezin civiyabûn.
+Dema tu hatî kêleka agirekî mezin, ciwanan li qada hevpar stranek, algorîtmayek, cureyek tov, çîrokek û avahiyek datanîn. Ji bo bikaranînê ne destûr dixwestin ne pere. Yên paşê hatin tov li gorî avûhewayeke din guhartin, stran guhartin û algorîtma pêş xistin. Şêweya avahiyê guherî; çîrok bi zimanekî din hat vegotin.
 
-Her yek tiştek cuda hilberandibû.
+Hin afirîner kêfxweş bûn ku yekî nedinasîn ji karê wan tiştekî bi tevahî cuda derxist. Yekî din, gava guh dida şêweya nû ya stranê, rûyê xwe ji agir zivirand. Êdî tiştê ku çêkiribû nas nedikir.
 
-Stranek.
+Tarî got: «Ew naxwazin wê kontrol bikin.»
 
-Algorîtmek.
-
-Cûreyek tov.
-
-Çîrokek.
-
-Avahiyek.
-
-Hemûyan li qada hevpar hiştin.
-
-Kes pere nexwest.
-
-Kes destûra bikaranînê nexwest.
-
-Tarîtî:
-
-“Dibînî?”
-
-“Parvekirin.”
-
-Maran:
-
-“Erê.”
-
-Piştî demekê kesên din hatin.
-
-Stran guhertin.
-
-Algorîtma pêş xistin.
-
-Tov ji bo avhewayek din adaptasyon kirin.
-
-Çîrok bi zimanek din vegotin.
-
-Avahî dîsa sêwirandin.
-
-Hilberînerên yekem temaşe kirin.
-
-Hin kêfxweş bûn.
-
-Hin dema dîtin hilberîna wan nehat naskirin xemgîn bûn.
-
-Tarîtî:
-
-“Naxwazin kontrol bikin.”
-
-Maran:
-
-“Kontrol û xuyabûn ne heman tişt e.”
+Te got: «Ez dizanim. Lê kontrol nekirin nayê wê wateyê ku kedê wan nayê dîtin.»
 
 ---
 
-Pergal dest pê kir tevkariyan nîşan bide.
+Vê carê pergalê şopa tiştê ku qewimî hişt. Kesê ku pêşî çêkir, kesê guherand û pêş xist, kesê çewtî dît û kesê veguhast zimanekî din xuya bûn. Kesekî ku xuya bû tiştekî çênekiriye jî di lîsteyê de bû. Ceribandina wî bi ser neketibû, lê yên din hişyar kiribûn. Mafê kesî yê bikaranînê kêm nebûbû.
 
-Kî dest pê kir?
+Rojîn got bîranîn. Luka got piştrastkirin. Ayo got têkilî.
 
-Kî pêş xist?
+Te got: «Kar bi xwe ne yê yek kesî ye. Lê ne hewce ye ji ber vê yekê keda kesekî winda bibe.»
 
-Kî çewtî dît?
-
-Kî veguhezand zimanek din?
-
-Kî rêbazek serneketî ceriband û yên din hişyar kir?
-
-Kes mafê bikaranînê winda nekir.
-
-Lê tevkari xuya bû.
-
-Rojin:
-
-“Ev bîr e.”
-
-Luka:
-
-“Ev pejirandinbarî ye.”
-
-Ayo:
-
-“Ev têkilî ye.”
-
-Maran:
-
-“Û hilberînek ku ne ya kesekî tenê ye, xebata kesekî jî tune neke.”
-
-Tarîtî:
-
-“Ez vê qebûl dikim.”
+Tarî demekê li pey şopan çû. «Ez dikarim vê qebûl bikim.»
 
 ---
 
-Maran şaş bû.
+Te pirsî: «Te qaîde qebûl kir?» Şaşbûna te xuya bû.
 
-“Tu qaîde qebûl kir?”
+«Ev qedexe nîne.»
 
-“Ev qedexe nîne.”
+«Çi ye?»
 
-“Çi ye?”
+«Şop.»
 
-“Şop.”
-
-Rojin keniya.
-
-“Carinan tiştê yekem ku civak hewce dike tam şop e.”
+Rojîn li ber ceribandineke ku bi ser neketibû rawestiyabû; nav li wê nû hatibû nivîsîn. Serê xwe rakir û bişirî. Carinan tiştê yekem ku mirov ji komekê dixwaze ev e: neyê jêbirin ku ew li wir bû.
 
 ---
 
-Cîhana Tarîtiyê dîsa fireh bû.
+Cîhana tarî dîsa fireh bû. Rêyek bi hêsaniya berê diguherî, lê heke biguheriya kesên ku rêya li ber mala wan dê bihata girtin xuya bûn. Mirov dikarî navê xwe, laşê xwe û cihê xwe biguherîne; zirara ku dabû bi xwe jê nedibû. Her kesî ku dixwest dikarî destê xwe bigihîne zanînê, şopa yên ku ew anîbûn wir diman. Derketina ji komekê hê gengaz bû. Dihat axaftin ku kîjan berpirsiyarî dê derbasî yekî din bibin.
 
-Vê carê rêyên cuda çêdibûn.
+Tarî got: «We cîhana min teng kir.»
 
-Lê rê her dem sabît nebûn.
+«Me nîşan da girêdan ji ku derbas dibin.»
 
-Mirov dikaribûn wan biguherînin.
+«Heman tişt e.»
 
-Avahî dikaribû dîsa were sêwirandin.
-
-Lê kesên ku tê de dijîn nexuya nedibûn.
-
-Mirov dikaribû nasnameya xwe biguherîne.
-
-Lê zirara ku daye kesekî din xweber winda nedibû.
-
-Zanîn dikaribû bi azadî were bikaranîn.
-
-Lê şopa tevkariyê dikaribû were parastin.
-
-Ji civakê derketin gengaz bû.
-
-Lê çawa berpirsiyariya hevpar were veguhastin dihat axaftin.
-
-Tarîtî:
-
-“Hûn cîhana min teng kirin.”
-
-Maran:
-
-“Na.”
-
-“Me têkiliyan xuya kir.”
-
-“Ev heman tişt e.”
-
-“Na.”
+Te got: «Na.» Te bi bîr xist ku carekê ji bo derbasgeh vebe di dîwarê de qulek hatibû vekirin. Wê vekirinê hiştibû ku dîwar tenê dîwar nemîne. Lê li kêleka pirê berevajî bû: te hewce bû ku xêzek li cihê xwe bimîne.
 
 ---
 
-Tarîtî:
+Tarî pirsî: «Çima divê mirov li yekî din bifikire?»
 
-“Mirov çima divê kesê din bifikire?”
+«Ne ji ber ku mecbûr e. Dema dibîne bi tenê najî, dibîne ku biryara wî dikare bigihîje ku.»
 
-Maran:
+«Heke nexwaze?»
 
-“Ne ji ber ku mecbûr e.”
+«Dikare ji hin têkiliyan derkeve. Lê heke yekî birîndar bike û paşê bibêje êdî vê têkiliyê naxwaze, encama birînê winda nabe.»
 
-“Ji ber ku tenê najî.”
+«Dîsa sînorek.»
 
-“Heke naxwaze?”
-
-“Ji hin têkiliyan dikare derkeve.”
-
-“Ji hinan?”
-
-“Tu nikarî kesek birîndar bikî û tenê bibêjî ‘êdî vê têkiliyê naxwazim’ û encamê jê bikî.”
-
-Tarîtî:
-
-“Dîsa sînor.”
-
-Maran:
-
-“Erê.”
-
-“Lê erka sînorê ne te li cihê xwe girtin e.”
-
-**“Qasî ku kesên din jî bikarin hereket bikin qad hiştin e.”**
+Te got: «Erê. Lê ne ji bo ku te li cihê xwe bixe mîxê. Ji bo ku ji yên din re jî cihê tevgerê bimîne.»
 
 ---
 
-Tarîtî demeke dirêj bersiv neda.
+Tarî bersiv neda. Li pêşberî te kendalek vebû. Te xwe nêzî kir û xwar bûyî, lê binê wê nedît.
 
-Paşê li ber Maran kendalek çêbû.
+«Derbas be.»
 
-Jêrê xuya nedibû.
+«Çawa?»
 
-“Derbas bibe.”
+«Heke bixwazî, bifire.»
 
-Maran:
+«Tu ji ku dizanî ez dikarim bifirim?»
 
-“Çawa?”
+«Bêyî ceribandinê tu nikarî bizanî.»
 
-“Heke dixwazî bifire.”
+Te giraniya xwe wek berê ber bi pêş ve da. Vê carê erd bilind nebû. Kevirê li bin lingê te qut bû. Dema tu diketî, te dengê Tarî ji jor bihîst: «Niha tu azad î.»
 
-“Tu ji ku dizanî ez dikarim bifirim?”
-
-“Bê ceribandinê nizanî.”
-
-Maran gavek avêt.
-
-Kevirê bin lingê wî şikest.
-
-Dest pê kir bikeve.
-
-Tarîtî:
-
-“Niha tu azad î.”
-
-Maran dema diket qîriya:
-
-“Ev azadî nîne!”
-
-Tarîtî:
-
-“Çima?”
-
-“Ji ber ku hebûna vebijarkê nayê wateya ku encama her vebijarkê ez dikarim hilgirim!”
+«Ev ne azadî ye!» Dengê te li cihekî jêr ket. «Tenê ji ber ku vebijarkek li pêşiya min e, mefikirin ku ez dikarim encama wê hilgirim!»
 
 ---
 
-Destek destê wî girt.
+Destek li ser zendê te girt. Gava te çavên xwe rakirin, te Ayo dît. Destê wî yê din bi zinarekî ve girtî bû. Rojîn bi Ayo girtibû, Luka bi Rojînê. Hinek dûrtir mirov hebûn ku te rûyên wan baş nedidîtin. Yek bi yekî din girtibû, ew jî bi yekî din.
 
-Ayo.
+Yek bi tenê nikarîbû te rake. Bi hev re wan tu bernedayî.
 
-Destê din ê Ayo li zinarê girtibû.
+Dema wan te rakir jor, tu bi çend nefesan li erdê dirêj mayî. Li zendê te mîna ku ne tenê hêza destê ku bi zinar girtibû, lê giraniya yên ku bi wî destî girtibûn jî mabû. Demekê navên navendan nehatin bîra te. Kevirê li bin te sar bû. Te nefes dikşand. Tarî ji te re got: «Tu girêdayî wan bûyî.»
 
-Rojin Ayo girtibû.
+«Erê.»
 
-Luka Rojin.
+«Vê yekê tu qels kirî.»
 
-Û li paş wan mirovên din ên nenas hebûn.
-
-Kesek.
-
-Yekî din.
-
-Yekî din.
-
-Tu yek bi tenê hêza rakirina Maran tune bû.
-
-Lê girêdan neşikest.
-
-Maran hat kişandin jor.
-
-Li erdê dirêj bû.
-
-Hingivî bû.
-
-Tarîtî:
-
-“Tu bi wan ve girêdayî bûyî.”
-
-Maran:
-
-“Erê.”
-
-Tarîtî:
-
-“Ev te lawaz kir.”
-
-Maran rabû.
-
-“Na.”
-
-“Zanîna ku dibe wan li wir bin jî bû tiştê ku hişt ez rîska ketinê bikim.”
+Tu rabûyî. Li cihê ku zendê te hatibû girtin hê germî mabû. «Na. Min nefikirî ku ez dikarim her tiştî bi tenê bikim. Min fikirî heke ez bikevim, dibe ku ew li wir bin.»
 
 ---
 
-Ayo li Tarîtiyê nihêrî.
+Ayo hê destê te digirt. Got: «Girêdayîbûn û têkilî ne heman tişt in.»
 
-“Girêdayîbûn û têkilî ne heman tişt e.”
+Tarî got: «Girêdan girêdan e.»
 
-Tarîtî:
+Ayo serê xwe hejand û destê te berda. Tu êdî li kêleka kendalê nebûyî. Di wê valahiyê de tiştekî tu nekişandî. Paşê Ayo dîsa kefa destê xwe vekir. Dirêjkirina destê xwe yan nekirina wê li ser te bû. Te destê xwe dirêj kir û pê girt.
 
-“Girêdan dîsa girêdan e.”
+Ayo got: **«Hin girêdan zincîr nînin.»**
 
-Ayo:
+Te demekê li destê xwe nêrî. Te bêyî ku Ayo bibêje domê dizanî:
 
-“Erê.”
-
-Paşê destê Maran berdan.
-
-“Heke bixwazim dikarim berdim.”
-
-Maran:
-
-“Erê.”
-
-Ayo dîsa dest dirêj kir.
-
-“Û heke bixwazim dikarim bigirim.”
-
-Maran destê wî girt.
-
-Ayo berê xwe da Tarîtiyê.
-
-**“Hin girêdan ne zincîr in.”**
-
-Demek sekinî.
-
-**“Hin desta ku dema dikevî pê digirî ne.”**
+**«Hin destê ku dema dikevî pê digirî ne.»**
 
 ---
 
-Tarîtî hemû şiklên ezmanê vemirand.
+Tarî hemû şêwe ji ezman paqij kirin. Demeke dirêj tiştek neqewimî. Paşê tenê pirsek xuya bû:
 
-Tu bersiv nehişt.
+**Dema ez azadiyê diparêzim, divê ez çi biparêzim?**
 
-Piştî demekê tenê pirsek xuya bû:
+Luka qala şopa encamê kir. Rojîn qala bîranînê. Ayo qala têkiliyê.
 
-**DEMA AZADIYÊ DIPARÊZIM, DIVÊ ÇI BIPARÊZIM?**
+Te bi bîr xist ka berê li ku te bi dilê xwe destê xwe dirêj kiribû. Te got: «Qada ku yên din jî dikarin bi destê xwe tê de hilbijêrin.»
 
-Luka:
+«Ev azadiyê sînordar dike.»
 
-“Şopbarîya encaman.”
-
-Rojin:
-
-“Bîr.”
-
-Ayo:
-
-“Têkilî.”
-
-Maran:
-
-“Û qada ku kesên din jî bikarin azad bimînin.”
-
-Tarîtî:
-
-“Ev azadiyê sînordar dike.”
-
-Maran:
-
-“Erê.”
-
-“Her sînor zordestî nîne.”
-
-“Her bê-sînorî jî azadî nîne.”
+«Erê. Lê ne her sînor zordarî ye. Û tunebûna sînoran jî her dem azadî nîne.»
 
 ---
 
-Tarîtî hevokek çêkir:
+Tarî li ezman nivîsî: **Azadî = îhtimalên bê sînor.** Jê bir. Nivîsî: **Azadî = karîna kirina tiştê ku dixwazî.** Ew jî jê bir.
 
-**AZADÎ = ÎHTÎMALA BÊ SÎNOR**
+Sêyemîn hinekî zêdetir hişt: **Azadî = karîna guherînê.**
 
-Paşê jê bir.
+Te got: «Kêm e.»
 
-Hevoka duyem:
+«Tu ê çi lê zêde bikî?»
 
-**AZADÎ = KARÎNA KIRINA HER TIŞTÊ KU DIXWAZÎ**
+Ji bo dîtina peyvan te ne li ezman, li binê geliyê nêrî: li ava ku firaxên vala li aliyê din ê deriyê wê mabûn, li pira ku nîva wê hatibû hilweşandin, li destê ku bi zinar girtibû. Te nivîsî: **Azadî = karîna guherînê + veşartina encamê ji kesekî din re nekirin.**
 
-Wê jî jê bir.
+Tarî got: «Pir dirêj e.»
 
-Di hevoka sêyem de demeke dirêj sekinî.
-
-Di dawiyê de:
-
-**AZADÎ = KARÎNA GUHERÎNÊ**
-
-Maran:
-
-“Kêm e.”
-
-Tarîtî:
-
-“Tu çi zêde dikî?”
-
-Maran nivîsî:
-
-**AZADÎ = KARÎNA GUHERÎNÊ + ENCAMÊ GUHERÎNÊ LI SER KESÊ DIN NEXUYA NEKIRIN**
-
-Tarîtî:
-
-“Pir dirêj.”
-
-Ayo keniya.
-
-“Jiyana mirovan ewqas kurt nîne wekî slogan.”
+Ayo kenî. «Jiyana mirov bi qasî dirûşmekê kurt nîne.»
 
 ---
 
-Pergal hevoka dawî qebûl nekir.
+Pergalê hevoka te qebûl nekir. Red jî nekir. Tenê peyvek li rex wê hişt:
 
-Red jî nekir.
+**Dê were ceribandin.**
 
-Tenê tomar kir:
+Te dîsa li kendalê nêrî. Hê rê tune bû. Yek ji yên ku hinek berê bi we girtibûn ji pişt we nêzî bûbû. Tam dema lingê xwe ber bi kevirê şemitok ve dirêj dikir rawestiya. Tarî bêdeng ma. Te xwest bi lez ji wir dûr bikîvî; zendê te hê diêşiya.
 
-**DÊ WERE CERIBANDIN.**
+Tu çok danî. Te bi lingê xwe li kevirê qayîm geriya. Dema Ayo dengê gavê bihîst, berê xwe da te. Çavên biyanî pêşî li Tarî bûn, paşê li erdê. Wek dengvedana fermanekê «Derbas be» hat dilê te. Te negot. Te kefa xwe vekirî di navbera xwe û wî de girt. Te dizanî ew dest dikare te jî paş ve bikşîne. Lê vê carê ne hewce bû ku tu bi tenê erdê bi lingê xwe ceribînî.
 
-Maran vê têr dît.
+Yekî li pişt we kevirê qayîm ê din dît. Yekî din ji cihê xwe çû da ku cih ji biyanî re veke. Lingê tu yek ji wan ne li cihê ku te pê lê kir bû. Kêliyekê destê biyanî ber bi destê te ve liviya. Lê te hê nizanibû gelo dê destê xwe dirêj bike yan na.
 
-Ji ber ku erka Tarîtiyê ne girtina her tiştî bû.
+## KETGEHA EZMÛNÊ ◐ — MAFÊ GIRÊDANÊ
 
-**Li cihê ku girtî dixuye îhtîmalek din heye bîr xistin bû.**
+Li cihekî bifikire ku tu dixwazî tê de biguherî, jê derkevî yan ji nû ve dest pê bikî: têkiliyek, karek, sazîyek, nasnameyek, projeyek yan komek. Di hişê xwe de qaîdeyekê rake. Rehetiya yekem dikare ya te be. Hinekî bisekine; binêre encam jî digihîje kê.
 
-Lê erka mirovan jî ne ew bû ku hemû îhtîmalan heta bêdawî vekirî bihêle.
+**1. Li vir kîjan qaîde bi rastî bêyî hewcedarî min sînordar dike?**
 
-**Dema yekî hilbijêre, divê bikare şopa ku ew hilbijartin li ser kesên din dihêle bibîne.**
+**2. Heke ez wê rakim, kîjan kesê din dê encama biryara min hilgire?**
 
-## ASTANA EZMÛNÊ ◐ — MAFÊ DESTGIRTINÊ
+**3. Dema ez mafê xwe yê guherînê diparêzim, gelo ez bîranîn, ked yan ewlehiya yekî din ji ber çav veşêrim?**
 
-Di jiyana xwe de qada ku tu dixwazî azad bî bifikire:
+**Zincîra** ku bê pêdivî te digire, **girêdana** ku dema dikevî te diparêze, **soza kevn** a ku êdî divê biguhere û **berpirsiyariya** ku yekî din hê encama wê hildigire ji hev cuda bike.
 
-têkilî,
-
-kar,
-
-sazî,
-
-nasname,
-
-proje,
-
-civak.
-
-Van pirsan bipirse:
-
-**1. Kîjan qaîde li vir bi rastî bêpêdivî min sînordar dike?**
-
-**2. Heke ez vê qaîdeyê rakim, ji bilî min kî dê encama biryara min hilgire?**
-
-**3. Dema mafê xwe yê guherînê diparêzim, bîr, xebat an ewlehiya kesekî din nexuya dikim?**
-
-Paşê van cuda bike:
-
-- **Zincîrek** ku bêpêdivî min digire
-- **Girêdanek** ku dema dikevim min diparêze
-- **Sozek kevn** ku êdî divê biguhere
-- **Berpirsiyariyek** ku encama wê hîn kesekî din hilgire
-
-Ji ber ku azadiya mirov-navend ne qetandina mirovan ji têkiliyên wan e.
-
-**Ew e ku ji bo guherînê qad bihêle û di heman demê de qada hevpar a ku kesên din jî dikarin jiyana xwe bidomînin biparêze.**
-
-Û carinan tiştê ku azadiyê gengaz dike nebûna girêdanê nîne.
-
-**Destek e ku tu dizanî dikarî berdî, lê dema pêdivî be dîsa pê bigirî.**
+Dema navê heman tiştî li hemûyan dikî, êdî nayê zanîn tu divê çi bibirî, çi bi awayekî din girê bidî, û çi berdî. Dibe ku careke din li destekî dirêjkirî binêrî, ji bo famkirina vê bes be. Ew dest te nakişîne. Ku tu pê bigirî yan na, hê biryara te ye.
