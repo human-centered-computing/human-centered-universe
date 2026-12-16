@@ -59,6 +59,8 @@ jobs:
       - name: Verify the single reader and ten active locales
         run: node scripts/test_single_reader_locale_routes.cjs
 
+      - name: Verify First Vibration choice confirmation
+        run: node scripts/test_native_origin_choice.cjs
       - name: Verify native folio texts and source isolation
         run: node scripts/test_native_story_folios.cjs
 

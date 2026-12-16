@@ -239,5 +239,60 @@
     };
   }
 
-  return { CENTERS, BASELINE, MODEL_VERSION, raw, add, equal, normalize, totalChoiceEffects, migrateObserverRaw, storyChoice, observerTrajectory, distance, rankRecommendations, validateJourneyImport };
+  const ORIGIN_KEYS = ["hcu.observerRaw", "hcu.choiceLog", "hcu.readIds", "hcu.observerModelVersion"];
+
+  // Read/migrate in memory only. A preview never moves, saves or marks a page read.
+  function originChoiceSnapshot(storage) {
+    try {
+      const stored = ORIGIN_KEYS.map(key => storage.getItem(key));
+      const observer = stored[0] === null ? null : JSON.parse(stored[0]);
+      const log = stored[1] === null ? [] : JSON.parse(stored[1]);
+      const readIds = stored[2] === null ? [] : JSON.parse(stored[2]);
+      const version = stored[3] === null ? 0 : Number(stored[3]);
+      const centerMap = value => value && typeof value === "object" && CENTERS.every(k => Number.isFinite(value[k]) && value[k] >= 0);
+      if ((observer !== null && !centerMap(observer)) ||
+          !Array.isArray(log) || log.some(item => !item || typeof item !== "object" || Array.isArray(item) ||
+            (item.effects != null && !centerMap(item.effects))) ||
+          !Array.isArray(readIds) || readIds.some(id => typeof id !== "string") ||
+          !Number.isInteger(version) || version < 0 || version > MODEL_VERSION) return {ok:false, reason:"invalid"};
+      const observerRaw = migrateObserverRaw(observer,log,version).value;
+      return {ok:true, stored, observerRaw, log, readIds, recorded:storyChoice(log,"BRG-0002")};
+    } catch(_) { return {ok:false, reason:"storage"}; }
+  }
+
+  async function commitOriginChoice(storage, choice, expectedRaw, locks) {
+    const work = () => {
+      const state = originChoiceSnapshot(storage);
+      if (!state.ok) return state;
+      if (state.recorded) return {ok:false,reason:"duplicate",state};
+      if (!expectedRaw || !equal(expectedRaw,state.observerRaw)) return {ok:false,reason:"changed",state};
+      if (!choice || typeof choice.key !== "string" || !/^[a-z0-9_]{1,80}$/i.test(choice.key) ||
+          typeof choice.label !== "string" || !choice.label.trim() ||
+          !CENTERS.every(k => Number.isFinite(choice.effects?.[k]) && choice.effects[k] >= 0 && choice.effects[k] <= 100))
+        return {ok:false,reason:"invalid"};
+      const effects = Object.fromEntries(CENTERS.map(k=>[k,choice.effects[k]]));
+      const next = {
+        observerRaw: add(state.observerRaw,effects),
+        log: [...state.log,{story_id:"BRG-0002",key:choice.key,label:choice.label,effects,source:"story_observer_choice_v2",chosen_at:new Date().toISOString()}],
+        readIds: [...new Set([...state.readIds,"BRG-0002"])]
+      };
+      const serialized = [JSON.stringify(next.observerRaw),JSON.stringify(next.log),JSON.stringify(next.readIds),String(MODEL_VERSION)];
+      let written = 0;
+      try {
+        for (; written < ORIGIN_KEYS.length; written++) storage.setItem(ORIGIN_KEYS[written],serialized[written]);
+      } catch(_) {
+        for (let index=written-1; index>=0; index--) {
+          try { if(state.stored[index]===null) storage.removeItem(ORIGIN_KEYS[index]); else storage.setItem(ORIGIN_KEYS[index],state.stored[index]); } catch(_) {}
+        }
+        return {ok:false,reason:"storage"};
+      }
+      return {ok:true,state:next};
+    };
+    try {
+      if(locks && typeof locks.request==="function") return await locks.request("hcu.origin-observer-choice",work);
+      return work();
+    } catch(_) { return {ok:false,reason:"storage"}; }
+  }
+
+  return { CENTERS, BASELINE, MODEL_VERSION, raw, add, equal, normalize, totalChoiceEffects, migrateObserverRaw, storyChoice, observerTrajectory, distance, rankRecommendations, validateJourneyImport, originChoiceSnapshot, commitOriginChoice };
 });

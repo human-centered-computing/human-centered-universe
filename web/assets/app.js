@@ -262,6 +262,19 @@ function applyChoice(story,choice){
     !window.HCUObjectionReader?.canConfirm(story.id,choice.key)) return false;
   if(story.id==="HUM-0011"&&story.authority_scene&&["tr","en"].includes(state.locale)&&
     !window.HCUAuthorityReader?.canConfirm(story.id,choice.key)) return false;
+  if(story.id==="BRG-0002"){
+    if(!observerEngine?.commitOriginChoice) return false;
+    return observerEngine.commitOriginChoice(localStorage,
+      {key:choice.key,label:choiceLabel(choice,"en"),effects:choice.effects},state.observerRaw,navigator.locks).then(saved=>{
+      if(saved.state){
+        state.observerRaw=saved.state.observerRaw;
+        state.choiceLog=saved.state.log;
+        state.readIds=new Set(saved.state.readIds);
+        render();
+      }
+      return saved.ok;
+    });
+  }
   const effects=choice.effects||{};
   CENTER_KEYS.forEach(c=>state.observerRaw[c]=Number(state.observerRaw[c]||0)+Number(effects[c]||0));
   state.readIds.add(story.id);
@@ -438,11 +451,13 @@ function renderRead(){
     const preview=document.getElementById("choice-preview"); const projected=projectedObserver(c.effects||{});
     preview.hidden=false;
     preview.innerHTML=`<strong>${escapeHtml(t("confirm_observer_choice","Confirm this Observer choice?"))}</strong><p>${escapeHtml(choiceLabel(c))}</p>${weightBars(projected)}${authority?.planHtml(c.key,escapeHtml)||""}<div class="create-actions"><button type="button" class="action-button primary" id="confirm-choice">${escapeHtml(t("confirm_choice","Confirm choice"))}</button><button type="button" class="action-button" id="cancel-choice">${escapeHtml(t("cancel","Cancel"))}</button></div>`;
-    document.getElementById("confirm-choice")?.addEventListener("click",()=>{
-      if(applyChoice(story,c)&&(objectionRequired||authorityRequired)){
+    document.getElementById("confirm-choice")?.addEventListener("click",async event=>{
+      const button=event.currentTarget;button.disabled=true;
+      if((await applyChoice(story,c))&&(objectionRequired||authorityRequired)){
         const status=document.querySelector(".choice-recorded");
         status?.setAttribute("tabindex","-1"); status?.focus();
       }
+      button.disabled=false;
     });
     document.getElementById("cancel-choice")?.addEventListener("click",()=>{ fv3d?.setMode(sceneMode); tn3d?.setMode(sceneMode); if(objection) objection.cancel(); if(authority) authority.cancel(); preview.hidden=true; preview.innerHTML=""; el.focus(); });
     document.getElementById("confirm-choice")?.focus();
