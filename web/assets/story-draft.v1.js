@@ -26,16 +26,16 @@
     ru:["Пакет содержит весь черновик. Не передавай персональные данные. Ты решаешь, делиться ли им с ИИ. Запрос на слияние GitHub может быть публичным; здесь ничего не отправляется и не публикуется.", "Правила создания книги"]
   };
   const actionCopy={
-    en:["Shape my story","Draft saved in this browser.","Copied. Now paste it into Gemini.","Clipboard unavailable. Select the prepared text below, copy it, and paste it into Gemini.","Browser storage is unavailable. Keep this page open to avoid losing your changes."],
-    tr:["Hikâyeleştir","Taslağın bu tarayıcıya kaydedildi.","Kopyalandı. Şimdi Gemini’ye yapıştır.","Panoya erişilemedi. Aşağıdaki metni seçip kopyala, sonra Gemini’ye yapıştır.","Tarayıcı taslağı kaydedemiyor. Değişiklikleri kaybetmemek için bu sayfayı açık tut."],
-    de:["Geschichte gestalten","Entwurf in diesem Browser gespeichert.","Kopiert. Füge den Text jetzt in Gemini ein.","Zwischenablage nicht verfügbar. Markiere und kopiere den Text unten und füge ihn in Gemini ein.","Der Entwurf kann nicht gespeichert werden. Lass die Seite geöffnet."],
-    ar:["صُغ قصتي","حُفظت المسودة في هذا المتصفح.","تم النسخ. ألصق النص الآن في Gemini.","الحافظة غير متاحة. حدد النص أدناه وانسخه ثم ألصقه في Gemini.","تعذّر حفظ المسودة. اترك الصفحة مفتوحة لتجنّب فقد تغييراتك."],
-    ku:["Çîrokê bişêwîne","Pêşnivîs di vê gerokê de hat tomarkirin.","Hat kopîkirin. Niha nivîsê li Gemini bizeliqîne.","Clipboard nayê bikaranîn. Nivîsa jêrîn hilbijêre, kopî bike û li Gemini bizeliqîne.","Pêşnivîs nayê tomarkirin. Ji bo ku guhertin winda nebin rûpelê vekirî bihêle."],
-    es:["Dar forma a mi historia","Borrador guardado en este navegador.","Copiado. Pégalo ahora en Gemini.","No se puede acceder al portapapeles. Selecciona el texto de abajo, cópialo y pégalo en Gemini.","El borrador no se puede guardar. Mantén abierta la página para no perder tus cambios."],
-    ja:["物語を形にする","下書きをこのブラウザーに保存しました。","コピーしました。Geminiに貼り付けてください。","クリップボードを使えません。下のテキストを選んでコピーし、Geminiに貼り付けてください。","下書きを保存できません。変更を失わないようにページを開いたままにしてください。"],
-    "zh-CN":["构思我的故事","草稿已保存在此浏览器。","已复制。现在请粘贴到 Gemini。","无法访问剪贴板。请选择并复制下方文字，再粘贴到 Gemini。","无法保存草稿。请保持页面开启，以免丢失改动。"],
-    fr:["Donner forme à mon histoire","Brouillon enregistré dans ce navigateur.","Copié. Colle maintenant le texte dans Gemini.","Presse-papiers indisponible. Sélectionne et copie le texte ci-dessous, puis colle-le dans Gemini.","Le brouillon ne peut pas être enregistré. Laisse cette page ouverte pour ne pas perdre tes modifications."],
-    ru:["Придать форму истории","Черновик сохранён в этом браузере.","Скопировано. Теперь вставь текст в Gemini.","Буфер обмена недоступен. Выдели и скопируй текст ниже, затем вставь его в Gemini.","Сохранить черновик не удалось. Не закрывай страницу, чтобы не потерять изменения."]
+    en:["Shape my story","Draft saved in this browser.","Copied. Now paste it into the AI tool you choose.","Clipboard unavailable. Select the prepared text below, copy it, and paste it into the AI tool you choose.","Browser storage is unavailable. Keep this page open to avoid losing your changes."],
+    tr:["Hikâyeleştir","Taslağın bu tarayıcıya kaydedildi.","Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.","Panoya erişilemedi. Hazırlanan metni açıp kopyalayın.","Tarayıcı taslağı kaydedemiyor. Değişiklikleri kaybetmemek için bu sayfayı açık tut."],
+    de:["Geschichte gestalten","Entwurf in diesem Browser gespeichert.","Kopiert. Füge den Text jetzt ins KI-Tool deiner Wahl ein.","Zwischenablage nicht verfügbar. Markiere und kopiere den Text unten und füge ihn ins KI-Tool deiner Wahl ein.","Der Entwurf kann nicht gespeichert werden. Lass die Seite geöffnet."],
+    ar:["صُغ قصتي","حُفظت المسودة في هذا المتصفح.","تم النسخ. ألصق النص الآن في أداة الذكاء الاصطناعي التي تختارها.","الحافظة غير متاحة. حدد النص أدناه وانسخه ثم ألصقه في أداة الذكاء الاصطناعي التي تختارها.","تعذّر حفظ المسودة. اترك الصفحة مفتوحة لتجنّب فقد تغييراتك."],
+    ku:["Çîrokê bişêwîne","Pêşnivîs di vê gerokê de hat tomarkirin.","Hat kopîkirin. Niha nivîsê li amûra AI ya ku tu hilbijêrî bizeliqîne.","Clipboard nayê bikaranîn. Nivîsa jêrîn hilbijêre, kopî bike û li amûra AI ya ku tu hilbijêrî bizeliqîne.","Pêşnivîs nayê tomarkirin. Ji bo ku guhertin winda nebin rûpelê vekirî bihêle."],
+    es:["Dar forma a mi historia","Borrador guardado en este navegador.","Copiado. Pégalo ahora en la herramienta de IA que elijas.","No se puede acceder al portapapeles. Selecciona el texto de abajo, cópialo y pégalo en la herramienta de IA que elijas.","El borrador no se puede guardar. Mantén abierta la página para no perder tus cambios."],
+    ja:["物語を形にする","下書きをこのブラウザーに保存しました。","コピーしました。選んだAIツールに貼り付けてください。","クリップボードを使えません。下のテキストを選んでコピーし、選んだAIツールに貼り付けてください。","下書きを保存できません。変更を失わないようにページを開いたままにしてください。"],
+    "zh-CN":["构思我的故事","草稿已保存在此浏览器。","已复制。现在请粘贴到 你选用的 AI 工具。","无法访问剪贴板。请选择并复制下方文字，再粘贴到 你选用的 AI 工具。","无法保存草稿。请保持页面开启，以免丢失改动。"],
+    fr:["Donner forme à mon histoire","Brouillon enregistré dans ce navigateur.","Copié. Colle maintenant le texte dans l’outil d’IA de ton choix.","Presse-papiers indisponible. Sélectionne et copie le texte ci-dessous, puis colle-le dans l’outil d’IA de ton choix.","Le brouillon ne peut pas être enregistré. Laisse cette page ouverte pour ne pas perdre tes modifications."],
+    ru:["Придать форму истории","Черновик сохранён в этом браузере.","Скопировано. Теперь вставь текст в выбранный тобой ИИ.","Буфер обмена недоступен. Выдели и скопируй текст ниже, затем вставь его в выбранный тобой ИИ.","Сохранить черновик не удалось. Не закрывай страницу, чтобы не потерять изменения."]
   };
   const localRules={
     en:["This draft is only in this browser on this device, not in an account, on a server or on GitHub. Downloading saves a separate file. Clearing the draft does not affect your Downloads or clipboard. Nothing is sent automatically.","Write the story yourself. Only share the prepared text if you choose to, and remove personal data first. A human reviews the story before it is published."],
@@ -61,6 +61,18 @@
     fr:"Pour écrire en parlant, utilise le micro du clavier de ton téléphone ou la fonction Dictée de ton Mac.",
     ru:"Для голосового ввода используй микрофон на клавиатуре телефона или функцию «Диктовка» на Mac."
   };
+  const disclosureCopy={
+    en:["First, write the title and your story.","Prepared text"],
+    tr:["Önce başlığı ve hikâyeni yaz.","Hazırlanan metin"],
+    de:["Schreib zuerst den Titel und deine Geschichte.","Vorbereiteter Text"],
+    ar:["اكتب العنوان وقصتك أولًا.","النص المُجهّز"],
+    ku:["Pêşî sernav û çîroka xwe binivîse.","Nivîsa amadekirî"],
+    es:["Primero, escribe el título y tu historia.","Texto preparado"],
+    ja:["まず題名と物語を書いてください。","準備したテキスト"],
+    "zh-CN":["请先写好标题和故事。","准备好的文本"],
+    fr:["Écris d’abord le titre et ton histoire.","Texte préparé"],
+    ru:["Сначала напиши заголовок и свою историю.","Подготовленный текст"]
+  };
   const paths=["dark-center","light-center","human-center"];
   const guideBase="https://github.com/human-centered-computing/nextagora/blob/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/home/";
   const repository="https://github.com/human-centered-computing/human-centered-universe";
@@ -76,6 +88,7 @@
   document.documentElement.dir=locale==="ar"?"rtl":"ltr";
   document.title=c[0];
   $("dictationHint").textContent=dictationHint[locale];
+  [$("writerGuidance").textContent,$("preparedLabel").textContent]=disclosureCopy[locale];
   const ids=["heading","back","languageLabel","titleLabel","bodyLabel"];
   ids.forEach((id,index)=>{if(id)$(id).textContent=c[index]});
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
@@ -99,7 +112,7 @@
     JSON.stringify({source_language:lang.value,title:title.value,story:body.value,...(contextStory?{prior_story_context:contextStory}:{})},null,2)
   ].join("\n\n");
   let revision=0;
-  const prompt=$("prompt"),copyStatus=$("copyStatus");
+  const prompt=$("prompt"),copyStatus=$("copyStatus"),disclosure=$("prepared");
   Object.entries(languages).forEach(([value,name])=>lang.add(new Option(name,value)));
   lang.value=locale;
   const setStatus=value=>{if(status.textContent!==value)status.textContent=value;};
@@ -121,7 +134,7 @@
     preview.hidden=!hasDraft();
     $("handoff").hidden=!(title.value.trim()&&body.value.trim());
     revision++;
-    prompt.hidden=true;prompt.textContent="";copyStatus.textContent="";
+    disclosure.hidden=true;disclosure.open=false;prompt.textContent="";copyStatus.textContent="";
   }
   function save(){
     updateView();
@@ -136,13 +149,13 @@
   $("guide").addEventListener("click",async()=>{
     if(!title.value.trim()||!body.value.trim())return;
     const started=++revision, prepared=makePackage();
-    prompt.hidden=true;prompt.textContent="";copyStatus.textContent="";
+    prompt.textContent=prepared;disclosure.open=false;disclosure.hidden=false;copyStatus.textContent="";
     try {
       await navigator.clipboard.writeText(prepared);
       if(started===revision)copyStatus.textContent=action[2];
     } catch {
       if(started!==revision)return;
-      prompt.textContent=prepared;prompt.hidden=false;copyStatus.textContent=action[3];
+      disclosure.open=true;copyStatus.textContent=action[3];
     }
   });
 
