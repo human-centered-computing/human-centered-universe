@@ -59,7 +59,7 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert.equal(el("prepared").hidden,false);
   const p=el("prompt").textContent;
   const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
-  assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original});
+  assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original,prior_story_context:"BRG-0007"});
   assert.match(p,/only after the author explicitly confirms/i);
   assert.match(p,/interpretive editorial judgments, not measurements/);
   assert.match(p,/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/);
@@ -85,6 +85,14 @@ const setup=(query,storage=new Map(),fail=false)=>{
   const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
   assert.equal((createLeaf.match(/<a /g)||[]).length,1);
   assert(!createLeaf.includes("story-node-builder.html")&&!createLeaf.includes("/issues"));
-  assert.match(fs.readFileSync("web/write-story.html","utf8"),/href="\.\/story-node-builder\.html"/);
+  assert(!fs.readFileSync("web/write-story.html","utf8").includes("story-node-builder.html"));
+  const legacyScript=fs.readFileSync("web/assets/legacy-story-route.v1.js","utf8");
+  const legacyHtml=fs.readFileSync("web/story-node-builder.html","utf8");
+  assert(!/<(?:form|textarea|input|select)\b/i.test(legacyHtml));
+  let destination;
+  const alias=query=>{vm.runInNewContext(legacyScript,{URLSearchParams,location:{search:query,replace:url=>{destination=url;}}});return destination;};
+  assert.equal(alias("?lang=tr&story=BRG-0007"),"./write-story.html?lang=tr&story=BRG-0007");
+  assert.equal(alias("?lang=zh-CN&context=HUM-0011&next=https://example.invalid"),"./write-story.html?lang=zh-CN&story=HUM-0011");
+  assert.equal(alias("?lang=unsupported&story=../invalid"),"./write-story.html");
   console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
 })().catch(error=>{console.error(error);process.exitCode=1;});

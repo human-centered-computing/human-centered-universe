@@ -76,31 +76,10 @@ durch relationale narrative Zeit. Bedeutung entsteht auch daraus, welche Knoten 
 
 Quantum Time ist ein narratives und philosophisches Modell, keine Behauptung über ein neues physikalisches Gesetz.
 
-## Universe Creator — Story Node Builder
+## Schreib deine Geschichte
 
-**Öffnen:** [https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
+[Schreib deine Geschichte](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=de)
 
-So entsteht ein neuer Story-Knoten:
+Wähle die Ausgangssprache und schreibe Titel und Geschichte. Der Entwurf bleibt auf deinem Gerät. Danach kannst du einen KI-Prompt vorbereiten. Eine Einreichung erfordert deine Zustimmung und menschliche Prüfung.
 
-1. Quellsprache wählen.
-2. Geschichte einfügen.
-3. AI-Analyse-Prompt erzeugen.
-4. Strukturiertes JSON erstellen lassen.
-5. JSON in den Builder zurückgeben.
-6. 30 Kriterien prüfen.
-7. HUMAN / LIGHT / DARK berechnen.
-8. Geschichte im Dreiecksraum positionieren.
-9. Observer-Entscheidungen erstellen.
-10. Beziehungen zu vorhandenen Knoten hinzufügen.
-11. Coverage Audit durchführen.
-12. GitHub-fertiges Paket exportieren.
-
-```text
-Idee → Geschichte → AI-Analyse → 30 Kriterien
-→ HUMAN / LIGHT / DARK → Beziehungen
-→ Observer Choices → GitHub-Knoten
-```
-
-> **Commit creates reality. Connection transforms meaning.**
-
-**Creation is unfinished. Read. Explore. Choose. Connect. Commit. Fork. Transform.**
+[Regeln zur Bucherstellung (Englisch)](../BOOK-CREATION.md)
