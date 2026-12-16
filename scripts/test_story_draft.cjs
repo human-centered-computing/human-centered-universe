@@ -94,7 +94,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(JSON.parse(standalone.slice(standalone.lastIndexOf("\n\n")+2)).story,original);
   assert(!standalone.includes("prior_story_context\""));
   assert.equal(failure.el("storyBody").value,original);
-  assert.equal((fs.readFileSync("web/write-story.html","utf8").match(/<button\b/g)||[]).length,1);
+  const writerHtml=fs.readFileSync("web/write-story.html","utf8");
+  assert.equal((writerHtml.match(/<button\b/g)||[]).length,2);
+  assert.equal((writerHtml.match(/<button[^>]*class="primary"/g)||[]).length,1);
   assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
   assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
   const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
