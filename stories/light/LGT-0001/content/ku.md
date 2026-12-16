@@ -1054,7 +1054,7 @@ Van sê pirsan bipirsin:
 
 Paşê ji xwe bipirsin:
 
-**Di jiyana min de kîjan tişt ez naxwazim pêşî were zanîn an li şûna min were hilbijartin?**
+**Di jiyana min de kîjan tişt ez naxwazim ku kesek pêşbînî bike an li şûna min hilbijêre?**
 
 Ji ber ku ewlehiya mirov-navendî ne paqijkirina mirovan ji hemû rîskan e.
 

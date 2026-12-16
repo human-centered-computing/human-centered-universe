@@ -1054,7 +1054,7 @@ Posez ces trois questions :
 
 Puis demandez-vous :
 
-**Quelle chose dans ma vie ne voudrais-je pas connaître à l’avance ni laisser choisir en mon nom ?**
+**Qu’est-ce que je ne voudrais pas qu’on prévoie à l’avance ou qu’on choisisse à ma place dans ma vie ?**
 
 Car la sécurité centrée sur l’humain ne consiste pas à débarrasser l’humain de tous les risques.
 
