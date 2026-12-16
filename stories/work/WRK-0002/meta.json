@@ -155,5 +155,17 @@
       "zh-CN": "cf174c98026a9173867064f07760b218c3f45ab3b4c7508ffc615b0f980c387e",
       "ru": "8e7641747fc7041732a6e62d61c5925b05bdedc4ee30ce7a77121b5ce9e6de8b"
     }
-  }
+  },
+  "projects": [
+    {
+      "name": "NextFlow",
+      "github_url": "https://github.com/human-centered-computing/nextflow",
+      "description": {
+        "tr": "Dosyanın hangi adımda, kimde ve hangi gerekçeyle ilerlediğini anlamaya yönelik iş akışı tasarımı. Geçiş ve kontrol kaydı, katkı sahipliğinin kanıtı değildir.",
+        "en": "Workflow design for tracing a file’s step, handler and reason for handoff. A transition or check is not proof of who contributed.",
+        "de": "Entwurf für nachvollziehbare Vorgangsschritte, Zuständigkeit und Übergabegründe. Ein Übergabe- oder Prüfvermerk beweist keine Urheberschaft.",
+        "ar": "تصميم لسير العمل يوضح خطوة الملف والمسؤول عنه وسبب تسليمه. لا يثبت سجل الانتقال أو المراجعة هوية المساهم."
+      }
+    }
+  ]
 }
