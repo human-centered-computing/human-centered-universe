@@ -3,7 +3,7 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
 const read=file=>fs.readFileSync(path.join(__dirname,'..',file),'utf8');
-const {select,coverAuthor}=vm.runInNewContext(read('web/assets/native-folio-data.v1.js')+'\nwindow.HCUNativeFolioData',{window:{}});
+const {select,coverAuthor,storySourceUrl}=vm.runInNewContext(read('web/assets/native-folio-data.v1.js')+'\nwindow.HCUNativeFolioData',{window:{}});
 const registry=JSON.parse(read('site/data/universe.json'));
 let compared=0;
 for(const story of registry.stories){
@@ -15,10 +15,29 @@ for(const story of registry.stories){
   const first=expected.indexOf('\n');
   assert.equal(got.title,expected.slice(0,first).replace(/^#\s+/,'').trim());
   assert.equal(got.pages.flat().join('\n\n'),expected.slice(first).trim().split(/\n\s*\n/).join('\n\n'));
+  assert.equal(got.sourcePath,story.content_source_paths[locale]);
+  assert(fs.existsSync(path.join(__dirname,'..',got.sourcePath)),story.id+' '+locale+' source missing');
+  assert(storySourceUrl(got.sourcePath,'a'.repeat(40),story.id,locale), story.id+' '+locale+' source pathname rejected');
   compared++;
  }
 }
 const book=read('web/first-vibration-book.html');
+const revision='a'.repeat(40);
+const src='stories/human/HUM-0008/content/tr.md';
+assert.equal(storySourceUrl(src,revision,'HUM-0008','tr'),
+ 'https://github.com/human-centered-computing/human-centered-universe/blob/'+revision+'/'+src);
+for(const wrong of ['https://example.test/'+src,'stories/../HUM-0008/content/tr.md',src.replace('HUM-0008','HUM-0009'),src.replace('tr.md','en.md')])
+ assert.equal(storySourceUrl(wrong,revision,'HUM-0008','tr'),undefined);
+assert.equal(storySourceUrl(src,'main','HUM-0008','tr'),undefined);
+assert.match(book,/storySourceUrl\(d.sourcePath,d.sourceRevision,toolContext,lang.value\)/);
+assert(!book.includes("'/blob/main/stories/bridges/BRG-0002/content/'"));
+assert.match(book,/writerHref\(lang.value,toolContext\)/);
+assert.match(book,/storyURL\(toolContext,'explore'\)/);
+assert.match(book,/storyURL\(toolContext,'settings'\)/);
+assert.match(book,/x.available===false\?null:storyURL\(x.target\)/);
+const dangling=select(registry,'BRG-0014','tr')?.links?.find(row=>row.target==='BRG-0003');
+if(dangling&&!registry.stories.some(story=>story.id==='BRG-0003'&&story.content?.tr))assert.equal(dangling.available,false);
+assert.match(book,/originChoiceFocus/);
 assert(!read('web/assets/app.js').includes('mountStoryFolio'), 'Retired nested story pager remains');
 assert.equal(select(registry,'BRG-0004','tr').artPath,'./assets/images/stories/BRG-0004/threshold.svg');
 assert.equal(select(registry,'BRG-0006','tr').artPath,'./assets/images/stories/BRG-0006/threshold.svg');
