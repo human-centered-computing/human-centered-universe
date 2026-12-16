@@ -97,7 +97,7 @@ if(new URLSearchParams(location.search).get("handoff")==="1")document.body.class
 </script><main><header class="mast"><a class="mark book-home" href="./?mode=home">Human-Centered Universe<br>BRG-0002</a><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option><option value="fr">Français</option><option value="ru">Русский</option></select></label></div></header><p id="translation-note" style="text-align:center;margin:0 auto;font-size:.9rem" hidden></p><div class="book-wrap"><section class="book" aria-label="Book" id="book"></section><div class="bookmarks" role="group"><button type="button" data-leaf="1" aria-controls="book"></button><button type="button" data-leaf="2" id="reading-bookmark" aria-controls="book"></button><button type="button" data-leaf="7" aria-controls="book"></button><button type="button" data-leaf="8" aria-controls="book"></button><button type="button" data-leaf="9" aria-controls="book"></button></div></div><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
 <dialog id="atlas" class="atlas" aria-labelledby="atlas-title"><div class="atlas-inner"><button type="button" id="close-atlas" autofocus>Kapat</button><span id="atlas-kicker" class="kicker">İlk Titreşim · Ek yapraklar</span><h2 id="atlas-title">Hikâye bağları</h2>
 <svg class="frieze" viewBox="0 0 540 14" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="clay" width="27" height="14" patternUnits="userSpaceOnUse"><path d="M0 10h5V3h14v8H9V7h6" fill="none" stroke="currentColor" stroke-width="1.4"/></pattern></defs><path d="M0 1h540M0 13h540" stroke="currentColor" opacity=".55"/><rect width="540" height="14" fill="url(#clay)"/></svg>
-<nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script src="./assets/native-folio-data.v1.js"></script><script src="./assets/observer-engine.v2.js"></script><script src="./assets/book-gestures.v1.js"></script><script>
+<nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script src="./assets/native-folio-data.v1.js"></script><script src="./assets/observer-engine.v2.js"></script><script src="./assets/book-gestures.v1.js"></script><script src="./assets/book-inline.v1.js"></script><script>
 let data=JSON.parse(document.querySelector('#book-data').textContent);
 const copy={en:{edition:'Reading edition',prev:'← Previous',next:'Next →',lang:'Language',page:'Pages',book:'Book',nav:'Page navigation'},tr:{edition:'Okuma baskısı',prev:'← Önceki',next:'Sonraki →',lang:'Dil',page:'Sayfa',book:'Kitap',nav:'Sayfa gezinmesi'}};
 for(const [code,v] of Object.entries({
@@ -157,20 +157,13 @@ const embedded=new URLSearchParams(location.search).has('embedded');if(embedded)
 let position=0, fitted=[], fitKey="", frame=0;
 const el=(tag,c,text)=>{const a=document.createElement(tag);if(c)a.className=c;if(text!==undefined)a.textContent=text;return a};
 const blockParts=b=>{const m=b.match(/^(#{1,3}|>)\s+([\s\S]*)$/);return m?{kind:m[1],text:m[2]}:{kind:'',text:b}};
-function fillInline(node,text){
+function fillInline(node,runs){
  node.replaceChildren();
- const tokens=/\*\*([^*]+)\*\*|\*([^*]+)\*|`([^`]+)`/g;
- let at=0;
- for(const match of text.matchAll(tokens)){
-  node.append(document.createTextNode(text.slice(at,match.index)));
-  node.append(el(match[1]?'strong':match[2]?'em':'code','',match[1]||match[2]||match[3]));
-  at=match.index+match[0].length;
- }
- node.append(document.createTextNode(text.slice(at)));
+ for(const {tag,text} of runs)node.append(tag?el(tag,'',text):document.createTextNode(text));
 }
-const blockNode=({kind,text})=>{
+const blockNode=({kind,text,runs})=>{
  const node=el(kind==='>'?'blockquote':kind==='###'?'h3':kind?'h2':'p',!kind&&isNovelNarrative(text)?'novel-prose':'');
- fillInline(node,text);return node;
+ fillInline(node,runs);return node;
 };
 function isNovelNarrative(text){
  const line=text.trim();
@@ -209,18 +202,24 @@ function repaginate(d){
  const fits=()=>foot.getBoundingClientRect().bottom<=ruler.getBoundingClientRect().bottom-parseFloat(getComputedStyle(ruler).paddingBottom)+.5;
  function finish(){if(!blocks.length)return;pages.push({blocks,at:wordsBefore});wordsBefore+=wordsOnPage;wordsOnPage=0;blocks=[];body.replaceChildren();ruler.classList.remove('opening')}
  for(const raw of novelBlocks(d.pages.flat(),lang.value)){
-  const {kind,text}=blockParts(raw), chars=/^(ja|zh)/.test(lang.value), words=chars?Array.from(text.trim()):text.trim().split(/\s+/), join=chars?"":" ";if(!text.trim())continue;
+  const {kind,text}=blockParts(raw), inline=window.HCUBookInline.tokenize(text,/^(ja|zh)/.test(lang.value));
   let start=0;
-  while(start<words.length){
-   const item=blockNode({kind,text:words.slice(start).join(join)});body.append(item);
-   if(fits()){blocks.push({kind,text:words.slice(start).join(join)});wordsOnPage+=words.length-start;break}
+  while(start<inline.count){
+   const remainder=inline.slice(start);
+   const item=blockNode({kind,...remainder});body.append(item);
+   if(fits()){blocks.push({kind,...remainder});wordsOnPage+=inline.count-start;break}
    if(kind.startsWith('#')&&blocks.length){item.remove();finish();continue}
-   let lo=1,hi=words.length-start,best=0;
-   while(lo<=hi){const n=(lo+hi)>>1;fillInline(item,words.slice(start,start+n).join(join));if(fits()){best=n;lo=n+1}else hi=n-1}
+   let lo=1,hi=inline.count-start,best=0;
+   while(lo<=hi){
+    const n=(lo+hi)>>1, probe=inline.slice(start,start+n);
+    item.classList.toggle('novel-prose',!kind&&isNovelNarrative(probe.text));
+    fillInline(item,probe.runs);
+    if(fits()){best=n;lo=n+1}else hi=n-1;
+   }
    if(!best&&blocks.length){item.remove();finish();continue}
    if(!best)best=1;
    if(best<4&&blocks.length){item.remove();finish();continue}
-   blocks.push({kind,text:words.slice(start,start+best).join(join)});wordsOnPage+=best;start+=best;finish();
+   blocks.push({kind,...inline.slice(start,start+best)});wordsOnPage+=best;start+=best;finish();
   }
  }
  finish();ruler.remove();return pages;
