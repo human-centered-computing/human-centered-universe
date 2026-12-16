@@ -3,6 +3,7 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const path=require('node:path');
 const read=file=>fs.readFileSync(path.join(__dirname,'..',file),'utf8');
+const {tokenize}=require('../web/assets/book-inline.v1.js');
 const {select,coverAuthor,storySourceUrl}=vm.runInNewContext(read('web/assets/native-folio-data.v1.js')+'\nwindow.HCUNativeFolioData',{window:{}});
 const registry=JSON.parse(read('site/data/universe.json'));
 let compared=0;
@@ -21,7 +22,31 @@ for(const story of registry.stories){
   compared++;
  }
 }
+const bold=tokenize('**“Henüz ne olacağına karar verilmemiş yere.”**');
+assert.equal(bold.count,6);
+assert.deepEqual(bold.slice(0,4).runs,[{tag:'strong',text:'“Henüz ne olacağına karar'}]);
+assert.deepEqual(bold.slice(4).runs,[{tag:'strong',text:'verilmemiş yere.”'}]);
+assert.equal([bold.slice(0,4).text,bold.slice(4).text].join(' '),bold.slice(0).text);
+const italic=tokenize('Before *it leans right* after');
+assert.deepEqual(italic.slice(0,3).runs,[{tag:'',text:'Before '},{tag:'em',text:'it leans'}]);
+assert.deepEqual(italic.slice(3).runs,[{tag:'em',text:'right'},{tag:'',text:' after'}]);
+const code=tokenize('a '+String.fromCharCode(96)+'<button onmouseover=evil()> x'+String.fromCharCode(96)+' z');
+assert.deepEqual(code.slice(0,3).runs,[{tag:'',text:'a '},{tag:'code',text:'<button onmouseover=evil()>'}]);
+assert.deepEqual(code.slice(3).runs,[{tag:'code',text:'x'},{tag:'',text:' z'}]);
+const cjk=tokenize('前**見知らぬ星🌟**後',true);
+assert.equal(cjk.slice(0,4).text+cjk.slice(4).text,'前見知らぬ星🌟後');
+assert.equal(cjk.slice(0,4).runs[1].tag,'strong');
+assert.equal(cjk.slice(4).runs[0].tag,'strong');
+assert.equal(tokenize('left **unclosed *or-- '+String.fromCharCode(96)+'open').slice(0).text,'left **unclosed *or-- '+String.fromCharCode(96)+'open');
+assert.deepEqual(tokenize('***unsupported***').slice(0).runs,[{tag:'',text:'***unsupported***'}]);
+assert.deepEqual(tokenize('<img src=x onerror=evil()>').slice(0).runs,[{tag:'',text:'<img src=x onerror=evil()>'}]);
+assert.equal(tokenize(' \t plain  words\n here ').slice(0).text,'plain words here');
 const book=read('web/first-vibration-book.html');
+assert.match(book,/book-inline\.v1\.js/);
+assert.match(book,/probe=inline.slice\(start,start\+n\)[\s\S]*?fillInline\(item,probe.runs\)/);
+assert.match(book,/node.append\(tag\?el\(tag,'',text\):document.createTextNode\(text\)\)/);
+assert.match(book,/item.classList.toggle\('novel-prose',!kind&&isNovelNarrative\(probe.text\)\)/);
+assert.match(book,/fitted.findLastIndex\(p=>p.at<=previous\)/);
 const revision='a'.repeat(40);
 const src='stories/human/HUM-0008/content/tr.md';
 assert.equal(storySourceUrl(src,revision,'HUM-0008','tr'),
