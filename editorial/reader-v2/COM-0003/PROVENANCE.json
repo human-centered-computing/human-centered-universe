@@ -1,0 +1,73 @@
+{
+  "story": "COM-0003",
+  "original_author": "Murat DELEN",
+  "state": "inactive_editorial_draft_not_published",
+  "source": {
+    "language": "tr",
+    "commit": "45dacfbf149bf7ab29e06af4053321da1eed355d",
+    "git_blob_sha1": "6cc41f531042aecd619a2c52fa723f4e014ae910",
+    "pull_request": 127
+  },
+  "files": {
+    "tr": {
+      "git_blob_sha1": "6cc41f531042aecd619a2c52fa723f4e014ae910",
+      "markdown_blocks": 11,
+      "status": "exact_turkish_reader_draft",
+      "human_reviewed": false
+    },
+    "en": {
+      "git_blob_sha1": "67614f30b4b98e29237f855a38444bfa18b730e2",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "de": {
+      "git_blob_sha1": "39fc67217b31c2560712e1aaaa07497b99a7522e",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "fr": {
+      "git_blob_sha1": "d95730588503e409b4f4f3cba12b2c340d7bb0f1",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "es": {
+      "git_blob_sha1": "2dddc9e32ab04081665d270b32d344dec1116098",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "ru": {
+      "git_blob_sha1": "a3c27265b50c837a36798551c8e3411bb5443cf8",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "ja": {
+      "git_blob_sha1": "c35eb2edb02ace52e9be8017f24f766676956ec3",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "git_blob_sha1": "74c7cb7b871c9246f2b60256398d55177efdb9bf",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "ar": {
+      "git_blob_sha1": "cbacce638f1879339a165fd4deb5f02ee37a4f1e",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    },
+    "ku": {
+      "git_blob_sha1": "00c0de6b02a77d3410539609db1ef5022aea981d",
+      "markdown_blocks": 11,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false
+    }
+  }
+}
