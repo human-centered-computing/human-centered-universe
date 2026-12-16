@@ -133,15 +133,6 @@
       "voice": "tr_TR-dfki-medium"
     },
     {
-      "id": "COM-0001",
-      "title": "Savaş Alanını Eve Çevirin",
-      "file": "./COM-0001.mp3",
-      "duration_seconds": 1268.143,
-      "bytes": 15218983,
-      "engine": "Piper",
-      "voice": "tr_TR-dfki-medium"
-    },
-    {
       "id": "COM-0004",
       "title": "Açık Ağın Mimarları",
       "file": "./COM-0004.mp3",
