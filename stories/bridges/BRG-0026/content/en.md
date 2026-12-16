@@ -1,27 +1,15 @@
 # The Number
 
-The number was simple.
+In the morning the number was the first thing on the screen. If it had gone up since yesterday, an arrow beside it pointed up. If it had fallen, the arrow turned down. Nobody needed this explained.
 
-Everyone understood it.
+There was no sign beside the number to show whether someone had actually been helped. Nor did the screen distinguish a problem that was over from the chance that the same person would be back at the door tomorrow. Either fit on one line.
 
-More was better. Less was worse.
+A young man checked his number every morning before taking off his coat. When it went up he turned his screen toward me too. One morning it did not. He opened the file in front of him, read the first line and closed it again.
 
-The number did not know whether a person had been helped, whether a problem had truly ended, or whether the same problem would return tomorrow.
+He used to ask, “Will this do any good?” That morning he put his hand on the file and asked, “Will this count?” Both questions were short. The second was easier to answer.
 
-It only knew that something had been counted.
+Toward evening an arrow pointed up on my screen as well. I had listened to someone but hadn't quite understood what they needed. The box that said the work was closed had been checked.
 
-A young man became proud of his number. He checked it every morning before looking at anything else.
+I realized I didn't want the arrow to disappear. If I opened the file again and asked what I should have asked, would the number change? Until then I'd thought only the young man asked that question.
 
-Soon he stopped asking whether his work mattered.
-
-He asked whether it would increase the number.
-
-I watched a question disappear and another take its place.
-
-The first was human.
-
-The second was measurable.
-
-The house preferred the second.
-
-So did we, eventually.
+Someone else was waiting at the door. I looked at the screen. The House had chosen the second question. I don't know when it happened, but I now asked it first, too.
