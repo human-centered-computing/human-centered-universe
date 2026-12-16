@@ -1,27 +1,15 @@
 # İzin
 
-İnsanlar izinden küçük bir özgürlükmüş gibi söz ederdi.
+İzin günlerinden söz açılınca, odadakiler birkaç günlüğüne ödünç verilmiş bir özgürlükten bahseder gibi seslerini alçaltırdı. Sen uzaktayken Ev yerinde kalacak, masanın üstüne toz bile konmayacaktı.
 
-Birkaç gün uzaklaşmak. Bir izin. Evin sensiz de devam edeceği bir boşluk.
+İlk kez izin istediğimde cümleye özür dileyerek başladım. İkinci kez, daha kimse sormadan, nedenimi bir kâğıda yazdım. Üçüncüsünde yalnızca formu doldurdum.
 
-İlk kez izin istediğimde suçluluk duydum.
+O zamana kadar kuralı öğrenmiştim. Bir gün gelmeyeceksen altına bir neden yazman gerekirdi. Her gün gelmek içinse hiç kimse bir neden istemezdi.
 
-İkinci kez açıklama hazırladım.
+Birinin o kadar çok kullanılmamış günü vardı ki, isterse aylarca ortadan kaybolabileceği söylenirdi. Onunla aynı saatte koridora çıktığımız bir akşam, bir an gerçekten gitmek üzere olduğunu sandım. Paltosunu giydi. Ertesi sabah her zamanki masasındaydı.
 
-Üçüncü kez yalnızca formu doldurdum.
+“Neden gitmiyorsun?” diye sordum. Elini çekmecenin kulpundan çekmedi. Bana sorumu ilk kez duymuş gibi baktı. “Nereye gideceğim?”
 
-O zamana kadar yokluğun gerekçelendirilmesi gerektiğini, varlığın ise hiç sorgulanmadığını öğrenmiştim.
+O soruyu zihnimde birçok kez başka türlü bitirdim. Bir yer adı geldi aklıma, bir yol, hiçbir iş için çalmayan bir sabah saati. Bunların hiçbirini ona söylemedim.
 
-Bir kişi o kadar çok kullanılmamış izin biriktirmişti ki aylarca kaybolabileceği söylenirdi.
-
-Hiç gitmedi.
-
-“Neden?” diye sordum.
-
-Şaşırmış gibi baktı.
-
-“Nereye gideceğim?”
-
-Bu soru aklımda kaldı.
-
-Belki de en derin tutsaklık, çıkamamak değil; çıkabilseydin nereye gideceğini unutmandır.
+Bir sonraki izin formumda, tarihleri yazdıktan sonra boş satıra biraz daha uzun baktım. Geçebileceğin bir kapının olması başka şeydi. Kapının ötesinde kendini nerede düşünebildiğin başka.

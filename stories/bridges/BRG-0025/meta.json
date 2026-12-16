@@ -19,17 +19,62 @@
   "translations": {
     "en": {
       "status": "canonical",
-      "human_reviewed": true
+      "human_reviewed": false,
+      "source_language": "tr"
     },
     "tr": {
-      "status": "reviewed",
-      "human_reviewed": true
+      "status": "community",
+      "human_reviewed": false
     },
     "de": {
       "status": "machine_draft",
       "human_reviewed": false,
-      "source_language": "en"
+      "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted literary revision from prior Turkish source; all other texts follow this draft",
+    "working_source_language": "tr",
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_turkish_blob": "098678433ca8785a8e08ef77a37f3ef4fafcc708",
+    "previous_english_blob": "9667e29a76509f72c81113801a21e2e3b58eec3a",
+    "draft_turkish_sha256": "70dbe05551c850c9f964d0ba5907a07a69b0552a07277db7e7188ac28e67b512"
   },
   "links": [
     {
@@ -38,7 +83,7 @@
       "note": "Connects this earlier bridge to the House of Work cycle."
     }
   ],
-  "translation_working_source_language": "en",
+  "translation_working_source_language": "tr",
   "primary_center": "HUMAN",
   "center_weights": {
     "HUMAN": 50,
