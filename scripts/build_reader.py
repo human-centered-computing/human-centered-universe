@@ -152,6 +152,15 @@ for rec in records:
     entry["projects"] = story_projects(meta, project_catalog)
     entry["agora_topics"] = story_agora_topics(meta["id"], agora_catalog)
     entry["content"] = content
+    art_folder = WEB / "assets" / "images" / "stories" / meta["id"]
+    if art_folder.is_dir():
+        candidates = [item for item in art_folder.iterdir()
+                      if item.is_file() and (item.name == "threshold.svg" or
+                      item.name.endswith(("-book-illustration.png", "-book-illustration.webp")))]
+        if len(candidates) > 1:
+            raise ValueError(f"Multiple opening illustrations for {meta['id']}")
+        if candidates:
+            entry["book_opening_art"] = "./" + candidates[0].relative_to(WEB).as_posix()
     if meta["id"] == "BRG-0002":
         entry["content_sha256"] = {lang: hashlib.sha256((content_dir / f"{lang}.md").read_text(encoding="utf-8").strip().encode()).hexdigest() for lang in content}
     if meta.get("id") == "HUM-0009":

@@ -67,13 +67,18 @@ body{background:radial-gradient(ellipse at 52% 0,#513435,#201a20 75%);color:#f5e
 .end-leaf:not(.tool-leaf) .body::-webkit-scrollbar-thumb,.atlas::-webkit-scrollbar-thumb{background:#8b5839;border:2px solid #efdbb2;border-radius:12px}
 .end-leaf:not(.tool-leaf) .body::-webkit-scrollbar-thumb:hover,.atlas::-webkit-scrollbar-thumb:hover{background:#633c28}
 @media(forced-colors:active){.end-leaf .body,.atlas{scrollbar-color:auto}}
+/* Native chapter artwork is separate from the opaque parchment title. */
+.native-chapter-cover .frontispiece-mark{min-height:0;margin-bottom:.6rem}
+.native-cover-art{display:block;max-height:32dvh;max-width:100%;object-fit:contain;margin:auto;border-radius:2px}
+.native-chapter-cover h1{background:#f8e7c3;color:#32251c;padding:.4rem .6rem;overflow-wrap:anywhere;box-shadow:none}
+.native-book-error{color:#fff2db;margin:2rem;grid-column:1/-1}
 </style><link rel="stylesheet" href="./assets/codex.v1.css?v=4"></head><body class="codex-reader"><script>
 if(new URLSearchParams(location.search).get("handoff")==="1")document.body.classList.add("codex-arrival");
 </script><main><header class="mast"><a class="mark book-home" href="./?mode=home">Human-Centered Universe<br>BRG-0002</a><div class="mast-tools"><button id="listen" type="button" aria-pressed="false">Sesli oku</button><button id="open-atlas" type="button">Hikâye bağları</button><a class="book-settings" href="./?mode=settings" target="_parent">Settings</a><label><span id="lang-label">Language</span> <select id="lang"><option value="en">English</option><option value="tr">Türkçe</option><option value="de">Deutsch</option><option value="ar">العربية</option><option value="ku">Kurmancî</option><option value="es">Español</option><option value="ja">日本語</option><option value="zh-CN">简体中文</option><option value="fr">Français</option><option value="ru">Русский</option></select></label></div></header><p id="translation-note" style="text-align:center;margin:0 auto;font-size:.9rem" hidden></p><div class="book-wrap"><section class="book" aria-label="Book" id="book"></section><div class="bookmarks" role="group"><button type="button" data-leaf="1" aria-controls="book"></button><button type="button" data-leaf="2" id="reading-bookmark" aria-controls="book"></button><button type="button" data-leaf="7" aria-controls="book"></button><button type="button" data-leaf="8" aria-controls="book"></button><button type="button" data-leaf="9" aria-controls="book"></button></div></div><nav aria-label="Page navigation"><button type="button" id="back">← Previous</button><output id="status" aria-live="polite"></output><button type="button" id="next">Next →</button></nav></main><audio id="narration" preload="none"></audio><span class="a11y" id="audio-status" role="status"></span>
 <dialog id="atlas" class="atlas" aria-labelledby="atlas-title"><div class="atlas-inner"><button type="button" id="close-atlas" autofocus>Kapat</button><span id="atlas-kicker" class="kicker">İlk Titreşim · Ek yapraklar</span><h2 id="atlas-title">Hikâye bağları</h2>
 <svg class="frieze" viewBox="0 0 540 14" preserveAspectRatio="none" aria-hidden="true"><defs><pattern id="clay" width="27" height="14" patternUnits="userSpaceOnUse"><path d="M0 10h5V3h14v8H9V7h6" fill="none" stroke="currentColor" stroke-width="1.4"/></pattern></defs><path d="M0 1h540M0 13h540" stroke="currentColor" opacity=".55"/><rect width="540" height="14" fill="url(#clay)"/></svg>
-<nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script src="./assets/observer-engine.v2.js"></script><script src="./assets/book-gestures.v1.js"></script><script>
-const data=JSON.parse(document.querySelector('#book-data').textContent);
+<nav id="atlas-tabs"></nav><div id="atlas-body"></div></div></dialog><script type="application/json" id="book-data">BOOK_DATA</script><script src="./assets/native-folio-data.v1.js"></script><script src="./assets/observer-engine.v2.js"></script><script src="./assets/book-gestures.v1.js"></script><script>
+let data=JSON.parse(document.querySelector('#book-data').textContent);
 const copy={en:{edition:'Reading edition',prev:'← Previous',next:'Next →',lang:'Language',page:'Pages',book:'Book',nav:'Page navigation'},tr:{edition:'Okuma baskısı',prev:'← Önceki',next:'Sonraki →',lang:'Dil',page:'Sayfa',book:'Kitap',nav:'Sayfa gezinmesi'}};
 for(const [code,v] of Object.entries({
  fr:['Édition de lecture','← Précédent','Suivant →','Langue','Pages','Livre','Navigation'],
@@ -121,7 +126,21 @@ const embedded=new URLSearchParams(location.search).has('embedded');if(embedded)
 let position=0, fitted=[], fitKey="", frame=0;
 const el=(tag,c,text)=>{const a=document.createElement(tag);if(c)a.className=c;if(text!==undefined)a.textContent=text;return a};
 const blockParts=b=>{const m=b.match(/^(#{1,3}|>)\s+([\s\S]*)$/);return m?{kind:m[1],text:m[2]}:{kind:'',text:b}};
-const blockNode=({kind,text})=>el(kind==='>'?'blockquote':kind==='###'?'h3':kind?'h2':'p',!kind&&isNovelNarrative(text)?'novel-prose':'',text.replace(/\*\*/g,''));
+function fillInline(node,text){
+ node.replaceChildren();
+ const tokens=/\*\*([^*]+)\*\*|\*([^*]+)\*|`([^`]+)`/g;
+ let at=0;
+ for(const match of text.matchAll(tokens)){
+  node.append(document.createTextNode(text.slice(at,match.index)));
+  node.append(el(match[1]?'strong':match[2]?'em':'code','',match[1]||match[2]||match[3]));
+  at=match.index+match[0].length;
+ }
+ node.append(document.createTextNode(text.slice(at)));
+}
+const blockNode=({kind,text})=>{
+ const node=el(kind==='>'?'blockquote':kind==='###'?'h3':kind?'h2':'p',!kind&&isNovelNarrative(text)?'novel-prose':'');
+ fillInline(node,text);return node;
+};
 function isNovelNarrative(text){
  const line=text.trim();
  return line.length>0&&!/^[“”‘’«»‹›「」『』"'„‚—–>]|^(?:[-*+]|[0-9]+[.)])\s/.test(line)
@@ -166,7 +185,7 @@ function repaginate(d){
    if(fits()){blocks.push({kind,text:words.slice(start).join(join)});wordsOnPage+=words.length-start;break}
    if(kind.startsWith('#')&&blocks.length){item.remove();finish();continue}
    let lo=1,hi=words.length-start,best=0;
-   while(lo<=hi){const n=(lo+hi)>>1;item.textContent=words.slice(start,start+n).join(join).replace(/\*\*/g,'');if(fits()){best=n;lo=n+1}else hi=n-1}
+   while(lo<=hi){const n=(lo+hi)>>1;fillInline(item,words.slice(start,start+n).join(join));if(fits()){best=n;lo=n+1}else hi=n-1}
    if(!best&&blocks.length){item.remove();finish();continue}
    if(!best)best=1;
    if(best<4&&blocks.length){item.remove();finish();continue}
@@ -176,7 +195,7 @@ function repaginate(d){
  finish();ruler.remove();return pages;
 }
 function ensureFit(d){
- const key=[lang.value,book.clientWidth,book.clientHeight,mobile.matches].join(':');if(key===fitKey)return;
+ const key=[lang.value,d.id||"BRG-0002",book.clientWidth,book.clientHeight,mobile.matches].join(':');if(key===fitKey)return;
  const endOffset=position>fitted.length?position-fitted.length:0;
  const previous=position>0&&fitKey.startsWith(lang.value+':')?fitted[position-1]?.at:null;
  fitted=repaginate(d);fitKey=key;
@@ -189,6 +208,12 @@ function elementsFor(i,d,c){
   a.classList.add('title-leaf','frontispiece');
   a.append(el('div','rubric',c.edition+' · Ⅰ'));
   const figure=el('div','frontispiece-mark');
+  if(nativeChapter){
+   a.classList.add('native-chapter-cover');
+   if(d.artPath){const art=el('img','native-cover-art'); art.alt=''; art.src=d.artPath; figure.append(art);}
+   a.append(figure,el('h1','',d.title),el('p','frontispiece-place',toolContext),el('div','folio','•'));
+   return a;
+  }
   const stones=Array.from({length:12},(_,i)=>'<path transform="rotate('+i*30+' 120 89)" d="M115 26h10v4h-3v9h-4v-9h-3z"/>').join('');
   figure.innerHTML='<svg viewBox="0 0 240 178" aria-hidden="true"><g fill="none" stroke="currentColor"><path d="M24 90h32m128 0h32" opacity=".55"/><circle cx="120" cy="89" r="70" opacity=".36"/><circle cx="120" cy="89" r="53" opacity=".22"/><circle cx="120" cy="89" r="33" stroke-dasharray="1 4" opacity=".7"/><path d="M74 89h29l8-13 10 26 9-19 6 6h30" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></g><g fill="currentColor" opacity=".78">'+stones+'</g><circle cx="120" cy="89" r="3" fill="currentColor"/></svg>';
   a.append(figure,el('h1','',d.title),el('p','frontispiece-place','Xirabreşk'),el('div','folio','•'));
@@ -200,6 +225,11 @@ function elementsFor(i,d,c){
   a.classList.add('end-leaf'); a.append(el('div','running',labels[0]));
   const body=el('div','body'), list=el('ul','index-links');
   if(annexIndex===1){
+   if(nativeChapter){
+    body.append(el('h2','',companionLabel()));
+    const item=el('li'),button=el('button','',companionLabel());
+    button.type='button';button.onclick=()=>openCompanion();item.append(button);list.append(item);
+   } else {
    const t=annex[lang.value], eng=window.HCUObserverEngine, measure=el('p','measurement');
    const centers=['DARK','LIGHT','HUMAN'];
    let raw=eng?.BASELINE;
@@ -213,9 +243,11 @@ function elementsFor(i,d,c){
    }
    update();
    const confirm=el('li');confirm.append(link(confirmCopy[lang.value]||confirmCopy.en,storyURL('BRG-0002')+'#observer-choices'));list.append(confirm);
+   }
   }else if(annexIndex===2){
    const title=el('h2','',annex[lang.value].tabs[3]);title.id='book-notes-title';title.tabIndex=-1;
    body.append(title);
+   if(nativeChapter&&!d.notes.length)body.append(el('p','',({tr:'Bu hikâye için ayrı okuma notu kaydedilmemiş.',fr:'Aucune note de lecture dédiée à ce récit.',ru:'Отдельных заметок к этой истории нет.',ar:'لا توجد ملاحظات قراءة خاصة بهذه الحكاية.'})[lang.value]||'No reading notes are recorded for this story.'));
    for(const [label,note] of d.notes){const item=el('li');item.append(el('strong','',label),el('p','',note));list.append(item)}
    for(const source of d.sources){const item=el('li');item.append(link(source.title,source.uri));list.append(item)}
   }else if(annexIndex===3){
@@ -233,11 +265,11 @@ function elementsFor(i,d,c){
   }else if(annexIndex>=7){
    const mode={7:'explore',8:'create',9:'settings',10:'read'}[annexIndex], names=bookmarkNames();
    a.classList.add('tool-leaf');
-   const label=mode==='read'?(lang.value==='tr'?'Hikâye':'Story'):names[annexIndex-5];
+   const label=mode==='read'&&nativeChapter?companionLabel():mode==='read'?(lang.value==='tr'?'Hikâye':'Story'):names[annexIndex-5];
    const title=el('h2','',label);title.id='book-tool-'+mode;title.tabIndex=-1;
    const frame=el('iframe','tool-frame');frame.title=label;
    const url=new URL(storyURL(toolContext,mode));url.searchParams.set('bookView','1');
-   if(mode==='read'&&bookFocus)url.hash=bookFocus;
+   if(mode==='read'){url.searchParams.set('companion','1'); const focus=companionFocus||bookFocus; if(focus)url.hash=focus;}
    frame.src=url.href;
    body.append(frame);a.append(title);
   }else{
@@ -250,10 +282,11 @@ function elementsFor(i,d,c){
  return a;
 }
 function render(change=0){
+ if(nativeChapter&&!nativeReady)return;
  const d=data[lang.value],c=(copy[lang.value]||copy.en);
- const note=$('#translation-note');note.hidden=chapterContext||d.status!=='machine_draft';
+ const note=$('#translation-note');note.hidden=(chapterContext&&!nativeChapter)||d.status!=='machine_draft';
  note.textContent=({de:'Übersetzungsentwurf · nicht menschlich geprüft',ar:'مسودة ترجمة · لم تُراجع بشريًا',ku:'Pêşnivîsa wergerê · mirovî nehat nirxandin',es:'Traducción preliminar · sin revisión humana',ja:'翻訳草稿・人による確認なし','zh-CN':'翻译草稿 · 未经人工审校',fr:'Traduction provisoire · non révisée par une personne',ru:'Черновик перевода · не проверен человеком'})[lang.value]||'Translation draft · not human-reviewed';
- document.documentElement.lang=lang.value;document.documentElement.dir=lang.value==='ar'?'rtl':'ltr';book.dir=document.documentElement.dir;document.title=(chapterContext?'Human-Centered Universe · '+toolContext:d.title)+' · '+c.edition;book.setAttribute('aria-label',c.book);$('nav').setAttribute('aria-label',c.nav);$('#lang-label').textContent=c.lang;back.textContent=c.prev;next.textContent=c.next;
+ document.documentElement.lang=lang.value;document.documentElement.dir=lang.value==='ar'?'rtl':'ltr';book.dir=document.documentElement.dir;document.title=(chapterContext&&!nativeChapter?'Human-Centered Universe · '+toolContext:d.title)+' · '+c.edition;book.setAttribute('aria-label',c.book);$('nav').setAttribute('aria-label',c.nav);$('#lang-label').textContent=c.lang;back.textContent=c.prev;next.textContent=c.next;
  ensureFit(d);const wide=position>=firstTool(),step=mobile.matches||wide?1:2;
  book.classList.toggle('wide-tool',wide);
  book.replaceChildren(elementsFor(position,d,c));if(step===2&&position+1<firstTool())book.append(elementsFor(position+1,d,c));
@@ -261,16 +294,16 @@ function render(change=0){
  back.disabled=position===0;next.disabled=position+step>lastLeaf();
  if(change&&!reduced.matches){book.dataset.dir=change<0?'back':'forward';const leaf=el('span','flip');leaf.setAttribute('aria-hidden','true');leaf.addEventListener('animationend',()=>leaf.remove(),{once:true});book.append(leaf)}
 }
-function turn(dir){if(chapterContext)return;const tool=firstTool(),single=mobile.matches||position>=tool;let to=position+dir*(single?1:2);
+function turn(dir){if(chapterContext&&!nativeChapter)return;const tool=firstTool(),single=mobile.matches||position>=tool;let to=position+dir*(single?1:2);
  if(dir>0&&position<tool&&to>tool)to=tool;
  if(dir<0&&!mobile.matches&&position===tool)to=(tool-1)&~1;
  if(to<0||to>lastLeaf())return;position=to;render(dir);if((dir>0&&next.disabled)||(dir<0&&back.disabled))status.setAttribute('tabindex','-1'),status.focus({preventScroll:true});window.scrollTo({top:0,behavior:'instant'})}
 back.addEventListener('click',()=>turn(-1));next.addEventListener('click',()=>turn(1));
 window.HCUPageGestures?.bind(book,turn,{
- enabled:()=>!chapterContext&&!book.classList.contains('wide-tool')&&!$('#atlas').open,
+ enabled:()=>(!chapterContext||nativeChapter)&&!book.classList.contains('wide-tool')&&!$('#atlas').open,
  isRtl:()=>document.documentElement.dir==='rtl'
 });
-lang.addEventListener('change',()=>{if(activeLeaf===10){const u=new URL(location.href);u.searchParams.set('lang',lang.value);location.replace(u.href);return;}
+lang.addEventListener('change',()=>{if(nativeChapter||activeLeaf===10){const u=new URL(location.href);u.searchParams.set('lang',lang.value);location.replace(u.href);return;}
  const current=new URL(location.href);
  current.searchParams.set('lang',lang.value);
  for(const key of ['page','leaf','focus'])current.searchParams.delete(key);
@@ -289,6 +322,11 @@ const bookParams=new URLSearchParams(location.search);
 const contextId=bookParams.get('context')||'';
 const toolContext=/^[A-Z]{3}-[0-9]{4}$/.test(contextId)?contextId:'BRG-0002';
 const chapterContext=toolContext!=='BRG-0002';
+const nativeChapter=chapterContext && !['explore','create','settings'].includes(bookParams.get('leaf'));
+let nativeReady=false, companionFocus="";
+const chapterLabel=({en:'Story context and interactions',tr:'Hikâye bilgileri ve etkileşimler',de:'Hinweise und Interaktionen',ar:'سياق الحكاية والتفاعلات',ku:'Agahiyên çîrokê û danûstandin',es:'Contexto e interacciones',ja:'物語の補足と操作','zh-CN':'故事背景与互动',fr:'Contexte et interactions',ru:'Контекст и взаимодействия'});
+function companionLabel(){return chapterLabel[lang.value]||chapterLabel.en;}
+
 const requestedFocus=bookParams.get('focus');
 const bookFocus=['observer-choices','fv3d-title','story-projects-heading','story-agora-heading'].includes(requestedFocus)?requestedFocus:'';
 const leafByMode={explore:7,create:8,settings:9,story:10};
@@ -316,7 +354,7 @@ en:{listen:'Listen · Device voice',pause:'Pause',audioError:'The narration coul
 const link=(label,url)=>{const a=el('a','',label);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a};
 let tabIndex=0,choiceIndex=-1;
 function renderAtlas(focus=false){
- const t=(annex[lang.value]||annex.en),d=data[lang.value]; $('#close-atlas').textContent=t.close;$('#atlas-kicker').textContent=t.kicker;$('#atlas-title').textContent=t.open;const tabs=$('#atlas-tabs');tabs.setAttribute('aria-label',t.open);
+ const t=(annex[lang.value]||annex.en),d=data[lang.value]; $('#close-atlas').textContent=t.close;$('#atlas-kicker').textContent=nativeChapter?d.title:t.kicker;$('#atlas-title').textContent=t.open;const tabs=$('#atlas-tabs');tabs.setAttribute('aria-label',t.open);
  tabs.replaceChildren(...t.tabs.map((label,i)=>{const b=el('button','topic',label);b.type='button';b.setAttribute('aria-pressed',String(i===tabIndex));b.onclick=()=>{tabIndex=i;renderAtlas(true)};return b}));
  const area=$('#atlas-body'),list=el('ul');area.replaceChildren();
  function row(heading,body,href,tag){const li=el('li');if(tag)li.append(el('div','kicker',tag));li.append(href?link(heading,href):el('strong','',heading));if(body)li.append(el('p','',body));list.append(li);return li}
@@ -365,15 +403,24 @@ function refreshRecording({force=false}={}){
  pendingNarration={locale,job};
  return job;
 }
-const tabStrip=$('.bookmarks'), tabButtons=[...tabStrip.querySelectorAll('button')];
+const tabStrip=$('.bookmarks');
+const tabButtons=[...tabStrip.querySelectorAll('button')];
+function openCompanion(){
+ if(position!==fitted.length+10)noteReturn=position;
+ activeLeaf=10;position=fitted.length+10;render();refreshControls();
+}
+
 function bookmarkNames(){const t=annex[lang.value]||annex.en;return [t.tabs[0],t.tabs[3],(endCopy[lang.value]||endCopy.en)[2],createCopy[lang.value]||createCopy.en,settingsButton.textContent]}
-function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf))});const playing=readingVoice||!narration.paused;listen.textContent=playing?t.stop:(recorded?(recordedLabel[lang.value]||recordedLabel.en):t.listen);listen.setAttribute('aria-pressed',String(playing));listen.hidden=chapterContext||(!window.speechSynthesis&&!recorded)}
+function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf || (nativeChapter&&Number(b.dataset.leaf)===1&&activeLeaf===10)))});const playing=readingVoice||!narration.paused;listen.textContent=playing?t.stop:(recorded?(recordedLabel[lang.value]||recordedLabel.en):t.listen);listen.setAttribute('aria-pressed',String(playing));listen.hidden=(chapterContext&&!nativeChapter)||(!window.speechSynthesis&&!recorded)}
 atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};tabButtons.forEach(b=>b.onclick=()=>{
- const index=Number(b.dataset.leaf),page=fitted.length+index, spread=mobile.matches||page>=firstTool()?page:page-page%2;
- if(activeLeaf===index&&position===spread&&noteReturn!==null){position=noteReturn;noteReturn=null;activeLeaf=null;render(-1);b.focus({preventScroll:true});return;}
+ const requestedIndex=Number(b.dataset.leaf);
+ const index=nativeChapter&&requestedIndex===1?10:requestedIndex;
+ if(index===10)companionFocus="observer-choices";
+ const page=fitted.length+index, spread=mobile.matches||page>=firstTool()?page:page-page%2;
+ if(activeLeaf===index&&position===spread&&noteReturn!==null){position=noteReturn;noteReturn=null;activeLeaf=null;render(-1);refreshControls();b.focus({preventScroll:true});return;}
  if(noteReturn===null)noteReturn=position;
- activeLeaf=index;position=spread;render(1);
- (index===2?$('#book-notes-title'):$('#book-tool-'+({7:'explore',8:'create',9:'settings'}[index]||'')))?.focus({preventScroll:true});
+ activeLeaf=index;position=spread;render(1);refreshControls();
+ (index===2?$('#book-notes-title'):$('#book-tool-'+({7:'explore',8:'create',9:'settings',10:'read'}[index]||'')))?.focus({preventScroll:true});
 });$('#close-atlas').onclick=()=>atlas.close();
 function stopReading(){readingVoice=false;window.speechSynthesis?.cancel();narration.pause();nextSpeech=null;refreshControls()}
 function playNext(){
@@ -408,21 +455,48 @@ lang.addEventListener('change',()=>{
 });
 window.addEventListener('pagehide',stopReading);
 window.addEventListener('focus',()=>refreshRecording());
+async function initializeBook(){
+if(nativeChapter){
+ document.documentElement.lang=lang.value;
+ document.documentElement.dir=lang.value==='ar'?'rtl':'ltr';
+ book.dir=document.documentElement.dir;
+ try {
+   book.setAttribute('aria-busy','true');
+   const response=await fetch('./data/universe.json',{cache:'no-store'});
+   if(!response.ok)throw new Error('Book data unavailable');
+   const registry=await response.json();
+   const selected=window.HCUNativeFolioData?.select(registry,toolContext,lang.value);
+   if(!selected)throw new Error('Requested story or language unavailable');
+   data={...data,[lang.value]:selected};
+   nativeReady=true;fitKey='';
+   try {
+     const path=JSON.parse(localStorage.getItem('hcu.quantumPath')||'[]');
+     if(Array.isArray(path)&&path.at(-1)!==toolContext)localStorage.setItem('hcu.quantumPath',JSON.stringify([...path,toolContext]));
+     localStorage.setItem('hcu.lastStory',toolContext);
+   } catch(_){}
+ } catch(e) {
+   next.disabled=true;back.disabled=true;atlasOpen.disabled=true;listen.disabled=true;
+   book.replaceChildren(el('p','native-book-error',({tr:'Bu hikâye seçilen dilde açılamadı.',de:'Diese Geschichte ist in der gewählten Sprache nicht verfügbar.',ar:'هذه الحكاية غير متاحة باللغة المختارة.',ku:'Ev çîrok bi zimanê hilbijartî berdest nîne.',es:'Este relato no está disponible en el idioma seleccionado.',ja:'この物語は選択した言語では読めません。','zh-CN':'此故事暂无所选语言的版本。',fr:'Ce récit est indisponible dans la langue choisie.',ru:'Эта история недоступна на выбранном языке.'})[lang.value]||'This story is unavailable in the selected language.'));
+   return;
+ } finally { book.removeAttribute('aria-busy'); }
+}
 refreshRecording();
-if(chapterContext){
+if(chapterContext&&!nativeChapter){
  atlasOpen.style.display='none';
  $('nav').style.display='none';
  for(const button of tabButtons)if(Number(button.dataset.leaf)<7)button.style.display='none';
 }
 refreshControls();render();
 const requestedLeaf=bookParams.get('leaf');
-const initialLeaf=Object.hasOwn(leafByMode,requestedLeaf)?leafByMode[requestedLeaf]:(chapterContext?10:null);
+const initialLeaf=nativeChapter?(bookFocus?10:null):(requestedLeaf==='story'?(bookFocus?10:null):(Object.hasOwn(leafByMode,requestedLeaf)?leafByMode[requestedLeaf]:null));
 const requestedPage=Number(bookParams.get('page'));
 if(initialLeaf){
- position=fitted.length+initialLeaf;activeLeaf=initialLeaf;noteReturn=chapterContext?(initialLeaf===10?null:fitted.length+10):0;render();refreshControls();
+ position=fitted.length+initialLeaf;activeLeaf=initialLeaf;noteReturn=nativeChapter?0:(chapterContext?(initialLeaf===10?null:fitted.length+10):0);render();refreshControls();
 }else if(Number.isSafeInteger(requestedPage)&&requestedPage>0){
  position=Math.min(lastLeaf(),requestedPage);
  if(!mobile.matches&&position<firstTool())position-=position%2;
  render();
 }
+}
+initializeBook();
 </script></body></html>

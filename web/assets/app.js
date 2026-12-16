@@ -4,6 +4,7 @@ const OBSERVER_MODEL_VERSION = 2;
 const MAX_JOURNEY_IMPORT_BYTES = 1024 * 1024;
 const observerEngine = window.HCUObserverEngine;
 const bookView=window.parent!==window&&new URLSearchParams(location.search).get("bookView")==="1";
+const bookCompanion=bookView&&new URLSearchParams(location.search).get("companion")==="1";
 if(bookView)document.documentElement.classList.add("book-view");
 const GENERIC_CHOICES = [
   {key:"human_direction", label_key:"generic_choice_human", label:"Follow the human meaning, agency, and relationship in this story.", effects:{HUMAN:10,LIGHT:2,DARK:2}},
@@ -185,7 +186,7 @@ function bookToolUrl(mode){
   return url.href;
 }
 function setMode(mode){
-  if(mode==="read"&&state.storyId&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
+  if(mode==="read"&&state.storyId){(bookView?window.parent.location:location).assign(readingBookUrl(state.storyId,state.locale));return;}
   if(bookTools.has(mode)&&!bookView){location.assign(bookToolUrl(mode));return;}
   state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
 const bookAnchors=new Set(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"]);
@@ -197,17 +198,13 @@ function readingBookUrl(id, locale, {hash="", page=""}={}){
     url.searchParams.set("leaf","story");
     url.searchParams.set("context",id);
     if(bookAnchors.has(focus))url.searchParams.set("focus",focus);
-  }else if(/^[1-9][0-9]{0,3}$/.test(page)){
-    url.searchParams.set("page",page);
   }
+  if(/^[1-9][0-9]{0,3}$/.test(page))url.searchParams.set("page",page);
   return url.href;
 }
-function setStory(id,{record=true}={}){
+function setStory(id){
   if(!storyById(id)) return;
-  if(!bookView){location.assign(readingBookUrl(id,state.locale));return;}
-  state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
-  if(record) recordPath(id);
-  modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
+  (bookView?window.parent.location:location).assign(readingBookUrl(id,state.locale));
 }
 function markRead(id){ state.readIds.add(id); saveObserver(); render(); }
 function choicesFor(story){
@@ -354,7 +351,6 @@ function renderRead(){
   }).join(" · ");
   const storyCredit=authorLinks?`<div class="story-credit" aria-label="${escapeHtml(authorLabel)}"><span class="story-credit-label">${escapeHtml(authorLabel)}:</span> <strong>${authorLinks}</strong></div>`:"";
   const workHeading=seriesTitle?`<header class="work-heading"><h1>${escapeHtml(seriesTitle)}</h1><h2>${escapeHtml(storyTitle(story))}</h2>${storySubtitle(story)?`<p>${escapeHtml(storySubtitle(story))}</p>`:""}</header>`:"";
-  const illustratedOpening=bookView && bookOpenings.get(story.id);
   const standardHeading=seriesTitle?"":`<header class="story-heading"><h1>${escapeHtml(storyTitle(story))}</h1></header>`;
   const related=(story.links||[]).map(link=>({link,story:storyById(link.target)})).filter(x=>x.story);
   const w=storyWeights(story); const p=primaryCenter(story); const nextResult=recommendNext(story.id); const next=nextResult?.story;
@@ -399,7 +395,7 @@ function renderRead(){
       ${workHeading||standardHeading}
       ${storyCredit}
       <div class="story-profile"><strong>${t("center_profile","Center profile")}</strong>${weightBars(w)}</div>
-      ${illustratedOpening ? "" : storyHero(story)}
+      ${bookCompanion ? "" : storyHero(story)}
       ${scene3d}
       ${story.id==="BRG-0002"?choicePanel:""}
       ${notch3d}
@@ -416,8 +412,6 @@ function renderRead(){
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  const opening=illustratedOpening ? mountBookOpening(app.querySelector(".story-heading"),illustratedOpening) : null;
-  mountStoryFolio(app.querySelector(".story-content"),opening);
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
   const tn3d=story.id==="HUM-0008"?notchEngine?.mount({canvas:document.getElementById("thirteenth-notch-3d"),fallback:document.querySelector(".tn3d-fallback"),mode:sceneMode}):null;
@@ -454,7 +448,7 @@ function renderRead(){
     document.getElementById("confirm-choice")?.focus();
     preview.scrollIntoView({behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"nearest"});
   }));
-  document.getElementById("back-path")?.addEventListener("click",()=>{ if(backId){ state.path.pop(); saveObserver(); setStory(backId,{record:false}); } });
+  document.getElementById("back-path")?.addEventListener("click",()=>{ if(backId){ state.path.pop(); saveObserver(); setStory(backId); } });
   document.getElementById("mark-read")?.addEventListener("click",()=>markRead(story.id));
   document.getElementById("open-explore")?.addEventListener("click",()=>setMode("explore"));
   const section=location.hash.slice(1);
@@ -503,64 +497,6 @@ function renderCreate(){
     <article class="create-card"><h2>${t("open_repository","Open repository")}</h2><p>${t("git_narrative_description","Git is part of the narrative architecture: commit creates reality; connection transforms meaning.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}" target="_blank" rel="noopener">${t("open_repository")}</a><a class="action-button" href="${repo}/fork" target="_blank" rel="noopener">${t("fork_universe")}</a></div></article>
     <article class="create-card"><h2>${t("contribution_guide","Contribution guide")}</h2><p>${t("language_policy_description","English is the canonical source; any language can be a source or translation layer under the same story ID.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t("contribution_guide")}</a><a class="action-button" href="${repo}/issues" target="_blank" rel="noopener">${t("issues","Issues")}</a></div></article>
   </div></section>`;
-}
-const folioCopy={
-  en:["← Previous leaf","Next leaf →","Leaf"],tr:["← Önceki yaprak","Sonraki yaprak →","Yaprak"],
-  de:["← Voriges Blatt","Nächstes Blatt →","Blatt"],ar:["الورقة السابقة","الورقة التالية","الورقة"],
-  ku:["← Rûpela berê","Rûpela din →","Rûpel"],es:["← Hoja anterior","Hoja siguiente →","Hoja"],
-  ja:["← 前のページ","次のページ →","ページ"],"zh-CN":["← 上一页","下一页 →","页"]
-};
-const bookOpenings=new Map([
-  ["BRG-0004","./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png"],
-  ["BRG-0006","./assets/images/stories/BRG-0006/threshold.svg"]
-]);
-function mountBookOpening(header,src){
-  if(!header)return null;
-  const art=document.createElement("img");
-  art.alt="";
-  art.src=src;
-  art.width=1024;
-  art.height=1536;
-  header.classList.add("opening-0417");
-  header.prepend(art);
-  return header;
-}
-
-function mountStoryFolio(content,opening=null){
-  if(!content||content.children.length<2)return;
-  const [prevLabel,nextLabel,pageLabel]=folioCopy[state.locale]||folioCopy.en;
-  const nodes=[...content.childNodes].filter(node=>node.nodeType===1||node.textContent.trim());
-  const groups=[];let items=[],length=0;
-  for(const node of nodes){
-    const size=node.textContent.trim().length;
-    if(items.length&&length+size>1650&&!/^H[1-6]$/.test(items.at(-1).nodeName)){
-      groups.push(items);items=[];length=0;
-    }
-    items.push(node);length+=size;
-  }
-  if(items.length)groups.push(items);
-  if(groups.length<2)return;
-  const pages=groups.map(group=>{
-    const page=document.createElement("div");
-    page.className="story-folio-leaf";
-    page.append(...group);return page;
-  });
-  const nav=document.createElement("div");nav.className="story-folio-nav";
-  const prev=document.createElement("button"),next=document.createElement("button"),status=document.createElement("output");
-  for(const button of [prev,next]){button.type="button";button.className="action-button";}
-  prev.textContent=prevLabel;next.textContent=nextLabel;status.setAttribute("aria-live","polite");
-  nav.append(prev,status,next);content.replaceChildren(...pages,nav);
-  let position=0;
-  const display=()=>{if(opening)opening.hidden=position!==0;pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
-  prev.addEventListener("click",()=>{position--;display(); if(prev.disabled)next.focus({preventScroll:true});});
-  next.addEventListener("click",()=>{position++;display(); if(next.disabled)prev.focus({preventScroll:true});});
-  window.HCUPageGestures?.bind(content,dir=>{
-    const target=position+dir;
-    if(target<0||target>=pages.length)return;
-    position=target;display();content.scrollIntoView({block:"start",behavior:"instant"});
-  },{isRtl:()=>document.documentElement.dir==="rtl"});
-  // Keeping all text in the DOM preserves access for the existing copy and read-aloud controls.
-  display();
 }
 const entranceCopy={
   en:["Xirabreşk · The first leaf","Before there was time, there was a vibration.","At first, everything was light. Then a possibility arose within the order. In the opening it made, darkness became visible inside the light for the first time. As they parted, the stones of Xirabreşk (Göbekli Tepe) came into view. Now you stand among them. You will pass through doors opened by stories that bring past, present, and future together in a single time. Begin reading your story in quantum time.","Open the first leaf","Continue reading","Open the story atlas","Three ways to look","What might we be missing?","What becomes clearer?","Whose life changes?"],
@@ -729,9 +665,9 @@ async function boot(){
     return;
   }
   const originIntro=state.storyId===state.data.origin_node&&params.get("intro")==="1";
-  const useBook=state.mode==="read"&&!originIntro&&!bookView;
+  const useBook=state.mode==="read"&&!originIntro&&!bookCompanion;
   if(useBook){
-    location.replace(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
+    replaceReaderLocation(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
     return;
   }
   document.documentElement.classList.remove("codex-routing");

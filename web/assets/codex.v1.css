@@ -145,3 +145,6 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 }
 .frontispiece .folio { margin-block-start: .45em; padding-block-start: .2em }
 @media(max-height:480px) { .frontispiece-mark svg { max-height: 18dvh } }
+
+/* Story prose and cover are owned by the native folio, not its interaction companion. */
+.book-companion :is(.story-content,.story-hero,.story-gallery,.story-credit,.story-folio-nav,.story-heading,.work-heading,.opening-0417){ display:none !important }

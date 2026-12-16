@@ -22,7 +22,7 @@ assert.equal(choice.searchParams.get('focus'),'observer-choices');
 assert.equal(choice.searchParams.get('leaf'),'story');
 assert.equal(new URL(url('BRG-0002','tr',{hash:'#unknown',page:'bad'})).search,'?lang=tr');
 assert(!app.includes('vibration-book-frame'));
-assert(app.includes('state.mode==="read"&&!originIntro&&!bookView'));
+assert(app.includes('state.mode==="read"&&!originIntro&&!bookCompanion'));
 assert(app.includes('state.storyId===state.data.origin_node&&params.get("intro")==="1"'));
 assert(book.includes("searchParams.set('bookView','1')"));
 assert(book.includes('settings:9,story:10'));
@@ -106,7 +106,7 @@ for(const story of ['BRG-0002','BRG-0012']){
  const target=new URL(t.parent[0]);
  assert.equal(target.pathname,'/hcu/first-vibration-book.html');
  if(story==='BRG-0002') assert.equal(target.searchParams.get('page'),'1');
- else assert.equal(target.searchParams.get('context'),story);
+ else {assert.equal(target.searchParams.get('context'),story);assert.equal(target.searchParams.get('page'),'1');}
  assert(!target.searchParams.has('bookView'));
  assert(!t.record.readIds.has(story));
  assert(t.record.readIds.has('HUM-0011'));
