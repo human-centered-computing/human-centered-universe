@@ -1,16 +1,16 @@
 # Ce qui est parfait ne grandit pas
 
-Deux formes apparurent devant Maran.
+De la poudre de pierre a rempli les lignes de ta paume. Avant même que tu puisses t’essuyer la main, deux formes se dressent devant toi. Pour ceux qui t’accompagnent, tu es Maran. Ici, avant de savoir comment tu t’appelles, il faut savoir où poser le pied.
 
 L’une était un cercle.
 
 L’autre, un quadrilatère.
 
-Il ne savait pas d’où elles venaient.
+Tu ignores d’où elles viennent.
 
-Elles ne semblaient pas non plus être la continuation d’un autre champ d’observation.
+Elles ne prolongent aucune des scènes qui se succèdent.
 
-C’était comme si certaines questions apparues dans d’autres champs d’observation revenaient ici devant lui sous une autre forme.
+On dirait que les questions rencontrées dans d’autres champs d’observation se présentent ici à toi sous une autre forme.
 
 Le cercle s’élargit.
 
@@ -30,7 +30,7 @@ Autour se forma une disposition évoquant douze piliers en forme de T.
 
 Au centre, deux pierres plus grandes que les autres s’élevèrent.
 
-Maran regarda autour de lui.
+Tu tournes sur toi-même assez lentement pour compter les pierres.
 
 « Göbekli Tepe. »
 
@@ -48,7 +48,7 @@ Luka observa le cercle.
 
 « Douze. »
 
-Maran leva les yeux vers le ciel.
+Tu lèves la tête. Rien dans le ciel ne te dit à quelle époque tu te trouves.
 
 « Douze mois ? »
 
@@ -56,7 +56,7 @@ Elena immédiatement :
 
 « Arrête. »
 
-Maran rit.
+Tu ris.
 
 « Je n’ai même pas fini la question. »
 
@@ -74,7 +74,7 @@ L’image d’Elena apparut entre les pierres.
 
 « Puis sépare les possibilités. »
 
-Maran :
+Toi :
 
 « Donc douze n’est que douze. »
 
@@ -96,7 +96,7 @@ Les murs donnaient une direction.
 
 Une zone se séparait d’une autre.
 
-Maran :
+Toi :
 
 « Karahantepe. »
 
@@ -120,7 +120,7 @@ Luka :
 
 « Cela le rend aussi plus facile à mesurer. »
 
-Maran regarda les deux structures.
+Ton regard va d’une construction à l’autre.
 
 Cercle.
 
@@ -140,7 +140,7 @@ Le système :
 
 « Selon quel critère dis-tu développé ? »
 
-Maran sourit.
+Tu souris.
 
 « Utilisation de l’espace ? »
 
@@ -160,7 +160,7 @@ Le système modifia la question :
 
 **LEQUEL EST LE PLUS PARFAIT ?**
 
-Maran :
+Cette fois, c’est toi :
 
 « C’est encore pire. »
 
@@ -238,7 +238,7 @@ Luka hocha la tête.
 
 « Une grande partie de cela est nécessaire. »
 
-Maran :
+Toi :
 
 « Oui. »
 
@@ -246,7 +246,7 @@ La Lumière :
 
 « Alors quel est le problème ? »
 
-Maran ne le savait pas encore.
+Tu regardes les rues tracées au cordeau. Tu vois bien ce qu’elles facilitent. Tu ne sais pas encore nommer ce qu’elles laissent de côté.
 
 ---
 
@@ -320,7 +320,7 @@ et
 
 **QUADRILATÈRE**
 
-Maran se plaça entre eux.
+Tu te tiens entre les deux modèles.
 
 La Lumière :
 
@@ -348,7 +348,7 @@ Elena :
 
 « Ne faites pas des pierres les témoins de votre philosophie. »
 
-Maran aima cette phrase.
+Cette phrase te reste en tête.
 
 « Alors nous ne pouvons pas les utiliser du tout ? »
 
@@ -362,7 +362,7 @@ Maran aima cette phrase.
 
 « Mais sans prétendre que les humains du Néolithique portaient nécessairement le sens que tu leur donnes aujourd’hui. »
 
-Maran :
+Toi :
 
 « Donc encore une porte. »
 
@@ -380,17 +380,17 @@ Les pierres autour.
 
 Deux grands piliers en forme de T au centre.
 
-Maran entra au centre du cercle.
+Tu entres au centre du cercle. Ici, la pierre est plus froide sous ton pied.
 
-Toutes les pierres du pourtour semblaient tournées vers lui.
+Les pierres alentour te semblent tournées vers toi.
 
-Puis le système supprima le centre.
+Puis le système retire du modèle les deux pierres centrales.
 
 Les deux grandes pierres disparurent.
 
 Le cercle était toujours là.
 
-Mais Maran ressentit un manque.
+Pourtant tu sens qu’il manque quelque chose.
 
 Le système demanda :
 
@@ -408,7 +408,7 @@ Rojin :
 
 « La relation des parties périphériques entre elles. »
 
-Maran :
+Toi :
 
 « Et la relation qui rend possible le centre même lorsqu’il n’est pas visible. »
 
@@ -416,7 +416,7 @@ Le système :
 
 **LE CENTRE EST-IL UN OBJET ?**
 
-Maran se souvint d’une phrase dans son esprit :
+Une phrase te vient à l’esprit :
 
 **L’HUMAIN N’EST PAS LE CENTRE.**
 
@@ -432,15 +432,15 @@ Maran se souvint d’une phrase dans son esprit :
 
 Le modèle de Karahantepe apparut.
 
-Cette fois Maran entra dans l’espace quadrangulaire.
+Cette fois, tu entres dans la construction à quatre côtés.
 
-Il se plaça dans un angle.
+Tu te places dans un angle.
 
-Il pouvait voir l’angle opposé.
+Tu vois l’angle opposé.
 
-Les murs lui indiquaient sa position.
+Les murs t’indiquent où tu te trouves.
 
-Il se plaça au milieu du quadrilatère.
+Tu passes au milieu du quadrilatère.
 
 Le système :
 
@@ -458,7 +458,7 @@ Ayo :
 
 « La distinction entre l’intérieur et l’extérieur. »
 
-Maran :
+Toi :
 
 « Et pouvoir dire où quelque chose commence et où cela finit. »
 
@@ -466,7 +466,7 @@ Le système :
 
 **UNE LIMITE EST-ELLE MAUVAISE ?**
 
-Avant que l’Obscurité ne réponde, Maran dit :
+Tu réponds avant l’Obscurité :
 
 « Non. »
 
@@ -480,7 +480,7 @@ Luka :
 
 « Cela dépend du contexte. »
 
-Maran :
+Toi :
 
 « Le mur d’une maison peut protéger. »
 
@@ -522,19 +522,19 @@ L’Obscurité :
 
 La Lumière protesta.
 
-Maran :
+Toi :
 
 « Vous vous disputez encore pour savoir lequel de vous sera au centre. »
 
-Les deux centres se turent.
+Les deux centres se taisent.
 
-Maran arrêta le système.
+Tu arrêtes le système.
 
-Il sépara lui-même les formes.
+De tes propres mains, tu sépares les formes.
 
-Puis il plaça le quadrilatère à côté du cercle.
+Puis tu places le quadrilatère à côté du cercle.
 
-Il laissa un petit passage entre les deux.
+Entre les deux, tu laisses juste assez de place pour qu’une personne puisse passer.
 
 Ayo :
 
@@ -592,7 +592,7 @@ Luka :
 
 « Et moins efficace. »
 
-Maran :
+Toi :
 
 « L’efficacité n’est pas toujours la mesure la plus importante. »
 
@@ -616,7 +616,7 @@ La Lumière :
 
 « La solitude réduit l’efficacité sociale. »
 
-Maran :
+Toi :
 
 « Laisse-le. »
 
@@ -636,7 +636,7 @@ L’Obscurité :
 
 **NOUVELLE FORME**
 
-Maran :
+Toi :
 
 « Attendez tous les deux. »
 
@@ -660,7 +660,7 @@ Ayo :
 
 « Et il est devenu autre chose. »
 
-Maran :
+Toi :
 
 « Il a grandi. »
 
@@ -670,7 +670,7 @@ La Lumière refusa cette idée.
 
 « Grandir, c’est augmenter en taille. »
 
-Maran :
+Toi :
 
 « Pas toujours. »
 
@@ -692,7 +692,7 @@ La Lumière :
 
 « Plus facile à gouverner. »
 
-Maran s’arrêta.
+Sur ce mot, tu hésites.
 
 « C’est là que commence le problème. »
 
@@ -736,7 +736,7 @@ Pas de nouvelle forme d’éducation.
 
 Même une nouvelle question était classée par le système dans une catégorie existante.
 
-Maran :
+Toi :
 
 « Rien ne s’est cassé. »
 
@@ -744,7 +744,7 @@ La Lumière :
 
 « Succès. »
 
-Maran :
+Toi :
 
 « Mais rien n’a grandi non plus. »
 
@@ -796,7 +796,7 @@ L’Obscurité :
 
 « Le changement continue. »
 
-Maran :
+Toi :
 
 « Oui. »
 
@@ -842,7 +842,7 @@ L’Obscurité :
 
 « Croissance. »
 
-Maran :
+Toi :
 
 « Cela ne doit pas nécessairement être l’un ou l’autre. »
 
@@ -850,13 +850,13 @@ Elena :
 
 « Et surtout, n’en tirez pas un sens archéologique. »
 
-Maran rit.
+Tu ris.
 
 « Je sais. »
 
-Cette fois il ne s’approcha pas des pierres.
+Cette fois, tu ne t’approches pas des pierres.
 
-Il regarda seulement le modèle.
+Tu regardes seulement le modèle.
 
 « La pierre manquante ou ajoutée ici fait partie de notre expérience de pensée. »
 
@@ -866,7 +866,7 @@ Elena :
 
 « Maintenant tu peux l’utiliser. »
 
-Maran :
+Toi :
 
 « Alors la question est la suivante. »
 
@@ -886,7 +886,7 @@ Rojin :
 
 « Le passé seul non plus. »
 
-Maran :
+Toi :
 
 « C’est pourquoi nous mesurons ensemble. »
 
@@ -904,7 +904,7 @@ L’Obscurité :
 
 **CROISSANCE LIBRE**
 
-Maran :
+Toi :
 
 « À quoi sert-elle ? »
 
@@ -918,7 +918,7 @@ Elle était vide.
 
 Une troisième bloquait un ancien passage et rendait l’accès à l’eau plus difficile.
 
-Maran :
+Toi :
 
 « Les trois sont hors plan. »
 
@@ -936,7 +936,7 @@ Rojin :
 
 « La troisième nuit à une relation existante. »
 
-Maran :
+Toi :
 
 « Nous ne pouvons donc pas évaluer une déviation seulement par sa forme. »
 
@@ -948,7 +948,7 @@ Le système tenta de produire une nouvelle formule :
 
 **CROISSANCE = ORDRE + DÉVIATION**
 
-Maran :
+Toi :
 
 « Non. »
 
@@ -960,7 +960,7 @@ Le système :
 
 **CROISSANCE = HARMONIE**
 
-Maran :
+Encore toi :
 
 « Incomplet. »
 
@@ -968,7 +968,7 @@ Luka :
 
 « Alors dis-le. »
 
-Maran regarda longtemps le cercle.
+Tu regardes longtemps le cercle.
 
 Puis le quadrilatère.
 
@@ -980,7 +980,7 @@ Le passage entre les deux.
 
 La forme changeante de l’enfant.
 
-Puis il écrivit :
+Puis tu écris :
 
 **CROISSANCE = CAPACITÉ À CHANGER SANS PERDRE LA RELATION**
 
@@ -992,7 +992,7 @@ Ayo :
 
 « Ce n’est pas non plus une définition parfaite. »
 
-Maran :
+Toi :
 
 « J’espère que non. »
 
@@ -1006,9 +1006,9 @@ Le cercle de Göbekli Tepe apparut vu d’en haut.
 
 Le système traça une ligne droite entre les deux.
 
-Maran effaça la ligne.
+Tu effaces la ligne.
 
-Il dessina un chemin à la place.
+À sa place, tu dessines un chemin.
 
 Le chemin n’était pas droit.
 
@@ -1022,7 +1022,7 @@ La Lumière :
 
 « La ligne droite est plus courte. »
 
-Maran :
+Toi :
 
 « Tout chemin plus court n’est pas le bon chemin. »
 
@@ -1030,7 +1030,7 @@ L’Obscurité :
 
 « Supprime complètement le chemin. »
 
-Maran :
+Toi :
 
 « Toute liberté n’est pas absence de direction. »
 
@@ -1046,7 +1046,7 @@ Les signaux apparurent sous forme de points, de fréquences et d’écarts tempo
 
 Cette fois le système ne les força pas à entrer dans une forme.
 
-Maran :
+Toi :
 
 « Peux-tu produire un cercle ? »
 
@@ -1074,7 +1074,7 @@ Luka :
 
 « Si tu donnes suffisamment de paramètres libres aux données, tu peux ajuster de nombreuses formes. »
 
-Maran :
+Toi :
 
 « Donc nous n’avons aucune preuve reliant 04:17 à Göbekli Tepe ou Karahantepe. »
 
@@ -1086,11 +1086,11 @@ Elena :
 
 « Exactement. »
 
-Cette distinction était importante pour Maran.
+Tu gardes cette distinction à l’esprit.
 
-**Il pouvait apprendre du sens à partir du passé.**
+**Du passé, on pourrait apprendre quelque chose du sens.**
 
-Mais il ne devait pas forcer son propre sens dans le passé.
+Mais tu ne feras pas dire au passé ta propre réponse.
 
 ---
 
@@ -1112,7 +1112,7 @@ L’Obscurité :
 
 « D’abord essayer. »
 
-Maran :
+Toi :
 
 « D’abord les gens. »
 
@@ -1130,7 +1130,7 @@ Rojin :
 
 « Que pourrions-nous perdre ? »
 
-Maran :
+Toi :
 
 « Et pouvons-nous revenir en arrière ? »
 
@@ -1152,7 +1152,7 @@ Luka :
 
 « Ce n’est pas symétrique. »
 
-Maran :
+Toi :
 
 « Oui. »
 
@@ -1172,7 +1172,7 @@ Ayo :
 
 « Alors que faisons-nous ? »
 
-Maran :
+Toi :
 
 « Nous y vivons. »
 
@@ -1206,7 +1206,7 @@ Rojin :
 
 « Laquelle est la structure originale ? »
 
-Maran ne répondit pas.
+Tu ne réponds pas.
 
 Luka :
 
@@ -1216,7 +1216,7 @@ Rojin :
 
 « Ce n’était pas ma question. »
 
-Maran comprit.
+Tu comprends maintenant ce que demande Rojin.
 
 « Dans toute son histoire, quelle forme est la véritable structure ? »
 
@@ -1242,7 +1242,7 @@ Luka :
 
 « Mais le changement illimité ne garantit pas non plus que ce soit encore la même entité. »
 
-Maran :
+Toi :
 
 « C’est pourquoi la relation importe. »
 
@@ -1260,15 +1260,15 @@ En dessous, deux mots :
 
 **LIMITE**
 
-Maran échangea les étiquettes.
+Tu intervertis les deux étiquettes.
 
-Il plaça relation sous le quadrilatère.
+Tu places la relation sous le quadrilatère.
 
-Et limite sous le cercle.
+La limite sous le cercle.
 
 Le système renvoya une erreur.
 
-Maran :
+Toi :
 
 « Pourquoi ? »
 
@@ -1288,7 +1288,7 @@ Maran :
 
 Le système supprima les étiquettes.
 
-Maran :
+Toi :
 
 « Mieux. »
 
@@ -1304,7 +1304,7 @@ La Lumière :
 
 « Maintenant j’ai compris tout ce changement. »
 
-Maran :
+Toi :
 
 « Vraiment ? »
 
@@ -1322,7 +1322,7 @@ La Lumière :
 
 « Moi. »
 
-Maran se tut.
+Tu te tais.
 
 Le problème n’était donc pas encore résolu.
 
@@ -1348,7 +1348,7 @@ La Lumière :
 
 « Maintenant j’ai également intégré la différence humaine à mon modèle. »
 
-Maran :
+Toi :
 
 « La contestation ? »
 
@@ -1372,13 +1372,13 @@ Chaque fois elle répondait :
 
 « Rien. »
 
-Maran s’approcha d’elle.
+Tu marches sur les pierres blanches en direction de la femme.
 
 La Lumière :
 
 « Aucun de ses besoins n’est laissé insatisfait. »
 
-Maran :
+Toi :
 
 « Peut-être que son besoin n’est pas un manque. »
 
@@ -1390,17 +1390,17 @@ La Lumière essaya de le calculer.
 
 Aucun résultat.
 
-Maran s’assit à côté de la femme.
+Tu t’assieds à côté d’elle. Il y a de la place pour vous deux sur le banc. Vous n’avez pas à combler ce vide par une réponse.
 
 « Qu’attendez-vous ? »
 
-Elle leva la tête.
+La femme lève la tête.
 
 « Laisse-moi quelque chose à attendre. »
 
 ---
 
-Maran regarda derrière lui.
+Tu te retournes.
 
 Au loin se trouvait le cercle de Göbekli Tepe.
 
@@ -1418,11 +1418,11 @@ Pas qu’ils fussent imparfaits.
 
 **Que nous ne puissions pas les enfermer dans une réponse parfaite.**
 
-Maran écrivit une dernière fois dans le système :
+Tu saisis les trois dernières phrases dans le système :
 
 **CE QUI EST PARFAIT NE GRANDIT PAS.**
 
-Puis il ajouta une deuxième phrase :
+En dessous, tu ajoutes la deuxième :
 
 **CE QUI VIT PEUT CHANGER DE FORME TOUT EN PRÉSERVANT LA RELATION.**
 
