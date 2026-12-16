@@ -968,11 +968,11 @@ Tarîtî:
 
 ---
 
-Destek destê wî girt.
+Destek wî li cihê ku dest û mil digihîjin hev girt.
 
 Ayo.
 
-Destê din ê Ayo li zinarê girtibû.
+Destê din ê Ayo bi zinarekî ve girêdayî bû.
 
 Rojin Ayo girtibû.
 
