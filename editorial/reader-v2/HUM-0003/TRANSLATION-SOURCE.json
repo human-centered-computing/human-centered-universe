@@ -1,0 +1,51 @@
+{
+  "source_language": "tr",
+  "source_git_blob": "f7127c2726812f38799642e57620473c10af6fe7",
+  "status": "editorial_draft",
+  "languages": {
+    "tr": {
+      "git_blob": "f7127c2726812f38799642e57620473c10af6fe7",
+      "human_reviewed": false
+    },
+    "en": {
+      "git_blob": "be1def4953786dd9effd732ac88ed81e1cfa2793",
+      "human_reviewed": false
+    },
+    "de": {
+      "git_blob": "f51f32a81e1ff044947ebcb29e143c749387af3c",
+      "human_reviewed": false
+    },
+    "ar": {
+      "git_blob": "8bc39db887eb40314325adff8789f7c5333166f6",
+      "human_reviewed": false
+    },
+    "es": {
+      "git_blob": "1a7bb45ab6b742a421ce23467996e3f3bb642ce0",
+      "human_reviewed": false
+    },
+    "fr": {
+      "git_blob": "9318bf94c9875f2d395d4a61fc9db1f7c3e34d1d",
+      "human_reviewed": false
+    },
+    "ja": {
+      "git_blob": "2674cb5f5603697fcce31032ac7d7e30e5ee4e30",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "git_blob": "a1a729aec47f7ceea429b43f8741c442f0340437",
+      "human_reviewed": false
+    },
+    "ru": {
+      "git_blob": "11bb7f3c8d689d1f98808d710ff6b452c0e22e03",
+      "human_reviewed": false
+    }
+  },
+  "pending": [
+    "ku"
+  ],
+  "structure": {
+    "chapters": 17,
+    "final_question": 1,
+    "notebook_points": 12
+  }
+}
