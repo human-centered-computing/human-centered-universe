@@ -25,6 +25,18 @@
     fr:["Préparer mon histoire pour une relecture par IA","Copier l’histoire et les consignes pour l’IA","Le brouillon complet est inclus. Ne transmets pas de données personnelles. Tu choisis si tu le donnes à une IA. Une demande de fusion GitHub peut être publique ; rien n’est envoyé ni publié ici.","Règles de création du livre"],
     ru:["Подготовить историю к проверке ИИ","Копировать историю и инструкции для ИИ","Пакет содержит весь черновик. Не передавай персональные данные. Ты решаешь, делиться ли им с ИИ. Запрос на слияние GitHub может быть публичным; здесь ничего не отправляется и не публикуется.","Правила создания книги"]
   };
+  const nextSteps={
+    en:["Draft saved in this browser.","Copy story text","Download story file","Prepare the text for Gemini.","Copy the prepared text.","Open Gemini and paste it yourself.","Copied. Now paste it into Gemini.","Could not copy. Select the text and copy it manually, or download your story."],
+    tr:["Taslağın bu tarayıcıya kaydedildi.","Hikâye metnini kopyala","Hikâyeyi dosya olarak indir","Gemini’ye vereceğin metni hazırla.","Hazırlanan metni kopyala.","Gemini’yi aç ve metni kendin yapıştır.","Kopyalandı. Şimdi Gemini’ye yapıştır.","Kopyalanamadı. Metni seçip elle kopyala veya hikâyeyi indir."],
+    de:["Entwurf in diesem Browser gespeichert.","Geschichtentext kopieren","Geschichte als Datei herunterladen","Bereite den Text für Gemini vor.","Kopiere den vorbereiteten Text.","Öffne Gemini und füge ihn selbst ein.","Kopiert. Füge den Text jetzt in Gemini ein.","Kopieren fehlgeschlagen. Markiere den Text und kopiere ihn per Hand oder lade die Geschichte herunter."],
+    ar:["حُفظت المسودة في هذا المتصفح.","نسخ نص القصة","تنزيل القصة كملف","جهّز النص الذي ستعطيه إلى Gemini.","انسخ النص المجهز.","افتح Gemini وألصق النص بنفسك.","تم النسخ. ألصق النص الآن في Gemini.","تعذّر النسخ. حدد النص وانسخه يدويًا أو نزّل القصة."],
+    ku:["Pêşnivîs di vê gerokê de hat tomarkirin.","Nivîsa çîrokê kopî bike","Çîrokê wek pel daxîne","Nivîsa ji bo Gemini amade bike.","Nivîsa amadekirî kopî bike.","Gemini veke û nivîsê bi xwe lê bizeliqîne.","Hat kopîkirin. Niha nivîsê li Gemini bizeliqîne.","Kopî pêk nehat. Nivîsê hilbijêre û bi destê xwe kopî bike an çîrokê daxîne."],
+    es:["Borrador guardado en este navegador.","Copiar el texto de la historia","Descargar la historia como archivo","Prepara el texto para Gemini.","Copia el texto preparado.","Abre Gemini y pega el texto tú mismo.","Copiado. Pégalo ahora en Gemini.","No se pudo copiar. Selecciona y copia el texto manualmente o descarga la historia."],
+    ja:["下書きをこのブラウザーに保存しました。","物語の本文をコピー","物語をファイルでダウンロード","Geminiに渡すテキストを準備します。","準備したテキストをコピーします。","Geminiを開き、自分で貼り付けます。","コピーしました。Geminiに貼り付けてください。","コピーできませんでした。テキストを選択して手動でコピーするか、物語をダウンロードしてください。"],
+    "zh-CN":["草稿已保存在此浏览器。","复制故事正文","下载故事文件","准备要交给 Gemini 的文字。","复制准备好的文字。","打开 Gemini，自行粘贴文字。","已复制。现在请粘贴到 Gemini。","无法复制，请选中文字手动复制，或下载故事文件。"],
+    fr:["Brouillon enregistré dans ce navigateur.","Copier le texte de l’histoire","Télécharger l’histoire comme fichier","Prépare le texte pour Gemini.","Copie le texte préparé.","Ouvre Gemini et colle le texte toi-même.","Copié. Colle maintenant le texte dans Gemini.","Impossible de copier. Sélectionne le texte et copie-le manuellement ou télécharge l’histoire."],
+    ru:["Черновик сохранён в этом браузере.","Копировать текст истории","Скачать историю файлом","Подготовь текст для Gemini.","Скопируй подготовленный текст.","Открой Gemini и самостоятельно вставь текст.","Скопировано. Теперь вставь текст в Gemini.","Не удалось скопировать. Выдели и скопируй текст вручную или скачай историю."]
+  };
   const paths=["dark-center","light-center","human-center"];
   const guideBase="https://github.com/human-centered-computing/nextagora/blob/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/home/";
   const repository="https://github.com/human-centered-computing/human-centered-universe";
@@ -43,7 +55,9 @@
   ids.forEach((id,index)=>{if(id)$(id).textContent=c[index]});
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
   $("back").href="./first-vibration-book.html?"+new URLSearchParams({lang:locale,leaf:"story",context:contextStory||"BRG-0002"});
-  const handoff=handoffCopy[locale];
+  const handoff=handoffCopy[locale], next=nextSteps[locale];
+  $("copyStory").textContent=next[1];$("downloadStory").textContent=next[2];
+  Array.from($("nextSteps").children).forEach((step,i)=>{step.textContent=next[3+i];});
   $("guide").textContent=handoff[0];$("copyGuide").textContent=handoff[1];
   $("handoffWarning").textContent=handoff[2];$("rules").textContent=handoff[3];
   $("rules").href=repository+"/blob/main/"+rulesPath(locale);
@@ -91,7 +105,7 @@
     if(!hasDraft())preview.hidden=true;
     const complete=Boolean(title.value.trim()&&body.value.trim());
     $("handoff").hidden=!complete;
-    if(prepared&&(!complete||prepared!==makePackage()))prepared="";
+    if(prepared&&(!complete||prepared!==makePackage())){prepared="";$("copyStatus").textContent="";}
     $("prepared").hidden=!prepared;
     $("copyGuide").disabled=!prepared;
     $("prompt").textContent=prepared;
@@ -101,21 +115,25 @@
     try {
       if(!title.value&&!body.value&&lang.value===locale)localStorage.removeItem(key);
       else localStorage.setItem(key,JSON.stringify({title:title.value,body:body.value,locale:lang.value}));
-      setStatus(hasDraft()?c[8]:c[21]);
+      setStatus(hasDraft()?next[0]:c[21]);
     } catch {setStatus(c[9]);}
   }
   [title,body].forEach(el=>el.addEventListener("input",save));
   lang.addEventListener("change",save);
   $("showPreview").addEventListener("click",()=>{preview.hidden=false;preview.focus();});
-  async function copy(text){
-    try {await navigator.clipboard.writeText(text);setStatus(c[15]);}
-    catch {setStatus(c[16]);}
+  async function copy(text,confirmation=c[15]){
+    try {await navigator.clipboard.writeText(text);setStatus(confirmation);}
+    catch {setStatus(next[7]);}
   }
   $("guide").addEventListener("click",()=>{
     if(!title.value.trim()||!body.value.trim())return;
-    prepared=makePackage();updateView();$("prompt").focus();
+    prepared=makePackage();$("copyStatus").textContent="";updateView();$("copyGuide").focus();
   });
-  $("copyGuide").addEventListener("click",()=>{if(prepared)copy(prepared);});
+  $("copyGuide").addEventListener("click",async()=>{
+    if(!prepared)return;
+    try {await navigator.clipboard.writeText(prepared);$("copyStatus").textContent=next[6];}
+    catch {$("copyStatus").textContent=next[7];}
+  });
   $("copyStory").addEventListener("click",()=>copy(markdown()));
   $("downloadStory").addEventListener("click",()=>{
     const url=URL.createObjectURL(new Blob([markdown()],{type:"text/markdown;charset=utf-8"}));
@@ -128,5 +146,5 @@
     catch {setStatus(c[9]);return;}
     title.value="";body.value="";lang.value=locale;prepared="";updateView();setStatus(c[21]);title.focus();
   });
-  updateView();setStatus(storageOK?(hasDraft()?c[8]:c[21]):c[9]);
+  updateView();setStatus(storageOK?(hasDraft()?next[0]:c[21]):c[9]);
 })();

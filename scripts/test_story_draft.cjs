@@ -68,6 +68,9 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
   await el("copyGuide").hooks.click();
   assert.equal(copies.pop(),p);
+  assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi Gemini’ye yapıştır.");
+  assert.equal(el("copyStory").textContent,"Hikâye metnini kopyala");
+  assert.equal(el("downloadStory").textContent,"Hikâyeyi dosya olarak indir");
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
   assert(el("prepared").hidden);assert(el("copyGuide").disabled);
   el("storyBody").value=original;el("storyBody").hooks.input();

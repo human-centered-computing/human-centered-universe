@@ -14,10 +14,10 @@
 <label id="titleLabel" for="storyTitle"></label><input id="storyTitle" maxlength="160" autocomplete="off">
 <label id="bodyLabel" for="storyBody"></label><textarea id="storyBody" maxlength="100000"></textarea>
 <p id="status" role="status" aria-live="polite"></p>
-<div class="actions"><button id="showPreview" type="button"></button><button id="copyStory" type="button"></button><button id="downloadStory" type="button"></button><button id="clearDraft" type="button"></button></div>
 </fieldset>
 <article id="preview" class="paper" hidden tabindex="-1"><h2 id="previewTitle"></h2><div id="previewBody"></div></article>
-<section id="handoff" hidden><button type="button" id="guide" class="primary"></button><div id="prepared" hidden><p id="handoffWarning"></p><pre id="prompt" tabindex="0"></pre><button type="button" id="copyGuide"></button><ul id="sources"></ul></div></section>
+<section id="handoff" hidden><ol id="nextSteps"><li></li><li></li><li></li></ol><button type="button" id="guide" class="primary"></button><div id="prepared" hidden><p id="handoffWarning"></p><button type="button" id="copyGuide"></button><p id="copyStatus" role="status" aria-live="polite"></p><pre id="prompt" tabindex="0"></pre><ul id="sources"></ul></div></section>
+<div class="actions"><button id="showPreview" type="button"></button><button id="copyStory" type="button"></button><button id="downloadStory" type="button"></button><button id="clearDraft" type="button"></button></div>
 <p><a id="rules"></a></p>
 <noscript>This on-device editor needs JavaScript.</noscript>
 </main>
