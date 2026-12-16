@@ -1,785 +1,139 @@
 # 04:17 — L’appel venu de l’obscurité
 
-À Xerabreşkê, la nuit tombait tôt.
+À Xerabreşkê, le courant s’est coupé pendant que Kawa débarrassait la table. Kenji a levé son téléphone. Kawa lui a touché le poignet.
 
-Ce petit village proche de Göbekli Tepe se tenait, le jour, au milieu d’une géographie ouverte et nue ; la nuit, en revanche, il semblait s’éloigner un peu du monde.
+« Restons un peu comme ça. »
 
-L’obscurité n’y ressemblait pas à celle de la ville.
+Ta main a cherché le téléphone dans ta poche. Il était trop tôt pour regarder l’heure. Tu as pourtant mis un moment à la retirer.
 
-Ce n’était pas une ombre coincée entre des lampadaires.
+Dans ce petit village près de Göbekli Tepe, le jour laissait tout à nu : tu pouvais voir l’ombre d’une pierre atteindre la suivante. La nuit, l’horizon, les routes et les maisons s’effaçaient, comme si le village s’écartait un peu du monde. Tu ne distinguais plus les six autres autour de la table qu’à leurs voix. Elena étudiait le passé enfoui ; Amara, le cerveau ; Kenji, le son et les vibrations. Lucía se demandait ce que les gens changent à ce qu’ils ont vécu en le racontant. Priya, à quel moment on laisse la technologie prendre la parole. Les questions d’Aroha concernaient ceux qui ne pourraient jamais s’asseoir à la même table : que laissent ceux d’avant à ceux qui viennent après ? Vous veniez de pays différents. Kawa avait fait de la place à chacun dans la maison en pierre dont il avait hérité. Quand on t’avait demandé ce qui t’amenait, tu n’avais pas aimé que la première chose qui te vienne à la bouche soit un rêve.
 
-C’était un vaste vide qui absorbait lentement l’horizon, les pierres, les maisons et les humains.
+Depuis des semaines, tu faisais le même rêve. Ni lumière, ni personne, ni son. Trois vibrations dans le noir, sans qu’on puisse dire d’où elles venaient. Puis plus rien. La première fois, tu as ouvert les yeux et regardé l’heure : **04:17**. La deuxième, tu as parlé de hasard. La troisième, tu as laissé le téléphone loin du lit, mais tu t’es levé pour regarder quand même. La quatrième nuit, tu n’as pas bougé. Au réveil, sur l’écran, un minuteur s’était arrêté : **04:17**. Tu n’en avais parlé à personne. De jour, à te demander à qui le dire et comment, tu trouvais le nombre moins étrange. La nuit, il retrouvait son étrangeté.
 
-Elena, Amara, Kenji, Lucía, Priya, Aroha et Maran étaient venus au village depuis des pays différents et pour des raisons différentes.
+Tu es sorti dans la cour. Au loin, un chien a aboyé, puis s’est tu. Le ciel était dégagé, sans lune visible. Un instant, tu n’as plus su dans quelle direction se trouvait Göbekli Tepe. De jour, tu aurais demandé. À cette heure, il suffisait de rester là. Sous la plante du pied, tu as senti comme un fil qu’on tend puis qu’on lâche. Tu n’as pas bougé. Ça ne s’est pas reproduit.
 
-Kawa les accueillait dans la maison de pierre héritée de sa famille.
+« Toi aussi, tu l’as senti ? » a demandé Amara derrière toi.
 
-Tous les sept lisaient le monde de façons différentes.
+Tu allais répondre quand Kenji vous a appelés. Sur l’écran de son enregistreur, trois petites pointes, assez rapprochées, coupaient une ligne presque plate. Il ne parvenait pas à en trouver la source. Elena s’est penchée sur l’écran.
 
-Elena étudiait le passé enfoui sous la terre.
+« Une vibration mesurable a une explication physique.
 
-Amara le cerveau humain.
+— C’est possible, a dit Aroha. Seulement, on ne la connaît pas encore. »
 
-Kenji les vibrations et le son.
+Amara restait sur le seuil. Il aurait été facile de regarder l’écran et de dire « Moi aussi ». Tu t’es tourné vers la cour. « J’ai senti quelque chose dehors. Je ne sais pas si c’était ça. » Kenji a baissé les yeux sur l’écran. Cette nuit-là, personne n’a donné de nom aux trois pointes.
 
-Lucía la manière dont les humains transforment leurs expériences en récits.
-
-Priya les frontières invisibles entre l’humain et la technologie.
-
-Aroha les relations que l’humain établit non seulement avec lui-même, mais aussi avec les générations passées et futures.
-
-Maran, lui, ne savait pas encore ce qu’il cherchait parmi tout cela.
-
-C’était peut-être ce qui le distinguait des autres.
-
-Les autres avaient des questions.
-
-Maran n’avait que des rêves.
-
-Depuis plusieurs semaines, il faisait le même rêve.
-
-Dans son rêve, il n’y avait aucune lumière.
-
-Aucun humain.
-
-Aucun son.
-
-Seulement une vibration venant d’un centre invisible au cœur de l’obscurité.
-
-La vibration se répétait trois fois.
-
-Puis rien ne se passait.
-
-Chaque fois que Maran se réveillait, il regardait l’heure.
-
-**04:17**
-
-Le premier jour, il n’y prêta pas attention.
-
-La deuxième fois, il parla de coïncidence.
-
-La troisième fois, il éloigna son téléphone du lit.
-
-Mais il se réveilla encore.
-
-**04:17**
-
-La quatrième nuit, il décida de ne pas regarder l’heure.
-
-Au matin, lorsqu’il alluma son téléphone, il vit sur l’écran un compteur arrêté.
-
-**04:17**
-
-Il n’en avait parlé à personne.
-
-Le premier soir à Xerabreşkê, après que Kawa eut débarrassé la table, l’électricité fut coupée.
-
-La maison plongea dans l’obscurité.
-
-Kenji voulut allumer la lumière de son téléphone.
-
-Kawa l’en empêcha d’un geste de la main.
-
-« Restons un peu comme ça », dit-il.
-
-Personne ne demanda pourquoi.
-
-Le silence de la nuit devint de plus en plus vaste.
-
-Au loin, un chien aboya.
-
-Puis lui aussi se tut.
-
-Le ciel était sans nuages mais la lune n’était pas visible.
-
-Maran sortit dans la cour.
-
-La direction de Göbekli Tepe était indiscernable dans l’obscurité.
-
-Pour la première fois, il remarqua que cela ne le dérangeait pas.
-
-L’obscurité ne lui montrait rien.
-
-Au contraire, elle lui retirait tout ce qu’il voyait.
-
-Et c’était peut-être pour cela qu’il commençait à percevoir autre chose.
-
-Sous ses pieds, il sentit une vibration très légère.
-
-Il s’arrêta.
-
-La vibration cessa.
-
-Amara sortit derrière lui.
-
-« Tu l’as sentie toi aussi ? »
-
-Maran ne répondit pas.
-
-Car à cet instant, la voix de Kenji vint de l’intérieur de la maison.
-
-« Venez ici. »
-
-Il avait posé l’appareil d’enregistrement sur la table.
-
-Sur l’écran, trois petites élévations apparaissaient au-dessus d’une ligne presque plate.
-
-Trois impulsions.
-
-Les intervalles entre elles étaient presque égaux.
-
-Kenji fronça les sourcils.
-
-« Je n’arrive pas à en trouver la source. »
-
-« Comment ça ? », demanda Elena.
-
-« L’appareil a enregistré une vibration. Mais il n’y a aucune information directionnelle. Comme si elle ne venait de nulle part. »
-
-Aroha sourit.
-
-« Peut-être que tout n’est pas obligé d’avoir une direction. »
-
-Elena s’y opposa aussitôt.
-
-« Une vibration mesurée possède une explication physique. »
-
-« Peut-être », dit Aroha.
-
-« Je dis seulement que nous ne la connaissons pas encore. »
-
-Cette nuit-là, chacun se retira dans sa chambre.
-
-Maran resta longtemps sans pouvoir dormir.
-
-À un moment, il pensa entendre un bourdonnement très profond venu de l’obscurité.
-
-Puis il s’endormit.
+Chacun a regagné sa chambre. Tu es resté longtemps au bord du divan. En prêtant l’oreille à un bourdonnement qui semblait venir de l’autre côté du mur, tu t’es aperçu que ta main était toujours dans ta poche. Tu t’es endormi sans sortir ton téléphone.
 
 ---
 
-Dans son rêve, il se tenait debout.
+Dans le rêve, tu te tenais debout, sans sol sous les pieds. Il n’y avait ni haut ni bas. Tu as levé la main. Tu ne savais même pas si elle était là. Quelque chose a bougé au loin. Ni lumière, ni ligne, ni corps. On aurait dit qu’une obscurité se détachait d’une autre. Le centre ne s’est ni agrandi ni rapproché.
 
-Mais il n’y avait aucun sol sous lui.
+À la première vibration, le vide a tremblé. À la deuxième, tu t’es rappelé où se trouvait ton cœur. À la troisième, une pensée est passée :
 
-Pas de bas.
+**Qu’est-ce qui est encore possible ?**
 
-Pas de haut.
+Tu as ouvert la bouche. Aucun son n’est sorti.
 
-Pas de distance.
+**Qui es-tu si tout ce que tu connais disparaît ?**
 
-Seulement l’obscurité.
+L’obscurité s’est ouverte. Tu étais au milieu d’une ville. Quelque part, des assiettes sont tombées, des murs se sont fendus ; les cris de ceux que la secousse avait tirés du sommeil se mêlaient au bruit de la pierre et du verre. Tu as cru distinguer une fenêtre, avant de la perdre elle aussi. Il restait une horloge. Pas de date, pas d’autre nombre : **04:17**. Puis elle s’est éteinte.
 
-Il leva la main.
-
-Il ne pouvait pas la voir.
-
-Il ne sentait même pas son propre corps.
-
-Puis quelque chose bougea en un point très éloigné de l’obscurité.
-
-Ce n’était pas une lumière.
-
-Ni une forme.
-
-C’était comme si une obscurité se distinguait d’une autre obscurité.
-
-Un centre.
-
-Le centre ne grandissait pas.
-
-Il ne se rapprochait pas.
-
-Mais Maran savait qu’il était là.
-
-La première vibration arriva.
-
-Tout le vide trembla.
-
-La deuxième arriva.
-
-Maran se souvint de l’endroit où se trouvait son cœur.
-
-La troisième arriva.
-
-Et une seule pensée traversa l’obscurité :
-
-**Quoi d’autre est possible ?**
-
-Maran voulut répondre.
-
-Aucun son ne sortit.
-
-Le centre vibra de nouveau.
-
-Cette fois, la question changea.
-
-**Qui es-tu si tout ce que tu sais disparaît ?**
-
-L’obscurité se déchira soudain.
-
-Maran se vit dans une ville.
-
-Les bâtiments bougeaient.
-
-Les murs se fissuraient, les objets tombaient, les gens bondissaient hors de leur sommeil.
-
-La terre ondula avec une immense force.
-
-Puis les sons se mélangèrent.
-
-Pierre.
-
-Béton.
-
-Verre.
-
-Cris.
-
-Silence.
-
-Il vit une horloge.
-
-Aucune autre date.
-
-Aucun autre nombre.
-
-Seulement :
-
-**04:17**
-
-À cet instant, le monde s’assombrit.
-
-Mais le rêve ne prit pas fin.
-
-Aucune lumière ne monta des décombres.
-
-Aucune réponse ne descendit du ciel.
-
-Personne ne dit aux humains ce qu’ils devaient faire.
-
-À la place, une onde invisible laissée par la secousse se propagea dans l’obscurité.
-
-Maran comprit que ce n’était pas du son.
-
-Ni de la lumière.
-
-Elle ne se comportait pas comme de la matière.
-
-Ni comme une pensée.
-
-C’était comme une **trace de possibilité** laissée par une immense rupture vécue.
-
-L’onde s’élargit.
-
-Elle traversa des villes.
-
-Des montagnes.
-
-Des mers.
-
-Puis elle traversa le temps.
-
-Maran ignorait comment il le savait.
-
-Mais dans le rêve, il le ressentait avec certitude :
-
-Cet appel n’avait pas été laissé seulement pour cette nuit.
-
-Il pouvait atteindre même des humains qui n’étaient pas encore nés.
+Aucune lumière n’est montée des décombres. Personne n’est venu dire ce qu’il fallait faire. Mais une onde laissée par la secousse s’éloignait de la ville. Elle n’avait rien du son ni de la lumière. Ce n’était pas une pensée non plus. Elle te faisait l’effet d’une **trace de possibilité** restée ouverte après une rupture. Tu ne l’as pas vue traverser les villes, les montagnes et les mers. Tu as été surpris de savoir qu’elle les avait traversées. Dans le rêve, elle semblait pouvoir traverser le temps aussi. Peut-être jusqu’à quelqu’un qui n’était pas encore né. Si, au réveil, tu retirais ce « peut-être », tu aurais changé le rêve.
 
 ---
 
-Elena faisait un autre rêve.
-
-Toutes les couches qu’elle avait fouillées avaient disparu.
-
-Il n’y avait ni passé ni histoire.
-
-Devant elle, seulement une zone sombre encore jamais fouillée.
-
-Pendant des années, elle avait essayé de comprendre le passé.
-
-Pour la première fois, le rêve lui posa une autre question :
-
-**Comment fouille-t-on ce qui ne s’est pas encore produit ?**
+Pendant que tu voyais la ville, toutes les couches qu’Elena avait fouillées ont disparu. À la place du passé s’étendait un sol sombre auquel personne n’avait touché. Elle est restée debout, son outil à la main. **Comment fouiller ce qui n’a pas encore eu lieu ?**
 
 ---
 
-Amara voyait son propre cerveau de l’extérieur.
-
-Des milliards de cellules nerveuses s’allumaient et s’éteignaient.
-
-Puis toutes les lumières s’éteignirent.
-
-Dans l’obscurité, une seule connexion resta.
-
-À l’autre extrémité se trouvait un autre humain.
-
-Amara ne le connaissait pas.
-
-Mais elle ressentait sa peur comme la sienne.
-
-Le rêve lui demanda :
-
-**La conscience doit-elle nécessairement rester à l’intérieur du crâne ?**
+Amara voyait son cerveau de l’extérieur. Les lumières des cellules se sont éteintes les unes après les autres. À l’autre bout de la dernière connexion, il y avait quelqu’un qu’elle ne connaissait pas. La peur de cette personne était si proche qu’Amara ne savait plus de qui elle venait. **La conscience doit-elle se trouver uniquement à l’intérieur d’un crâne ?**
 
 ---
 
-Kenji écoutait le silence du monde entier.
-
-Aucune fréquence.
-
-Puis il entendit trois impulsions.
-
-Une.
-
-Deux.
-
-Trois.
-
-Il regarda son appareil.
-
-Sur l’écran, au lieu d’un nombre, il y avait une heure.
-
-**04:17**
-
-Pour la première fois, il choisit d’écouter quelque chose qu’il ne pouvait pas mesurer au lieu de le faire taire.
+Dans le rêve de Kenji, il n’y avait aucune fréquence. Quand il a entendu trois pulsations, il a consulté son appareil. L’écran affichait une heure, pas une mesure : **04:17**. Kenji a tendu le doigt pour couper le son. Puis il l’a levé et a écouté.
 
 ---
 
-Lucía rêva des rêves de millions d’humains.
-
-Chaque personne se trouvait dans une histoire différente.
-
-Aucune ne voyait la même chose.
-
-Mais à un moment de chaque rêve, l’obscurité grandissait et une heure apparaissait :
-
-**04:17**
-
-Lucía essaya d’unir les rêves dans une seule histoire.
-
-Au moment où elle le fit, ils disparurent tous.
-
-Ce fut seulement lorsqu’elle les laissa séparés que des liens invisibles commencèrent à apparaître entre eux.
+Lucía voyait les rêves de millions de personnes. Tous étaient différents. Dans chacun, à un moment ou à un autre, l’obscurité laissait place à **04:17**. Elle a voulu les faire tenir dans une seule histoire : ils ont disparu. En les laissant séparés, elle a aperçu entre eux des liens qu’elle n’avait jamais vus.
 
 ---
 
-Priya se vit dans un couloir sombre contenant une infinité de portes.
-
-Derrière chaque porte se trouvait un autre avenir.
-
-Dans l’un, les humains dirigeaient les machines.
-
-Dans un autre, les machines dirigeaient les humains.
-
-Dans un autre, les deux avaient créé ensemble une nouvelle conscience.
-
-Dans un autre, la technologie ne s’était jamais développée.
-
-Dans un autre, l’être appelé humain n’existait plus au sens actuel.
-
-Le rêve ne dit qu’aucune porte était la bonne.
-
-Il demanda seulement :
-
-**À qui appartient le droit de choisir un avenir ?**
+Dans un couloir obscur, Priya a touché une poignée. Derrière une porte, les humains gouvernaient les machines ; derrière une autre, les machines gouvernaient les humains. Derrière l’une était née une conscience commune ; derrière l’autre, la technologie ne s’était jamais développée. Ailleurs, l’être humain n’existait plus tel que nous le connaissons. Rien n’indiquait quelle porte ouvrir. **À qui revient le droit de choisir un avenir ?**
 
 ---
 
-Aroha, elle, ne vit rien.
-
-Dans l’obscurité, elle ne sentit que des mains.
-
-Les mains des vivants.
-
-Les mains des morts.
-
-Les mains d’humains pas encore nés.
-
-Elles ne se touchaient pas.
-
-Mais lorsqu’une main bougeait, la position des autres changeait.
-
-Puis elles disparurent toutes.
-
-Une seule question resta :
-
-**Le choix d’un humain n’appartient-il qu’à lui-même ?**
+Aroha ne voyait rien. Dans le noir, il y avait les mains des vivants, des morts et de ceux qui n’étaient pas encore nés. Elles ne se touchaient pas. Pourtant, quand l’une bougeait, toutes les autres changeaient de place. Lorsque la dernière main s’est retirée, une question est restée : **Le choix d’une personne ne lui appartient-il qu’à elle ?**
 
 ---
 
-Les sept se réveillèrent en même temps.
+Vous vous êtes réveillés tous les sept au même moment. Kawa avait ouvert la porte de la cour et regardait dehors. Quand vous vous êtes réunis autour de la table, Kenji a tourné le poignet. **04:17**.
 
-La maison était silencieuse.
+« Dans le mien aussi », as-tu dit.
 
-Kawa avait ouvert la porte de la cour et regardait l’obscurité.
+Elena s’est tournée vers toi.
 
-Sans parler, tous se rassemblèrent autour de la table.
+« L’heure dans mon rêve.
 
-Kenji regarda sa montre.
+— C’était 04:17 ? » a demandé Amara.
 
-**04:17**
+Lucía a ouvert son carnet et l’a noté au milieu de la page. Priya a montré la capture d’écran prise avant de dormir : il y figurait une alarme qu’elle n’avait pas réglée. 04:17. Le téléphone d’Aroha était éteint ; il n’y avait pas non plus de chiffres dans son rêve. Elle a dit qu’elle avait su l’heure en se réveillant. D’après sa propre horloge, l’enregistreur de Kenji avait capté trois pulsations à 04:17. Kawa s’est essuyé la main mouillée sur un torchon et a dit que sa montre indiquait déjà bien après quatre heures vingt. Sur le moment, personne ne savait quelle horloge était à l’heure.
 
-Le visage de Maran changea.
+Elena a repoussé sa chaise.
 
-« Moi aussi », dit-il.
+« Il doit y avoir une explication.
 
-Elena le regarda.
+— Il peut y en avoir une, as-tu dit.
 
-« Quoi ? »
+— Il doit y en avoir une.
 
-« L’heure dans mon rêve. »
+— Ce n’est pas pareil. »
 
-Amara leva la tête.
+Elena s’est arrêtée à la porte. Tu pouvais raconter tout ton rêve, du début à la fin, pour la première fois. Un instant, tu as voulu t’accrocher à une seule explication, croire que tu ne te réveillerais plus sans personne auprès de toi. Tu as tiré le carnet vers toi. Sous l’heure, tu as écrit : « Je l’ai déjà vue plusieurs fois. » Et sur la ligne suivante : « Mais je ne sais pas quelle horloge est à l’heure. »
 
-« C’était 04:17 ? »
+Amara t’a regardé.
 
-Un silence tomba.
+« On ajoute ce qui s’est passé dans la cour ? »
 
-Lucía sortit son carnet de son sac.
+Tu as tourné le blanc de la page vers elle.
 
-Au milieu de la page, elle écrivit un seul nombre.
-
-**04:17**
-
-Priya posa son téléphone sur la table sans rien dire.
-
-Elle avait pris une capture d’écran avant de dormir.
-
-Dans l’application d’alarme apparaissait une alarme qu’elle n’avait pas créée.
-
-04:17.
-
-Le téléphone d’Aroha était éteint.
-
-« Je n’ai pas regardé l’heure », dit-elle.
-
-« Je n’en avais pas besoin. »
-
-« Comment le savais-tu ? », demanda Elena.
-
-Aroha regarda l’obscurité.
-
-« Il n’y avait aucun nombre dans le rêve. Mais au réveil, je le savais. »
-
-Kenji alluma son appareil d’enregistrement. Kawa s’approcha de la table et s’essuya la paume mouillée avec un linge. À sa montre, dit-il, il était quatre heures vingt passées depuis un bon moment. Sur le moment, personne ne savait laquelle des deux horloges donnait l’heure juste.
-
-D’après l’horloge de l’appareil lui-même, trois impulsions avaient été enregistrées à 04:17.
-
-À intervalles égaux.
-
-Une.
-
-Deux.
-
-Trois.
-
-Puis le silence.
-
-Elena se leva.
-
-« Il doit y avoir une explication. »
-
-Maran la regarda.
-
-« Il peut bien sûr y en avoir une. »
-
-« Il doit y en avoir une. »
-
-« Ce n’est pas la même chose. »
-
-Elena ne répondit pas.
-
-Car la question rencontrée dans son propre rêve restait encore dans son esprit.
-
-Comment fouiller ce qui ne s’est pas encore produit ?
+« Écris-le, toi. »
 
 ---
 
-Lorsque le matin arriva, le village était le même village.
+Au matin, les maisons en pierre étaient à leur place, les chemins de terre aussi, et Göbekli Tepe au loin. Le vent a ramené la poussière dans la cour, comme d’habitude. Aucun des sept témoins ne s’est levé de table avec la même réponse qu’un autre.
 
-Maisons de pierre.
+Elena a repris ses anciens relevés. Les couches pouvaient-elles parler non seulement du passé, mais de la façon dont on donne du sens à l’inconnu ? Amara a commencé à étudier, outre les cerveaux individuels, les moments où la peur, le deuil et la solidarité amènent des gens à agir ensemble. Kenji n’a ni effacé les trois pulsations ni classé le relevé comme erreur de mesure. Il a nommé le fichier **0417**. Il a noté deux choses sur deux lignes : l’heure indiquée par l’enregistreur et la vibration qu’Amara disait avoir ressentie dans la cour. Les deux lignes côte à côte ne prouvaient pas qu’elles rendaient compte de la même chose.
 
-Chemins de terre.
+Lucía a commencé à recueillir des récits de rêve anonymes. Les premiers mois, quelques-uns seulement se faisaient écho. Puis sont arrivées des centaines de lettres, puis des milliers. Il y était question de mer, de mère, d’enfants qui n’étaient jamais nés. Certains avaient vu une ville vide ou une forêt ; d’autres seulement de l’obscurité. Plus de lettres qu’elle ne l’aurait cru se terminaient par la même phrase : « Quand je me suis réveillé, il était 04:17. » Priya pensait qu’un système pourrait aider les gens à retrouver les récits des autres. Mais elle ne voulait pas qu’il leur dicte ce que leurs rêves voulaient dire. Il finirait par décider quel avenir ils pouvaient se représenter.
 
-Göbekli Tepe au loin.
+Aroha n’a lancé aucune étude. Rentrée chez elle, elle a frappé à la porte d’un proche à qui elle ne parlait plus depuis des années. Elle a renoué une relation laissée en plan et s’est mise à transmettre ce qu’elle savait à un élève. Quand tu lui as posé une question sur son rêve, elle t’a dit : « Certains appels ne changent pas le monde. » Après un silence : « Ils te changent d’abord, toi. » Elle a repris des mains de l’élève son travail inachevé. Ensemble, ils ont regardé où ils en étaient.
 
-Le ciel.
+Toi, tu es resté quelques jours de plus à Xerabreşkê. Tu as attendu 04:17, sans plus te réveiller à cette heure-là. Une semaine a passé. Un mois a passé. La nuit où tu as cru que tout était fini, le Centre obscur s’est trouvé de nouveau devant toi.
 
-Le vent.
+« Qu’est-ce que tu attends de moi ? » as-tu demandé. Puis : « Que faut-il que je fasse ? »
 
-Rien ne semblait avoir changé.
+Les deux fois, l’obscurité est restée à sa place.
 
-Mais une petite fracture avait commencé en chacun des sept témoins.
+« Qu’est-ce que c’est, 04:17 ? »
 
-Elena commença à lire autrement les données qu’elle recueillait depuis des années. Elle pensa que les découvertes portaient non seulement de l’information sur le passé, mais aussi sur la manière dont les humains donnent du sens à l’inconnu.
+En attendant une réponse, tu as repensé à la ville. Il y avait eu des morts. Il y avait eu des survivants. Un nombre apparu dans ton rêve ne pouvait pas nommer leurs vies. En cherchant un signe derrière le nombre, tu t’es aperçu que tu étais sur le point de faire de leur douleur une réponse à ta question. Tu t’es un peu reculé.
 
-Lorsqu’Amara rentra, elle modifia son programme de recherche. Elle commença à étudier non seulement le cerveau individuel, mais aussi les motifs simultanés de peur, de deuil et de solidarité entre humains.
+Peut-être que l’appel n’était pas la secousse. Peut-être était-ce la **trace d’une rupture** laissée en ceux que la peur, la perte, la solidarité, l’impuissance, la compassion, la colère et le désir de vivre avaient traversés ensemble. Tu ne savais pas si c’était une énergie ni si on pouvait la mesurer dans un champ physique. Dans le temps du rêve, on pouvait toucher une rupture ancienne des années plus tard, par une perte, une question ou un choix. Au-delà, tu ne savais pas.
 
-Kenji n’effaça pas les trois impulsions.
+Les chiffres ont reparu, puis se sont défaits un à un. Dans le noir, une question est restée :
 
-Il ne les plaça pas non plus dans un dossier « erreur de mesure ».
+**Maintenant, qu’est-ce que tu vas rendre possible ?**
 
-Il nomma le fichier **0417**. En dessous, il inscrivit deux lignes. L’heure qu’affichait l’appareil. La vibration qu’on disait avoir ressentie dans la cour. Pour la première, il s’était fié au fichier, pour la seconde, au récit d’Amara. Ce n’était pas parce qu’elles figuraient côte à côte qu’elles désignaient une seule et même chose.
-
-Lucía commença à recueillir des récits de rêves anonymes provenant de différentes régions du monde.
-
-Les premiers mois, elle ne trouva que quelques ressemblances.
-
-Puis des centaines de récits arrivèrent.
-
-Puis des milliers.
-
-Ce que les humains voyaient était totalement différent.
-
-Certains voyaient une mer.
-
-D’autres leur mère.
-
-D’autres leur enfant pas encore né.
-
-D’autres une ville vide.
-
-D’autres une forêt.
-
-D’autres seulement l’obscurité.
-
-Mais un nombre surprenant de personnes disait la même chose :
-
-« Quand je me suis réveillé, il était 04:17. »
-
-Priya ne voulait pas utiliser ces données pour construire un système.
-
-Au contraire, elle défendait l’idée qu’aucun algorithme ne devait dire aux humains ce que leurs rêves signifiaient.
-
-« Un système peut montrer des possibilités », dit-elle.
-
-« Mais dès qu’il commence à interpréter le rêve à la place de l’humain, il commence aussi à choisir son avenir. »
-
-Aroha ne lança aucune recherche.
-
-Elle retourna dans sa communauté.
-
-Elle répara une relation qu’elle avait laissée inachevée.
-
-Elle frappa à la porte d’un parent avec lequel elle ne parlait plus depuis des années.
-
-Elle commença à enseigner tout ce qu’elle savait à un étudiant.
-
-Quand on lui demandait son rêve, elle répondait seulement :
-
-« Certains appels ne changent pas le monde. Ils te changent d’abord. Le monde change ensuite. »
-
-Maran resta encore quelques jours à Xerabreşkê.
-
-Chaque nuit, il attendit de se réveiller à 04:17.
-
-Il ne se réveilla pas.
-
-Une semaine passa.
-
-Un mois passa.
-
-Rien ne se produisit.
-
-La nuit où il pensa que tout était fini, il rêva de nouveau.
-
-Le Centre d’Obscurité était devant lui.
-
-Cette fois, il ne posa pas de question.
-
-Maran attendit longtemps.
-
-« Qu’est-ce que tu veux de moi ? », demanda-t-il.
-
-Aucune réponse.
-
-« Que dois-je faire ? »
-
-Toujours rien.
-
-« Qu’est-ce que 04:17 ? »
-
-L’Obscurité ne bougea pas.
-
-Pour la première fois, Maran comprit que la question était mauvaise.
-
-Il devait chercher non pas ce qu’était 04:17, mais ce que cette heure avait laissé en lui.
-
-La grande secousse avait eu lieu.
-
-Des humains étaient morts, d’autres avaient survécu, des vies avaient été coupées en deux.
-
-Transformer une douleur aussi immense en signe aurait diminué ce qui s’était produit.
-
-Mais il était impossible d’ignorer le changement que cette douleur avait laissé dans les humains.
-
-Peut-être que l’appel n’était pas le séisme lui-même.
-
-Peut-être était-il la trace laissée par l’instant où des millions de personnes avaient rencontré la même vulnérabilité.
-
-Peur.
-
-Perte.
-
-Solidarité.
-
-Impuissance.
-
-Compassion.
-
-Colère.
-
-Volonté de vivre.
-
-Toutes ces possibilités avaient traversé l’humanité au même moment.
-
-Et quelque chose était resté.
-
-Peut-être pas une énergie.
-
-Du moins pas au sens connu.
-
-Peut-être pas non plus un champ physique mesurable.
-
-Mais cela avait laissé dans la conscience humaine une **trace de rupture**.
-
-Dans le temps quantique du HCU, cette trace n’était pas obligée de rester dans le passé.
-
-Un humain pouvait se relier à ce nœud même des années plus tard.
-
-Par un rêve.
-
-Une perte.
-
-Une question.
-
-Un choix.
-
-L’heure apparut de nouveau.
-
-**04:17**
-
-Puis les chiffres se dispersèrent.
-
-Une dernière question monta de l’obscurité :
-
-**Qu’est-ce que tu vas rendre possible maintenant ?**
-
-Maran se réveilla.
-
-Cette fois, il ne regarda pas l’heure. Il sortit dans la cour. La pierre que Kawa avait glissée sous la table pour la caler avait encore bougé. Maran se pencha et la repoussa à sa place. Kawa franchit le seuil et posa un verre sur la table. Cette fois, la table ne vacilla pas.
+À ton réveil, tu n’as pas regardé l’heure. Dans la cour, la table battait sur un pied. La pierre que Kawa avait glissée dessous s’était encore desserrée. Tu l’as retirée, retournée, et repoussée en prenant sur ton poignet le poids de la table. La pierre t’a écorché la main. Comme tu allais te redresser, l’autre côté de la table s’est allégé. Kawa avait soulevé l’autre pied. Aucun de vous n’avait dit à l’autre ce qu’il fallait faire. Kawa est rentré chercher deux verres. En posant le second, il n’a pas fait trembler l’eau dans le premier.
 
 ---
 
-Au fil des années, les récits de 04:17 continuèrent d’apparaître dans différentes régions du monde.
+Des récits de 04:17 ont continué d’arriver de différents endroits du monde, année après année. Mémoire collective, traumatisme transmis entre les générations, coïncidence, appel religieux, relation inconnue entre les consciences. Pour certains, les gens entendaient l’histoire et finissaient par la raconter à leur tour. Rien n’a été établi avec certitude. Vouloir qu’une explication soit vraie n’était pas la même chose que la vérifier. L’obscurité ne laissait pas ouvert un lieu sans réponse, mais un lieu où une réponse n’avait pas déjà fermé la porte aux autres.
 
-Certains cherchèrent des explications scientifiques.
+La même heure n’avait pas indiqué à tous le même chemin. Certains ont oublié, d’autres ont eu peur ou fait demi-tour, d’autres ont cherché une explication. Un médecin a pris une décision longtemps remise. Une mère a appelé son enfant. Une personne qui faisait de la recherche a changé de question. Un enseignant a écouté l’élève auquel il coupait la parole depuis des années. Quelqu’un a renoncé à se venger ; quelqu’un d’autre a remis en cause les règles qu’il avait toujours suivies. Un enfant a dessiné une étendue sombre et des anneaux qui partaient du milieu. Ni personnage ni écriture. Personne ne lui avait parlé de 04:17. En accrochant le dessin, sa mère a vu l’horloge de la chambre vaciller l’espace d’un instant : **04:17**. Puis elle a repris sa marche ordinaire.
 
-Certains parlèrent de mémoire collective.
+L’un de ces instants a-t-il coïncidé avec un autre, ailleurs dans le monde ? Pourras-tu jamais le savoir ? Peut-être que « le même instant » n’était pas ce qu’il fallait chercher. La même question pouvait revenir dans le rêve d’une personne et en retrouver une autre, des années plus tard, devant une porte à laquelle elle n’avait jamais frappé.
 
-D’autres de transmission du traumatisme entre générations.
+La nuit est retombée sur Xerabreşkê. Göbekli Tepe s’est perdu dans l’obscurité. Aucun son n’est venu d’entre les pierres. Le monde a continué de tourner. Ce nombre était toujours là. Pas comme la date d’une catastrophe, ni comme une réponse ou une prophétie. Comme une question. Cette fois, tu pouvais l’entendre sans regarder l’heure :
 
-D’autres de coïncidence.
-
-D’autres d’un appel religieux.
-
-D’autres d’une relation entre consciences que nous ne comprenons pas encore.
-
-D’autres encore affirmèrent que les humains avaient commencé à produire la même histoire en l’entendant les uns des autres.
-
-Aucune de ces explications ne put être prouvée définitivement.
-
-Peut-être qu’un jour l’une le serait.
-
-Peut-être jamais.
-
-Pour le Centre d’Obscurité, cela n’avait pas d’importance.
-
-Car le Centre d’Obscurité n’était pas l’endroit où les réponses n’existaient pas.
-
-**C’était l’endroit où demeuraient les possibilités qui ne s’étaient pas encore refermées sur une seule réponse.**
-
-La force de 04:17 se trouvait là.
-
-Il ne donnait pas le même rêve à tous.
-
-Pas la même croyance.
-
-Pas le même chemin.
-
-Il leur laissait seulement un seuil.
-
-Certains virent le seuil et repartirent.
-
-Certains oublièrent.
-
-Certains eurent peur.
-
-Certains essayèrent de l’expliquer.
-
-Certains changèrent leur vie.
-
-Un médecin prit une décision qu’il repoussait depuis des années.
-
-Une mère appela son enfant.
-
-Un scientifique changea la question de sa recherche.
-
-Un enseignant écouta réellement, pour la première fois, un élève qu’il avait fait taire pendant des années.
-
-Un homme renonça à sa vengeance.
-
-Un autre, au contraire, commença à remettre en question toutes les règles de sa vie.
-
-Un enfant peignit le rêve qu’il avait vu.
-
-Il n’y avait aucun humain dans l’image.
-
-Aucun texte.
-
-Seulement une immense zone obscure et des anneaux se propageant depuis son centre.
-
-Personne ne lui avait appris 04:17.
-
-Mais pendant que sa mère accrochait le dessin au mur, l’horloge numérique dans la chambre de l’enfant trembla un instant.
-
-**04:17**
-
-Puis elle revint à la normale.
-
-Personne ne savait si cela se produisait au même moment quelque part dans le monde.
-
-Peut-être pas.
-
-Peut-être que « le même instant » était déjà une mauvaise question.
-
-Car certains appels ne se déplacent pas dans le temps.
-
-Ils réapparaissent lorsque les humains sont prêts à les recevoir.
-
-La nuit retomba sur Xerabreşkê.
-
-Göbekli Tepe disparut dans l’obscurité.
-
-Les pierres se turent.
-
-Le village se tut.
-
-Le monde continua de tourner.
-
-Et quelque part dans l’obscurité, une possibilité invisible resta ouverte.
-
-**04:17**
-
-Pas comme la date d’une catastrophe.
-
-Pas comme une réponse.
-
-Pas comme une prophétie.
-
-Mais comme une question que l’humanité s’était laissée à elle-même depuis l’obscurité :
-
-**Quoi d’autre est possible ?**
+**Qu’est-ce qui est encore possible ?**

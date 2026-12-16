@@ -21,11 +21,11 @@
   "translations": {
     "en": {
       "status": "canonical",
-      "human_reviewed": true
+      "human_reviewed": false
     },
     "tr": {
-      "status": "reviewed",
-      "human_reviewed": true
+      "status": "machine_draft",
+      "human_reviewed": false
     },
     "de": {
       "status": "machine_draft",
@@ -272,6 +272,27 @@
         "DRK-0001": "O Centro da Escuridão aparece como incerteza, liberdade e possibilidade transformadora antes de uma única resposta se estabilizar.",
         "COM-0001": "Sonhos diferentes permanecem distintos enquanto suas relações começam a formar um campo mais amplo de significado humano compartilhado."
       }
+    }
+  },
+  "reader_edition": {
+    "status": "editorial_draft",
+    "revision": "reader-protagonist-v2",
+    "source_language": "tr",
+    "source_git_blob": "5011bff90cbb73e6dd375a56ae8d58eaa98c1048",
+    "prior_edition_commit": "d7a9a36a1f713e9c609433ed4ab7694affd0d3d2",
+    "ai_assisted": true,
+    "review": "Exact Turkish editorial source and exact English rendition require human review before release. Other eight locales are unreviewed translation drafts. Legacy Italian and Portuguese files are unchanged and are not this edition.",
+    "language_git_blobs": {
+      "tr": "5011bff90cbb73e6dd375a56ae8d58eaa98c1048",
+      "en": "6be981052aabd2df4c977ca894a8317a90ac0ab4",
+      "ja": "7c08f474c1ab074b4012a23e1d241f07b9429a4f",
+      "zh-CN": "1f0eec96074ff37a5b9a64e866d34eaa08d8196d",
+      "es": "a3141755564a8e25c308e4a6889476f03c3b4649",
+      "fr": "2e997645ff5e12205a0be48e9300e1ed82df3f95",
+      "de": "1a4567619d61abf41f272ea6a44c99bf7b1d3e93",
+      "ru": "70cd30c86f2fa78203a31a55ff934c1dff32578f",
+      "ar": "8e82927fdbe51c7205871da1c29512ec09784085",
+      "ku": "98caede5cad07a8705d673a49f5bf21df92f3cc5"
     }
   }
 }

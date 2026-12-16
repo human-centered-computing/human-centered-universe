@@ -92,5 +92,5 @@ assert.match(read('web/assets/codex.v1.css'),/\.book-companion[^\n]*\.story-cont
 assert.equal(select(registry,'BAD-9999','tr'),null);
 assert.equal(select(registry,'BRG-0004','pt'),null);
 assert.equal(select({active_reader_languages:['ar'],stories:[{id:'BRG-0004',content:{en:'# Wrong language\n\nPlain text'}}]},'BRG-0004','ar'),null);
-assert.equal(select(registry,'BRG-0004','tr').pages[0][0],'Xerabreşkê’de gece erken iniyordu.');
+assert.equal(select(registry,'BRG-0004','tr').pages[0][0],'Xerabreşkê’de elektrik, Kawa sofrayı toplarken kesildi. Kenji telefonunu kaldırdı. Kawa onun bileğine dokundu.');
 console.log('Exact native prose across '+compared+' story/locale entries; mismatch fails closed; page-coordinate/cache and companion guards preserved.');
