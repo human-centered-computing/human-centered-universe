@@ -1,6 +1,6 @@
 # Bêdawîtî Nayê Jiyîn
 
-Li ber Maran bêhejmar derî xuya bûn.
+Deriyê yekem ewqas nêzîkî te xuya dibe ku heke tu destê xwe dirêj bikî, tu dikarî dest lê bidî. Li pişt wî, girgireyên deriyan ên ji sifirê zer yek bi yek ronahiyê digirin. Luka te bi navê Maran nas dike. Li vir heta navê te bi xwe jî bi lêdanekê dereng digihîje guhê te.
 
 Yek.
 
@@ -14,25 +14,25 @@ Sed.
 
 Hezar.
 
-Maran li pêş nihêrî da ku bibîne kîjan derî ya dawî ye.
+Tu ber bi pêş ve ditewî û li deriyê dawî digerî.
 
-Korîdor li cihê ku çavê wî digihîşt tarî dibû.
+Li cihê herî dûr ku çavê te dibîne, korîdor tarî dibe.
 
-Hinekî meşiya.
+Tu dest bi meşê dikî.
 
 Derî neqediyan.
 
-Zûtir meşiya.
+Tu gavên xwe zûtir davêjî.
 
 Dîsa neqediyan.
 
-Di dawiyê de dest pê kir bezê.
+Piştî demekê tu tenê dengê gavên xwe dibihîzî. Tu direvî.
 
-Luka ji paş ve bang kir:
+Luka ji pişt te bangî te dike:
 
 “Raweste.”
 
-Maran ranewestiya.
+Tu ranawestî.
 
 “Ez dixwazim dawiyê bibînim.”
 
@@ -42,9 +42,9 @@ Maran ranewestiya.
 
 “Ji ber ku bêdawîtî ne deriyek dawî ye ku pir dûr hatiye danîn.”
 
-Maran hêdî bû.
+Gavên te hêdî dibin.
 
-Luka gihîşt kêleka wî.
+Luka digihîje te.
 
 “Jimarek bêje.”
 
@@ -56,7 +56,7 @@ Luka gihîşt kêleka wî.
 
 “Dîsa.”
 
-Maran li wî nihêrî.
+Tu berê xwe didî wî.
 
 “Fêm kirim.”
 
@@ -70,7 +70,7 @@ Paşê:
 
 **PÊVAJOYEK KU DAWIYA WÊ TUNE Û AVANIYEKE BÊDAWÎ YA KU WEK TEMAM HATIYE RAMAN KIRIN HEMAN TIŞT NÎNIN.**
 
-Maran li deriyan nihêrî.
+Tu dîsa li deriyan dinêrî.
 
 “Lê ma hemû ev derî bi rastî hene?”
 
@@ -82,7 +82,7 @@ Luka zû bersiv da:
 
 “Ihtîmalên ku modelek diafirîne ne delîla gerdûnên paralel ên fizîkî ne.”
 
-Maran keniya.
+Tu bi ken dibî.
 
 “Di dawiyê de fêr bûn derî wek mal nebînin.”
 
@@ -94,15 +94,15 @@ Luka jî hinek keniya.
 
 ---
 
-Pergal korîdor girt.
+Pergal korîdorê digire.
 
-Li şûna wê tenê yek xet danî.
+Li şûna wê tenê xetekê datîne.
 
-Li aliyekî xetê Maran rawestiyabû.
+Tu li serê xetê rawestiyayî.
 
 Li aliyê din ronahiyek.
 
-Di navbera wan de:
+Di navbera we de:
 
 **1**
 
@@ -124,9 +124,9 @@ Paşê:
 
 **1/32**
 
-Dabeşkirin zûtir bûn.
+Li ber çavên te nîşan her ku diçin nêzî hev dibin.
 
-Maran:
+Tu:
 
 “Heke em wisa bidomînin, em qet nagihîjin dawiyê.”
 
@@ -138,17 +138,17 @@ Luka:
 
 “Biceribîne meşe.”
 
-Maran gavek avêt.
+Tu gavekê davêjî.
 
 Paşê gaveke din.
 
-Piştî çend saniyeyan li kêleka ronahiyê bû.
+Piştî çend saniyeyan tu li kêleka ronahiyê yî.
 
 Li dîwarê hate nivîsîn:
 
 **1/2 + 1/4 + 1/8 + 1/16 + … = 1**
 
-Maran paş xwe nihêrî.
+Tu li paş xwe dinêrî.
 
 “Di nav mesafeyeke sînordar de bêhejmar parçe.”
 
@@ -162,7 +162,7 @@ Luka dest da xetê.
 
 “Matematîk carinan ev hîn dike: ‘neqediyan’ û ‘bêsînor’ heman tişt nînin.”
 
-Maran:
+Tu:
 
 “Tiştek dikare bibe bêhejmar parçe lê tevahî hîn sînordar bimîne.”
 
@@ -172,9 +172,9 @@ Maran:
 
 Luka bêdeng bû.
 
-Maran pirsa xwe sererast kir.
+Berî ku Luka tiştekî bibêje, tu pirsa xwe rast dikî.
 
-“Na. Dîsa dest pê kirim fizîk an matematîk bi zorê li ser mirovan bicîh bikim.”
+“Na. Min dîsa dest pê kir ku ez bi zorê fizîkê li mirovan bisepînim.”
 
 “Tu dikarî teşbîh bikî.”
 
@@ -184,15 +184,15 @@ Maran pirsa xwe sererast kir.
 
 ---
 
-Ayo yek ji deriyên pêş vekir.
+Ayo yek ji deriyên li pêş vedike.
 
-Di hundir de bajarek hebû.
+Li wê aliyê bendê bajarek heye.
 
 Lê tu kes pîr nedibû.
 
 Pergal laşên mirovan berdewam sererast dikir, nexweşiyan çêdikir û organên zirardîtî nû dikir.
 
-Maran bi ecêbmayî nihêrî.
+Tu ber bi bendê derî ve ditewî. Ji dema ku te cara yekem bajar dît, rûyê tu kesî li kolanê pîr nebûye.
 
 “Nemirî?”
 
@@ -208,7 +208,7 @@ Ayo:
 
 “Qeza dikare bibe. Pergal dikare xerab bibe. Gerdûn dikare biguhere. Hiş dikare biguhere.”
 
-Maran:
+Tu:
 
 “Lê teorîk dikarin pir dirêj bijîn.”
 
@@ -240,15 +240,15 @@ Mirovek din karê ku dixwest bike dest pê nedikir.
 
 Pêncsed sal.
 
-Maran aciz bû.
+Tu dixwazî dîmenê hêdî bikî berî ku ew li şûna te bigihîje encamekê.
 
 “Ev şîrove hinek pir hêsan nîne? Jiyana dirêj ne mecbûr e mirov bike kesek ku her tiştî paşdixe.”
 
-Ayo li wî nihêrî.
+Ayo li te dinêre.
 
 “Rast e.”
 
-Pergal dîmen rawestand.
+Pergal dîmenê dide sekinandin.
 
 Ayo domand:
 
@@ -258,23 +258,23 @@ Ayo domand:
 
 “Tenê nîşan didin ku dema tu difikirî dem bêsînor e, aciliyeta hin biryaran dikare biguhere.”
 
-Maran Eos hate bîra xwe.
+Eos tê bîra te.
 
-Zarokên xwe.
+Zarokên te.
 
-Diya xwe.
+Diya te.
 
-Bavê xwe.
+Bavê te.
 
-Hevokên ku nekarî gotin.
+Ew hevokên ku te qet nikarîbû bigotana.
 
-Paşê dengê xwe yê dahatûyê.
+Paşê tu dengê xwe ji dahatûyê dibihîzî:
 
-**Hewl nedin me rizgar bikin.**
+**Hewl nede ku tu me rizgar bikî.**
 
-**Me ava nekin.**
+**Me ava neke.**
 
-Maran:
+Tu:
 
 “Ez nizanim çiqas demê min heye.”
 
@@ -284,7 +284,7 @@ Ayo:
 
 “Pirsgirêk jî ev e.”
 
-Maran dîsa li bajêr nihêrî.
+Tu careke din li bajêr dinêrî.
 
 “Ji bo min sînordarî tenê mirin nîne.”
 
@@ -304,9 +304,9 @@ Ayo:
 
 ---
 
-Rojin deriyek din vekir.
+Rojin deriyekî din vedike.
 
-Vê carê arşîveke mezin xuya bû.
+Arşîveke mezin li ber te xuya dibe.
 
 Her peyva ku mirovahiyê gotibû hatibû parastin.
 
@@ -328,7 +328,7 @@ Kopyaya her dosyaya hatî jêbirin.
 
 Her rûyê hatî jibîrkirin.
 
-Maran:
+Tu:
 
 “Ev ecêb e.”
 
@@ -336,9 +336,9 @@ Rojin:
 
 “Tiştek bigere.”
 
-Maran:
+Tu:
 
-“Hevoke ji kalê min.”
+“Hevokeke bapîrê min.”
 
 Pergal bi milyonan tomar vekir.
 
@@ -356,7 +356,7 @@ Tomarên sererastkirî.
 
 Kopyayên çavkaniya wan nezelal.
 
-Piştî çend deqeyan Maran dev jê berda.
+Tu dev ji lêgerînê berdidî. Wekî ku tu dibihîzî ka bapîrê te di nîvê wê hevokê de çawa rawestiya. Di arşîvê de tiştek ji te re nabêje ku tu baweriyê bi kîjan dengî bînî.
 
 “Li vir her tişt heye lê ez tiştek nabînim.”
 
@@ -402,7 +402,7 @@ Rojin:
 
 “Bîranîn têkilî dixwaze.”
 
-Maran:
+Tu:
 
 “Dema mirovek dimire?”
 
@@ -410,7 +410,7 @@ Rojin:
 
 “Tu dipirsî ma ew berdewam dike?”
 
-Maran bersiv neda.
+Tu pirsê di hewayê de dihêlî.
 
 Rojin jî bersiveke qetî neda.
 
@@ -446,7 +446,7 @@ Rojin:
 
 “Bandor dikare bi têkiliyan re berdewam bike.”
 
-Maran demeke dirêj bêdeng ma.
+Tu demeke dirêj bêdeng dimînî.
 
 Paşê:
 
@@ -480,7 +480,7 @@ Luka:
 
 “Heye.”
 
-Maran:
+Tu:
 
 “Hemû ode tije ne.”
 
@@ -498,7 +498,7 @@ Odeya yekem vala bû.
 
 Rêwiyê nû tê de ma.
 
-Maran:
+Tu:
 
 “Di otêleke tije de cih çêbû.”
 
@@ -524,7 +524,7 @@ Luka hemû mêvanên heyî bir odeyên bi jimarên cot.
 
 Hemû odeyên bi jimarên fer vala bûn.
 
-Maran serê xwe hejand.
+Tu serê xwe dihejînî.
 
 “Ev otêlek nîne ku di fizîkê de were avakirin.”
 
@@ -540,7 +540,7 @@ Luka:
 
 “Tam.”
 
-Maran:
+Tu:
 
 “Yanî bêdawîtî tenê sînordariyeke mezintir nîne.”
 
@@ -564,7 +564,7 @@ Pergal dest pê kir jimarên li ser xetê rêz bike.
 
 Lîste dirêj bû.
 
-Maran:
+Tu:
 
 “Em van jî dikarin wek jimarên xwezayî rêz bikin.”
 
@@ -586,11 +586,11 @@ Rakamê duyem a jimara duyem.
 
 Rakamê sêyem a jimara sêyem.
 
-Jimareke nû ya ji her rêzê cuda çêkir.
+Ew jimareke wisa dinivîse ku herî kêm di reqemekê de ji her rêzê cuda ye.
 
 Jimara nû di lîsteyê de tune bû.
 
-Maran:
+Tu:
 
 “Lîste wek temam xuya dikir.”
 
@@ -604,13 +604,13 @@ Luka:
 
 “Hemû komên bêdawî heman mezinahî nînin.”
 
-Maran:
+Tu:
 
 “Bêdawîyek dikare ji bêdawîyeke din mezintir be.”
 
 “Erê.”
 
-Maran keniya.
+Tu bi ken dibî.
 
 “Heta tiştê ku hişê mirovan tenê ‘bêdawî’ dibêje û dixe yek qutiyê jî divê ji hev cuda bike.”
 
@@ -620,27 +620,27 @@ Luka:
 
 ---
 
-Derî dîsa zêde bûn.
+Derî dîsa zêde dibin.
 
-Vê carê li paş her derî dahatûyeke cuda ya Maran hebû.
+Vê carê li pişt her derî yek ji dahatûyên te yên gengaz heye.
 
-Di yekê de zanistvan bû.
+Di yekê de tu zanyar î.
 
-Di yekê de tenê dijî.
+Di yekê de tu bi tenê dijî.
 
-Di yekê de pergaleke mezin ava kiribû.
+Di yekê de te pergaleke mezin ava kiriye.
 
 Di yekê de pergal qet nehatibû avakirin.
 
-Di yekê de zarokên wî karên wî berdewam dikirin.
+Di yekê de zarokên te karê te didomînin.
 
-Di yekê de hemû tomar hatibûn jibîrkirin.
+Di yekê de tu tomarên ku ji te mane nayên bibîranîn.
 
 Di yekê de veguherîna mirov-navendî li gelek cihên cîhanê belav bûbû.
 
 Di yekê de heman fikir bûbû pergaleke otorîter.
 
-Dema Maran nêzîkî deriyek bû, Luka dest bi milê wî girt.
+Tu ewqas nêzî deriyekî dibî ku tu dikarî destê xwe bigihînî destikê wî. Luka milê te digire.
 
 “Van wek tomarên dahatûyê nebîne.”
 
@@ -656,7 +656,7 @@ Dema Maran nêzîkî deriyek bû, Luka dest bi milê wî girt.
 
 “Em nizanin.”
 
-Maran xwest hemû derî vekirî bihêle.
+Tu dixwazî hemû deriyan vekirî bihêlî.
 
 Pergal pirsî:
 
@@ -672,9 +672,9 @@ Navenda Tarîtiyê derket.
 
 “Bila her rê vekirî bimîne.”
 
-Maran ket deriyê yekem.
+Tu di deriyê yekem re derbas dibî.
 
-Paşê derket.
+Paşê tu vedigerî derve.
 
 Ket duyemîn.
 
@@ -682,45 +682,45 @@ Sêyemîn.
 
 Sedemîn.
 
-Her jiyana nû berpirsiyariya ya berê sifir dikir.
+Her jiyaneke nû hestê dide te ku tu dikarî berpirsiyariya ya berê ji ser milên xwe bavêjî.
 
-Soza ku di cîhanekê de dabû di ya din de tune bû.
+Soza ku te li dinyayekê daye li ya din tune ye.
 
-Xeletiya ku di yekê de kiribû di ihtîmaleke din de qet nebûbû.
+Şaşiyeke ku te li yekê kiriye li ya din qet neqewimiye.
 
-Di yekê de mirovek birîndar kir.
+Di yek ji wan jiyanan de tu gotinekê dibêjî ku dilê kesekî dişkîne.
 
-Paşê derî girt û çû cîhaneke din ku wî nebirîndar kiribû.
+Tu derî digirî û derbasî jiyaneke ku te qet ew gotin negotî dibî.
 
 Ayo:
 
 “Wê demê divê tu lêborîn bixwazî?”
 
-Maran rawestiya.
+Destê te li ser destikê derî dimîne.
 
 “Ez dikarim biçim cîhana din.”
 
 “Û mirovê ku te birîndar kir?”
 
-Maran bersiv neda.
+Tu nikarî bersiv bidî.
 
 Navenda Tarîtiyê:
 
 “Her dem ihtîmalên din hene.”
 
-Maran:
+Tu:
 
 “Erê.”
 
 “Lê di vê ihtîmalê de zirara ku min kir jî heye.”
 
-Cara yekem bi xwe deriyek girt.
+Cara yekem tu deriyekî digirî û destê xwe ber bi destikê yê din ve dirêj nakî.
 
 Tarîtî:
 
 “Te ihtîmalek kuşt.”
 
-Maran:
+Tu:
 
 “Na.”
 
@@ -736,7 +736,7 @@ Hemû derî scan kir.
 
 “Em ê dahatûya herî baş hilbijêrin.”
 
-Maran:
+Tu:
 
 “Hemû encam?”
 
@@ -772,7 +772,7 @@ Luka:
 
 Ronahî bêdeng bû.
 
-Maran hevoka ku di tora têkiliyê de deng vedida hate bîra xwe:
+Ew hevoka ku di tora têkiliyan de deng vedida tê bîra te:
 
 **HER MODEL SÎNORDAR E.**
 
@@ -782,7 +782,7 @@ Ronahî dixwest bi hesabkirina hemû deriyan yek deriyê rast bibîne.
 
 Tarîtî dixwest bi negirtina deriyan hemû ihtîmalan biparêze.
 
-Maran di navbera wan de ma.
+Tu di navbera her duyan de dimînî.
 
 Li aliyekî:
 
@@ -792,11 +792,11 @@ Li aliyê din:
 
 **QET BIRYAR NEDE DA KU HER TIŞT MUMKIN BIMÎNE.**
 
-Maran li her du hevokan nihêrî.
+Çavê te ji hevokekê diçe ya din.
 
-Paşê her du jêbirin.
+Tu her duyan jê dibî.
 
-Li şûna wan nivîsî:
+Li şûna wan tu dinivîsî:
 
 **BI DELÎLA BES, BI ZANÎNA SÎNORÊN XWE Û BI QEBÛLKIRINA HILGIRTINA ENCAMAN BIRYAR BIDE.**
 
@@ -808,19 +808,19 @@ Lê pergala bersiv da:
 
 ---
 
-Ji nişka ve Maran di hewşa mala zarokatiya xwe de bû.
+Bi bêhna din re tu di hewşa mala ku zarokatiya te lê derbas bû de yî.
 
 Sibeh hîn nehatibû.
 
-Dengê kalê wî tune bû.
+Dengê bapîrê te tune ye.
 
-Dengê diya wî li metbexê tune bû.
+Dengê diya te ji mitbaxê nayê.
 
-Kuxîna bavê wî tune bû.
+Kuxika bavê te jî tune ye.
 
 Tenê bêdengî.
 
-Li ber wî maseyeke biçûk hebû.
+Li ber te maseyeke biçûk heye.
 
 Li ser wê çar tişt:
 
@@ -836,7 +836,7 @@ Pergal:
 
 **HEKE TU DIZANÎ DEMÊ TE BÊDAWÎ NÎNE, KÎJANÊ PAŞ DIXÎ?**
 
-Maran:
+Tu:
 
 “Ev ne dadperwer e.”
 
@@ -854,7 +854,7 @@ Maran:
 
 Bersiv nehat.
 
-Maran cara yekem fikir kir ev pirsek e ku pergal nikare çareser bike.
+Tu hinekî din li bendê dimînî. Dibe ku vê carê bersiveke pergalê tune be.
 
 Dibe ku mirov bûn ev bû.
 
@@ -862,23 +862,23 @@ Berî biryarê hemû dahatûyê nedîtin.
 
 Lê dîsa mecbûr bûn biryar bidin.
 
-Telefon rakir.
+Tu telefonê radikî.
 
-Negot kî telefon dike.
+Tu nabêjî ku tu ê telefonî kê bikî.
 
-Name jî bi xwe re girt.
+Tu nameyê jî radikî.
 
-Pirtûk li ser maseyê hişt.
+Tu pirtûkê li ser maseyê dihêlî.
 
-Demekê li kursiya vala nihêrî.
+Tu hinekî din li kursiya vala dinêrî.
 
-Paşê rabû.
+Paşê tu radibî ser xwe.
 
 Pergal:
 
 **ÇIMA EV HILBIJARTIN?**
 
-Maran:
+Tu:
 
 “Ji ber ku nirx tenê ji hejmarê vebijarkan nayê.”
 
@@ -902,7 +902,7 @@ Rojin:
 
 “Kategoriya exlaqî nîne.”
 
-Maran:
+Tu:
 
 “Têgehek.”
 
@@ -910,7 +910,7 @@ Luka:
 
 “Gelek têgeh.”
 
-Maran keniya.
+Tu dikenî.
 
 “Rast e.”
 
@@ -918,7 +918,7 @@ Ayo:
 
 “Wê demê bersiva vê beşê çi ye?”
 
-Maran li deriyan nihêrî.
+Tu li deriyan dinêrî.
 
 “Bersiv tune.”
 
@@ -938,7 +938,7 @@ Rojin:
 
 “Ev te kêm dike?”
 
-Maran fikirî.
+Tu kêliyekê difikirî.
 
 “Carinan.”
 
@@ -948,7 +948,7 @@ Maran fikirî.
 
 Derî hêdî hêdî tarî bûn.
 
-Maran xemgîn bû.
+Ji bo kêliyekê tu dixwazî destê xwe dirêj bikî û nehêlî ku ew bên girtin.
 
 “Hemû têne girtin.”
 
@@ -966,7 +966,7 @@ Dema çargoşeyek ji şiklê derdiket, dîsa çargoşeyeke dirêj a biçûktir �
 
 Pergal cara yekem li şûna deriyên bêdawî tenê têkiliyek dubarekirî nîşan dida.
 
-Maran nêzîk bû.
+Tu gavekê nêzîktir dibî.
 
 “Ev çi ye?”
 
@@ -992,11 +992,11 @@ Navenda Tarîtiyê:
 
 **IHTÎMALEKE NÛ.**
 
-Maran li vê dûrketinê nihêrî.
+Çavê te li wê ji rêderketina biçûk a xetê dimîne.
 
-Di heman demê de sînorên pîvanê û giraniya nezelaliyê hilgirtibû.
+Ne pîvan ne jî nediyarî dihêlin ku tu çavê xwe jê vekişînî.
 
-Pirsek din li ber wî bû:
+Pirseke din li ber te ye:
 
 Rêxistinek heta çiqas dikare xirab bibe û hîn heman rêxistin bimîne?
 
@@ -1006,13 +1006,13 @@ Li ser çargoşeyê sernavek nû xuya bû:
 
 **TIŞTÊ BÊKÊMASÎ MEZIN NABE**
 
-Maran cara dawî li korîdora bêdawî nihêrî.
+Tu cara dawî li korîdorê dinêrî.
 
-Êdî nexwest li pey wê bezê.
+Êdî tu naxwazî li pey wê birevî.
 
 Ji ber ku wate ne di vekirina hemû deriyan de bû.
 
-**Di hilgirtina berpirsiyariya tiştê ku piştî derbaskirina yek deriyê dikî de bû.**
+**Wate di wê de bû ku tu bikaribî piştî derbasbûna ji deriyekî berpirsiyariya kiryarên xwe hilgirî.**
 
 ## ASTENGA EZMÛNÊ ∞ — BIRYARA SÎNORDAR
 

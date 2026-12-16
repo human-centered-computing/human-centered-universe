@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="960" viewBox="0 0 720 960">
+  <defs>
+    <radialGradient id="vellum" cy=".28" r=".9">
+      <stop stop-color="#f7efd7"/><stop offset="1" stop-color="#ceb68b"/>
+    </radialGradient>
+    <radialGradient id="depth" cx=".55" cy=".55" r=".66">
+      <stop offset=".22" stop-color="#19191b"/><stop offset=".65" stop-color="#55483a"/><stop offset="1" stop-color="#977957"/>
+    </radialGradient>
+    <linearGradient id="brass" x2="1" y2=".3">
+      <stop stop-color="#8e5424"/><stop offset=".4" stop-color="#ffe29b"/><stop offset="1" stop-color="#b37c33"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#vellum)" d="M0 0h720v960H0z"/>
+  <g stroke="#593c26" stroke-width="3" fill="none" stroke-linejoin="round">
+    <path d="M153 805V284H567V805M145 809V277H575V809"/>
+    <path fill="url(#depth)" d="M168 795V300H552V795Z"/>
+    <path fill="#b89a6e" d="M168 300 43 220V874L168 795Z"/>
+    <path d="M60 254 149 309V785L60 840ZM72 278 137 317V479L72 473ZM72 509 137 512V775L72 814Z"/>
+    <path stroke-width="2" opacity=".6" d="M168 795 25 911M552 795 695 911M168 795H552M231 831H571"/>
+    <path stroke="#debd84" d="M257 709V408H468V709L540 770V342L468 408M257 709 177 785M257 709H468"/>
+    <path stroke="#b89969" d="M317 659V482H433V659M317 482 274 434V697L317 659H433L462 699"/>
+    <path stroke="#80684c" d="M353 623V530H415V623L428 647V504L415 530M353 623 324 650"/>
+    <path stroke="#504538" d="M373 604V553M400 553V604"/>
+    <g stroke="url(#brass)" stroke-width="4">
+      <ellipse cx="95" cy="533" rx="9" ry="13" fill="#956329"/>
+      <ellipse cx="91" cy="563" rx="18" ry="30" stroke-width="9"/>
+      <ellipse cx="514" cy="555" rx="10" ry="17"/>
+      <ellipse cx="288" cy="566" rx="5" ry="10" stroke-width="3"/>
+      <ellipse cx="423" cy="571" rx="2" ry="5" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

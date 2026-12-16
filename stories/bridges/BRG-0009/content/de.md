@@ -1,6 +1,6 @@
 # Unendlichkeit kann nicht gelebt werden
 
-Vor Maran erschienen unzählige Türen.
+Die erste Tür erscheint so nah, dass du nur die Hand ausstrecken müsstest, um sie zu berühren. Dahinter fangen Messingklopfer einer nach dem anderen das Licht ein. Luka kennt dich als Maran. Hier dringt sogar dein eigener Name einen Schlag zu spät an dein Ohr.
 
 Eine.
 
@@ -14,25 +14,25 @@ Hundert.
 
 Tausend.
 
-Maran blickte nach vorn, um zu sehen, welche die letzte war.
+Du beugst dich vor und suchst die letzte Tür.
 
-Der Korridor wurde dort dunkel, wo sein Blick endete.
+So weit dein Blick gerade noch reicht, wird der Gang dunkel.
 
-Er ging eine Weile.
+Du gehst los.
 
 Die Türen endeten nicht.
 
-Er ging schneller.
+Du beschleunigst deine Schritte.
 
 Noch immer kein Ende.
 
-Schließlich begann er zu laufen.
+Nach einer Weile hörst du nur noch deine eigenen Schritte. Du rennst.
 
-Luka rief hinter ihm:
+Hinter dir ruft Luka:
 
 „Stopp.“
 
-Maran hielt nicht an.
+Du bleibst nicht stehen.
 
 „Ich will das Ende sehen.“
 
@@ -42,9 +42,9 @@ Maran hielt nicht an.
 
 „Weil Unendlichkeit keine letzte Tür ist, die nur sehr weit entfernt steht.“
 
-Maran wurde langsamer.
+Deine Schritte werden langsamer.
 
-Luka holte ihn ein.
+Luka holt dich ein.
 
 „Sag eine Zahl.“
 
@@ -56,7 +56,7 @@ Luka holte ihn ein.
 
 „Noch einmal.“
 
-Maran sah ihn an.
+Du drehst dich zu ihm um.
 
 „Ich verstehe.“
 
@@ -70,7 +70,7 @@ Dann:
 
 **EIN PROZESS OHNE ENDE UND EINE ALS VOLLSTÄNDIG GEDACHTE UNENDLICHE STRUKTUR SIND NICHT DASSELBE.**
 
-Maran sah auf die Türen.
+Du siehst wieder zu den Türen.
 
 „Existieren sie alle wirklich?“
 
@@ -82,7 +82,7 @@ Luka antwortete sofort:
 
 „Möglichkeiten, die ein Modell erzeugt, sind kein Beweis für physisch existierende Paralleluniversen.“
 
-Maran lächelte.
+Du lächelst.
 
 „Endlich haben wir gelernt, eine Tür nicht für mehr als eine Tür zu halten.“
 
@@ -94,15 +94,15 @@ Auch Luka lächelte leicht.
 
 ---
 
-Das System schloss den Korridor.
+Das System schließt den Gang.
 
-An seine Stelle setzte es eine einzige Linie.
+An seine Stelle setzt es eine einzige Linie.
 
-An einem Ende der Linie stand Maran.
+Du stehst am einen Ende der Linie.
 
 Am anderen ein Licht.
 
-Dazwischen stand:
+Zwischen euch steht:
 
 **1**
 
@@ -122,9 +122,9 @@ Dann:
 
 **1/32**
 
-Die Teilungen wurden schneller.
+Vor deinen Augen rücken die Markierungen immer dichter zusammen.
 
-Maran:
+Du:
 
 „Wenn wir so weitermachen, erreichen wir das Ende nie.“
 
@@ -136,17 +136,17 @@ Luka:
 
 „Versuch zu gehen.“
 
-Maran machte einen Schritt.
+Du machst einen Schritt.
 
 Dann noch einen.
 
-Wenige Sekunden später stand er neben dem Licht.
+Sekunden später stehst du neben dem Licht.
 
 An die Wand wurde geschrieben:
 
 **1/2 + 1/4 + 1/8 + 1/16 + … = 1**
 
-Maran sah zurück.
+Du blickst zurück.
 
 „Unendlich viele Teile innerhalb einer endlichen Strecke.“
 
@@ -160,7 +160,7 @@ Luka berührte die Linie.
 
 „Mathematik lehrt uns manchmal: ‚Nicht endend‘ und ‚unbegrenzt‘ sind nicht dasselbe.“
 
-Maran:
+Du:
 
 „Etwas kann in unendlich viele Teile zerlegt werden, während das Ganze endlich bleibt.“
 
@@ -170,9 +170,9 @@ Maran:
 
 Luka schwieg.
 
-Maran korrigierte seine eigene Frage.
+Noch bevor Luka etwas sagt, berichtigst du deine eigene Frage.
 
-„Nein. Ich habe wieder angefangen, Physik oder Mathematik gewaltsam auf den Menschen zu übertragen.“
+„Nein. Ich habe wieder angefangen, Physik gewaltsam auf den Menschen zu übertragen.“
 
 „Du kannst eine Analogie machen.“
 
@@ -182,15 +182,15 @@ Maran korrigierte seine eigene Frage.
 
 ---
 
-Ayo öffnete eine der Türen weiter vorn.
+Ayo öffnet eine der Türen weiter vorn.
 
-Dahinter lag eine Stadt.
+Jenseits der Schwelle liegt eine Stadt.
 
 Aber niemand in der Stadt alterte.
 
 Das System reparierte die Körper der Menschen fortlaufend, korrigierte Krankheiten und erneuerte beschädigte Organe.
 
-Maran sah erstaunt zu.
+Du beugst dich zur Schwelle hin. Seit du die Stadt zum ersten Mal gesehen hast, ist kein Gesicht auf der Straße gealtert.
 
 „Unsterblichkeit?“
 
@@ -206,7 +206,7 @@ Ayo:
 
 „Es kann Unfälle geben. Das System kann ausfallen. Das Universum kann sich verändern. Der Geist kann sich verändern.“
 
-Maran:
+Du:
 
 „Aber theoretisch könnten sie sehr lange leben.“
 
@@ -238,15 +238,15 @@ Ein anderer Mensch begann nicht mit der Arbeit, die er tun wollte.
 
 Fünfhundert Jahre.
 
-Maran wurde unruhig.
+Du möchtest das Bild verlangsamen, bevor die Szene für dich einen Schluss zieht.
 
 „Ist das nicht eine etwas zu einfache Interpretation? Ein langes Leben macht einen Menschen nicht zwangsläufig zu jemandem, der alles aufschiebt.“
 
-Ayo sah ihn an.
+Ayo sieht dich an.
 
 „Richtig.“
 
-Das System hielt das Bild an.
+Das System hält das Bild an.
 
 Ayo fuhr fort:
 
@@ -256,23 +256,23 @@ Ayo fuhr fort:
 
 „Wir zeigen nur, dass sich die Dringlichkeit mancher Entscheidungen verändern kann, wenn man glaubt, unbegrenzte Zeit zu haben.“
 
-Maran dachte an Eos.
+Du denkst an Eos.
 
-An seine Kinder.
+An deine Kinder.
 
-An seine Mutter.
+An deine Mutter.
 
-An seinen Vater.
+An deinen Vater.
 
-An Sätze, die er nicht sagen konnte.
+An die Sätze, die du nie herausgebracht hast.
 
-Dann an seine eigene Stimme aus der Zukunft.
+Dann hörst du deine eigene Stimme aus der Zukunft:
 
 **Versuche nicht, uns zu retten.**
 
 **Erschaffe uns nicht.**
 
-Maran:
+Du:
 
 „Ich weiß nicht, wie viel Zeit ich habe.“
 
@@ -282,7 +282,7 @@ Ayo:
 
 „Genau das ist das Problem.“
 
-Maran sah wieder auf die Stadt.
+Du schaust noch einmal auf die Stadt.
 
 „Für mich bedeutet Endlichkeit nicht nur Tod.“
 
@@ -302,9 +302,9 @@ Ayo:
 
 ---
 
-Rojin öffnete eine andere Tür.
+Rojin öffnet eine andere Tür.
 
-Diesmal erschien ein riesiges Archiv.
+Vor dir erscheint ein gewaltiges Archiv.
 
 Jedes Wort, das die Menschheit je gesprochen hatte, war gespeichert.
 
@@ -326,7 +326,7 @@ Eine Kopie jeder gelöschten Datei.
 
 Jedes vergessene Gesicht.
 
-Maran:
+Du:
 
 „Das ist unglaublich.“
 
@@ -334,7 +334,7 @@ Rojin:
 
 „Such etwas.“
 
-Maran:
+Du:
 
 „Einen Satz meines Großvaters.“
 
@@ -354,7 +354,7 @@ Bearbeitete Aufnahmen.
 
 Kopien mit unklarer Herkunft.
 
-Nach wenigen Minuten gab Maran auf.
+Du gibst die Suche auf. Fast hörst du, wie dein Großvater mitten im Satz innehielt. Nichts im Archiv sagt dir, welcher Stimme du trauen kannst.
 
 „Hier ist alles, aber ich kann nichts finden.“
 
@@ -400,7 +400,7 @@ Rojin:
 
 „Erinnern braucht Beziehung.“
 
-Maran:
+Du:
 
 „Und wenn ein Mensch stirbt?“
 
@@ -408,7 +408,7 @@ Rojin:
 
 „Fragst du, ob er weiterbesteht?“
 
-Maran antwortete nicht.
+Du lässt die Frage in der Luft hängen.
 
 Auch Rojin gab keine eindeutige Antwort.
 
@@ -444,7 +444,7 @@ Rojin:
 
 „Wirkungen können durch Beziehungen weitergehen.“
 
-Maran schwieg lange.
+Du schweigst lange.
 
 Dann:
 
@@ -476,7 +476,7 @@ Luka:
 
 „Doch.“
 
-Maran:
+Du:
 
 „Alle Zimmer sind voll.“
 
@@ -494,7 +494,7 @@ Zimmer eins wurde frei.
 
 Der neue Reisende zog ein.
 
-Maran:
+Du:
 
 „In einem vollen Hotel entstand Platz.“
 
@@ -520,7 +520,7 @@ Luka verlegte jeden bestehenden Gast in ein Zimmer mit gerader Nummer.
 
 Alle ungeraden Zimmer wurden frei.
 
-Maran schüttelte den Kopf.
+Du schüttelst den Kopf.
 
 „Das ist kein Hotel, das man physisch bauen könnte.“
 
@@ -536,7 +536,7 @@ Luka:
 
 „Genau.“
 
-Maran:
+Du:
 
 „Unendlichkeit ist also nicht einfach eine größere Endlichkeit.“
 
@@ -560,7 +560,7 @@ Das System begann, Zahlen auf der Linie aufzulisten.
 
 Die Liste wurde länger.
 
-Maran:
+Du:
 
 „Die können wir doch wie die natürlichen Zahlen in eine Reihenfolge bringen.“
 
@@ -582,11 +582,11 @@ Die zweite Stelle der zweiten Zahl.
 
 Die dritte der dritten.
 
-Er erzeugte eine neue Zahl, die sich von jeder Zeile unterschied.
+Luka schreibt eine Zahl auf, die sich von jeder Zeile in mindestens einer Ziffer unterscheidet.
 
 Die neue Zahl stand nicht in der Liste.
 
-Maran:
+Du:
 
 „Die Liste sah vollständig aus.“
 
@@ -600,13 +600,13 @@ Luka:
 
 „Nicht alle unendlichen Mengen haben dieselbe Größe.“
 
-Maran:
+Du:
 
 „Eine Unendlichkeit kann größer sein als eine andere.“
 
 „Ja.“
 
-Maran lächelte.
+Du lächelst.
 
 „Selbst das, was der menschliche Geist einfach ‚unendlich‘ nennt und in eine Schublade steckt, muss er wieder unterscheiden.“
 
@@ -616,27 +616,27 @@ Luka:
 
 ---
 
-Die Türen vermehrten sich wieder.
+Die Türen werden wieder mehr.
 
-Diesmal lag hinter jeder Tür eine andere Zukunft Marans.
+Diesmal liegt hinter jeder Tür eine deiner möglichen Zukünfte.
 
-In einer war er Wissenschaftler.
+In einer bist du Wissenschaftler.
 
-In einer lebte er allein.
+In einer lebst du allein.
 
-In einer hatte er ein großes System aufgebaut.
+In einer hast du ein großes System aufgebaut.
 
 In einer war das System nie gebaut worden.
 
-In einer führten seine Kinder seine Arbeit fort.
+In einer führen deine Kinder deine Arbeit fort.
 
-In einer waren alle Aufzeichnungen vergessen worden.
+In einer erinnert sich niemand an die Aufzeichnungen, die du hinterlassen hast.
 
 In einer hatte sich die menschenzentrierte Transformation über viele Teile der Welt verbreitet.
 
 In einer war dieselbe Idee zu einem autoritären System geworden.
 
-Als Maran sich einer Tür näherte, hielt Luka ihn am Arm.
+Du kommst einer Tür so nah, dass du nach der Klinke greifen kannst. Luka hält dich am Arm fest.
 
 „Halte das nicht für Aufzeichnungen der Zukunft.“
 
@@ -652,7 +652,7 @@ Als Maran sich einer Tür näherte, hielt Luka ihn am Arm.
 
 „Wir wissen es nicht.“
 
-Maran wollte alle Türen offenhalten.
+Du möchtest alle Türen offen lassen.
 
 Das System fragte:
 
@@ -668,9 +668,9 @@ Das Dunkelzentrum erschien.
 
 „Lass jeden Weg offen.“
 
-Maran trat durch die erste Tür.
+Du gehst durch die erste Tür.
 
-Dann kam er zurück.
+Dann kommst du wieder heraus.
 
 In die zweite.
 
@@ -678,45 +678,45 @@ Die dritte.
 
 Die hundertste.
 
-Jedes neue Leben setzte die Verantwortung des vorherigen zurück.
+Jedes neue Leben gibt dir das Gefühl, die Verantwortung für das vorige abschütteln zu können.
 
-Ein Versprechen, das er in einer Welt gegeben hatte, existierte in einer anderen nicht.
+Ein Versprechen, das du in einer Welt gegeben hast, gibt es in der anderen nicht.
 
-Ein Fehler, den er in einer begangen hatte, war in einer anderen Möglichkeit nie geschehen.
+Ein Fehler, den du in einer gemacht hast, ist in der anderen nie passiert.
 
-In einer verletzte er einen Menschen.
+In einem dieser Leben sagst du etwas, das jemanden verletzt.
 
-Dann schloss er diese Tür und wechselte in eine Welt, in der er ihn nicht verletzt hatte.
+Du schließt die Tür und wechselst in ein Leben, in dem du das nie gesagt hast.
 
 Ayo:
 
 „Musst du dich dann entschuldigen?“
 
-Maran blieb stehen.
+Deine Hand bleibt auf der Klinke.
 
 „Ich kann in die andere Welt wechseln.“
 
 „Und der Mensch, den du verletzt hast?“
 
-Maran antwortete nicht.
+Du kannst nicht antworten.
 
 Das Dunkelzentrum:
 
 „Es gibt immer andere Möglichkeiten.“
 
-Maran:
+Du:
 
 „Ja.“
 
 „Aber in dieser Möglichkeit gibt es auch den Schaden, den ich verursacht habe.“
 
-Zum ersten Mal schloss er selbst eine Tür.
+Zum ersten Mal schließt du eine Tür, ohne nach der nächsten Klinke zu greifen.
 
 Die Dunkelheit:
 
 „Du hast eine Möglichkeit getötet.“
 
-Maran:
+Du:
 
 „Nein.“
 
@@ -732,7 +732,7 @@ Es scannte alle Türen.
 
 „Dann wählen wir die beste Zukunft.“
 
-Maran:
+Du:
 
 „Alle Folgen?“
 
@@ -768,7 +768,7 @@ Luka:
 
 Das Licht schwieg.
 
-Maran erinnerte sich an den Satz, der im relationalen Netzwerk widerhallte:
+Dir fällt der Satz ein, der im Beziehungsnetz widerhallte:
 
 **JEDES MODELL IST ENDLICH.**
 
@@ -778,7 +778,7 @@ Das Licht wollte durch Berechnung aller Türen die eine richtige Tür finden.
 
 Die Dunkelheit wollte alle Möglichkeiten bewahren, indem sie keine Tür schloss.
 
-Maran stand zwischen beiden.
+Du stehst zwischen beiden.
 
 Auf der einen Seite:
 
@@ -788,11 +788,11 @@ Auf der anderen:
 
 **TRIFF NIE EINE ENTSCHEIDUNG, DAMIT ALLES MÖGLICH BLEIBT.**
 
-Maran sah beide Sätze an.
+Dein Blick wandert von einem Satz zum anderen.
 
-Dann löschte er beide.
+Du löschst beide.
 
-An ihre Stelle schrieb er:
+An ihre Stelle schreibst du:
 
 **ENTSCHEIDE MIT AUSREICHENDER EVIDENZ, IM WISSEN UM DEINE GRENZEN UND IN DER BEREITSCHAFT, DIE FOLGEN ZU TRAGEN.**
 
@@ -804,19 +804,19 @@ Aber das System antwortete:
 
 ---
 
-Plötzlich stand Maran im Hof seines Elternhauses.
+Mit dem nächsten Atemzug stehst du im Hof des Hauses, in dem du aufgewachsen bist.
 
 Der Morgen war noch nicht angebrochen.
 
-Die Stimme seines Großvaters war nicht da.
+Keine Stimme deines Großvaters.
 
-Die Stimme seiner Mutter aus der Küche war nicht da.
+Aus der Küche dringt keine Stimme deiner Mutter.
 
-Der Husten seines Vaters war nicht da.
+Auch kein Husten deines Vaters.
 
 Nur Stille.
 
-Vor ihm stand ein kleiner Tisch.
+Vor dir steht ein kleiner Tisch.
 
 Darauf lagen vier Dinge:
 
@@ -832,7 +832,7 @@ Das System:
 
 **WENN DU WEISST, DASS DU KEINE UNENDLICHE ZEIT HAST, WAS DAVON SCHIEBST DU AUF?**
 
-Maran:
+Du:
 
 „Das ist nicht fair.“
 
@@ -850,7 +850,7 @@ Maran:
 
 Es kam keine Antwort.
 
-Zum ersten Mal dachte Maran, dass dies eine Frage war, die das System nicht lösen konnte.
+Du wartest noch ein wenig. Vielleicht hat das System diesmal keine Antwort.
 
 Vielleicht bedeutete Menschsein genau das.
 
@@ -858,23 +858,23 @@ Nicht die ganze Zukunft sehen zu können, bevor man entscheidet.
 
 Und trotzdem entscheiden zu müssen.
 
-Er nahm das Telefon.
+Du nimmst das Telefon.
 
-Er sagte nicht, wen er anrufen würde.
+Du sagst nicht, wen du anrufen wirst.
 
-Den Brief legte er ebenfalls zu sich.
+Den Brief nimmst du auch.
 
-Das Buch ließ er auf dem Tisch.
+Das Buch lässt du auf dem Tisch.
 
-Den leeren Stuhl betrachtete er eine Weile.
+Du siehst noch eine Weile auf den leeren Stuhl.
 
-Dann stand er auf.
+Dann stehst du auf.
 
 Das System:
 
 **WARUM DIESE WAHL?**
 
-Maran:
+Du:
 
 „Weil Wert nicht nur aus der Zahl der Möglichkeiten entsteht.“
 
@@ -898,7 +898,7 @@ Rojin:
 
 „Sie ist keine moralische Kategorie.“
 
-Maran:
+Du:
 
 „Ein Begriff.“
 
@@ -906,7 +906,7 @@ Luka:
 
 „Mehrere Begriffe.“
 
-Maran lachte.
+Du lachst.
 
 „Stimmt.“
 
@@ -914,7 +914,7 @@ Ayo:
 
 „Und was ist die Antwort dieses Kapitels?“
 
-Maran sah auf die Türen.
+Du siehst zu den Türen.
 
 „Es hat keine Antwort.“
 
@@ -934,7 +934,7 @@ Rojin:
 
 „Macht dich das unvollständig?“
 
-Maran dachte nach.
+Du denkst einen Augenblick nach.
 
 „Manchmal.“
 
@@ -944,7 +944,7 @@ Maran dachte nach.
 
 Die Türen begannen langsam dunkel zu werden.
 
-Maran wurde unruhig.
+Für einen Augenblick möchtest du die Hand ausstrecken und verhindern, dass sie sich schließen.
 
 „Sie schließen sich alle.“
 
@@ -962,7 +962,7 @@ Wenn ein Quadrat aus der Form entfernt wurde, blieb ein kleineres Rechteck zurü
 
 Zum ersten Mal zeigte das System statt unendlicher Türen eine einzige sich wiederholende Beziehung.
 
-Maran näherte sich.
+Du trittst einen Schritt näher.
 
 „Was ist das?“
 
@@ -988,11 +988,11 @@ Das Dunkelzentrum:
 
 **NEUE MÖGLICHKEIT.**
 
-Maran sah auf die Abweichung.
+Dein Blick bleibt an der kleinen Abweichung der Linie hängen.
 
-Sie trug gleichzeitig die Grenzen der Messung und das Gewicht der Ungewissheit.
+Weder die Messung noch die Ungewissheit lässt dich den Blick davon lösen.
 
-Vor ihm lag eine weitere Frage:
+Eine weitere Frage liegt vor dir:
 
 Wie stark kann eine Ordnung gestört werden und trotzdem dieselbe Ordnung bleiben?
 
@@ -1002,13 +1002,13 @@ Und wie vollkommen kann sie werden, bevor sie nicht mehr wachsen kann?
 
 **WAS VOLLKOMMEN IST, WÄCHST NICHT**
 
-Maran sah ein letztes Mal auf den unendlichen Korridor.
+Du blickst ein letztes Mal in den Gang.
 
-Er wollte ihm nicht mehr hinterherlaufen.
+Du willst ihm nicht mehr nachjagen.
 
 Denn Bedeutung lag nicht darin, alle Türen öffnen zu können.
 
-**Sie lag darin, nach dem Durchschreiten einer Tür Verantwortung für das eigene Handeln tragen zu können.**
+**Sie lag darin, für das, was du nach dem Durchschreiten einer Tür tust, Verantwortung tragen zu können.**
 
 ## ERFAHRUNGSSCHWELLE ∞ — ENDLICHE ENTSCHEIDUNG
 

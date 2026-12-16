@@ -1,6 +1,6 @@
 # El infinito no se vive
 
-Ante Maran aparecieron innumerables puertas.
+La primera puerta aparece tan cerca que te bastaría alargar la mano para tocarla. Más allá, las aldabas de latón van atrapando la luz una a una. Luka te conoce como Maran. Aquí hasta tu propio nombre te llega al oído con un latido de retraso.
 
 Una.
 
@@ -14,25 +14,25 @@ Cien.
 
 Mil.
 
-Maran miró hacia delante para ver cuál era la última.
+Te inclinas hacia delante en busca de la última puerta.
 
-El corredor se oscurecía donde terminaba su campo de visión.
+El pasillo se oscurece en el límite de tu mirada.
 
-Caminó un rato.
+Echas a andar.
 
 Las puertas no terminaban.
 
-Caminó más rápido.
+Apresuras el paso.
 
 Seguían sin terminar.
 
-Finalmente empezó a correr.
+Al cabo de un rato solo oyes tus propias pisadas. Corres.
 
-Luka gritó detrás de él:
+A tu espalda, Luka grita:
 
 «Detente.»
 
-Maran no se detuvo.
+No te detienes.
 
 «Quiero ver el final.»
 
@@ -42,9 +42,9 @@ Maran no se detuvo.
 
 «Porque el infinito no es una última puerta colocada muy lejos.»
 
-Maran redujo la velocidad.
+Aflojas el paso.
 
-Luka llegó a su lado.
+Luka te alcanza.
 
 «Di un número.»
 
@@ -56,7 +56,7 @@ Luka llegó a su lado.
 
 «Otra vez.»
 
-Maran lo miró.
+Te vuelves hacia él.
 
 «Entiendo.»
 
@@ -70,7 +70,7 @@ Después:
 
 **UN PROCESO SIN FIN Y UNA ESTRUCTURA INFINITA CONCEBIDA COMO COMPLETA NO SON LO MISMO.**
 
-Maran miró las puertas.
+Vuelves a mirar las puertas.
 
 «¿Pero existen realmente todas?»
 
@@ -82,7 +82,7 @@ Luka respondió enseguida:
 
 «Las posibilidades producidas por un modelo no son prueba de universos paralelos físicamente existentes.»
 
-Maran sonrió.
+Sonríes.
 
 «Por fin aprendimos a no confundir la puerta con la casa.»
 
@@ -94,11 +94,11 @@ Luka también sonrió levemente.
 
 ---
 
-El sistema cerró el corredor.
+El sistema cierra el pasillo.
 
-En su lugar puso una sola línea.
+En su lugar traza una sola línea.
 
-En un extremo estaba Maran.
+Estás en un extremo de la línea.
 
 En el otro, una luz.
 
@@ -122,9 +122,9 @@ Después:
 
 **1/32**
 
-Las divisiones se aceleraron.
+Ante tus ojos, las marcas se van juntando.
 
-Maran:
+Tú:
 
 «Si seguimos así nunca llegaremos al final.»
 
@@ -136,17 +136,17 @@ Luka:
 
 «Intenta caminar.»
 
-Maran dio un paso.
+Das un paso.
 
 Después otro.
 
-A los pocos segundos estaba junto a la luz.
+A los pocos segundos estás junto a la luz.
 
 En la pared apareció:
 
 **1/2 + 1/4 + 1/8 + 1/16 + … = 1**
 
-Maran miró hacia atrás.
+Miras atrás.
 
 «Infinitas partes dentro de una distancia finita.»
 
@@ -160,7 +160,7 @@ Luka tocó la línea.
 
 «A veces las matemáticas nos enseñan esto: “no terminar” y “no tener límite” no son la misma cosa.»
 
-Maran:
+Tú:
 
 «Algo puede dividirse en infinitas partes y, sin embargo, el conjunto seguir siendo finito.»
 
@@ -170,9 +170,9 @@ Maran:
 
 Luka guardó silencio.
 
-Maran corrigió su propia pregunta.
+Antes de que Luka diga nada, corriges tu propia pregunta.
 
-«No. Otra vez estoy forzando la física o las matemáticas sobre el ser humano.»
+«No. Ya estoy otra vez intentando aplicar a la fuerza la física al ser humano.»
 
 «Puedes hacer una analogía.»
 
@@ -182,15 +182,15 @@ Maran corrigió su propia pregunta.
 
 ---
 
-Ayo abrió una de las puertas de más adelante.
+Ayo abre una de las puertas que hay más adelante.
 
-Dentro había una ciudad.
+Al otro lado del umbral hay una ciudad.
 
 Pero nadie envejecía.
 
 El sistema reparaba continuamente los cuerpos, corregía enfermedades y renovaba órganos dañados.
 
-Maran miró asombrado.
+Te inclinas hacia el umbral. Desde que viste la ciudad por primera vez, ni una cara ha envejecido en la calle.
 
 «¿Inmortalidad?»
 
@@ -206,7 +206,7 @@ Ayo:
 
 «Puede haber accidentes. El sistema puede fallar. El universo puede cambiar. La mente puede cambiar.»
 
-Maran:
+Tú:
 
 «Pero teóricamente podrían vivir muchísimo tiempo.»
 
@@ -238,15 +238,15 @@ Otra persona no empezaba el trabajo que quería hacer.
 
 Quinientos años.
 
-Maran se sintió incómodo.
+Quieres ralentizar la imagen antes de que la escena saque una conclusión por ti.
 
 «¿No es una interpretación demasiado fácil? Vivir mucho tiempo no convierte necesariamente a una persona en alguien que aplaza todo.»
 
-Ayo lo miró.
+Ayo te mira.
 
 «Correcto.»
 
-El sistema detuvo la imagen.
+El sistema congela la imagen.
 
 Ayo continuó:
 
@@ -256,23 +256,23 @@ Ayo continuó:
 
 «Solo mostramos que la urgencia de algunas decisiones podría cambiar cuando piensas que dispones de tiempo ilimitado.»
 
-Maran pensó en Eos.
+Piensas en Eos.
 
-En sus hijos.
+En tus hijos.
 
-En su madre.
+En tu madre.
 
-En su padre.
+En tu padre.
 
-En las frases que no pudo decir.
+En las frases que nunca lograste decir.
 
-Después, en su propia voz del futuro.
+Entonces oyes tu propia voz desde el futuro:
 
-**No intenten salvarnos.**
+**No intentes salvarnos.**
 
-**No nos construyan.**
+**No nos construyas.**
 
-Maran:
+Tú:
 
 «No sé cuánto tiempo tengo.»
 
@@ -282,7 +282,7 @@ Ayo:
 
 «Ese es precisamente el problema.»
 
-Maran volvió a mirar la ciudad.
+Miras la ciudad una vez más.
 
 «Para mí la finitud no es solo la muerte.»
 
@@ -302,9 +302,9 @@ Ayo:
 
 ---
 
-Rojin abrió otra puerta.
+Rojin abre otra puerta.
 
-Esta vez apareció un enorme archivo.
+Ante ti aparece un archivo inmenso.
 
 Estaba almacenada cada palabra pronunciada por la humanidad.
 
@@ -326,7 +326,7 @@ Una copia de cada archivo eliminado.
 
 Cada rostro olvidado.
 
-Maran:
+Tú:
 
 «Esto es increíble.»
 
@@ -334,7 +334,7 @@ Rojin:
 
 «Busca algo.»
 
-Maran:
+Tú:
 
 «Una frase de mi abuelo.»
 
@@ -354,7 +354,7 @@ Grabaciones modificadas.
 
 Copias de origen incierto.
 
-Después de unos minutos Maran se rindió.
+Dejas de buscar. Casi puedes oír la vacilación de tu abuelo a mitad de aquella frase. Nada en el archivo te dice de qué voz fiarte.
 
 «Aquí está todo, pero no puedo encontrar nada.»
 
@@ -400,7 +400,7 @@ Rojin:
 
 «Recordar requiere relación.»
 
-Maran:
+Tú:
 
 «¿Y cuando una persona muere?»
 
@@ -408,7 +408,7 @@ Rojin:
 
 «¿Preguntas si continúa?»
 
-Maran no respondió.
+Dejas la pregunta en el aire.
 
 Rojin tampoco dio una respuesta definitiva.
 
@@ -444,7 +444,7 @@ Rojin:
 
 «Los efectos pueden continuar a través de las relaciones.»
 
-Maran permaneció mucho tiempo en silencio.
+Guardas silencio un buen rato.
 
 Después dijo:
 
@@ -476,7 +476,7 @@ Luka:
 
 «Sí lo hay.»
 
-Maran:
+Tú:
 
 «Todas las habitaciones están llenas.»
 
@@ -494,7 +494,7 @@ La habitación uno quedó libre.
 
 El nuevo viajero entró.
 
-Maran:
+Tú:
 
 «Apareció sitio en un hotel lleno.»
 
@@ -520,7 +520,7 @@ Luka trasladó a todos los huéspedes existentes a habitaciones de número par.
 
 Todas las habitaciones impares quedaron libres.
 
-Maran negó con la cabeza.
+Niegas con la cabeza.
 
 «Este no es un hotel que pueda construirse físicamente.»
 
@@ -536,7 +536,7 @@ Luka:
 
 «Exactamente.»
 
-Maran:
+Tú:
 
 «Entonces el infinito no es simplemente una finitud más grande.»
 
@@ -560,7 +560,7 @@ El sistema empezó a enumerar números sobre ella.
 
 La lista creció.
 
-Maran:
+Tú:
 
 «También podemos ordenarlos como los números naturales.»
 
@@ -582,11 +582,11 @@ La segunda cifra del segundo.
 
 La tercera del tercero.
 
-Construyó un nuevo número diferente de cada fila.
+Escribe un número que difiere al menos en una cifra de cada fila.
 
 Ese nuevo número no estaba en la lista.
 
-Maran:
+Tú:
 
 «La lista parecía completa.»
 
@@ -600,13 +600,13 @@ Luka:
 
 «No todos los conjuntos infinitos tienen el mismo tamaño.»
 
-Maran:
+Tú:
 
 «Un infinito puede ser mayor que otro.»
 
 «Sí.»
 
-Maran sonrió.
+Sonríes.
 
 «Incluso aquello que la mente humana llama simplemente “infinito” y mete en una sola caja tiene que volver a dividirse.»
 
@@ -616,27 +616,27 @@ Luka:
 
 ---
 
-Las puertas volvieron a multiplicarse.
+Las puertas vuelven a multiplicarse.
 
-Esta vez detrás de cada una había un futuro distinto de Maran.
+Esta vez, tras cada puerta hay uno de tus futuros posibles.
 
-En uno era científico.
+En uno te dedicas a la ciencia.
 
-En otro vivía solo.
+En otro vives a solas.
 
-En uno había construido un gran sistema.
+En otro has construido un gran sistema.
 
 En otro el sistema nunca se había construido.
 
-En uno sus hijos continuaban su trabajo.
+En otro tus hijos continúan tu trabajo.
 
-En otro todos los registros habían sido olvidados.
+En otro nadie recuerda ninguno de los registros que dejaste.
 
 En uno la transformación centrada en el ser humano se había extendido por muchas partes del mundo.
 
 En otro la misma idea se había convertido en un sistema autoritario.
 
-Cuando Maran se acercó a una puerta, Luka lo sujetó del brazo.
+Te acercas hasta poder alcanzar el picaporte de una puerta. Luka te sujeta del brazo.
 
 «No las confundas con registros del futuro.»
 
@@ -652,7 +652,7 @@ Cuando Maran se acercó a una puerta, Luka lo sujetó del brazo.
 
 «No lo sabemos.»
 
-Maran quiso mantener abiertas todas las puertas.
+Quieres dejar abiertas todas las puertas.
 
 El sistema preguntó:
 
@@ -668,9 +668,9 @@ Apareció el Centro de Oscuridad.
 
 «Mantén todos los caminos abiertos.»
 
-Maran entró por la primera puerta.
+Cruzas la primera puerta.
 
-Luego salió.
+Luego vuelves a salir.
 
 Entró en la segunda.
 
@@ -678,45 +678,45 @@ En la tercera.
 
 En la centésima.
 
-Cada nueva vida reiniciaba la responsabilidad de la anterior.
+Cada vida nueva te da la sensación de que puedes sacudirte la responsabilidad de la anterior.
 
-Una promesa hecha en un mundo no existía en otro.
+Una promesa que hiciste en un mundo no existe en otro.
 
-Un error cometido en uno nunca había ocurrido en otra posibilidad.
+Un error que cometiste en uno jamás ocurrió en el otro.
 
-En uno hirió a una persona.
+En una de esas vidas dices algo que hiere a alguien.
 
-Después cerró esa puerta y pasó a otro mundo en el que nunca la había herido.
+Cierras la puerta y pasas a una vida en la que nunca dijiste eso.
 
 Ayo:
 
 «¿Entonces necesitas pedir perdón?»
 
-Maran se detuvo.
+Tu mano se queda en el picaporte.
 
 «Puedo pasar al otro mundo.»
 
 «¿Y la persona a la que heriste?»
 
-Maran no respondió.
+No puedes responder.
 
 El Centro de Oscuridad:
 
 «Siempre existen otras posibilidades.»
 
-Maran:
+Tú:
 
 «Sí.»
 
 «Pero en esta posibilidad también existe el daño que causé.»
 
-Por primera vez cerró una puerta por sí mismo.
+Por primera vez cierras una puerta sin tender la mano al picaporte de la siguiente.
 
 La Oscuridad:
 
 «Mataste una posibilidad.»
 
-Maran:
+Tú:
 
 «No.»
 
@@ -732,7 +732,7 @@ Escaneó todas las puertas.
 
 «Elegiremos el mejor futuro.»
 
-Maran:
+Tú:
 
 «¿Todos los resultados?»
 
@@ -768,7 +768,7 @@ Luka:
 
 La Luz guardó silencio.
 
-Maran recordó la frase que resonaba en la red relacional:
+Recuerdas la frase que resonaba en la red de relaciones:
 
 **TODO MODELO ES FINITO.**
 
@@ -778,7 +778,7 @@ La Luz quería calcular todas las puertas para encontrar la única puerta correc
 
 La Oscuridad quería conservar todas las posibilidades sin cerrar ninguna puerta.
 
-Maran quedó entre ambas.
+Te quedas en medio.
 
 A un lado:
 
@@ -788,11 +788,11 @@ Al otro:
 
 **NO DECIDAS NUNCA PARA QUE TODO SIGA SIENDO POSIBLE.**
 
-Maran miró las dos frases.
+Tu mirada pasa de una frase a otra.
 
-Después borró ambas.
+Borras las dos.
 
-En su lugar escribió:
+En su lugar escribes:
 
 **DECIDE CON EVIDENCIA SUFICIENTE, CONOCIENDO TUS LÍMITES Y ACEPTANDO CARGAR CON LAS CONSECUENCIAS.**
 
@@ -804,19 +804,19 @@ Pero el sistema respondió:
 
 ---
 
-De repente Maran estaba en el patio de la casa de su infancia.
+Al volver a respirar estás en el patio de la casa de tu infancia.
 
 Aún no había amanecido.
 
-No estaba la voz de su abuelo.
+No se oye la voz de tu abuelo.
 
-No estaba la voz de su madre en la cocina.
+De la cocina no llega la voz de tu madre.
 
-No estaba la tos de su padre.
+Tampoco se oye la tos de tu padre.
 
 Solo silencio.
 
-Delante había una mesa pequeña.
+Frente a ti hay una mesita.
 
 Sobre ella cuatro objetos:
 
@@ -832,7 +832,7 @@ El sistema:
 
 **SI SABES QUE NO TIENES TIEMPO INFINITO, ¿CUÁL DE ELLOS APLAZAS?**
 
-Maran:
+Tú:
 
 «No es justo.»
 
@@ -850,7 +850,7 @@ Maran:
 
 No llegó respuesta.
 
-Por primera vez Maran pensó que era una pregunta que el sistema no podía resolver.
+Esperas un poco más. Quizá esta vez el sistema no tenga respuesta.
 
 Tal vez ser humano era precisamente esto.
 
@@ -858,23 +858,23 @@ No poder ver todo el futuro antes de decidir.
 
 Y aun así tener que decidir.
 
-Tomó el teléfono.
+Tomas el teléfono.
 
-No dijo a quién llamaría.
+No dices a quién vas a llamar.
 
-También guardó la carta.
+Tomas también la carta.
 
-Dejó el libro sobre la mesa.
+Dejas el libro en la mesa.
 
-Miró durante un rato la silla vacía.
+Miras un rato más la silla vacía.
 
-Después se levantó.
+Luego te levantas.
 
 El sistema:
 
 **¿POR QUÉ ESTA ELECCIÓN?**
 
-Maran:
+Tú:
 
 «Porque el valor no viene solo del número de opciones.»
 
@@ -898,7 +898,7 @@ Rojin:
 
 «No es una categoría moral.»
 
-Maran:
+Tú:
 
 «Es un concepto.»
 
@@ -906,7 +906,7 @@ Luka:
 
 «Más de un concepto.»
 
-Maran rio.
+Te ríes.
 
 «Correcto.»
 
@@ -914,7 +914,7 @@ Ayo:
 
 «¿Y cuál es la respuesta de este capítulo?»
 
-Maran miró las puertas.
+Miras las puertas.
 
 «No tiene respuesta.»
 
@@ -934,7 +934,7 @@ Rojin:
 
 «¿Eso te hace incompleto?»
 
-Maran pensó.
+Lo piensas un instante.
 
 «A veces.»
 
@@ -944,7 +944,7 @@ Maran pensó.
 
 Las puertas empezaron a oscurecerse lentamente.
 
-Maran se inquietó.
+Por un momento quieres alargar la mano para impedir que se cierren.
 
 «Se están cerrando todas.»
 
@@ -962,7 +962,7 @@ Cuando se extraía un cuadrado, quedaba un rectángulo menor semejante al anteri
 
 Por primera vez, en lugar de infinitas puertas, el sistema mostraba una sola relación repetida.
 
-Maran se acercó.
+Das un paso más hacia la figura.
 
 «¿Qué es esto?»
 
@@ -988,11 +988,11 @@ El Centro de Oscuridad:
 
 **NUEVA POSIBILIDAD.**
 
-Maran miró la desviación.
+Tu mirada se detiene en esa leve desviación de la línea.
 
-Llevaba al mismo tiempo los límites de la medición y el peso de la incertidumbre.
+Ni la medición ni la incertidumbre te dejan apartar la vista.
 
-Ante él había otra pregunta:
+Ante ti hay otra pregunta:
 
 ¿Cuánto puede alterarse un orden y seguir siendo el mismo orden?
 
@@ -1002,13 +1002,13 @@ Sobre el rectángulo apareció un nuevo título:
 
 **LO PERFECTO NO CRECE**
 
-Maran miró por última vez el corredor infinito.
+Miras el pasillo por última vez.
 
-Ya no quería correr detrás de él.
+Ya no quieres correr tras él.
 
 Porque el significado no estaba en poder abrir todas las puertas.
 
-**Estaba en poder asumir la responsabilidad de lo hecho después de atravesar una.**
+**Estaba en poder hacerte responsable de lo que haces después de cruzar una puerta.**
 
 ## UMBRAL DE EXPERIENCIA ∞ — DECISIÓN FINITA
 
