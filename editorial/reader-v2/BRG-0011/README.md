@@ -6,7 +6,7 @@ Durum: İnsan incelemesi bekleyen editoryal v2; yayımdaki metin veya çeviri ka
 - Tarihsel kaynak Git blobu: `f2d501f7c99cefb28b5790273bf7630d843441b8`.
 - [Bu çalışma için sabitlenen ana dal karşılaştırması](https://github.com/human-centered-computing/human-centered-universe/blob/ccd13ae18312daa50b39a0bab8e920dae27124f0/stories/bridges/BRG-0011/content/tr.md): `f2d501f7c99cefb28b5790273bf7630d843441b8`. Aynı özgün Türkçe blob.
 
-## Translation drafts (4/10, including Turkish)
+## Translation drafts (5/10, including Turkish)
 
 The Turkish draft is the source for this specific editorial revision (SHA-256 above). The versions below are machine-assisted proposals, not human-reviewed translations or the live story. They preserve the source's 75 blocks and require linguistic/semantic review before promotion. No modification of the canonical story, audio, observer choices, or deployed reader is implied.
 
@@ -16,3 +16,5 @@ The Turkish draft is the source for this specific editorial revision (SHA-256 ab
 | es | [es](es.md) | `386a765a467f23229af6a80cd6ce9d6f2dbc340571255fadc2d382cf0e0e6bb1` |
 
 Full French draft: [fr](fr.md), Git blob `776a21614e835a732b62092feccb9799c05ee39e`; same pinned Turkish source and 75 aligned blocks. Human linguistic review remains pending.
+
+Full German draft: [de](de.md), Git blob `52052f02d93c57fd31c0a93fd4141ffc9a5d4496`; same pinned Turkish source and 75 aligned blocks. Human linguistic review remains pending.
