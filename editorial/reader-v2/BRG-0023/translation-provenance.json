@@ -1,0 +1,60 @@
+{
+  "story_id": "BRG-0023",
+  "edition_variant": "reader-v3",
+  "locale_count": 10,
+  "source": {
+    "ref": "3412a6c44cd23b8d094066e597b39cf406bf95e4",
+    "git_blob": "74519d4b698b122b5dce91adf66fba811a99b71d",
+    "path": "tr.md",
+    "language": "tr"
+  },
+  "source_blocks": 5,
+  "scope": "Inactive editorial review drafts only. No merge, deployment, audio changes, or language-review claim.",
+  "translations": {
+    "en": {
+      "path": "en.md",
+      "git_blob": "74ab7146aafcc09a3493983c4daedab8681a26a2",
+      "human_reviewed": false
+    },
+    "de": {
+      "path": "de.md",
+      "git_blob": "d690551a5e2c33a8ced7dea485aabd2a8da44c57",
+      "human_reviewed": false
+    },
+    "es": {
+      "path": "es.md",
+      "git_blob": "e8aa67943504352043648599f20c2f98ac2c2d64",
+      "human_reviewed": false
+    },
+    "fr": {
+      "path": "fr.md",
+      "git_blob": "4792dbf080e0228ad2bf19762f026b5e5f440a9f",
+      "human_reviewed": false
+    },
+    "ru": {
+      "path": "ru.md",
+      "git_blob": "3a08c6a87399377f754b7051025df675653d626e",
+      "human_reviewed": false
+    },
+    "ar": {
+      "path": "ar.md",
+      "git_blob": "425f6793ad46ffa8f29e6c0357037b3d3772ada8",
+      "human_reviewed": false
+    },
+    "ku": {
+      "path": "ku.md",
+      "git_blob": "a82b3424409360a156eb544bb4e1a0decd309886",
+      "human_reviewed": false
+    },
+    "ja": {
+      "path": "ja.md",
+      "git_blob": "ab85e9f06341507e45444a1c895b18906bd459a0",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "path": "zh-CN.md",
+      "git_blob": "f305f216303973a81cec200701d2831a787a8dfc",
+      "human_reviewed": false
+    }
+  }
+}
