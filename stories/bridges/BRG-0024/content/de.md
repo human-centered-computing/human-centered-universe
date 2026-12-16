@@ -1,21 +1,15 @@
-# Das Treffen
+# Die Sitzung
 
-Bei Meetings verging die Zeit.
+Auf dem Weg zur Sitzung fiel mir auf, dass die Uhr auf dem Flur fünf Minuten nachging. Ob die Uhr drinnen richtig ging, prüfte ich nicht. Keine von beiden konnte uns sagen, wann wir aus diesem Raum kommen würden.
 
-Jeder kam herein und trug Arbeit. Jeder ging mit noch mehr Arbeit weg.
+Alle setzten sich mit einer Mappe hin. Anfangs dauerten die Sitzungen lange, weil jemand etwas zu sagen hatte. Später lernten wir, dass die Zeit auch ablaufen konnte, ohne dass jemand etwas sagte. Auch an diesem Tag würden wir mit mehr Arbeit hinausgehen, als wir an den Tisch gebracht hatten.
 
-Die ersten Treffen waren lang, weil die Leute etwas zu sagen hatten. Später wurden sie lang, weil die Menschen gelernt hatten, zu sprechen, ohne etwas zu sagen.
+Eines Tages schrieb ich die Lösung vor der Sitzung auf eine einzige Seite. Ich legte sie in die Mitte des Tisches. Jemand folgte der letzten Zeile mit dem Finger. Drei Minuten später war sie angenommen.
 
-Ich habe einmal vor einem Meeting eine Lösung vorbereitet. Die Annahme erfolgte innerhalb von drei Minuten.
+Als ich meine Mappe schloss, fragte jemand: »Und wann besprechen wir, wie wir damit umgehen?« Die Kalender wurden wieder aufgeklappt. Niemand bat um das Blatt vor mir.
 
-Dann bat jemand um ein weiteres Treffen, um zu besprechen, wie die akzeptierte Lösung besprochen werden sollte.
+In der dritten Sitzung fragte ich nach dem ursprünglichen Problem. Mein Gegenüber blätterte im Protokoll der vorigen Sitzung um. Ein anderer Stift hielt über dem Papier inne. Niemand erinnerte sich an die Frage.
 
-Beim dritten Treffen erinnerte sich niemand mehr an das ursprüngliche Problem.
+Das Protokoll war trotzdem makellos. Darin stand, wer gekommen war, wer gesprochen hatte, was beschlossen worden war und was beim nächsten Mal besprochen werden sollte. Für die ursprüngliche Frage gab es keine Zeile.
 
-Trotzdem waren die Minuten perfekt.
-
-Sie hielten fest, wer anwesend war, wer sprach, was beschlossen wurde und was später besprochen werden sollte.
-
-Ich begann zu vermuten, dass das Treffen kein Ort war, an dem Entscheidungen getroffen wurden.
-
-Es war ein Ort, an dem die Institution bewies, dass Entscheidungen getroffen wurden.
+Beim Hinausgehen sah ich die Fluruhr wieder. Wir konnten schriftlich belegen, dass wir einen Beschluss gefasst hatten. Warum wir ihn gebraucht hatten, konnten wir nicht mehr sagen.

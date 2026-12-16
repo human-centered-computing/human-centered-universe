@@ -1,21 +1,15 @@
 # Toplantı
 
-Toplantılar zamanın kaybolmaya gittiği yerlerdi.
+Toplantıya giderken koridordaki saatin beş dakika geri kaldığını fark ettim. İçerideki saatin doğru olup olmadığına bakmadım. Bu odadan ne zaman çıkacağımızı ikisi de söyleyemezdi.
 
-Herkes yanında iş getirirdi. Herkes daha fazla işle çıkardı.
+Herkes koltuğuna bir dosyayla oturdu. İlk zamanlar toplantılar uzardı, çünkü birinin söyleyeceği bir şey olurdu. Sonra hiç kimse bir şey söylemeden de sürenin dolabileceğini öğrendik. O gün de masaya getirdiğimiz işlerden fazlasını alıp çıkacaktık.
 
-İlk toplantılar uzundu çünkü insanların söyleyecek şeyleri vardı. Sonraları, insanlar hiçbir şey söylemeden konuşmayı öğrendikleri için uzadılar.
+Bir gün çözümü toplantıdan önce tek sayfaya yazdım. Sayfayı masanın ortasına bıraktım. Biri son satırı parmağıyla izledi. Üç dakika sonra kabul edilmişti.
 
-Bir gün toplantıdan önce bir çözüm hazırladım. Üç dakikada kabul edildi.
+Dosyayı kapatırken biri, “Peki bunu nasıl ele alacağımızı ne zaman konuşacağız?” diye sordu. Takvimler yeniden açıldı. Kimse önümdeki tek sayfayı istemedi.
 
-Sonra biri kabul edilen çözümün nasıl ele alınacağını konuşmak için başka bir toplantı istedi.
+Üçüncü toplantıda ilk sorunun ne olduğunu sordum. Karşımdaki kişi tutanağın önceki nüshasını çevirdi. Bir başkasının kalemi kâğıdın üzerinde durdu. Kimse soruyu hatırlamadı.
 
-Üçüncü toplantıda kimse ilk sorunu hatırlamıyordu.
+Yine de tutanak kusursuzdu. Kimlerin geldiği, kimin konuştuğu, neyin kararlaştırıldığı ve bir sonraki toplantıda neyin konuşulacağı yazıyordu. İlk soruya ayrılmış bir satır yoktu.
 
-Yine de tutanak kusursuzdu.
-
-Kimlerin katıldığını, kimin konuştuğunu, neye karar verildiğini ve daha sonra neyin konuşulacağını kaydediyordu.
-
-Toplantının kararların alındığı yer olmadığından şüphelenmeye başladım.
-
-Belki de kurumun karar alınıyormuş gibi olduğunu kanıtladığı yerdi.
+Çıkarken koridordaki saati yeniden gördüm. Bir karar aldığımızı yazılı olarak gösterebiliyorduk. O karara niçin ihtiyaç duyduğumuzu artık söyleyemiyorduk.
