@@ -67,11 +67,15 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(el("prompt").textContent,p);
   const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
   assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original,prior_story_context:"BRG-0007"});
-  assert.match(p,/only after the author explicitly confirms/i);
   assert.match(p,/interpretive editorial judgments, not measurements/);
-  assert.match(p,/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/);
+  assert.match(p,/314ed53d58c00c650049e2cf843158f79bb0c297/);
   assert.match(p,/falsifiable real-world test/);
-  for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
+  assert.match(p,/LOCAL PREVIEW — only this device: a loopback URL such as localhost or 127\.0\.0\.1 is not a publication/);
+  assert.match(p,/DRAFT PR: only open after the human author explicitly confirms/);
+  assert.match(p,/PUBLIC STORY:.*official host human-centered-computing\.github\.io/);
+  assert.match(p,/story ID, matching localized title and language, exact expected deployed build, and translation\/source revision/);
+  assert.match(p,/do not supply a guessed public story URL/);
+  for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/314ed53d58c00c650049e2cf843158f79bb0c297/home/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
   assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
