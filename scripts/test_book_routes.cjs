@@ -23,6 +23,17 @@ assert.equal(choice.searchParams.get('leaf'),'story');
 assert.equal(new URL(url('BRG-0002','tr',{hash:'#unknown',page:'bad'})).search,'?lang=tr');
 assert(!app.includes('vibration-book-frame'));
 assert(app.includes('state.mode==="read"&&!originIntro&&!bookCompanion'));
+const earlyBook=book.match(/<script>\s*([\s\S]*?)<\/script>/)[1];
+function legacyCreation(search){
+ const jumped=[];
+ vm.runInNewContext(earlyBook,{URLSearchParams,location:{search,replace:url=>jumped.push(url)}});
+ return jumped;
+}
+assert.deepEqual(legacyCreation('?leaf=create&lang=zh-CN&context=HUM-0011'),['./write-story.html?lang=zh-CN&story=HUM-0011']);
+assert.deepEqual(legacyCreation('?leaf=create&lang=wrong&context=../bad'),['./write-story.html?lang=en&story=BRG-0002']);
+assert.deepEqual(legacyCreation('?leaf=explore&lang=tr&context=BRG-0007'),[]);
+assert.match(book,/requestedIndex===8\)\{location.assign\(writerHref\(lang.value,toolContext\)\)/);
+assert(!book.includes("storyURL('BRG-0002','create')"));
 assert(app.includes('state.storyId===state.data.origin_node&&params.get("intro")==="1"'));
 assert(book.includes("searchParams.set('bookView','1')"));
 assert(book.includes('settings:9,story:10'));
