@@ -714,6 +714,17 @@
         "LIGHT": 31,
         "DARK": 34
       }
+    },
+    {
+      "observation_order": 65,
+      "id": "HUM-0012",
+      "title": "I Can Write Too",
+      "primary_center": "HUMAN",
+      "center_weights": {
+        "HUMAN": 46,
+        "LIGHT": 22,
+        "DARK": 32
+      }
     }
   ],
   "experimental_nodes": [

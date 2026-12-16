@@ -1,0 +1,40 @@
+{
+  "schema": "hcu-story-analysis",
+  "generation_mode": "story-lab-three-center",
+  "primary_center": "HUMAN",
+  "center_weights": {
+    "HUMAN": 46,
+    "LIGHT": 22,
+    "DARK": 32
+  },
+  "center_raw_scores": {
+    "HUMAN": 84,
+    "LIGHT": 40,
+    "DARK": 58
+  },
+  "classification": {
+    "method": "30-criterion HCU narrative analysis; largest-remainder normalization to 100 (interpretive editorial judgment, not an empirical measurement)",
+    "status": "ai-generated-draft",
+    "note": "Interpretive editorial judgment derived from the approved Turkish story text, not a measurement.",
+    "criterion_scores": {
+      "HUMAN": [9, 10, 7, 8, 6, 8, 8, 10, 9, 9],
+      "LIGHT": [4, 6, 6, 2, 4, 3, 2, 4, 4, 5],
+      "DARK": [7, 9, 8, 7, 4, 5, 8, 3, 3, 4]
+    },
+    "criterion_order_reference": "universe/CLASSIFICATION.md",
+    "rationale": {
+      "HUMAN": "Lived agency, choosing to rise at 04:17, reclaiming voice and dignity, emotional resonance, and taking responsibility for one's own words.",
+      "DARK": "The open threshold of 04:17, stepping past entrenched self-doubt, embracing imperfection and unrealized expressive possibilities.",
+      "LIGHT": "Epistemic clarity distinguishing an inner threshold from an external physical voice, and separating human lived experience from AI tool assistance."
+    }
+  },
+  "coverage_audit": {
+    "coverage_complete": false,
+    "unmapped_elements": [
+      "Interpretive percentages reflect editorial judgment of the approved text and are not objective measurements.",
+      "Long-term effects of AI writing assistance on an author's independent voice remain an open question outside the story.",
+      "Institutional attribution and disclosure norms are not formalized inside this personal narrative."
+    ],
+    "review_note": "Human editorial and classification review pending."
+  }
+}

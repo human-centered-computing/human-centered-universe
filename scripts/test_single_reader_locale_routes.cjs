@@ -28,7 +28,7 @@ for(const l of expected) assert(data[l].pages.flat().length>4,l);
 const app=read('site/assets/app.js');
 const src=app.slice(app.indexOf('const bookAnchors='),app.indexOf('function setStory'));
 const pathFor=vm.runInNewContext(src+'\nreadingBookUrl',{URL,location:{href:'https://example.invalid/hcu/?mode=read'}});
-assert.equal(registry.stories.length,72);
+assert.equal(registry.stories.length,73);
 for (const story of registry.stories) {
  for (const locale of expected) {
   const url=new URL(pathFor(story.id,locale));

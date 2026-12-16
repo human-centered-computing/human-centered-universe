@@ -117,6 +117,10 @@ graph TD
   HUM_0005 -- "40%" --> HUMAN
   HUM_0005 -- "32%" --> LIGHT
   HUM_0005 -- "28%" --> DARK
+  HUM_0006["HUM-0006 · Cognitive Extension: How Do We Know This?"]
+  HUM_0006 -- "42%" --> HUMAN
+  HUM_0006 -- "38%" --> LIGHT
+  HUM_0006 -- "20%" --> DARK
   WRK_0001["WRK-0001 · Threshold"]
   WRK_0001 -- "40%" --> HUMAN
   WRK_0001 -- "35%" --> LIGHT
@@ -237,6 +241,30 @@ graph TD
   WRK_0030 -- "34%" --> HUMAN
   WRK_0030 -- "33%" --> LIGHT
   WRK_0030 -- "33%" --> DARK
+  HUM_0007["HUM-0007 · Learning to Remain Human"]
+  HUM_0007 -- "55%" --> HUMAN
+  HUM_0007 -- "25%" --> LIGHT
+  HUM_0007 -- "20%" --> DARK
+  HUM_0008["HUM-0008 · On Üçüncü Çentik"]
+  HUM_0008 -- "40%" --> HUMAN
+  HUM_0008 -- "35%" --> LIGHT
+  HUM_0008 -- "25%" --> DARK
+  HUM_0009["HUM-0009 · Alkış Sustuktan Sonra"]
+  HUM_0009 -- "35%" --> HUMAN
+  HUM_0009 -- "33%" --> LIGHT
+  HUM_0009 -- "32%" --> DARK
+  HUM_0010["HUM-0010 · İnsan Merkezli Kuantum — Henüz Olmamış Bir Hatıra"]
+  HUM_0010 -- "35%" --> HUMAN
+  HUM_0010 -- "34%" --> LIGHT
+  HUM_0010 -- "31%" --> DARK
+  HUM_0011["HUM-0011 · Human-Centered Collective Intelligence — Are We Still Human?"]
+  HUM_0011 -- "35%" --> HUMAN
+  HUM_0011 -- "31%" --> LIGHT
+  HUM_0011 -- "34%" --> DARK
+  HUM_0012["HUM-0012 · I Can Write Too"]
+  HUM_0012 -- "46%" --> HUMAN
+  HUM_0012 -- "22%" --> LIGHT
+  HUM_0012 -- "32%" --> DARK
   BRG_0022["BRG-0022 · The Chair"]
   BRG_0022 -- "45%" --> HUMAN
   BRG_0022 -- "30%" --> LIGHT
@@ -378,6 +406,10 @@ graph TD
   HUM_0005 -. "theme" .-> BRG_0017
   HUM_0005 -. "theme" .-> COM_0005
   HUM_0005 -. "parallel" .-> HUM_0002
+  HUM_0006 -. "theme" .-> HUM_0005
+  HUM_0006 -. "theme" .-> BRG_0013
+  HUM_0006 -. "theme" .-> BRG_0017
+  HUM_0006 -. "echo" .-> BRG_0002
   WRK_0001 -. "echo" .-> WRK_0027
   WRK_0005 -. "echo" .-> WRK_0013
   WRK_0006 -. "contrast" .-> WRK_0017
@@ -399,6 +431,28 @@ graph TD
   WRK_0029 -. "echo" .-> WRK_0008
   WRK_0030 -. "contrast" .-> WRK_0018
   WRK_0030 -. "echo" .-> BRG_0019
+  HUM_0007 -. "future" .-> HUM_0006
+  HUM_0007 -. "transformation" .-> HUM_0004
+  HUM_0007 -. "theme" .-> BRG_0015
+  HUM_0007 -. "theme" .-> BRG_0017
+  HUM_0008 -. "quantum_echo" .-> BRG_0002
+  HUM_0008 -. "future" .-> HUM_0007
+  HUM_0008 -. "transformation" .-> HUM_0004
+  HUM_0009 -. "transformation" .-> BRG_0002
+  HUM_0009 -. "echo" .-> HUM_0008
+  HUM_0009 -. "theme" .-> HUM_0007
+  HUM_0010 -. "transformation" .-> HUM_0009
+  HUM_0010 -. "theme" .-> HUM_0006
+  HUM_0010 -. "echo" .-> HUM_0007
+  HUM_0010 -. "quantum_echo" .-> BRG_0002
+  HUM_0011 -. "transformation" .-> HUM_0010
+  HUM_0011 -. "theme" .-> HUM_0006
+  HUM_0011 -. "contrast" .-> BRG_0009
+  HUM_0011 -. "echo" .-> COM_0005
+  HUM_0011 -. "quantum_echo" .-> BRG_0002
+  HUM_0012 -. "quantum_echo" .-> BRG_0002
+  HUM_0012 -. "echo" .-> BRG_0004
+  HUM_0012 -. "theme" .-> HUM_0009
   BRG_0022 -. "future" .-> WRK_0001
   BRG_0023 -. "future" .-> WRK_0001
   BRG_0024 -. "future" .-> WRK_0001

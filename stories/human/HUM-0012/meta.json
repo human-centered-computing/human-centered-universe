@@ -1,0 +1,199 @@
+{
+  "id": "HUM-0012",
+  "title": "I Can Write Too",
+  "original_title": "Ben de yazabilirim",
+  "status": "canon",
+  "core": "WORK",
+  "source_language": "tr",
+  "translation_working_source_language": "tr",
+  "translation_policy": "source_only_until_reviewed",
+  "culture": [
+    "everyday Turkish personal reflection",
+    "human-AI creative companionship",
+    "late-night solitude and self-expression"
+  ],
+  "belief_context": [
+    "personal agency and creative dignity without a required metaphysical claim",
+    "inner calling experienced as a subjective threshold rather than a physical proof",
+    "human-centered use of artificial intelligence as an expressive companion, not a substitute for lived experience"
+  ],
+  "summary": "After years of carrying vivid thoughts and feelings without knowing how to put them into words, you wake at 04:17 to a quiet inner call from the dark. Choosing to rise and write with the new expressive possibilities of the AI era, you reclaim your own voice as tears wet the first lines.",
+  "translations": {
+    "tr": {
+      "status": "reviewed",
+      "human_reviewed": true,
+      "source_language": "tr",
+      "method": "Author-approved Turkish story deepened collaboratively from the human author's original Turkish source",
+      "revision": 1
+    },
+    "en": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr",
+      "method": "AI translation of the author-approved Turkish story; human review pending",
+      "revision": 1
+    }
+  },
+  "editorial_status": {
+    "human_review_pending": true,
+    "note": "Turkish story text, public attribution (Murat DELEN / @muratdelen), license (CC-BY-SA-4.0), and draft PR submission confirmed by the human author; English translation review and merge/publication review remain pending."
+  },
+  "authors": [
+    {
+      "name": "Murat DELEN",
+      "github": "muratdelen",
+      "roles": [
+        "original-author"
+      ]
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Antigravity (AI assistant)",
+      "roles": [
+        "ai-assisted-story-revision",
+        "ai-translation",
+        "ai-generated-cover-motif"
+      ]
+    }
+  ],
+  "license": "CC-BY-SA-4.0",
+  "links": [
+    {
+      "target": "BRG-0002",
+      "type": "quantum_echo",
+      "note": "Inherited prior story context: First Vibration opens the relational field in which personal voice and meaning emerge."
+    },
+    {
+      "target": "BRG-0004",
+      "type": "echo",
+      "note": "The 04:17 awakening and the Call from the Dark echo BRG-0004 as a personal threshold of possibility rather than a physical claim."
+    },
+    {
+      "target": "HUM-0009",
+      "type": "theme",
+      "note": "Preserving authentic human authorship and lived voice alongside AI assistance."
+    }
+  ],
+  "localized": {
+    "tr": {
+      "title": "Ben de yazabilirim",
+      "summary": "Yıllarca içinde biriken düşünceleri ve hisleri kelimelere dökemedikten sonra saat 04:17’de Karanlığın İçinden Gelen Çağrı ile uyanırsın. Yapay zekâ çağının açtığı yeni eşikte kalkıp yazmayı seçtiğinde, gözyaşlarıyla sulanan ilk satırlarla kendi sesini geri kazanırsın.",
+      "link_notes": {
+        "BRG-0002": "Önceki hikâye bağlamı: İlk Titreşim, kişisel sesin ve anlamın doğduğu ilişkisel alanı açar.",
+        "BRG-0004": "04:17 uyanışı ve Karanlığın İçinden Gelen Çağrı, fiziksel bir iddia olmadan kişisel bir ihtimal eşiği olarak BRG-0004 ile yankılanır.",
+        "HUM-0009": "Yapay zekâ desteğinin yanında gerçek insan yazarlığını ve yaşanan sesi korumak."
+      }
+    },
+    "en": {
+      "title": "I Can Write Too",
+      "summary": "After years of carrying vivid thoughts and feelings without knowing how to put them into words, you wake at 04:17 to a quiet inner call from the dark. Choosing to rise and write with the new expressive possibilities of the AI era, you reclaim your own voice as tears wet the first lines.",
+      "link_notes": {
+        "BRG-0002": "Inherited prior story context: First Vibration opens the relational field in which personal voice and meaning emerge.",
+        "BRG-0004": "The 04:17 awakening and the Call from the Dark echo BRG-0004 as a personal threshold of possibility rather than a physical claim.",
+        "HUM-0009": "Preserving authentic human authorship and lived voice alongside AI assistance."
+      }
+    }
+  },
+  "primary_center": "HUMAN",
+  "center_weights": {
+    "HUMAN": 46,
+    "LIGHT": 22,
+    "DARK": 32
+  },
+  "observer_choices": [
+    {
+      "key": "own_the_voice",
+      "label": "Keep the lived voice human: use AI only as a quiet companion, never as a substitute for your own words.",
+      "labels": {
+        "en": "Keep the lived voice human: use AI only as a quiet companion, never as a substitute for your own words.",
+        "tr": "Yaşanan sesi insanda tut: yapay zekâyı kendi sözlerinin yerine koymadan yalnızca sakin bir eşlikçi olarak kullan."
+      },
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 3,
+        "DARK": 3
+      },
+      "branch": {
+        "target": "HUM-0009",
+        "heading": {
+          "en": "Explore a connected question",
+          "tr": "Bağlantılı soruyu keşfet"
+        },
+        "outcome": {
+          "en": "Authorship stays grounded in the person who lived the moment and takes responsibility for the words.",
+          "tr": "Yazarlık, o anı yaşayan ve sözünün sorumluluğunu üstlenen insanda kalır."
+        },
+        "cta": {
+          "en": "Open the connected story",
+          "tr": "Bağlantılı hikâyeyi aç"
+        }
+      }
+    },
+    {
+      "key": "follow_0417_call",
+      "label": "Step through the 04:17 threshold and explore what other silenced voices might awaken.",
+      "labels": {
+        "en": "Step through the 04:17 threshold and explore what other silenced voices might awaken.",
+        "tr": "04:17 eşiğinden geç ve başka hangi suskun seslerin uyanabileceğini keşfet."
+      },
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 2,
+        "DARK": 10
+      },
+      "branch": {
+        "target": "BRG-0004",
+        "heading": {
+          "en": "Explore a connected question",
+          "tr": "Bağlantılı soruyu keşfet"
+        },
+        "outcome": {
+          "en": "The call from the dark opens new expressive possibilities without forcing a single destination.",
+          "tr": "Karanlığın içinden gelen çağrı, tek bir yön dayatmadan yeni ifade olasılıkları açar."
+        },
+        "cta": {
+          "en": "Open the connected story",
+          "tr": "Bağlantılı hikâyeyi aç"
+        }
+      }
+    },
+    {
+      "key": "trace_the_boundary",
+      "label": "Clarify where human experience ends and tool assistance begins so attribution stays honest.",
+      "labels": {
+        "en": "Clarify where human experience ends and tool assistance begins so attribution stays honest.",
+        "tr": "Atfın dürüst kalması için insan deneyiminin nerede bittiğini ve araç desteğinin nerede başladığını netleştir."
+      },
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      },
+      "branch": {
+        "target": "BRG-0002",
+        "heading": {
+          "en": "Explore a connected question",
+          "tr": "Bağlantılı soruyu keşfet"
+        },
+        "outcome": {
+          "en": "Clarity protects both the author's dignity and the reader's trust.",
+          "tr": "Açıklık hem yazarın onurunu hem okurun güvenini korur."
+        },
+        "cta": {
+          "en": "Open the connected story",
+          "tr": "Bağlantılı hikâyeyi aç"
+        }
+      }
+    }
+  ],
+  "reality_weaving": {
+    "mode": "woven",
+    "reality_roots": [
+      "Many people carry vivid memories, feelings, and ideas yet face real barriers when translating inner experience into written prose.",
+      "Modern AI writing tools can lower mechanical and structural barriers to drafting, while lived experience, moral responsibility, and emotional truth remain strictly human."
+    ],
+    "imaginative_transformation": "The 04:17 awakening and the Call from the Dark frame a deeply personal moment of overcoming self-doubt as a quiet literary threshold connected to the wider Human-Centered Universe.",
+    "emergent_question": "When AI helps a silenced person cross the threshold into writing, how do we protect their authentic agency and voice without mistaking the tool for the author?"
+  }
+}

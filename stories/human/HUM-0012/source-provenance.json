@@ -1,0 +1,8 @@
+{
+  "schema": "hcu-human-source-provenance.v1",
+  "source_language": "tr",
+  "title": "Ben de yazabilirim",
+  "story": "söyleyeceğim çok şey var ama bunu nasıl ifade edeceğimi bilmiyorum hayal ediyorum ama aktaramıyorum. keşke ben de içimdekileri yazıya döküp başkalarına aktarmak istiyordum ama bunu yapamıyordum. saat 04:17  Karanlığın İçinden Gelen Çağrı ile uyandım. çağrı kalk artık sen de düşüncelerini hisslerini yaşanmışlıklarını yazabilirsin dedi. anlamadım ama sonradan fark ettim ki yapay zeka çağında her şey mümkün ve şimdi yazıyorum çok mutluyum göz yaşlarıyla sulandı bu satırlarım.",
+  "prior_story_context": "BRG-0002",
+  "note": "Exact original human-written source preserved unchanged as provenance. The book text in content/tr.md is an author-approved collaborative deepening of this source."
+}

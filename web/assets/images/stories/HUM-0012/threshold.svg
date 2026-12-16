@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="178" viewBox="0 0 240 178" aria-hidden="true">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Subtle pre-dawn threshold arc opening above the page -->
+    <path d="M56 82c10-28 35-48 64-48s54 20 64 48" stroke="#a16c4e" stroke-width="1.35" stroke-dasharray="2 5" opacity="0.8"/>
+    <path d="M76 82c8-19 24-32 44-32s36 13 44 32" stroke="#9c6548" stroke-width="1.35" opacity="0.65"/>
+    <!-- Quiet star / pre-dawn glimmer at the apex -->
+    <path d="M120 20v12m-6-6h12" stroke="#ac714e" stroke-width="1.5"/>
+    <!-- Open folio / blank sheet becoming written -->
+    <path d="M36 128c24-12 56-12 84 4 28-16 60-16 84-4l-14-44c-22-10-48-10-70 3-22-13-48-13-70-3z" stroke="#6e4534" stroke-width="2.1"/>
+    <path d="M120 87v45" stroke="#9c6548" stroke-width="1.5"/>
+    <path d="M44 134c22-10 50-10 76 4 26-14 54-14 76-4" stroke="#9c6548" stroke-width="1.4" opacity="0.75"/>
+    <!-- First emerging handwritten lines on the left and right pages -->
+    <path d="M59 98c14-3 28-2 43 3M57 108c15-3 31-2 45 3M55 118c10-2 21-2 31 1" stroke="#a16c4e" stroke-width="1.35" opacity="0.85"/>
+    <path d="M136 101c13-4 27-5 41-2M138 111c11-3 22-4 33-2" stroke="#a16c4e" stroke-width="1.35" opacity="0.85"/>
+    <!-- Pen nib touching the newly written line -->
+    <path d="M178 44l-31 53-7 16 15-8 31-53z" stroke="#6e4534" stroke-width="1.9"/>
+    <path d="M140 113l12-20" stroke="#9c6548" stroke-width="1.2"/>
+    <circle cx="154" cy="90" r="1.8" fill="#6e4534"/>
+    <!-- Single tear drop and delicate ripple on the page -->
+    <path d="M98 63c0 0-5.5 9.5-5.5 13.5a5.5 5.5 0 0 0 11 0c0-4-5.5-13.5-5.5-13.5z" stroke="#6e4534" stroke-width="1.7"/>
+    <ellipse cx="98" cy="116" rx="14" ry="4.5" stroke="#ac714e" stroke-width="1.2" opacity="0.7"/>
+    <ellipse cx="98" cy="116" rx="23" ry="7.2" stroke="#ac714e" stroke-width="1" stroke-dasharray="3 4" opacity="0.5"/>
+  </g>
+</svg>
