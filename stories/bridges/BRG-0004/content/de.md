@@ -130,7 +130,7 @@ Der Abstand zwischen ihnen war fast gleich.
 
 Kenji runzelte die Stirn.
 
-„Es hat keine Quelle.“
+„Ich kann die Quelle nicht finden.“
 
 „Wie meinst du das?“, fragte Elena.
 
@@ -464,9 +464,9 @@ Aroha sah in die Dunkelheit.
 
 „Im Traum gab es keine Zahl. Aber als ich aufwachte, wusste ich sie.“
 
-Kenji schaltete sein Aufnahmegerät ein.
+Kenji schaltete sein Aufnahmegerät ein. Kawa trat an den Tisch und trocknete sich die nasse Handfläche an einem Tuch ab. Auf seiner Uhr, sagte er, sei es schon lange nach vier Uhr zwanzig. In diesem Augenblick wusste niemand, welche Uhr richtig ging.
 
-Um 04:17 waren drei Impulse aufgezeichnet worden.
+Nach der Uhr des Geräts waren um 04:17 drei Impulse aufgezeichnet worden.
 
 In gleichen Abständen.
 
@@ -522,9 +522,7 @@ Kenji löschte die drei Impulse nicht.
 
 Er legte sie auch nicht in einen Ordner „Messfehler“.
 
-Er änderte den Dateinamen nur in:
-
-**0417**
+Er gab der Datei den Namen **0417**. Darunter schrieb er zwei Zeilen. Die Uhrzeit, die das Gerät anzeigte. Die Erschütterung, die man im Hof gespürt haben sollte. Die erste Angabe stammte aus der Datei, die zweite von Amara. Dass sie nebeneinanderstanden, hieß noch lange nicht, dass sie ein und dasselbe waren.
 
 Lucía begann, anonyme Traumaufzeichnungen aus verschiedenen Regionen der Welt zu sammeln.
 
@@ -672,7 +670,7 @@ Aus der Dunkelheit stieg eine letzte Frage auf:
 
 Maran wachte auf.
 
-Diesmal sah er nicht auf die Uhr.
+Diesmal sah er nicht auf die Uhr. Er ging hinaus in den Hof. Der Stein, den Kawa unter ein Tischbein geklemmt hatte, hatte sich wieder gelockert. Maran bückte sich und schob ihn zurück an seinen Platz. Kawa trat aus der Tür und stellte ein Glas auf den Tisch. Diesmal wackelte der Tisch nicht.
 
 ---
 

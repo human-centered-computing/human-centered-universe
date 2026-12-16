@@ -130,7 +130,7 @@ Les intervalles entre elles étaient presque égaux.
 
 Kenji fronça les sourcils.
 
-« Elle n’a pas de source. »
+« Je n’arrive pas à en trouver la source. »
 
 « Comment ça ? », demanda Elena.
 
@@ -464,9 +464,9 @@ Aroha regarda l’obscurité.
 
 « Il n’y avait aucun nombre dans le rêve. Mais au réveil, je le savais. »
 
-Kenji alluma son appareil d’enregistrement.
+Kenji alluma son appareil d’enregistrement. Kawa s’approcha de la table et s’essuya la paume mouillée avec un linge. À sa montre, dit-il, il était quatre heures vingt passées depuis un bon moment. Sur le moment, personne ne savait laquelle des deux horloges donnait l’heure juste.
 
-À 04:17, trois impulsions avaient été enregistrées.
+D’après l’horloge de l’appareil lui-même, trois impulsions avaient été enregistrées à 04:17.
 
 À intervalles égaux.
 
@@ -522,9 +522,7 @@ Kenji n’effaça pas les trois impulsions.
 
 Il ne les plaça pas non plus dans un dossier « erreur de mesure ».
 
-Il changea simplement le nom du fichier en :
-
-**0417**
+Il nomma le fichier **0417**. En dessous, il inscrivit deux lignes. L’heure qu’affichait l’appareil. La vibration qu’on disait avoir ressentie dans la cour. Pour la première, il s’était fié au fichier, pour la seconde, au récit d’Amara. Ce n’était pas parce qu’elles figuraient côte à côte qu’elles désignaient une seule et même chose.
 
 Lucía commença à recueillir des récits de rêves anonymes provenant de différentes régions du monde.
 
@@ -672,7 +670,7 @@ Une dernière question monta de l’obscurité :
 
 Maran se réveilla.
 
-Cette fois, il ne regarda pas l’heure.
+Cette fois, il ne regarda pas l’heure. Il sortit dans la cour. La pierre que Kawa avait glissée sous la table pour la caler avait encore bougé. Maran se pencha et la repoussa à sa place. Kawa franchit le seuil et posa un verre sur la table. Cette fois, la table ne vacilla pas.
 
 ---
 

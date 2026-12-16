@@ -130,7 +130,7 @@ Había casi la misma distancia entre ellos.
 
 Kenji frunció el ceño.
 
-«No tiene fuente.»
+«No encuentro el origen.»
 
 «¿Qué quieres decir?», preguntó Elena.
 
@@ -464,9 +464,9 @@ Aroha miró hacia la oscuridad.
 
 «En el sueño no había ningún número. Pero al despertar lo sabía.»
 
-Kenji encendió el dispositivo de grabación.
+Kenji encendió el dispositivo de grabación. Kawa se acercó a la mesa y se secó la palma mojada con un paño. Dijo que en su reloj ya hacía rato que habían pasado las cuatro y veinte. En aquel momento nadie sabía cuál de los dos relojes daba la hora exacta.
 
-A las 04:17 se habían registrado tres pulsos.
+Según el reloj del propio dispositivo, se habían registrado tres pulsos a las 04:17.
 
 Con los mismos intervalos.
 
@@ -522,9 +522,7 @@ Kenji no borró los tres pulsos.
 
 Tampoco los colocó en una carpeta llamada «error de medición».
 
-Solo cambió el nombre del archivo a:
-
-**0417**
+Llamó al archivo **0417**. Debajo anotó dos líneas. La hora que marcaba el dispositivo. La vibración que, según decían, se había sentido en el patio. Para la primera se había guiado por el archivo, para la segunda, por lo que le contó Amara. Que figuraran una junto a la otra no quería decir que fueran lo mismo.
 
 Lucía comenzó a reunir registros anónimos de sueños de distintas regiones del mundo.
 
@@ -672,7 +670,7 @@ Desde la oscuridad surgió una última pregunta:
 
 Maran despertó.
 
-Esta vez no miró el reloj.
+Esta vez no miró el reloj. Salió al patio. La piedra que Kawa había encajado bajo la mesa se había vuelto a soltar. Maran se agachó y la empujó hasta dejarla en su sitio. Kawa salió por la puerta y puso un vaso sobre la mesa. Esta vez la mesa no se tambaleó.
 
 ---
 
