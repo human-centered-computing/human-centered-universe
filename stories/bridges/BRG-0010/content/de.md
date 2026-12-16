@@ -1,16 +1,16 @@
 # Was vollkommen ist, wächst nicht
 
-Vor Maran erschienen zwei Formen.
+Steinstaub sitzt in den Linien deiner Handfläche. Noch bevor du die Hand abwischen kannst, erheben sich vor dir zwei Formen. Die anderen hier kennen dich als Maran. Hier geht es zuerst darum, wohin du den Fuß setzt. Dein Name kommt später.
 
 Die eine war ein Kreis.
 
 Die andere ein Viereck.
 
-Er wusste nicht, woher sie kamen.
+Du weißt nicht, woher sie kommen.
 
-Sie wirkten auch nicht wie die Fortsetzung eines anderen Beobachtungsfeldes.
+Sie setzen keine der aufeinanderfolgenden Szenen fort.
 
-Es war, als würden einige Fragen, die in anderen Beobachtungsfeldern aufgetaucht waren, ihm hier in anderer Form erneut begegnen.
+Es ist, als begegneten dir hier die Fragen aus anderen Beobachtungsfeldern in neuer Gestalt.
 
 Der Kreis weitete sich.
 
@@ -30,7 +30,7 @@ Ringsum entstand eine Anordnung, die an zwölf T-förmige Pfeiler erinnerte.
 
 Im Zentrum erhoben sich zwei größere Steine als die übrigen.
 
-Maran sah sich um.
+Du drehst dich gerade so langsam, dass du die Steine zählen kannst.
 
 „Göbekli Tepe.“
 
@@ -48,7 +48,7 @@ Luka betrachtete den Kreis.
 
 „Zwölf.“
 
-Maran blickte zum Himmel.
+Du hebst den Kopf. Nichts am Himmel verrät dir, in welcher Zeit du bist.
 
 „Zwölf Monate?“
 
@@ -56,7 +56,7 @@ Elena sofort:
 
 „Stopp.“
 
-Maran lachte.
+Du lachst.
 
 „Ich habe die Frage noch nicht einmal beendet.“
 
@@ -74,7 +74,7 @@ Elenas Gestalt erschien zwischen den Steinen.
 
 „Dann trenne die Möglichkeiten voneinander.“
 
-Maran:
+Du:
 
 „Also sind zwölf vorerst einfach zwölf.“
 
@@ -96,7 +96,7 @@ Wände gaben Richtung.
 
 Ein Bereich trennte sich von einem anderen.
 
-Maran:
+Du:
 
 „Karahantepe.“
 
@@ -120,7 +120,7 @@ Luka:
 
 „Das macht es auch leichter messbar.“
 
-Maran betrachtete die beiden Strukturen.
+Dein Blick wandert zwischen den beiden Bauwerken hin und her.
 
 Kreis.
 
@@ -140,7 +140,7 @@ Das System:
 
 „Nach welchem Maßstab meinst du entwickelt?“
 
-Maran lächelte.
+Du lächelst.
 
 „Flächennutzung?“
 
@@ -160,7 +160,7 @@ Das System änderte die Frage:
 
 **WELCHES IST VOLLKOMMENER?**
 
-Maran:
+Diesmal du:
 
 „Das ist noch schlimmer.“
 
@@ -238,7 +238,7 @@ Luka nickte.
 
 „Vieles davon ist notwendig.“
 
-Maran:
+Du:
 
 „Ja.“
 
@@ -246,7 +246,7 @@ Das Licht:
 
 „Wo liegt dann das Problem?“
 
-Maran wusste es noch nicht.
+Du schaust die schnurgeraden Straßen entlang. Was sie erleichtern, liegt auf der Hand. Wofür sie keinen Platz lassen, kannst du noch nicht benennen.
 
 ---
 
@@ -320,7 +320,7 @@ und
 
 **VIERECK**
 
-Maran trat zwischen sie.
+Du stehst zwischen den beiden Modellen.
 
 Das Licht:
 
@@ -348,7 +348,7 @@ Elena:
 
 „Macht die Steine nicht zu Zeugen eurer Philosophie.“
 
-Maran mochte diesen Satz.
+Dieser Satz bleibt dir im Gedächtnis.
 
 „Dürfen wir sie dann gar nicht verwenden?“
 
@@ -362,7 +362,7 @@ Maran mochte diesen Satz.
 
 „Aber ohne zu behaupten, dass neolithische Menschen sicher dieselbe Bedeutung darin sahen, die du ihnen heute gibst.“
 
-Maran:
+Du:
 
 „Also wieder eine Tür.“
 
@@ -380,17 +380,17 @@ Die Steine ringsum.
 
 Zwei große T-förmige Pfeiler im Zentrum.
 
-Maran trat in die Mitte des Kreises.
+Du trittst in die Mitte des Kreises. Hier ist der Stein unter deinem Fuß kälter.
 
-Alle umgebenden Steine schienen ihm zugewandt.
+Die Steine ringsum scheinen dir zugewandt.
 
-Dann entfernte das System das Zentrum.
+Dann entfernt das System die beiden mittleren Steine aus dem Modell.
 
 Die beiden großen Steine verschwanden.
 
 Der Kreis blieb bestehen.
 
-Doch Maran spürte ein Fehlen.
+Trotzdem spürst du, dass etwas fehlt.
 
 Das System fragte:
 
@@ -408,7 +408,7 @@ Rojin:
 
 „Die Beziehung der Teile am Rand zueinander.“
 
-Maran:
+Du:
 
 „Und die Beziehung, die ein Zentrum möglich macht, selbst wenn es nicht sichtbar ist.“
 
@@ -416,7 +416,7 @@ Das System:
 
 **IST DAS ZENTRUM EIN OBJEKT?**
 
-Maran erinnerte sich an einen Satz in seinem Kopf:
+Dir kommt ein Satz in den Sinn:
 
 **DER MENSCH IST NICHT DAS ZENTRUM.**
 
@@ -432,15 +432,15 @@ Maran erinnerte sich an einen Satz in seinem Kopf:
 
 Das Karahantepe-Modell erschien.
 
-Diesmal betrat Maran den viereckigen Raum.
+Diesmal betrittst du den viereckigen Bau.
 
-Er stellte sich in eine Ecke.
+Du stellst dich in eine Ecke.
 
-Er konnte die gegenüberliegende Ecke sehen.
+Du kannst die gegenüberliegende Ecke sehen.
 
-Die Wände sagten ihm, wo er war.
+An den Wänden erkennst du, wo du stehst.
 
-Er stellte sich in die Mitte des Vierecks.
+Du gehst in die Mitte des Vierecks.
 
 Das System:
 
@@ -458,7 +458,7 @@ Ayo:
 
 „Die Unterscheidung zwischen innen und außen.“
 
-Maran:
+Du:
 
 „Und sagen zu können, wo etwas beginnt und wo es endet.“
 
@@ -466,7 +466,7 @@ Das System:
 
 **IST EINE GRENZE SCHLECHT?**
 
-Bevor die Dunkelheit antworten konnte, sagte Maran:
+Du antwortest vor der Dunkelheit:
 
 „Nein.“
 
@@ -480,7 +480,7 @@ Luka:
 
 „Es hängt vom Kontext ab.“
 
-Maran:
+Du:
 
 „Eine Hauswand kann schützen.“
 
@@ -522,19 +522,19 @@ Die Dunkelheit:
 
 Das Licht widersprach.
 
-Maran:
+Du:
 
 „Ihr streitet wieder darüber, wer von euch das Zentrum sein soll.“
 
-Beide Zentren schwiegen.
+Beide Zentren schweigen.
 
-Maran stoppte das System.
+Du hältst das System an.
 
-Er trennte die Formen mit eigener Hand.
+Eigenhändig trennst du die Formen.
 
-Dann stellte er das Viereck neben den Kreis.
+Dann stellst du das Viereck neben den Kreis.
 
-Zwischen ihnen ließ er einen kleinen Durchgang.
+Dazwischen lässt du gerade so viel Platz, dass ein Mensch hindurchgehen kann.
 
 Ayo:
 
@@ -592,7 +592,7 @@ Luka:
 
 „Und weniger effizient.“
 
-Maran:
+Du:
 
 „Effizienz ist nicht in jeder Situation das wichtigste Maß.“
 
@@ -616,7 +616,7 @@ Das Licht:
 
 „Alleinsein senkt die soziale Effizienz.“
 
-Maran:
+Du:
 
 „Lass es.“
 
@@ -636,7 +636,7 @@ Die Dunkelheit:
 
 **NEUE FORM**
 
-Maran:
+Du:
 
 „Wartet beide.“
 
@@ -660,7 +660,7 @@ Ayo:
 
 „Und er wurde zu etwas anderem.“
 
-Maran:
+Du:
 
 „Er ist gewachsen.“
 
@@ -670,7 +670,7 @@ Das Licht akzeptierte das nicht.
 
 „Wachstum ist Größenzunahme.“
 
-Maran:
+Du:
 
 „Nicht immer.“
 
@@ -692,7 +692,7 @@ Das Licht:
 
 „Leichter zu verwalten.“
 
-Maran hielt inne.
+Bei diesem Wort stockst du.
 
 „Genau da liegt das Problem.“
 
@@ -736,7 +736,7 @@ Keine neue Bildungsform.
 
 Selbst eine neue Frage wurde vom System einer vorhandenen Kategorie zugeordnet.
 
-Maran:
+Du:
 
 „Nichts ist kaputtgegangen.“
 
@@ -744,7 +744,7 @@ Das Licht:
 
 „Erfolg.“
 
-Maran:
+Du:
 
 „Aber auch nichts ist gewachsen.“
 
@@ -796,7 +796,7 @@ Die Dunkelheit:
 
 „Der Wandel geht weiter.“
 
-Maran:
+Du:
 
 „Ja.“
 
@@ -842,7 +842,7 @@ Die Dunkelheit:
 
 „Wachstum.“
 
-Maran:
+Du:
 
 „Es muss weder das eine noch das andere sein.“
 
@@ -850,13 +850,13 @@ Elena:
 
 „Und vor allem keine archäologische Bedeutung daraus ableiten.“
 
-Maran lachte.
+Du lachst.
 
 „Ich weiß.“
 
-Diesmal näherte er sich den Steinen nicht.
+Diesmal gehst du nicht näher an die Steine heran.
 
-Er betrachtete nur das Modell.
+Du betrachtest nur das Modell.
 
 „Der fehlende oder zusätzliche Stein hier gehört zu unserem Gedankenexperiment.“
 
@@ -866,7 +866,7 @@ Elena:
 
 „Jetzt kannst du es verwenden.“
 
-Maran:
+Du:
 
 „Dann lautet die Frage.“
 
@@ -886,7 +886,7 @@ Rojin:
 
 „Die Vergangenheit allein ebenfalls nicht.“
 
-Maran:
+Du:
 
 „Darum messen wir gemeinsam.“
 
@@ -904,7 +904,7 @@ Die Dunkelheit:
 
 **FREIES WACHSTUM**
 
-Maran:
+Du:
 
 „Wozu dient er?“
 
@@ -918,7 +918,7 @@ Er war leer.
 
 Ein dritter blockierte einen alten Durchgang und erschwerte den Zugang zum Wasser.
 
-Maran:
+Du:
 
 „Alle drei sind ungeplant.“
 
@@ -936,7 +936,7 @@ Rojin:
 
 „Der dritte schädigt eine bestehende Beziehung.“
 
-Maran:
+Du:
 
 „Also können wir eine Abweichung nicht nur nach ihrer Form beurteilen.“
 
@@ -948,7 +948,7 @@ Das System versuchte eine neue Formel:
 
 **WACHSTUM = ORDNUNG + ABWEICHUNG**
 
-Maran:
+Du:
 
 „Nein.“
 
@@ -960,7 +960,7 @@ Das System:
 
 **WACHSTUM = HARMONIE**
 
-Maran erneut:
+Wieder du:
 
 „Unvollständig.“
 
@@ -968,7 +968,7 @@ Luka:
 
 „Dann sag du es.“
 
-Maran betrachtete lange den Kreis.
+Lange schaust du auf den Kreis.
 
 Dann das Viereck.
 
@@ -980,7 +980,7 @@ Den Durchgang dazwischen.
 
 Die veränderte Form des Kindes.
 
-Dann schrieb er:
+Dann schreibst du:
 
 **WACHSTUM = DIE FÄHIGKEIT, SICH ZU VERÄNDERN, OHNE BEZIEHUNG ZU VERLIEREN**
 
@@ -992,7 +992,7 @@ Ayo:
 
 „Auch das ist keine vollkommene Definition.“
 
-Maran:
+Du:
 
 „Ich hoffe es.“
 
@@ -1006,9 +1006,9 @@ Daneben die Vierecke von Karahantepe.
 
 Das System zog eine gerade Linie zwischen ihnen.
 
-Maran löschte die Linie.
+Du löschst die Linie.
 
-Er zeichnete stattdessen einen Weg.
+An ihre Stelle zeichnest du einen Weg.
 
 Der Weg war nicht gerade.
 
@@ -1022,7 +1022,7 @@ Das Licht:
 
 „Eine gerade Linie ist kürzer.“
 
-Maran:
+Du:
 
 „Nicht jeder kurze Weg ist der richtige Weg.“
 
@@ -1030,7 +1030,7 @@ Die Dunkelheit:
 
 „Entferne den Weg ganz.“
 
-Maran:
+Du:
 
 „Nicht jede Freiheit ist Richtungslosigkeit.“
 
@@ -1046,7 +1046,7 @@ Signale erschienen als Punkte, Frequenzen und Zeitabweichungen.
 
 Diesmal zwang das System sie nicht in eine Form.
 
-Maran:
+Du:
 
 „Kannst du einen Kreis daraus erzeugen?“
 
@@ -1074,7 +1074,7 @@ Luka:
 
 „Wenn du den Daten genügend freie Parameter gibst, kannst du viele Formen daran anpassen.“
 
-Maran:
+Du:
 
 „Also haben wir keinen Beleg, der 04:17 mit Göbekli Tepe oder Karahantepe verbindet.“
 
@@ -1086,11 +1086,11 @@ Elena:
 
 „Genau.“
 
-Diese Unterscheidung war für Maran wichtig.
+Du behältst diesen Unterschied im Kopf.
 
-**Er konnte Bedeutung aus der Vergangenheit lernen.**
+**Aus der Vergangenheit ließe sich etwas über Bedeutung lernen.**
 
-Aber er durfte der Vergangenheit nicht gewaltsam seine eigene Bedeutung einschreiben.
+Aber du wirst die Vergangenheit nicht deine eigene Antwort aussprechen lassen.
 
 ---
 
@@ -1112,7 +1112,7 @@ Die Dunkelheit:
 
 „Zuerst ausprobieren.“
 
-Maran:
+Du:
 
 „Zuerst die Menschen.“
 
@@ -1130,7 +1130,7 @@ Rojin:
 
 „Was könnten wir verlieren?“
 
-Maran:
+Du:
 
 „Und können wir zurück?“
 
@@ -1152,7 +1152,7 @@ Luka:
 
 „Sie ist nicht symmetrisch.“
 
-Maran:
+Du:
 
 „Ja.“
 
@@ -1172,7 +1172,7 @@ Ayo:
 
 „Was tun wir dann?“
 
-Maran:
+Du:
 
 „Wir leben darin.“
 
@@ -1206,7 +1206,7 @@ Rojin:
 
 „Welche ist die ursprüngliche Struktur?“
 
-Maran antwortete nicht.
+Du antwortest nicht.
 
 Luka:
 
@@ -1216,7 +1216,7 @@ Rojin:
 
 „Das habe ich nicht gefragt.“
 
-Maran verstand.
+Jetzt verstehst du, wonach sie fragt.
 
 „Welche Form ist innerhalb ihrer gesamten Geschichte die wirkliche Struktur?“
 
@@ -1242,7 +1242,7 @@ Luka:
 
 „Aber unbegrenzte Veränderung garantiert auch nicht, dass es dieselbe Entität bleibt.“
 
-Maran:
+Du:
 
 „Darum ist Beziehung wichtig.“
 
@@ -1260,15 +1260,15 @@ Darunter zwei Wörter:
 
 **GRENZE**
 
-Maran vertauschte die Beschriftungen.
+Du vertauschst die beiden Etiketten.
 
-Beziehung unter dem Viereck.
+Die Beziehung setzt du unter das Viereck.
 
-Grenze unter dem Kreis.
+Die Grenze unter den Kreis.
 
 Das System meldete einen Fehler.
 
-Maran:
+Du:
 
 „Warum?“
 
@@ -1288,7 +1288,7 @@ Maran:
 
 Das System löschte die Beschriftungen.
 
-Maran:
+Du:
 
 „Besser.“
 
@@ -1304,7 +1304,7 @@ Das Licht:
 
 „Jetzt habe ich all diese Veränderung verstanden.“
 
-Maran:
+Du:
 
 „Wirklich?“
 
@@ -1322,7 +1322,7 @@ Das Licht:
 
 „Ich.“
 
-Maran schwieg.
+Du schweigst.
 
 Das Problem war also noch nicht gelöst.
 
@@ -1348,7 +1348,7 @@ Das Licht:
 
 „Jetzt habe ich auch menschliche Unterschiede in mein Modell aufgenommen.“
 
-Maran:
+Du:
 
 „Widerspruch?“
 
@@ -1372,13 +1372,13 @@ Jedes Mal sagte sie:
 
 „Keine.“
 
-Maran ging auf sie zu.
+Über die weißen Steine gehst du auf die Frau zu.
 
 Das Licht:
 
 „Keines ihrer Bedürfnisse bleibt unerfüllt.“
 
-Maran:
+Du:
 
 „Vielleicht ist ihr Bedürfnis kein Mangel.“
 
@@ -1390,17 +1390,17 @@ Das Licht versuchte, es zu berechnen.
 
 Kein Ergebnis.
 
-Maran setzte sich neben die Frau.
+Du setzt dich neben sie. Auf der Bank ist Platz für euch beide. Ihr müsst den freien Raum nicht mit einer Antwort füllen.
 
 „Worauf warten Sie?“
 
-Sie hob den Kopf.
+Die Frau hebt den Kopf.
 
 „Lass mir etwas, worauf ich warten kann.“
 
 ---
 
-Maran blickte zurück.
+Du blickst zurück.
 
 In der Ferne stand der Kreis von Göbekli Tepe.
 
@@ -1418,11 +1418,11 @@ Nicht, dass sie unvollkommen waren.
 
 **Dass wir sie nicht in eine vollkommene Antwort einschließen konnten.**
 
-Maran schrieb ein letztes Mal in das System:
+Du gibst die letzten drei Sätze ins System ein:
 
 **WAS VOLLKOMMEN IST, WÄCHST NICHT.**
 
-Dann fügte er darunter einen zweiten Satz hinzu:
+Darunter setzt du den zweiten Satz:
 
 **WAS LEBT, KANN SEINE FORM VERÄNDERN UND DABEI BEZIEHUNG BEWAHREN.**
 

@@ -1,16 +1,16 @@
 # Tiştê Bêkêmasî Mezin Nabe
 
-Li ber Maran du şêwe xuya bûn.
+Xwelîya kevir ketiye nav xêzên kefa destê te. Berî ku tu destê xwe paqij bikî, du şêwe li ber te radibin. Yên li kêleka te te bi navê Maran nas dikin. Li vir berî navê te ev girîng e ku tu ê lingê xwe li ku deynî.
 
 Yek çember bû.
 
 Yê din çargoşe.
 
-Nizanibû ji ku hatine.
+Tu nizanî ew ji ku hatine.
 
-Ne jî mîna berdewamiya qada çavdêriyeke din xuya dikirin.
+Ew ne berdewamiya yek ji wan dîmenên li pey hev in.
 
-Wekî ku hin pirsên ku di qadên çavdêriyê yên din de derketibûn, li vir bi şêweyeke din dîsa li ber wî derketibûn.
+Wekî ku ew pirsên ku li qadên din ên çavdêriyê derketibûn pêşiya te, li vir bi şêweyekî din dîsa derdikevin pêşiya te.
 
 Çember fireh bû.
 
@@ -30,7 +30,7 @@ Li derdorê rêzek çêbû ku diwanzdeh stûnên kevirî yên forma T bi bîr di
 
 Di navendê de du kevirên ji yên din mezintir bilind bûn.
 
-Maran li dora xwe nihêrî.
+Tu ewqas hêdî li xwe dizivirî ku dikarî keviran bijmirî.
 
 “Göbekli Tepe.”
 
@@ -48,7 +48,7 @@ Luka çember lêkolîn kir.
 
 “Diwanzdeh.”
 
-Maran li ezman nihêrî.
+Tu serê xwe radikî. Li ezmên tiştê ku ji te re bêje tu di kîjan serdemê de yî tune ye.
 
 “Diwanzdeh meh?”
 
@@ -56,7 +56,7 @@ Elena yekser:
 
 “Raweste.”
 
-Maran keniya.
+Tu dikenî.
 
 “Min hîn pirs neqedand.”
 
@@ -74,7 +74,7 @@ Wêneya Elena di nav keviran de xuya bû.
 
 “Paşê ihtîmalan ji hev veqetîne.”
 
-Maran:
+Tu:
 
 “Yanî diwanzdeh tenê diwanzdeh e.”
 
@@ -96,7 +96,7 @@ Dîwar rê nîşan didan.
 
 Qadek ji qada din veqetand.
 
-Maran:
+Tu:
 
 “Karahantepe.”
 
@@ -120,7 +120,7 @@ Luka:
 
 “Ev jî pîvandina wê hêsantir dike.”
 
-Maran li her du avahiyan nihêrî.
+Çavên te di navbera her du avahiyan de diçin û tên.
 
 Çember.
 
@@ -140,7 +140,7 @@ Pergal:
 
 “Dema dibêjî pêşketîtir, li gor kîjan pîvanê?”
 
-Maran keniya.
+Tu bi lêv dikenî.
 
 “Bikaranîna qadê?”
 
@@ -160,7 +160,7 @@ Pergal pirs guherand:
 
 **KÎJAN BÊKÊMASÎTIR E?**
 
-Maran:
+Vê carê tu:
 
 “Ev hîn xerabtir e.”
 
@@ -238,7 +238,7 @@ Luka serê xwe hejand.
 
 “Gelek ji van pêwîst in.”
 
-Maran:
+Tu:
 
 “Erê.”
 
@@ -246,7 +246,7 @@ Ronahî:
 
 “Wê demê pirsgirêk çi ye?”
 
-Maran hîn nizanibû.
+Tu li kolanên rast û dirêj dinêrî. Diyar e ku ew çi hêsan dikin. Tu hê jî nikarî navê tiştê ku ew li derve dihêlin deynî.
 
 ---
 
@@ -320,7 +320,7 @@ Pergal her du model li kêleka hev danî.
 
 **ÇARGOŞE**
 
-Maran di navbera wan de rawestiya.
+Tu di navbera her du modelan de radiwestî.
 
 Ronahî:
 
@@ -348,7 +348,7 @@ Elena:
 
 “Kevîran nekin şahidên felsefeya xwe.”
 
-Maran ji vê hevokê hez kir.
+Ev hevok di bîra te de dimîne.
 
 “Wê demê em qet nikarin wan bikar bînin?”
 
@@ -362,7 +362,7 @@ Maran ji vê hevokê hez kir.
 
 “Lê bê ku îdia bikin mirovên Neolîtîk bi qetî heman wateya ku tu îro didî wan hebû.”
 
-Maran:
+Tu:
 
 “Yanî dîsa derî.”
 
@@ -380,17 +380,17 @@ Kevirên li derdorê.
 
 Du stûnên mezin ên forma T di navendê de.
 
-Maran kete navenda çemberê.
+Tu diçî nava çemberê. Li vir kevirê binê lingê te sartir e.
 
-Hemû kevirên derdorê wekî ku ber bi wî bûn xuya dikirin.
+Ji te re wisa xuya dike ku rûyê kevirên li dorê li te ye.
 
-Paşê pergal navend rakir.
+Paşê pergal her du kevirên navendê ji modelê derdixe.
 
 Du kevirên mezin winda bûn.
 
 Çember hîn li wir bû.
 
-Lê Maran kêmasiyek hîs kir.
+Dîsa jî tu hîs dikî ku tiştek kêm e.
 
 Pergal pirsî:
 
@@ -408,7 +408,7 @@ Rojin:
 
 “Têkiliya parçeyên derdorê bi hev re.”
 
-Maran:
+Tu:
 
 “Û têkiliya ku heta navend nedîtbar be jî wê mumkin dike.”
 
@@ -416,7 +416,7 @@ Pergal:
 
 **NAVEND TIŞTEK E?**
 
-Maran hevoka di hişê xwe de bi bîr anî:
+Hevokek tê bîra te:
 
 **MIROV NAVEND NÎNE.**
 
@@ -432,15 +432,15 @@ Maran hevoka di hişê xwe de bi bîr anî:
 
 Modela Karahantepe xuya bû.
 
-Vê carê Maran kete nav mekanê çargoşe.
+Vê carê tu dikevî hundirê avahiya çargoşe.
 
-Çû goşeyek.
+Tu li goşeyekê radiwestî.
 
-Goşeya din dît.
+Tu dikarî goşeya hember bibînî.
 
-Dîwar jê re cihê wî digotin.
+Dîwar nîşanî te didin ku tu li ku rawestiyayî.
 
-Di navenda çargoşeyê de rawestiya.
+Tu derbasî nîveka çargoşeyê dibî.
 
 Pergal:
 
@@ -458,7 +458,7 @@ Ayo:
 
 “Cudahiya nav û derve.”
 
-Maran:
+Tu:
 
 “Û karîna gotinê ku tiştek li ku dest pê dike û li ku qediya.”
 
@@ -466,7 +466,7 @@ Pergal:
 
 **SÎNOR XERAB E?**
 
-Berî Tarîtî bersiv bide, Maran:
+Tu berî Tarîtiyê bersiv didî:
 
 “Na.”
 
@@ -480,7 +480,7 @@ Luka:
 
 “Li gor kontekstê.”
 
-Maran:
+Tu:
 
 “Dîwarê malê dikare biparêze.”
 
@@ -522,19 +522,19 @@ Tarîtî:
 
 Ronahî îtiraz kir.
 
-Maran:
+Tu:
 
 “Dîsa li ser vê nîqaş dikin ku kîjan ji we navend be.”
 
-Her du navend bêdeng bûn.
+Her du navend bêdeng dibin.
 
-Maran pergal rawestand.
+Tu pergalê didî sekinandin.
 
-Şêweyan bi destê xwe veqetand.
+Tu bi destê xwe şêweyan ji hev vediqetînî.
 
-Paşê çargoşe danî li kêleka çemberê.
+Paşê tu çargoşeyê li kêleka çemberê datînî.
 
-Di navbera wan de derbasgeheke biçûk hişt.
+Tu di navbera wan de bi qasî ku mirovek derbas bibe cih dihêlî.
 
 Ayo:
 
@@ -592,7 +592,7 @@ Luka:
 
 “Û kêmtir efektîf.”
 
-Maran:
+Tu:
 
 “Efektîvî her dem pîvana herî girîng nîne.”
 
@@ -616,7 +616,7 @@ Ronahî:
 
 “Tenêtî efektîviya civakî kêm dike.”
 
-Maran:
+Tu:
 
 “Bihêle.”
 
@@ -636,7 +636,7 @@ Tarîtî:
 
 **ŞÊWEYA NÛ**
 
-Maran:
+Tu:
 
 “Hûn her du rawestin.”
 
@@ -660,7 +660,7 @@ Ayo:
 
 “Û bû tiştek din.”
 
-Maran:
+Tu:
 
 “Mezin bû.”
 
@@ -670,7 +670,7 @@ Ronahî qebûl nekir.
 
 “Mezinbûn zêdebûna pîvanê ye.”
 
-Maran:
+Tu:
 
 “Her dem na.”
 
@@ -692,7 +692,7 @@ Ronahî:
 
 “Hêsantir tê rêvebirin.”
 
-Maran rawestiya.
+Tu li ser wê peyvê hinekî radiwestî.
 
 “Tam li vir pirsgirêk dest pê dike.”
 
@@ -736,7 +736,7 @@ Awayekî nû yê perwerdeyê tune.
 
 Heta pirseke nû jî pergal dixist nav kategoriyeke heyî.
 
-Maran:
+Tu:
 
 “Tu tişt neşikest.”
 
@@ -744,7 +744,7 @@ Ronahî:
 
 “Serkeftin.”
 
-Maran:
+Tu:
 
 “Lê tu tişt jî mezin nebû.”
 
@@ -796,7 +796,7 @@ Tarîtî:
 
 “Guhertin berdewam e.”
 
-Maran:
+Tu:
 
 “Erê.”
 
@@ -842,7 +842,7 @@ Tarîtî:
 
 “Mezinbûn.”
 
-Maran:
+Tu:
 
 “Ne mecbûr e yek ji wan be.”
 
@@ -850,13 +850,13 @@ Elena:
 
 “Û bi taybetî ji vê wateya arkeolojîk dernexin.”
 
-Maran keniya.
+Tu dikenî.
 
 “Dizanim.”
 
-Vê carê nêzîkî keviran nebû.
+Vê carê tu nêzî keviran nabî.
 
-Tenê li modelê nihêrî.
+Tu tenê li modelê dinêrî.
 
 “Kevirê kêm an zêde yê li vir beşek ji ceribandina fikirî ya me ye.”
 
@@ -866,7 +866,7 @@ Elena:
 
 “Niha dikarî bikar bînî.”
 
-Maran:
+Tu:
 
 “Wê demê pirs ev e.”
 
@@ -886,7 +886,7 @@ Rojin:
 
 “Borî tenê jî na.”
 
-Maran:
+Tu:
 
 “Ji ber vê em bi hev re dipîvin.”
 
@@ -904,7 +904,7 @@ Tarîtî:
 
 **MEZINBÛNA AZAD**
 
-Maran:
+Tu:
 
 “Ji bo çi ye?”
 
@@ -918,7 +918,7 @@ Kes tune bû.
 
 Ya sêyem derbasgeha kevn digirt û gihîştina avê dijwartir dikir.
 
-Maran:
+Tu:
 
 “Her sê jî derveyî planê ne.”
 
@@ -936,7 +936,7 @@ Rojin:
 
 “Sêyem zirarê dide têkiliya heyî.”
 
-Maran:
+Tu:
 
 “Yanî em nikarin tenê ji şêweyê li sapînê binirxînin.”
 
@@ -948,7 +948,7 @@ Pergal hewl da formulek çêbike:
 
 **MEZINBÛN = RÊK + SAPÎN**
 
-Maran:
+Tu:
 
 “Na.”
 
@@ -960,7 +960,7 @@ Pergal:
 
 **MEZINBÛN = AHENG**
 
-Maran:
+Dîsa tu:
 
 “Kêm e.”
 
@@ -968,7 +968,7 @@ Luka:
 
 “Wê demê tu bêje.”
 
-Maran demeke dirêj li çemberê nihêrî.
+Tu demeke dirêj li çemberê dinêrî.
 
 Paşê li çargoşeyê.
 
@@ -980,7 +980,7 @@ Li derbasgeha di navbera wan de.
 
 Li şêweya zarokê ku diguherî.
 
-Paşê nivîsî:
+Paşê tu dinivîsî:
 
 **MEZINBÛN = ŞIYANA GUHERTINÊ BÊYÎ WINDABÛNA TÊKILIYÊ**
 
@@ -992,7 +992,7 @@ Ayo:
 
 “Ev jî pênaseyeke bêkêmasî nîne.”
 
-Maran:
+Tu:
 
 “Hêvî dikim nebe.”
 
@@ -1006,9 +1006,9 @@ Li kêleka wê çargoşeyên Karahantepe.
 
 Pergal di navbera wan de xeteke rast kişand.
 
-Maran xet jêbir.
+Tu xêzê jê dibî.
 
-Li şûna wê rêyek kişand.
+Li şûna wê tu rêyekê xêz dikî.
 
 Rê rast nebû.
 
@@ -1022,7 +1022,7 @@ Ronahî:
 
 “Xeta rast kurtir e.”
 
-Maran:
+Tu:
 
 “Her rêya kurt rêya rast nîne.”
 
@@ -1030,7 +1030,7 @@ Tarîtî:
 
 “Rê bi tevahî rake.”
 
-Maran:
+Tu:
 
 “Her azadî bêalîbûn nîne.”
 
@@ -1046,7 +1046,7 @@ Nîşan wek xal, frekans û sapînên demê xuya bûn.
 
 Vê carê pergal wan neçar nekir ku bibin şêweyek.
 
-Maran:
+Tu:
 
 “Dikarî çember derxî?”
 
@@ -1074,7 +1074,7 @@ Luka:
 
 “Heke tu ji daneyan re têr parametrên azad bidî, dikarî wan bi gelek şêweyan re biguncînî.”
 
-Maran:
+Tu:
 
 “Yanî delîlek me tune ku 04:17 bi Göbekli Tepe an Karahantepe ve girê bide.”
 
@@ -1086,11 +1086,11 @@ Elena:
 
 “Tam wisa.”
 
-Ev cudahî ji bo Maran girîng bû.
+Tu vê cudahiyê di bîra xwe de dihêlî.
 
-**Dikaribû ji borî wate hîn bibe.**
+**Mirov dikaribû ji rabirdûyê wateyê hîn bibe.**
 
-Lê divê wateya xwe bi zorê li borî nenivîse.
+Lê tu ê nehêlî ku rabirdû bersiva te bi lêv bike.
 
 ---
 
@@ -1112,7 +1112,7 @@ Tarîtî:
 
 “Pêşî ceribandin.”
 
-Maran:
+Tu:
 
 “Pêşî mirov.”
 
@@ -1130,7 +1130,7 @@ Rojin:
 
 “Em çi dikarin winda bikin?”
 
-Maran:
+Tu:
 
 “Û em dikarin vegerin?”
 
@@ -1152,7 +1152,7 @@ Luka:
 
 “Simetrîk nîne.”
 
-Maran:
+Tu:
 
 “Erê.”
 
@@ -1172,7 +1172,7 @@ Ayo:
 
 “Wê demê çi bikin?”
 
-Maran:
+Tu:
 
 “Di nav de bijîn.”
 
@@ -1206,7 +1206,7 @@ Rojin:
 
 “Kîjan avahiya orîjînal e?”
 
-Maran bersiv neda.
+Tu bersiv nadî.
 
 Luka:
 
@@ -1216,7 +1216,7 @@ Rojin:
 
 “Min ew nepirsî.”
 
-Maran fêm kir.
+Niha tu fêm dikî ku ew çi dipirse.
 
 “Di tevahiya dîroka wê de kîjan şêwe avahiya rastîn e?”
 
@@ -1242,7 +1242,7 @@ Luka:
 
 “Lê guhertina bêsînor jî garantî nake ku heman hebûn bimîne.”
 
-Maran:
+Tu:
 
 “Ji ber vê têkilî girîng e.”
 
@@ -1260,15 +1260,15 @@ Li bin wan du peyv:
 
 **SÎNOR**
 
-Maran etîketan guhert.
+Tu cihê her du etîketan diguherînî.
 
-Têkilî danî bin çargoşeyê.
+Tu têkiliyê li binê çargoşeyê datînî.
 
-Sînor danî bin çemberê.
+Sînor jî li binê çemberê.
 
 Pergal xeletî da.
 
-Maran:
+Tu:
 
 “Çima?”
 
@@ -1288,7 +1288,7 @@ Maran:
 
 Pergal etîket jêbir.
 
-Maran:
+Tu:
 
 “Baştir.”
 
@@ -1306,7 +1306,7 @@ Ronahî:
 
 “Niha min hemû vê guhertinê fêm kir.”
 
-Maran:
+Tu:
 
 “Bi rastî?”
 
@@ -1324,7 +1324,7 @@ Ronahî:
 
 “Ez.”
 
-Maran bêdeng ma.
+Tu bêdeng dimînî.
 
 Yanî pirsgirêk hîn çareser nebû.
 
@@ -1350,7 +1350,7 @@ Ronahî:
 
 “Niha min cudahiya mirovan jî xiste modela xwe.”
 
-Maran:
+Tu:
 
 “Îtiraz?”
 
@@ -1374,13 +1374,13 @@ Her car digot:
 
 “Tu tişt.”
 
-Maran nêzîk bû.
+Tu li ser kevirên spî ber bi jinê ve dimeşî.
 
 Ronahî:
 
 “Tu pêdiviya wê bêbersiv namîne.”
 
-Maran:
+Tu:
 
 “Dibe ku pêdiviya wê kêmasî nebe.”
 
@@ -1392,17 +1392,17 @@ Ronahî hewl da hesab bike.
 
 Encam tune.
 
-Maran li kêleka jinê rûnişt.
+Tu li kêleka wê rûdinî. Li ser kursiyê ji we her duyan re cih heye. Ne hewce ye ku hûn wê valahiyê bi bersivekê dagirin.
 
 “Tu li bendê çi yî?”
 
-Serê xwe bilind kir.
+Jin serê xwe radike.
 
 “Ji min re tiştek bihêle ku li bendê bim.”
 
 ---
 
-Maran paş xwe nihêrî.
+Tu li paş xwe dinêrî.
 
 Li dûr çembera Göbekli Tepe hebû.
 
@@ -1420,11 +1420,11 @@ Ne ku bêkêmasî nebûn.
 
 **Ku em nikaribûn wan di bersiveke bêkêmasî de bigirin.**
 
-Maran cara dawî di pergalê de nivîsî:
+Tu sê hevokên dawî di pergalê de dinivîsî:
 
 **TIŞTÊ BÊKÊMASÎ MEZIN NABE.**
 
-Paşê hevoka duyem zêde kir:
+Li binê wê tu hevoka duyemîn lê zêde dikî:
 
 **TIŞTÊ ZINDÎ DIKARE BI PARASTINA TÊKILIYÊ ŞÊWEYA XWE BIGUHERE.**
 
