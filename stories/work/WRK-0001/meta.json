@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Eşik",
-      "summary": "Kapının önünde beklerken içeriden gelen sesleri duyabiliyordum.",
+      "summary": "İlk gün, neyi beklediğini bilmeden sana söylenenleri başkalarına da söylüyorsun. Sonunda kapıyı biraz daha açık bırakıyorsun.",
       "link_notes": {
         "WRK-0027": "Kapı ve hareket etme iradesi"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Threshold",
-      "summary": "A standalone memory of work, institutional power, and threshold.",
+      "summary": "On your first day you pass on the instructions you were given without knowing what anyone is waiting for. At the door you make a different choice.",
       "subtitle": "Entering work can mean surrendering to a system of one’s own free will."
     },
     "de": {
       "title": "Schwelle"
+    },
+    "ar": {
+      "title": "العتبة"
+    },
+    "ku": {
+      "title": "Berderî"
+    },
+    "es": {
+      "title": "Umbral"
+    },
+    "fr": {
+      "title": "Le Seuil"
+    },
+    "ja": {
+      "title": "敷居"
+    },
+    "zh-CN": {
+      "title": "门槛"
+    },
+    "ru": {
+      "title": "Порог"
     }
   },
   "hero_image": {
@@ -154,5 +210,30 @@
         "ar": "بوابة خصوصية محلية تجريبية لإخفاء المعلومات الحساسة في النصوص المعدة للمشاركة مع الذكاء الاصطناعي؛ وتتطلب مراجعة بشرية. مستودع خاص؛ يتطلب صلاحية وصول."
       }
     }
-  ]
+  ],
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "34964138bb9786a2b0fe4c0e785af334ea5174bb",
+      "en": "90475d755520fe2d3c0819d82bc330cbc66fd5b2",
+      "de": "73706a3e62d35ce02854e3688e847c4459e82f16"
+    },
+    "draft_turkish_sha256": "615623deea97f73bd28d1133217074020216c9a9ab124f0d52f2a35a6be69984",
+    "draft_content_sha256": {
+      "tr": "615623deea97f73bd28d1133217074020216c9a9ab124f0d52f2a35a6be69984",
+      "en": "b9afb0b52c58f01ff93d7fe27adb642620a24898e498fdbbe7f9c743cea596a0",
+      "de": "4b477fe53ebc202f77e12211f6a7ab82eb6c9a169bc36ba89c9d0ad48b1d2b3d",
+      "ar": "24ff1efc298dc9931cd1b40b3388ac35aad31f281a7273ab2580b8f02668802e",
+      "ku": "d858d68eff7a41753dd3414e78b2b8101bf62b3395d9bd865c82efed1a97a862",
+      "es": "13458d3831a10ddf0c12cd7dc2a42bfd3604a126ef5c597ce472fb94b00e7944",
+      "fr": "6093e21ce1741af5fd866ae78612dfae918298237ede66fe499adfb507b85f99",
+      "ja": "b82a4056be7c1e5de44f138ebedfbd25985ff25cf78b43deffd16892c61aec9c",
+      "zh-CN": "9cea46d7b433ac96664144fb1821f10ee4dea15251af51eaa7b69487a0032437",
+      "ru": "fe9ad5bce5441069b30fa15ee1078f42053b8c97dae7e59ba480b9f8f7b4331c"
+    }
+  }
 }
