@@ -38,11 +38,13 @@
     "ru": {
       "git_blob": "11bb7f3c8d689d1f98808d710ff6b452c0e22e03",
       "human_reviewed": false
+    },
+    "ku": {
+      "git_blob": "d8d3f1ccbf30c38c504c5209b89bf38c4c7cd966",
+      "human_reviewed": false
     }
   },
-  "pending": [
-    "ku"
-  ],
+  "pending": [],
   "structure": {
     "chapters": 17,
     "final_question": 1,
