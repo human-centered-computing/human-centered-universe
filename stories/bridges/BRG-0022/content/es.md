@@ -1,25 +1,9 @@
 # La silla
 
-Había sillas que no estaban asignadas a nadie, pero todos sabían a quién le correspondía cada sitio.
+Una mañana llegué pronto a la reunión y me senté cerca del centro de la mesa, no en mi sitio de siempre junto a la puerta. Las sillas no llevaban nombres. Aun así, al entrar, la gente no miraba el hueco a mi lado, sino, durante un instante, mi cara.
 
-Una silla cerca de la puerta significaba una cosa. Una cerca de la del jefe, otra. La silla de un lado significaba que tus palabras pocas veces llegarían al centro.
+El jefe abrió su carpeta y empezó a hablar. Nadie me pidió que me levantara. Eso fue peor. La primera vez que me incliné para decir algo, mi vecino arrastró su hoja al espacio entre los dos. Terminé la frase. Como si hubiera hablado desde la puerta, mis palabras seguían sin llegar al centro de la mesa.
 
-Una mañana me senté en otro sitio.
+Por la tarde, alguien que empujaba las sillas bajo la mesa dijo en voz baja: «Ese no es tu sitio». «¿Quién lo decidió?», pregunté. Señaló la sala entera. «Nadie».
 
-Nadie me detuvo.
-
-Eso fue peor.
-
-La gente me miró y luego apartó la vista. El jefe siguió hablando. Pero la sala ya había corregido mi error sin decir una palabra.
-
-Al final del día, alguien me dijo en voz baja: «Ese no es tu sitio».
-
-«¿Quién lo decidió?», pregunté.
-
-Señaló la sala.
-
-«Nadie».
-
-Empecé a entender que las instituciones tenían reglas que no hacía falta escribir. Una persona podía aprender cuál era su sitio sin que nadie le dijera dónde debía estar.
-
-Años después, cuando me dieron una silla mejor, me di cuenta de que ya no quería sentarme allí.
+Años después me dieron un lugar en el centro de la mesa. Una mañana retiré mi silla para oír a alguien que hablaba junto a la puerta. Las patas rasparon el suelo. Fue la primera vez que oí cuánto ruido podía hacer aquella sala cuando alguien cambiaba de sitio.

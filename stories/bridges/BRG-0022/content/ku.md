@@ -1,25 +1,9 @@
 # Kursî
 
-Kursiyên ku ji bo tu kesî nehatibûn veqetandin hebûn, lê her kesî dizanibû cihê kê li ku ye.
+Sibehekê ez zû hatim civînê. Li şûna cihê xwe yê herdem li ber derî, li kursiyeke nêzî nîva masê rûniştim. Li ser kursiyan nav tune bûn. Dîsa jî kesên ku dihatin hundir ne li cihê vala yê kêleka min, lê kêliyekê li rûyê min dinêrîn.
 
-Kursiyek nêzî derî tiştekî digot. Kursiyeke nêzî ya serokî tiştekî din. Kursiya li kêlekê dida zanîn ku gotinên te dê kêm caran bigihîjin navendê.
+Serok dosyaya xwe vekir û dest bi axaftinê kir. Tu kesî ji min nexwest ez rabim. Ev xirabtir bû. Cara yekem a ku ez pêş ve tewiyam da ku tiştekî bibêjim, zilamê li kêleka min kaxeza xwe kişand navbera me. Min hevoka xwe qedand. Mîna ku min ji ber derî axivîbe, gotinên min dîsa negihîştin nîva masê.
 
-Sibehekê ez li cihekî din rûniştim.
+Êvarê kesekî ku kursî diavêtin bin masê bi dengekî nizm got: «Ew ne cihê te ye.» Min pirsî: «Kî biryar da?» Wî tevahiya odeyê nîşan da. «Tu kesî.»
 
-Tu kesî ez ranewestandim.
-
-Ev xirabtir bû.
-
-Mirovan li min nêrî, paşê çavên xwe zivirandin. Serok bi axaftinê berdewam kir. Lê odeyê bêyî ku peyvekê bibêje, berê xeletiya min rast kiribû.
-
-Di dawiya rojê de yekî bi dengekî nizm got: «Ew ne cihê te ye.»
-
-Min pirsî: «Biryara kê ye?»
-
-Wî ode nîşan da.
-
-«Ya tu kesî nîne.»
-
-Dest pê kirim fam bikim ku saziyên xwedî qaîdeyên ku ne hewce ye bên nivîsandin in. Mirov dikarî cihê xwe fêr bibe, bêyî ku kesek jê re bibêje divê li ku bisekine.
-
-Piştî çend salan, dema kursiyeke çêtir dan min, min fêm kir ku êdî naxwazim li wir rûnim.
+Piştî salan li nîva masê cih dan min. Sibehekê min kursiya xwe paş ve kişand da ku kesekî ku li ber derî diaxivî bibihîzim. Lingên kursiyê li ser erdê xişiyan. Cara yekem min bihîst ku gava yek cihê xwe diguhere, ode dikare çiqas dengê xwe derxe.

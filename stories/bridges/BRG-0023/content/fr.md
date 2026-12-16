@@ -1,25 +1,11 @@
 # Le Formulaire
 
-Le formulaire ne faisait qu’une page.
+Le formulaire ne faisait qu’une page. Il demandait mon nom, la date, le motif, l’approbation et la signature. J’ai retourné la feuille au fond du dossier. Mon nom y était. La date aussi. Quand j’ai demandé pourquoi il fallait récrire les mêmes renseignements, on a répondu de l’autre côté du bureau : « Parce que c’est le formulaire. »
 
-Il demandait mon nom, la date, le motif, l’approbation et la signature.
+J’ai inscrit mon nom dans la première case. La fois suivante, je n’ai rien demandé. Personne ne disait que le formulaire était utile, mais tout le monde le remplissait. Je pouvais maintenant montrer où signer, même en tenant la feuille à l’envers.
 
-J’ai demandé pourquoi il fallait recopier des renseignements qui figuraient déjà ailleurs.
+Un jour, le travail était terminé, le résultat prêt. J’ai remis le dossier. Au retour, on en a tiré une seule feuille. Le bout d’un doigt s’est arrêté sur la ligne de signature. Le résultat est resté dans le dossier ; les gens ont regagné leurs chaises.
 
-« Parce que c’est le formulaire », m’a-t-on répondu.
+Le soir, j’ai demandé à un employé âgé : « Ce papier est vraiment important ? » Sans cesser de compter les dossiers, il a répondu : « Il est important parce qu’il est important. » J’ai recopié ses mots dans mon carnet.
 
-Ce qui était étrange, c’est que personne ne le croyait vraiment utile. On le remplissait parce que tout le monde le faisait.
-
-Un jour, une signature manquante a bloqué toute la procédure. Le travail était terminé. Le résultat était prêt. Il ne manquait que la signature.
-
-Tout le monde a attendu.
-
-J’ai regardé une chose achevée redevenir inachevée à cause d’une ligne vide sur une page.
-
-Le soir, j’ai demandé à un employé âgé si le formulaire était important.
-
-« Il est important parce qu’il est important », a-t-il dit.
-
-J’ai noté cette phrase.
-
-Des années plus tard, j’ai compris que c’était la définition la plus courte de la circularité institutionnelle que j’aie jamais entendue.
+Des années plus tard, j’ai retrouvé ces mots. Après avoir cherché une raison, je suis revenu au début de la phrase. Sous mon doigt, il y avait de nouveau le même mot.

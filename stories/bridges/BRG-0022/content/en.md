@@ -1,25 +1,9 @@
 # The Chair
 
-There were chairs that nobody had assigned to anyone, yet everyone knew who belonged to them.
+One morning I got to the meeting early and sat near the middle of the table instead of taking my usual place by the door. The chairs had no names on them. Still, as people came into the room, they looked not at the space beside me but, for a moment, at my face.
 
-A chair near the door meant one thing. A chair near the supervisor meant another. A chair at the edge meant that your words rarely reached the center.
+The manager opened his folder and began to speak. Nobody asked me to get up. That was worse. The first time I leaned forward to say something, the man next to me drew his sheet of paper into the space between us. I finished my sentence. Just as if I had spoken from the door, my words still didn't reach the middle of the table.
 
-One morning I sat in a different place.
+That evening someone pushing the chairs under the table said quietly, “That's not your place.” “Who decided?” I asked. He gestured to the whole room. “Nobody.”
 
-Nobody stopped me.
-
-That was worse.
-
-People looked at me, then looked away. The supervisor continued speaking. Yet the room had already corrected my mistake without saying a word.
-
-At the end of the day someone quietly said, “That is not your place.”
-
-I asked who had decided.
-
-He pointed to the room.
-
-“No one.”
-
-I began to understand that institutions have rules that do not need to be written. A person can learn his position without ever being told where it is.
-
-Years later, when I was finally given a better chair, I noticed that I no longer wanted to sit there.
+Years later they gave me a place in the middle of the table. One morning I pulled my chair back to hear someone speaking from the door. Its legs scraped on the floor. It was the first time I'd heard how much noise the room could make when someone changed places.

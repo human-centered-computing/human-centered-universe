@@ -1,25 +1,11 @@
 # El formulario
 
-El formulario solo tenía una página.
+El formulario solo tenía una página. Pedía mi nombre, la fecha, el motivo, la aprobación y la firma. Di la vuelta a la hoja del fondo del expediente. Allí estaba mi nombre. También la fecha. Cuando pregunté por qué había que volver a escribir los mismos datos, me dijeron desde el otro lado de la mesa: «Porque es el formulario».
 
-Pedía mi nombre, la fecha, el motivo, la aprobación y la firma.
+Escribí mi nombre en el primer hueco. La siguiente vez no pregunté. Nadie decía que el formulario fuera útil, pero todos lo rellenaban. Ya podía señalar dónde se firmaba aunque tuviera el papel del revés.
 
-Pregunté por qué había que volver a escribir datos que ya constaban en otro sitio.
+Un día el trabajo estaba hecho y el resultado listo. Entregué el expediente. Al devolverlo, sacaron una sola hoja. La punta de un dedo se detuvo sobre la línea de la firma. El resultado terminado se quedó en el expediente; la gente volvió a sus sillas.
 
-«Porque es el formulario», me dijeron.
+Al anochecer pregunté a un empleado mayor: «¿De verdad importa ese papel?». Sin dejar de contar expedientes, dijo: «Importa porque importa». Copié sus palabras en mi cuaderno.
 
-Lo extraño era que nadie lo creía realmente útil. Lo rellenaban porque todos lo hacían.
-
-Un día, la falta de una firma detuvo todo el proceso. El trabajo ya estaba terminado. El resultado estaba listo. Solo faltaba la firma.
-
-Todos esperaron.
-
-Vi cómo algo terminado volvía a quedar sin terminar por culpa de una línea en blanco en una página.
-
-Al anochecer le pregunté a un empleado mayor si el formulario era importante.
-
-«Es importante porque es importante», dijo.
-
-Anoté aquella frase.
-
-Años más tarde comprendí que era la definición más breve de circularidad institucional que había oído.
+Años después volví a encontrar esas palabras. Busqué una razón y acabé volviendo al principio de la frase. Bajo mi dedo estaba otra vez la misma palabra.

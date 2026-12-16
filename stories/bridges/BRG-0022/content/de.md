@@ -1,25 +1,9 @@
-# Der Vorsitzende
+# Der Stuhl
 
-Es gab Stühle, die niemand jemandem zugeteilt hatte, und dennoch wusste jeder, wer dazu gehörte.
+Eines Morgens kam ich früh zur Sitzung und setzte mich auf einen Stuhl nahe der Tischmitte statt auf meinen üblichen Platz an der Tür. Auf den Stühlen standen keine Namen. Trotzdem sahen die Leute beim Hereinkommen nicht auf den freien Platz neben mir, sondern einen Augenblick lang in mein Gesicht.
 
-Ein Stuhl in der Nähe der Tür bedeutete eines. Ein Stuhl neben dem Vorgesetzten bedeutete einen anderen. Ein Stuhl am Rand bedeutete, dass Ihre Worte selten die Mitte erreichten.
+Der Vorgesetzte öffnete seine Mappe und begann zu sprechen. Niemand bat mich aufzustehen. Das war schlimmer. Als ich mich zum ersten Mal vorbeugte, um etwas zu sagen, zog der Mann neben mir sein Blatt Papier zwischen uns. Ich sprach den Satz zu Ende. Als hätte ich an der Tür gesprochen, reichten meine Worte noch immer nicht bis in die Mitte des Tisches.
 
-Eines Morgens saß ich an einem anderen Ort.
+Am Abend schob jemand die Stühle unter den Tisch und sagte leise: »Das ist nicht dein Platz.« »Wer hat das entschieden?«, fragte ich. Er deutete auf den ganzen Raum. »Niemand.«
 
-Niemand hat mich aufgehalten.
-
-Das war schlimmer.
-
-Die Leute schauten mich an und schauten dann weg. Der Vorgesetzte sprach weiter. Doch der Raum hatte meinen Fehler bereits wortlos korrigiert.
-
-Am Ende des Tages sagte jemand leise: „Das ist nicht Ihr Platz.“
-
-Ich fragte, wer entschieden hatte.
-
-Er zeigte auf den Raum.
-
-"Niemand."
-
-Ich begann zu verstehen, dass Institutionen Regeln haben, die nicht geschrieben werden müssen. Eine Person kann ihre Position erfahren, ohne jemals zu erfahren, wo sie sich befindet.
-
-Als ich Jahre später endlich einen besseren Stuhl bekam, merkte ich, dass ich dort nicht mehr sitzen wollte.
+Jahre später gab man mir einen Platz in der Mitte des Tisches. Eines Morgens rückte ich meinen Stuhl zurück, um jemanden an der Tür sprechen zu hören. Seine Beine scharrten auf dem Boden. Zum ersten Mal hörte ich, wie laut der Raum werden konnte, wenn jemand seinen Platz wechselte.

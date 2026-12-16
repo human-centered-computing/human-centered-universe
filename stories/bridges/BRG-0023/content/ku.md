@@ -1,25 +1,11 @@
 # Form
 
-Form tenê rûpelek bû.
+Form tenê rûpelek bû. Navê min, dîrok, sedem, pejirandin û îmze dixwest. Rûpela dawiya dosyayê zivirandim. Navê min li wir bû. Dîrok jî. Dema min pirsî çima em heman agahiyan dîsa dinivîsin, ji aliyê din ê masê gotin: «Ji ber ku ev form e.»
 
-Navê min, dîrok, sedem, pejirandin û îmze dixwest.
+Li valahiya yekem navê xwe nivîsîm. Cara din min nepirsî. Tu kesî nedigot form bi kêr tê, lê her kesî ew tijî dikir. Êdî heta min form serûbin girtiba jî min dikarî cihê îmzeyê nîşan bidim.
 
-Min pirsî çima divê agahiyên ku jixwe li cihekî din hene, ji nû ve bên nivîsandin.
+Rojekê kar qediya bû û encam amade bû. Min dosya teslîm kir. Gava vegeriya, wan kaxezek tenê jê derxist. Serê tiliyê li ser rêza îmzeyê sekinî. Encama qediyayî di dosyayê de ma; mirov vegeriyan kursiyên xwe.
 
-Gotin: «Ji ber ku ev form e.»
+Êvarê min ji karmendekî temenmezin pirsî: «Ma ev kaxez bi rastî girîng e?» Bêyî ku hejmartina dosyayan rawestîne, got: «Girîng e ji ber ku girîng e.» Min gotina wî li deftera xwe nivîsî.
 
-Tişta ecêb ev bû ku tu kes bawer nedikir form bi rastî bi kêr tê. Wan ew tijî dikir ji ber ku her kes wisa dikir.
-
-Rojekê nebûna îmzeyekê tevahiya pêvajoyê rawestand. Kar qediya bû. Encam amade bû. Tenê îmze kêm bû.
-
-Her kes li bendê ma.
-
-Min temaşe kir ku tiştekî qediyayî ji ber rêzeke vala li ser rûpelekê çawa dîsa neqediyayî dibe.
-
-Êvarê min ji karmendekî temenmezin pirsî gelo form girîng e.
-
-Got: «Girîng e ji ber ku girîng e.»
-
-Min ev hevok nivîsî.
-
-Piştî çend salan min fam kir ku ev danasîna herî kurt a mentiqa gilover a saziyê bû ku min bihîstibû.
+Piştî salan min ew peyv dîsa di defterê de dîtin. Piştî ku li sedemekê geriyam, vegeriyam destpêka hevokê. Di bin tiliya min de dîsa heman peyv bû.
