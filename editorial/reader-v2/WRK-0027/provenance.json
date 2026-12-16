@@ -11,5 +11,23 @@
     "git_blob": "53caa1c17d9389f560d05183e871acd56ebc50a6"
   },
   "draft_sha256": "4c810615e9ccd35003f101bda906845d74f7dfbcf34b40fd58cb99ba423cbd71",
-  "scope": "Turkish manuscript only; no publication, translation, audio or live story metadata changes."
+  "scope": "Inactive Turkish reader-v2 draft plus nine full translations from the exact Turkish draft; no publication, audio or live story metadata changes.",
+  "translations": {
+    "source_commit": "9f6bcd56da39a5b8beb65c259cbc18f27f05d853",
+    "source_path": "editorial/reader-v2/WRK-0027/tr.md",
+    "source_git_blob": "c2a34d0817df7dacf4944a7066075d94219c39bf",
+    "status": "unreviewed_ai_translation_drafts",
+    "human_reviewed": false,
+    "locales": [
+      "en",
+      "de",
+      "ar",
+      "ku",
+      "es",
+      "ja",
+      "zh-CN",
+      "fr",
+      "ru"
+    ]
+  }
 }
