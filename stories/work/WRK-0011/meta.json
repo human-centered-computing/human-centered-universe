@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Masa",
-      "summary": "Bir odada masaların yeri, insanların sözünün nereye kadar ulaşabileceğini de belirliyordu. Aynı işi yapan iki kişinin birbirine yakın oturması, aynı şeyi söyleyebilecekleri anlamına gelmiyordu.",
+      "summary": "Yeni masanda, tamamlanmış görünen bir dosyada sonucun yazmadığını fark edersin. Yeni bir çalışan, yolu seninle yeniden okur.",
       "link_notes": {},
       "subtitle": "Çalışma alanı yalnızca fiziksel bir yer değil, güç ve değer ilişkilerinin de merkezidir."
     },
     "en": {
-      "title": "Desk",
-      "summary": "A standalone memory of work, institutional power, and desk.",
+      "title": "The Desk",
+      "summary": "At a new desk, you discover that a completed file doesn't say what happened. A new colleague reads the steps with you again.",
       "subtitle": "A workspace is also a place where power and worth are assigned."
     },
     "de": {
-      "title": "Tisch"
+      "title": "Der Tisch"
+    },
+    "ar": {
+      "title": "المكتب"
+    },
+    "ku": {
+      "title": "Mase"
+    },
+    "es": {
+      "title": "La mesa"
+    },
+    "fr": {
+      "title": "Le Bureau"
+    },
+    "ja": {
+      "title": "机"
+    },
+    "zh-CN": {
+      "title": "桌子"
+    },
+    "ru": {
+      "title": "Стол"
     }
   },
   "hero_image": {
@@ -73,6 +129,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "bb972a36bc954b9369294492ebc8b01ad4cacbde",
+      "en": "c988858e1bba7696e68eebf04b0f14fcf611d84f",
+      "de": "a9534c133547ede70c0116ebed52870ed0c0db45"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "2709efa0ec91c2e6ac62cb624e3c2f7149a7ac0f",
+    "draft_turkish_sha256": "698e5f3c60512cc895b2df6748f825ba7d18158cd682f0890568dc483bf7efd1",
+    "draft_content_sha256": {
+      "tr": "698e5f3c60512cc895b2df6748f825ba7d18158cd682f0890568dc483bf7efd1",
+      "en": "2ccc04df967208e8a0c21cce81d4dcaa5f123e97c7494afe8a5f63cee1fb5234",
+      "de": "57b30af905dc7664260b0319bf300264be5bb3a340402c48863e485040b22d2a",
+      "ar": "86901c40d586ca51d916f86ed84eab6da32e2ef947605a1d1019fd06e70d3fb6",
+      "ku": "551bfd6ffbd721e210219aa167cf910be47cc274c3b883f1b1c9338f329f6900",
+      "es": "176381f88c445a166ea4ea6a7ad9a18db70d95f6f8a6f896fd1d71fe2280e156",
+      "fr": "9d9021d4308521d84de38c74a9834fb31090e62420373495ed32e9b9b0f76398",
+      "ja": "82c4cf04e6f2cdc55d9ddeb5cfa084d554294831b16fab85bfdda17bc1b2b339",
+      "zh-CN": "39ef54ba33c0312d8516891ac029abd8ac1f7dec5e9204f73657ac6dcafd5e70",
+      "ru": "291b8cffa0ca92fcf5fe25aec4fb2050e6ebf43cba05ebde00faa1db3c2ffa8c"
     }
   }
 }

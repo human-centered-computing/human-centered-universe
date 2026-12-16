@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Alkış",
-      "summary": "Toplantı salonundaki ekranda tamamlanan işler görünüyordu. Salona girmeden önce bir kadın, daha önce önerdiği yöntemi yazdığı buruşuk kâğıdı bana göstermişti. Ekranda o yöntemden izler vardı; kâğıtta ise henüz…",
+      "summary": "Bir kutlama ekranında tek bir ad görürsün; buruşturulmuş bir kâğıt, o sonuca kimin nasıl katkı verdiğini yeniden sormana yol açar.",
       "link_notes": {
         "WRK-0009": "İsmin görünmesi ve alkışın dağılımı"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Applause",
-      "summary": "A standalone memory of work, institutional power, and applause.",
+      "summary": "A celebration screen shows one name. A crumpled sheet makes you ask who contributed to the result and how.",
       "subtitle": "Praise that hides how success was achieved can conceal the work behind it."
     },
     "de": {
       "title": "Beifall"
+    },
+    "ar": {
+      "title": "التصفيق"
+    },
+    "ku": {
+      "title": "Çepik"
+    },
+    "es": {
+      "title": "Aplausos"
+    },
+    "fr": {
+      "title": "Les Applaudissements"
+    },
+    "ja": {
+      "title": "拍手"
+    },
+    "zh-CN": {
+      "title": "掌声"
+    },
+    "ru": {
+      "title": "Аплодисменты"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "c9879aeecd62738eb4008c17c8ca8504bf9bceff",
+      "en": "7eb64f4aead223608834d052d0603be52884adb8",
+      "de": "c332e3919e3123781773743379fa7e8b7e1bf275"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "751747db95ded67235290375ee5e6cef5d642335",
+    "draft_turkish_sha256": "d96bdfb2a05febada49275954fe7c5d41c4cc7564caedd433fbcee502fd33817",
+    "draft_content_sha256": {
+      "tr": "d96bdfb2a05febada49275954fe7c5d41c4cc7564caedd433fbcee502fd33817",
+      "en": "7429673805c1d4e6875707d6afbf71428b584cf6c69a18790ea2c0eafa0f1c86",
+      "de": "a53032e0c5860fda13c8411104f67403d7bf2015a802e74b060bedde45602080",
+      "ar": "622b47858c63eae92379ec45c36fd96374c0b90d6cae8b93aeef444572b54a5c",
+      "ku": "a653d99d4ce3498581af1f0520203913fadbdd7dab56bc462b4e5e5e6ed3e78c",
+      "es": "fe4d285f19e7276325f5062815c937e76f3cc2346ef088d8a9a390e632906cbe",
+      "fr": "9f91ab528b73c5283b5e797391e2ff1f2b4fe13f3cf89ddb115876caf44b89a1",
+      "ja": "0015d0786ae2b806d883647262bf223ceba9ea382db536f71d16e3ee9e3177ec",
+      "zh-CN": "09f96413ca0fae24d9f469ed53b690aa1b525187c4506002ff67d44a2970d1c6",
+      "ru": "77e076083bb2387447eeeef0568b9a625bd67cf7649479b5290b1a0eba507161"
     }
   }
 }
