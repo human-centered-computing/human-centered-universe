@@ -40,7 +40,7 @@ Mêjiyê yekem tê girêdan, paşê yê duyem, yê sêyem, yê sedem, yê hezare
 
 Kontrol êdî dikare nêzî leza hilberînê biçe pêş. Dema tu dibînî ku dosyeyên li bendê kêm dibin, dilê te sivik dibe. Demekê tu difikirî ku te çareseriyek dîtiye ku kes neçar nabe kursiya xwe ji ber xwe rake.
 
-## V. Hevdîtina sê merkezên
+## V. Hevdîtina her sê merkezan
 
 Ronahî dibêje ku tecrube êdî bi temenekî bi dawî nabe û xeletî zûtir tên dîtin. Tarîtî dipirse mirov dikarin berdewam ji hev cuda bifikirin yan na. «Erê.» Dikar in li hember biryara hevpar îtîraz bikin? «Erê.» Dikar in bijêrin ku li derveyî torê hebin? Vê carê bersiv nayê. Tu vedigerî razîbûna ku dema tevlî bûne hatiye dayîn. Gotina «erê» ya mirovekî di wê rojê de nabêje, dema ew îro «êdî naxwazim» dibêje, dê çi bi gotina wî were.
 
