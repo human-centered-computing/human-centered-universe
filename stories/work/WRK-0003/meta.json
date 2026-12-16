@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Ses",
-      "summary": "Kapının açıldığını duymadan önce içerideki sandalyenin çekildiğini duydum.",
+      "summary": "Dosyada sözünün olmadığını söyleyen birini bu kez sayfaları çevirmeden dinliyorsun.",
       "link_notes": {},
       "subtitle": "Çalışanın susturulması, yalnızca konuşmasının değil, düşünme gücünün de engellenmesidir."
     },
     "en": {
       "title": "Voice",
-      "summary": "A standalone memory of work, institutional power, and voice.",
+      "summary": "This time, when someone tells you their file doesn’t carry their words, you listen without turning the pages.",
       "subtitle": "Silencing a worker can also silence their ability to think."
     },
     "de": {
-      "title": "Klang"
+      "title": "Stimme"
+    },
+    "ar": {
+      "title": "صوت"
+    },
+    "ku": {
+      "title": "Deng"
+    },
+    "es": {
+      "title": "Voz"
+    },
+    "fr": {
+      "title": "Voix"
+    },
+    "ja": {
+      "title": "声"
+    },
+    "zh-CN": {
+      "title": "声音"
+    },
+    "ru": {
+      "title": "Голос"
     }
   },
   "hero_image": {
@@ -73,6 +129,31 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "bb59368f1ae69e9f69ace630cd693b96d06536ff",
+      "en": "139aec7dfbc8cf550eb0d2c403568bf73c90c2ef",
+      "de": "b8efefc414857d2a0a52f73efbf5bd2cf5c1ae5b"
+    },
+    "draft_turkish_sha256": "b961659a77846ae4495f6a97f270242d07d795d73846c966f6293faa43862985",
+    "draft_content_sha256": {
+      "tr": "b961659a77846ae4495f6a97f270242d07d795d73846c966f6293faa43862985",
+      "en": "f702cf8fd92a1e2bd2e515b70fa4c4cf7b9ab2939576d820ee4394c744d30baa",
+      "de": "2085244abcc67b3d4b969bbc37876b80bb7a3613e5735618c374d7a955c3dbe9",
+      "ar": "12d9a5fc0df414ea4a2e61111477d1d1856e1decd0620d0b2bb56eb0b1e102ac",
+      "ku": "a1baad4f7ca951076b819f9d5b374ab226937e9b2ffaf31aa915e3c78d68546b",
+      "es": "7cc9b55cc9af94d2d0d4c3e3780a1f7bc64645887177cf96d4b8abfff66c5186",
+      "fr": "445543fdc5efa7d7ac590507ea565b2ae1365ccd87fcb5070b6173a38d279f13",
+      "ja": "3842975188b5c1f1b52847efed0e551361512fcb8f4bd286713ef7041b074e97",
+      "zh-CN": "2fdfd7047bcfc9c43640f9fbbf577153744217a8f0a198839dcf7269e99a32fc",
+      "ru": "6b292f80bb1850f08243a656f2d0a8809a01a7cacf741a6ce50474c062505533"
     }
   }
 }
