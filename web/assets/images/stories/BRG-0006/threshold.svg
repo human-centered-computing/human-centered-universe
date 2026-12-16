@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1536" width="1024" height="1536">
+  <defs>
+    <linearGradient id="paper" x2=".3" y2="1">
+      <stop stop-color="#754024"/><stop offset=".4" stop-color="#c07a37"/>
+      <stop offset=".72" stop-color="#25212a"/><stop offset="1" stop-color="#b97236"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffe5a2"/><stop offset=".28" stop-color="#ec9b40" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#a44b19" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".013" numOctaves="6" seed="7"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="edge">
+      <feTurbulence baseFrequency=".04" numOctaves="4" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="13"/>
+    </filter>
+    <g id="point">
+      <circle r="56" fill="url(#light)"/>
+      <circle r="9" fill="#fff6c7" stroke="#e5983c" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1024" height="1536" fill="url(#paper)"/>
+  <ellipse cx="512" cy="1100" rx="420" ry="510" fill="url(#light)"/>
+  <path fill="#161822" opacity=".89" d="M376 1110V640H648V1110L604 1104V693H420V1104Z"/>
+  <path fill="#ffcc74" opacity=".27" d="M420 1104H604L880 1380H144Z"/>
+  <rect width="1024" height="1536" filter="url(#grain)" style="mix-blend-mode:overlay"/>
+  <g fill="none" stroke="#ffda88">
+    <ellipse cx="512" cy="1107" rx="406" ry="69" opacity=".33"/>
+    <ellipse cx="512" cy="1107" rx="342" ry="51" opacity=".47"/>
+    <path stroke-width="3" d="M376 1110V640H648V1110Z"/>
+    <path opacity=".7" d="M420 1104V693H604V1104M160 1380L420 1104M604 1104L864 1380"/>
+  </g>
+  <use href="#point" x="376" y="640"/><use href="#point" x="648" y="640"/>
+  <use href="#point" x="376" y="1110"/><use href="#point" x="648" y="1110"/>
+  <rect x="17" y="17" width="990" height="1502" rx="16" fill="none" stroke="#46200c" stroke-width="6" opacity=".65" filter="url(#edge)"/>
+</svg>

@@ -30,7 +30,7 @@ Kein Traum galt als wirklicher als ein anderer.
 
 Das System zeigte nur Beziehungen.
 
-Eines Nachts wurde das gesamte Netzwerk erneut gescannt.
+Eines Nachts wurde der gemeinsame Index der zur Weitergabe freigegebenen Aufzeichnungen erneut eingelesen. Die persönlichen Aufzeichnungen blieben auf den Geräten ihrer Besitzer.
 
 Maran saß allein vor dem Bildschirm.
 
@@ -292,9 +292,7 @@ Rojin.
 
 Keiner kannte die anderen.
 
-Maran berührte die Verbindung auf seinem Bildschirm.
-
-Drei getrennte Bilder öffneten sich.
+Maran berührte die Verbindung auf seinem Bildschirm. Zuerst sah er, dass seine eigene Kamera ausgeschaltet war. Er hob den Finger. Das Fenster wartete auf eine zweite Berührung. Erst als auch er sich entschied, sein Bild zu teilen, öffneten sich einzeln die drei Verbindungen, für die das Einverständnis vorlag.
 
 Ein Mann saß in einem dunklen Zimmer vor einem Computer.
 
@@ -450,7 +448,7 @@ Der Teil kehrte zurück.
 
 Ayo schaltete die Verbindung aus.
 
-Der zweite Abschnitt erlosch.
+Der zweite Abschnitt erlosch. Die drei anderen drückten keine Taste. Diesmal sahen sie einander nicht einmal an. Es war ein Unterschied, ob man auf die Rückkehr eines Menschen wartete oder ihn zurückrief.
 
 Als Rojin ging, verschwand der dritte Abschnitt.
 
@@ -606,4 +604,4 @@ Dann eine zweite Zeile:
 
 Und zum ersten Mal begann ein Countdown.
 
-Die Tür wurde in einem anderen Beziehungsfeld erneut sichtbar.
+Die Tür wurde in einem anderen Beziehungsfeld erneut sichtbar. Maran schrieb die „erste Bedingung“ in sein Notizbuch, setzte aber noch eine Frage daneben: Gilt dieses Wort auch dann, wenn wir gehen wollen?
