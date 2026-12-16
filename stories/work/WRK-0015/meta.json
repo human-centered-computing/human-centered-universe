@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Ceza",
-      "summary": "Bu odada cezalar her zaman ceza adıyla verilmezdi. Bazen bitirilmiş bir tablo masaya döner, yeni bir görev gibi beklerdi. Dosyanın geri gelişini gördüğümde kimin neyi neden tekrar ettirdiğini anlamak istedim.",
+      "summary": "Tekrar tekrar düzenlenen aynı tablo, bekleyen başvuruların sonucunu söylemez. Bu kez ilk sütunu değiştirmeden önce başka bir soru sorarsın.",
       "link_notes": {
         "WRK-0024": "Boş işin verilmesi ve sorgulanması"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Punishment",
-      "summary": "A standalone memory of work, institutional power, and punishment.",
+      "summary": "The same table keeps coming back, yet it says nothing about the waiting applications. This time you ask a question before changing the first column.",
       "subtitle": "Assigning empty tasks turns work hours into psychological punishment."
     },
     "de": {
-      "title": "Bestrafung"
+      "title": "Strafe"
+    },
+    "ar": {
+      "title": "العقوبة"
+    },
+    "ku": {
+      "title": "Ceza"
+    },
+    "es": {
+      "title": "Castigo"
+    },
+    "fr": {
+      "title": "La Punition"
+    },
+    "ja": {
+      "title": "罰"
+    },
+    "zh-CN": {
+      "title": "惩罚"
+    },
+    "ru": {
+      "title": "Наказание"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "cad794581d09183c0b4b7296b1bc87fbb586c558",
+      "en": "30f57946b2af9289424cb2896d2d8271c90a93a7",
+      "de": "adf8fab705849a30de6f1b595cd962ec54d8ebfd"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "cf820202ad847ad0ce0d2c2903a41bea0bb0af8b",
+    "draft_turkish_sha256": "ee5a9e1c85cbff607090b11fd63004fc5294bca60f7736fff5680b1be9790281",
+    "draft_content_sha256": {
+      "tr": "ee5a9e1c85cbff607090b11fd63004fc5294bca60f7736fff5680b1be9790281",
+      "en": "f41b58c84cd483aed3ff846120e4cc7533cb2a23f7da2f9083855d690ae6d154",
+      "de": "13afda27b267c9eb46eae41239307adf4896ccdd4c123bd9b8fea1c5c47cfc41",
+      "ar": "acdb6949e7830edbe59bee9cd018e0a013aa83c84c55c9ceb1abab72fc815edd",
+      "ku": "7eb9ebdb20e84f2356271afb7da2f518c78a5dd639405994dcd02ef96643dd88",
+      "es": "b474760642d458d459fc9d8b4810b2f17dad024185b754a5076351a1d743bc47",
+      "fr": "d55b8af1494f7bd47f8dfb7e169e12d7e3949188a0337281220ba627b52ef559",
+      "ja": "779376f8994f08b775b82e7fcff8662218436a623140b5fe6163547f3ba55f12",
+      "zh-CN": "76b886b45504b50aa44db7054a6ced6c6479695dd36bcf3356a73f464a5ad79d",
+      "ru": "be341f3e0b67368f1870513e0a575e18a5d23512ccfae10a9111f58c76e7b85a"
     }
   }
 }
