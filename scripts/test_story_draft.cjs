@@ -43,9 +43,10 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   }
   assert.equal(titles.size,10);
   assert.equal(dictationHints.size,10);
-  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder|Gemini|location\.(?:assign|replace)/));
+  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder|Gemini|ChatGPT|location\.(?:assign|replace)/));
   assert.equal(setup("?lang=unsupported").root.lang,"en");
   const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
+  assert.equal(el("writerGuidance").textContent,"Önce başlığı ve hikâyeni yaz.");
   assert.equal(el("dictationHint").textContent,"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.");
   assert.match(el("back").href,/lang=tr.*BRG-0007/);
   el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
@@ -60,7 +61,8 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(el("preview").hidden,false);
   assert.equal(el("prompt").textContent,"");
   await el("guide").hooks.click();
-  assert.equal(el("prompt").hidden,false);
+  assert.equal(el("prepared").hidden,false);
+  assert.equal(el("prepared").open,false);
   const p=copies.pop();
   assert.equal(el("prompt").textContent,p);
   const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
@@ -71,12 +73,12 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.match(p,/falsifiable real-world test/);
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
-  assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi seçtiğin yapay zekâ aracına yapıştır.");
+  assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
   assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
   assert.match(el("inlineRules").textContent,/bir insan inceler/);
   assert.equal(el("rules").href,undefined);
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
-  assert(el("prompt").hidden);assert.equal(el("copyStatus").textContent,"");
+  assert(el("prepared").hidden);assert.equal(el("copyStatus").textContent,"");
   el("storyBody").value=original;el("storyBody").hooks.input();
   const again=setup("?lang=tr",storage);
   assert.equal(again.el("storyBody").value,original);
@@ -89,7 +91,8 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.match(failure.el("status").textContent,/storage is unavailable/);
   failure.el("storyBody").value=original;failure.el("storyBody").hooks.input();
   await failure.el("guide").hooks.click();
-  assert.equal(failure.el("prompt").hidden,false);
+  assert.equal(failure.el("prepared").hidden,false);
+  assert.equal(failure.el("prepared").open,true);
   assert.match(failure.el("copyStatus").textContent,/Clipboard unavailable/);
   const standalone=failure.el("prompt").textContent;
   assert.equal(JSON.parse(standalone.slice(standalone.lastIndexOf("\n\n")+2)).story,original);

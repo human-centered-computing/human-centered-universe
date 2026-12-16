@@ -27,7 +27,7 @@
   };
   const actionCopy={
     en:["Shape my story","Draft saved in this browser.","Copied. Now paste it into the AI tool you choose.","Clipboard unavailable. Select the prepared text below, copy it, and paste it into the AI tool you choose.","Browser storage is unavailable. Keep this page open to avoid losing your changes."],
-    tr:["Hikâyeleştir","Taslağın bu tarayıcıya kaydedildi.","Kopyalandı. Şimdi seçtiğin yapay zekâ aracına yapıştır.","Panoya erişilemedi. Aşağıdaki metni seçip kopyala, sonra seçtiğin yapay zekâ aracına yapıştır.","Tarayıcı taslağı kaydedemiyor. Değişiklikleri kaybetmemek için bu sayfayı açık tut."],
+    tr:["Hikâyeleştir","Taslağın bu tarayıcıya kaydedildi.","Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.","Panoya erişilemedi. Hazırlanan metni açıp kopyalayın.","Tarayıcı taslağı kaydedemiyor. Değişiklikleri kaybetmemek için bu sayfayı açık tut."],
     de:["Geschichte gestalten","Entwurf in diesem Browser gespeichert.","Kopiert. Füge den Text jetzt ins KI-Tool deiner Wahl ein.","Zwischenablage nicht verfügbar. Markiere und kopiere den Text unten und füge ihn ins KI-Tool deiner Wahl ein.","Der Entwurf kann nicht gespeichert werden. Lass die Seite geöffnet."],
     ar:["صُغ قصتي","حُفظت المسودة في هذا المتصفح.","تم النسخ. ألصق النص الآن في أداة الذكاء الاصطناعي التي تختارها.","الحافظة غير متاحة. حدد النص أدناه وانسخه ثم ألصقه في أداة الذكاء الاصطناعي التي تختارها.","تعذّر حفظ المسودة. اترك الصفحة مفتوحة لتجنّب فقد تغييراتك."],
     ku:["Çîrokê bişêwîne","Pêşnivîs di vê gerokê de hat tomarkirin.","Hat kopîkirin. Niha nivîsê li amûra AI ya ku tu hilbijêrî bizeliqîne.","Clipboard nayê bikaranîn. Nivîsa jêrîn hilbijêre, kopî bike û li amûra AI ya ku tu hilbijêrî bizeliqîne.","Pêşnivîs nayê tomarkirin. Ji bo ku guhertin winda nebin rûpelê vekirî bihêle."],
@@ -61,6 +61,18 @@
     fr:"Pour écrire en parlant, utilise le micro du clavier de ton téléphone ou la fonction Dictée de ton Mac.",
     ru:"Для голосового ввода используй микрофон на клавиатуре телефона или функцию «Диктовка» на Mac."
   };
+  const disclosureCopy={
+    en:["First, write the title and your story.","Prepared text"],
+    tr:["Önce başlığı ve hikâyeni yaz.","Hazırlanan metin"],
+    de:["Schreib zuerst den Titel und deine Geschichte.","Vorbereiteter Text"],
+    ar:["اكتب العنوان وقصتك أولًا.","النص المُجهّز"],
+    ku:["Pêşî sernav û çîroka xwe binivîse.","Nivîsa amadekirî"],
+    es:["Primero, escribe el título y tu historia.","Texto preparado"],
+    ja:["まず題名と物語を書いてください。","準備したテキスト"],
+    "zh-CN":["请先写好标题和故事。","准备好的文本"],
+    fr:["Écris d’abord le titre et ton histoire.","Texte préparé"],
+    ru:["Сначала напиши заголовок и свою историю.","Подготовленный текст"]
+  };
   const paths=["dark-center","light-center","human-center"];
   const guideBase="https://github.com/human-centered-computing/nextagora/blob/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/home/";
   const repository="https://github.com/human-centered-computing/human-centered-universe";
@@ -76,6 +88,7 @@
   document.documentElement.dir=locale==="ar"?"rtl":"ltr";
   document.title=c[0];
   $("dictationHint").textContent=dictationHint[locale];
+  [$("writerGuidance").textContent,$("preparedLabel").textContent]=disclosureCopy[locale];
   const ids=["heading","back","languageLabel","titleLabel","bodyLabel"];
   ids.forEach((id,index)=>{if(id)$(id).textContent=c[index]});
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
@@ -99,7 +112,7 @@
     JSON.stringify({source_language:lang.value,title:title.value,story:body.value,...(contextStory?{prior_story_context:contextStory}:{})},null,2)
   ].join("\n\n");
   let revision=0;
-  const prompt=$("prompt"),copyStatus=$("copyStatus");
+  const prompt=$("prompt"),copyStatus=$("copyStatus"),disclosure=$("prepared");
   Object.entries(languages).forEach(([value,name])=>lang.add(new Option(name,value)));
   lang.value=locale;
   const setStatus=value=>{if(status.textContent!==value)status.textContent=value;};
@@ -121,7 +134,7 @@
     preview.hidden=!hasDraft();
     $("handoff").hidden=!(title.value.trim()&&body.value.trim());
     revision++;
-    prompt.hidden=true;prompt.textContent="";copyStatus.textContent="";
+    disclosure.hidden=true;disclosure.open=false;prompt.textContent="";copyStatus.textContent="";
   }
   function save(){
     updateView();
@@ -136,13 +149,13 @@
   $("guide").addEventListener("click",async()=>{
     if(!title.value.trim()||!body.value.trim())return;
     const started=++revision, prepared=makePackage();
-    prompt.textContent=prepared;prompt.hidden=false;copyStatus.textContent="";
+    prompt.textContent=prepared;disclosure.open=false;disclosure.hidden=false;copyStatus.textContent="";
     try {
       await navigator.clipboard.writeText(prepared);
       if(started===revision)copyStatus.textContent=action[2];
     } catch {
       if(started!==revision)return;
-      copyStatus.textContent=action[3];
+      disclosure.open=true;copyStatus.textContent=action[3];
     }
   });
 
