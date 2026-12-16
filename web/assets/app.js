@@ -256,7 +256,7 @@ function recommendNext(currentId){
   const candidates=orderedStories().filter(s=>s.id!==currentId&&!state.readIds.has(s.id));
   return candidates.map(story=>({story,profileDistance:profileDistance(observerState(),storyWeights(story)),linked:false,diversityPenalty:0})).sort((a,b)=>a.profileDistance-b.profileDistance)[0]||null;
 }
-async function applyChoice(story,choice){
+function applyChoice(story,choice){
   if(recordedStoryChoice(story.id)) return false;
   if(story.id==="HUM-0009"&&story.objection_scene&&["tr","en"].includes(state.locale)&&
     !window.HCUObjectionReader?.canConfirm(story.id,choice.key)) return false;
@@ -264,15 +264,16 @@ async function applyChoice(story,choice){
     !window.HCUAuthorityReader?.canConfirm(story.id,choice.key)) return false;
   if(story.id==="BRG-0002"){
     if(!observerEngine?.commitOriginChoice) return false;
-    const saved=await observerEngine.commitOriginChoice(localStorage,
-      {key:choice.key,label:choiceLabel(choice,"en"),effects:choice.effects},state.observerRaw,navigator.locks);
-    if(saved.state){
-      state.observerRaw=saved.state.observerRaw;
-      state.choiceLog=saved.state.log;
-      state.readIds=new Set(saved.state.readIds);
-      render();
-    }
-    return saved.ok;
+    return observerEngine.commitOriginChoice(localStorage,
+      {key:choice.key,label:choiceLabel(choice,"en"),effects:choice.effects},state.observerRaw,navigator.locks).then(saved=>{
+      if(saved.state){
+        state.observerRaw=saved.state.observerRaw;
+        state.choiceLog=saved.state.log;
+        state.readIds=new Set(saved.state.readIds);
+        render();
+      }
+      return saved.ok;
+    });
   }
   const effects=choice.effects||{};
   CENTER_KEYS.forEach(c=>state.observerRaw[c]=Number(state.observerRaw[c]||0)+Number(effects[c]||0));
