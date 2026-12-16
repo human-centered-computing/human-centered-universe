@@ -82,5 +82,9 @@ const setup=(query,storage=new Map(),fail=false)=>{
   assert.match(failure.el("status").textContent,/storage is unavailable/);
   assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
   assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
+  const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
+  assert.equal((createLeaf.match(/<a /g)||[]).length,1);
+  assert(!createLeaf.includes("story-node-builder.html")&&!createLeaf.includes("/issues"));
+  assert.match(fs.readFileSync("web/write-story.html","utf8"),/href="\.\/story-node-builder\.html"/);
   console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
