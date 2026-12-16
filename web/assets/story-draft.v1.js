@@ -49,6 +49,18 @@
     fr:["Le brouillon reste dans le navigateur de cet appareil, pas dans un compte, sur un serveur ou sur GitHub. Le téléchargement crée un fichier séparé. Effacer le brouillon ne touche ni aux téléchargements ni au presse-papiers. Rien n’est envoyé automatiquement.","Écris toi-même ton histoire. Ne partage le texte préparé que si tu le souhaites, et retire d’abord les données personnelles. Une personne relit l’histoire avant sa publication."],
     ru:["Черновик хранится только в браузере этого устройства, не в аккаунте, на сервере или GitHub. При скачивании создаётся отдельный файл. Удаление черновика не затрагивает загрузки или буфер обмена. Ничего не отправляется автоматически.","Напиши историю самостоятельно. Делись подготовленным текстом, только если хочешь, и сначала удали персональные данные. Перед публикацией историю проверяет человек."]
   };
+  const dictationHint={
+    en:"To type by speaking, use the microphone on your phone keyboard or Dictation on your Mac.",
+    tr:"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.",
+    de:"Zum Diktieren nutze das Mikrofon deiner Handy-Tastatur oder die Diktierfunktion auf dem Mac.",
+    ar:"للكتابة بالصوت، استخدم ميكروفون لوحة مفاتيح الهاتف أو ميزة الإملاء على Mac.",
+    ku:"Ji bo nivîsandina bi deng, mîkrofona klavyeya telefonê an taybetmendiya Dikte ya Mac bikar bîne.",
+    es:"Para escribir con la voz, usa el micrófono del teclado del teléfono o la función Dictado del Mac.",
+    ja:"音声で入力するには、スマートフォンのキーボードのマイクか、Macの音声入力を使ってください。",
+    "zh-CN":"如需语音输入，请使用手机键盘上的麦克风或 Mac 的听写功能。",
+    fr:"Pour écrire en parlant, utilise le micro du clavier de ton téléphone ou la fonction Dictée de ton Mac.",
+    ru:"Для голосового ввода используй микрофон на клавиатуре телефона или функцию «Диктовка» на Mac."
+  };
   const paths=["dark-center","light-center","human-center"];
   const guideBase="https://github.com/human-centered-computing/nextagora/blob/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/home/";
   const repository="https://github.com/human-centered-computing/human-centered-universe";
@@ -63,6 +75,7 @@
   document.documentElement.lang=locale;
   document.documentElement.dir=locale==="ar"?"rtl":"ltr";
   document.title=c[0];
+  $("dictationHint").textContent=dictationHint[locale];
   const ids=["heading","back","languageLabel","titleLabel","bodyLabel"];
   ids.forEach((id,index)=>{if(id)$(id).textContent=c[index]});
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;

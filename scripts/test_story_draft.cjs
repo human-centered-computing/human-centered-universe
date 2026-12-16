@@ -30,10 +30,11 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
 };
 (async()=>{
   const locales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
-  const titles=new Set();
+  const titles=new Set(), dictationHints=new Set();
   for (const locale of locales){
     const app=setup("?lang="+locale);
     titles.add(app.el("heading").textContent);
+    dictationHints.add(app.el("dictationHint").textContent);
     assert.equal(app.root.lang,locale);
     assert.equal(app.root.dir,locale==="ar"?"rtl":"ltr");
     assert.equal(app.el("storyLanguage").options.length,10);
@@ -41,8 +42,11 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
     assert.equal(app.el("prompt").textContent,"");
   }
   assert.equal(titles.size,10);
+  assert.equal(dictationHints.size,10);
+  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder/));
   assert.equal(setup("?lang=unsupported").root.lang,"en");
   const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
+  assert.equal(el("dictationHint").textContent,"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.");
   assert.match(el("back").href,/lang=tr.*BRG-0007/);
   el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
   assert(el("handoff").hidden);
