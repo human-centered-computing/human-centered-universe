@@ -1,0 +1,16 @@
+{
+  "story_id": "BRG-0023",
+  "language": "tr",
+  "status": "unreviewed_transformation_draft",
+  "human_reviewed": false,
+  "method": "AI-assisted editorial adaptation from the identified canon source; not a publication.",
+  "edition_variant": "reader-v3",
+  "source": {
+    "commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "path": "stories/bridges/BRG-0023/content/tr.md",
+    "git_blob": "8a09fff3d6ae30df6e1a2f076b377d409d3a29ef"
+  },
+  "predecessor_draft_sha256": "1ed38ee24357973d103edda3ca68f5d813dc6bda0f00b8488f65cc1463c891a7",
+  "draft_sha256": "8c8957d743027cef31501d9e77798b7f6bb2f8214c04b15075a414803a252c37",
+  "scope": "Turkish manuscript only; no publication, translation, audio or live story metadata changes."
+}
