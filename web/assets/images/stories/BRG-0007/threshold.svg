@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1536" viewBox="0 0 1024 1536">
+  <defs>
+    <linearGradient id="vellum" x2="0" y2="1">
+      <stop stop-color="#292329"/><stop offset=".26" stop-color="#695044"/>
+      <stop offset=".64" stop-color="#e0c79a"/><stop offset="1" stop-color="#ac8256"/>
+    </linearGradient>
+    <linearGradient id="day" x2=".8" y2="1">
+      <stop stop-color="#b87e42"/><stop offset="1" stop-color="#ffe9ba"/>
+    </linearGradient>
+    <linearGradient id="night" x2=".2" y2="1">
+      <stop stop-color="#171920"/><stop offset="1" stop-color="#51403b"/>
+    </linearGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".32" numOctaves="3" seed="17"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <path id="pulse" d="M456 863 C335 865 346 848 309 850 S268 877 232 865 Q200 855 144 863"/>
+  </defs>
+  <path fill="url(#vellum)" d="M0 0H1024V1536H0Z"/>
+  <path fill="url(#day)" d="M215 1120V567L507 471V1120Z"/>
+  <path fill="url(#night)" d="M517 471L809 567V1120H517Z"/>
+  <path fill="none" stroke="#30282a" stroke-width="3" d="M190 1120V551L507 446M517 446L834 551V1120M74 1120H507M517 1120H950"/>
+  <path fill="#392b28" opacity=".32" d="M215 1123H507L332 1536H0Z"/>
+  <path fill="#ffe6af" opacity=".38" d="M517 1123H809L1024 1536H692Z"/>
+  <g fill="none" stroke-width="3" opacity=".55">
+    <g stroke="#633f28"><use href="#pulse"/><use href="#pulse" transform="translate(20 32)" opacity=".6"/></g>
+    <g stroke="#f3c27b" transform="translate(1024 1758) scale(-1)">
+      <use href="#pulse"/><use href="#pulse" transform="translate(20 32)" opacity=".6"/>
+    </g>
+  </g>
+  <path filter="url(#grain)" opacity=".21" d="M0 0H1024V1536H0Z"/>
+</svg>
