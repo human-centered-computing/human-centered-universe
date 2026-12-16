@@ -20,7 +20,7 @@
       const embedded = window.parent !== window && query.get("bookView") === "1";
       const home = mode === "home" || (!mode && !query.has("story") && query.get("intro") !== "1");
       const reader = mode === "read" || (!mode && query.has("story"));
-      if (embedded) document.documentElement.classList.add("book-view");
+      if (embedded) { document.documentElement.classList.add("book-view"); if (query.get("companion") === "1") document.documentElement.classList.add("book-companion"); }
       else if (query.get("intro") === "1" && (reader || !mode)) document.documentElement.classList.add("codex-intro");
       else if (home) document.documentElement.classList.add("codex-entry");
       else if (reader || ["explore","create","settings"].includes(mode))
@@ -51,8 +51,8 @@
   <script src="./assets/language-direction.v1.js?v=1.0" defer></script>
   <script src="./assets/media.v1.js" defer></script>
   <script src="./assets/story-gallery.v1.js?v=1.0" defer></script>
-  <script src="./assets/narrator-multilingual.v5.js?v=5.7" defer></script>
-  <script src="./assets/narrator-browser-fallback.v1.js?v=1.2" defer></script>
+  <script src="./assets/narrator-multilingual.v5.js?v=5.8" defer></script>
+  <script src="./assets/narrator-browser-fallback.v1.js?v=1.3" defer></script>
   <script src="./assets/copy-story.v1.js?v=1.2" defer></script>
 </body>
 </html>

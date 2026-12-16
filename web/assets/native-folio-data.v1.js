@@ -1,0 +1,39 @@
+/* Pure adapter: one exact story and language, no HTML execution or silent fallback. */
+(() => {
+  const STORY_ID=/^[A-Z]{3}-[0-9]{4}$/;
+  function select(registry, id, locale) {
+    if (!STORY_ID.test(id) || !registry.active_reader_languages?.includes(locale)) return null;
+    const story=registry.stories?.find(item=>item.id===id);
+    const text=story?.content?.[locale];
+    if (typeof text!=="string" || !text.trim()) return null;
+    const titleMatch=text.match(/^#\s+([^\n]+)\r?\n/);
+    if (!titleMatch) return null;
+    const title=titleMatch[1].trim();
+    const blocks=text.slice(titleMatch[0].length).trim().split(/\n\s*\n/);
+    if (!blocks.some(leaf=>leaf.trim())) return null;
+    const localized=story.localized?.[locale] || {};
+    const links=(story.links||[]).filter(row=>STORY_ID.test(row.target)).map(row=>({
+      target:row.target,label:registry.stories.find(item=>item.id===row.target)?.localized?.[locale]?.title||row.target,
+      type:row.type,note:localized.link_notes?.[row.target]||""
+    }));
+    const artName=typeof story.book_opening_art==="string" ? story.book_opening_art.split('/').at(-1) : "";
+    const safeArtName=/^(?:threshold\.svg|[A-Za-z0-9_-]+-book-illustration\.(?:png|webp))$/.test(artName);
+    const artPath=safeArtName && story.book_opening_art==="./assets/images/stories/"+id+"/"+artName
+      ? story.book_opening_art : undefined;
+    const layers=story.choice_epistemic_layers||{};
+    const notes=Object.entries(layers.notes||{}).filter(([,value])=>typeof value[locale]==="string")
+      .map(([key,value])=>[layers.labels?.[locale]?.[key]||key,value[locale]]);
+    const safeUrl=value=>typeof value==="string"&&/^https:\/\//i.test(value);
+    const sources=(layers.sources||[]).filter(item=>safeUrl(item.uri));
+    const projects=(story.projects||[]).filter(item=>safeUrl(item.github_url)).map(item=>({
+      name:item.name,url:item.github_url,description:item.description?.[locale]||""
+    }));
+    return {
+      id, locale, title, pages:[blocks], artPath,
+      status:story.translations?.[locale]?.status,
+      choices:[], notes, sources, incoming:[], editorial_echoes:[], links, projects,
+      provenance:story.source_language,
+    };
+  }
+  window.HCUNativeFolioData={select};
+})();
