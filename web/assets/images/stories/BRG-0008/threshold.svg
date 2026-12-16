@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1200" width="800" height="1200">
+  <defs>
+    <radialGradient id="vellum" r=".72">
+      <stop stop-color="#f6e7be"/>
+      <stop offset=".72" stop-color="#e0bf86"/>
+      <stop offset="1" stop-color="#996033"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".34 .14" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+  <path fill="url(#vellum)" d="M0 0H800V1200H0Z"/>
+  <path opacity=".28" filter="url(#grain)" d="M0 0H800V1200H0Z"/>
+  <g fill="none" stroke="#926423">
+    <path d="M54 85H746V1115H54Z M64 95H736V1105H64Z"/>
+    <circle cx="400" cy="600" r="295" stroke-dasharray="1 8.27" stroke-width="13"/>
+    <circle cx="400" cy="600" r="310" stroke-width="2"/>
+    <path d="M345 183H455M345 1017H455M400 151l12 32-12 32-12-32ZM400 985l12 32-12 32-12-32Z"/>
+  </g>
+  <g transform="translate(400 600) rotate(45)" fill="none" stroke="#35251c" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M0-310V-277L-16-262 21-242-31-221 31-202-14-182 0-169V-116"/>
+    <path d="M310 0H273Q250-72 218 0T159 0Q138-30 116 0"/>
+    <path d="M0 310V270H22V235H-26V193H15V151H0V116"/>
+    <path d="M-310 0H-116M-275-16V16M-246-9V9M-217-23V23M-188-9V9M-159-16V16"/>
+    <g fill="#bb8933" stroke-width="3">
+      <circle cy="-106" r="9"/><circle cx="106" r="9"/>
+      <circle cy="106" r="9"/><circle cx="-106" r="9"/>
+    </g>
+  </g>
+</svg>

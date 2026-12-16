@@ -112,7 +112,7 @@ Bei einigen war überhaupt kein physisches Signal sichtbar.
 
 Doch auf siebenunddreißig Geräten fand sich ein sehr kurzzeitiges ähnliches Muster.
 
-Luka konzentrierte sich darauf.
+Luka fand Kenjis erste Datei aus dem Hof. Die beiden Zeilen standen noch da. In der einen die Gerätezeit, in der anderen der Augenzeugenbericht aus dem Hof. Luka legte die siebenunddreißig Aufzeichnungen neben die erste Zeile. Die Ähnlichkeit blieb. Doch den Dateien war nicht zu entnehmen, wonach die Rechner im selben Augenblick ihre Uhren gestellt hatten.
 
 Das System fragte:
 
@@ -512,7 +512,7 @@ Gemeinschaftliche Unterstützung.
 
 Zeit.
 
-Das System stellte drei Bildschirme nebeneinander.
+Das System stellte drei Bildschirme nebeneinander. Die Person in der Mitte beugte sich zu dem Eintrag ganz links hinüber. Die Adresse stimmte nicht mehr. Ayo berührte den Bildschirm, um sie zu berichtigen. Der Cursor rührte sich nicht. Das Gericht hatte festgehalten, für wie riskant es diese Person hielt. Ihr selbst hatte es keinen Raum gelassen, auf falsche Angaben über sich hinzuweisen.
 
 Derselbe Mensch.
 

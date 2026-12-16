@@ -112,7 +112,7 @@ Di hinan de tu sînyala fizîkî xuya nebû.
 
 Lê di sî û heft amûran de şablonek pir kurt û mîna hev hebû.
 
-Luka li ser wê rawestiya.
+Luka pelê yekem ê ku Kenji ji hewşê şandibû dît. Her du rêz hîn li cihê xwe bûn. Di ya yekem de saeta amûrê, di ya din de şahidiya ji hewşê. Luka sî û heft tomar li kêleka rêza yekem danîn. Hevşibî hîn jî hebû, lê wî ji pelan fêm nekir ka kompîturan di heman demê de saetên xwe li gorî çi saz kiribûn.
 
 Pergal pirsî:
 
@@ -512,7 +512,7 @@ Piştgiriya civakê.
 
 Dem.
 
-Pergal sê ekran li kêleka hev danî.
+Pergal sê ekran li kêleka hev danî. Kesê di navîn de ber bi tomara herî li çepê ve xwar bû. Êdî navnîşana wî ne ew bû. Ayo ji bo sererastkirina wê destê xwe da ekranê. Nîşanker neliviya. Dadgehê tomar kiribû ku wê ew kes çiqas bi xeter dîtibû. Lê ji wî re tu cih nehiştibû ku bibêje di derbarê wî de çi şaş bû.
 
 Heman mirov.
 

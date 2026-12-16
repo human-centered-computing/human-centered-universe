@@ -112,7 +112,7 @@ En otros no se veía ninguna señal física.
 
 Pero en treinta y siete dispositivos aparecía un patrón similar de muy corta duración.
 
-Luka se concentró en él.
+Luka encontró el primer archivo que Kenji había enviado desde el patio. Allí seguían las dos líneas, la hora del dispositivo y el testimonio de lo ocurrido en el patio. Puso los treinta y siete registros junto a la primera. El parecido seguía ahí, pero los archivos no le permitían averiguar qué referencia habían usado los ordenadores para ajustar sus relojes al mismo tiempo.
 
 El sistema preguntó:
 
@@ -512,7 +512,7 @@ Apoyo comunitario.
 
 Tiempo.
 
-El sistema puso las tres pantallas una junto a otra.
+El sistema puso las tres pantallas una junto a otra. La persona del centro se inclinó hacia el registro del extremo izquierdo. Esa ya no era su dirección. Ayo tocó la pantalla para corregirla. El cursor no se movió. El tribunal había dejado constancia del riesgo que, a su juicio, suponía aquella persona. No le había dejado espacio para señalar qué datos sobre ella eran erróneos.
 
 La misma persona.
 
