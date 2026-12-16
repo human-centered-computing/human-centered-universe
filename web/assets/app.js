@@ -354,6 +354,7 @@ function renderRead(){
   }).join(" · ");
   const storyCredit=authorLinks?`<div class="story-credit" aria-label="${escapeHtml(authorLabel)}"><span class="story-credit-label">${escapeHtml(authorLabel)}:</span> <strong>${authorLinks}</strong></div>`:"";
   const workHeading=seriesTitle?`<header class="work-heading"><h1>${escapeHtml(seriesTitle)}</h1><h2>${escapeHtml(storyTitle(story))}</h2>${storySubtitle(story)?`<p>${escapeHtml(storySubtitle(story))}</p>`:""}</header>`:"";
+  const illustratedOpening=bookView && story.id==="BRG-0004";
   const standardHeading=seriesTitle?"":`<header class="story-heading"><h1>${escapeHtml(storyTitle(story))}</h1></header>`;
   const related=(story.links||[]).map(link=>({link,story:storyById(link.target)})).filter(x=>x.story);
   const w=storyWeights(story); const p=primaryCenter(story); const nextResult=recommendNext(story.id); const next=nextResult?.story;
@@ -398,7 +399,7 @@ function renderRead(){
       ${workHeading||standardHeading}
       ${storyCredit}
       <div class="story-profile"><strong>${t("center_profile","Center profile")}</strong>${weightBars(w)}</div>
-      ${storyHero(story)}
+      ${illustratedOpening ? "" : storyHero(story)}
       ${scene3d}
       ${story.id==="BRG-0002"?choicePanel:""}
       ${notch3d}
@@ -415,7 +416,8 @@ function renderRead(){
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  mountStoryFolio(app.querySelector(".story-content"));
+  const opening=illustratedOpening ? mount0417Opening(app.querySelector(".story-heading")) : null;
+  mountStoryFolio(app.querySelector(".story-content"),opening);
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
   const tn3d=story.id==="HUM-0008"?notchEngine?.mount({canvas:document.getElementById("thirteenth-notch-3d"),fallback:document.querySelector(".tn3d-fallback"),mode:sceneMode}):null;
@@ -508,7 +510,19 @@ const folioCopy={
   ku:["← Rûpela berê","Rûpela din →","Rûpel"],es:["← Hoja anterior","Hoja siguiente →","Hoja"],
   ja:["← 前のページ","次のページ →","ページ"],"zh-CN":["← 上一页","下一页 →","页"]
 };
-function mountStoryFolio(content){
+function mount0417Opening(header){
+  if(!header)return null;
+  const art=document.createElement("img");
+  art.alt="";
+  art.src="./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png";
+  art.width=1024;
+  art.height=1536;
+  header.classList.add("opening-0417");
+  header.prepend(art);
+  return header;
+}
+
+function mountStoryFolio(content,opening=null){
   if(!content||content.children.length<2)return;
   const [prevLabel,nextLabel,pageLabel]=folioCopy[state.locale]||folioCopy.en;
   const nodes=[...content.childNodes].filter(node=>node.nodeType===1||node.textContent.trim());
@@ -533,7 +547,7 @@ function mountStoryFolio(content){
   prev.textContent=prevLabel;next.textContent=nextLabel;status.setAttribute("aria-live","polite");
   nav.append(prev,status,next);content.replaceChildren(...pages,nav);
   let position=0;
-  const display=()=>{pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
+  const display=()=>{if(opening)opening.hidden=position!==0;pages.forEach((page,i)=>page.hidden=i!==position);prev.disabled=position===0;next.disabled=position===pages.length-1;status.textContent=pageLabel+" "+(position+1)+" / "+pages.length;};
   prev.addEventListener("click",()=>{position--;display(); if(prev.disabled)next.focus({preventScroll:true});});
   next.addEventListener("click",()=>{position++;display(); if(next.disabled)prev.focus({preventScroll:true});});
   window.HCUPageGestures?.bind(content,dir=>{
