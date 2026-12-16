@@ -9,7 +9,8 @@
     "status": "unreviewed_ai_translation_drafts",
     "human_reviewed": false,
     "locales": [
-      "en"
+      "en",
+      "fr"
     ]
   },
   "scope": "Inactive editorial drafts only; no publication, audio or reader metadata changes."
