@@ -70,23 +70,10 @@ El significado temporal también puede surgir de las relaciones entre nodos y de
 
 Quantum Time es un modelo narrativo y filosófico relacional, no una afirmación sobre una nueva ley física.
 
-## Creador del Universo — Story Node Builder
+## Escribe tu historia
 
-**Abrir:** [https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
+[Escribe tu historia](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=es)
 
-1. Elegir el idioma de origen.
-2. Añadir la historia.
-3. Crear el prompt de análisis con IA.
-4. Obtener JSON estructurado.
-5. Devolver el JSON al Builder.
-6. Validar los 30 criterios.
-7. Calcular HUMAN / LIGHT / DARK.
-8. Posicionar la historia en el triángulo.
-9. Crear elecciones del Observer.
-10. Conectar con nodos existentes.
-11. Ejecutar Coverage Audit.
-12. Exportar el paquete para GitHub.
+Elige el idioma original y escribe el título y la historia. El borrador se queda en tu dispositivo. Después puedes preparar una instrucción opcional para IA. Un envío requiere tu autorización y revisión humana.
 
-> **Commit creates reality. Connection transforms meaning.**
-
-**La creación no está terminada. Lee. Explora. Elige. Conecta. Commit. Fork. Transforma.**
+[Reglas de creación del libro (en inglés)](../BOOK-CREATION.md)

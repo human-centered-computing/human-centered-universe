@@ -70,23 +70,10 @@ nayê rêxistinkirin. Mana ji têkiliyên girêkan û rêza temaşekirinê jî t
 
 Quantum Time modela demê ya vegotî û têkildar e; ne îdiaya qanûnek nû ya fizîkê ye.
 
-## Afirînerê Gerdûnê — Story Node Builder
+## Çîroka xwe binivîse
 
-**Vekin:** [https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
+[Çîroka xwe binivîse](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=ku)
 
-1. Zimanê çavkaniyê hilbijêrin.
-2. Çîrokê têxin.
-3. Prompt-a analîza AI biafirînin.
-4. JSON-a strukturî bistînin.
-5. JSON vegerînin Builder-ê.
-6. 30 pîvanan kontrol bikin.
-7. HUMAN / LIGHT / DARK hesab bikin.
-8. Çîrokê li qada sêgoşeyî bicih bikin.
-9. Hilbijartinên Observer biafirînin.
-10. Têkiliyên bi girêkên heyî re çêkin.
-11. Coverage Audit bikin.
-12. Pakêta GitHub derxînin.
+Zimanê çavkanî hilbijêre û sernav û çîrokê binivîse. Pêşnivîs li ser amûra te dimîne. Paşê dikarî daxwazek bijarte ji bo AI amade bikî. Şandin hewceyê erêkirina te û vekolîna mirov e.
 
-> **Commit creates reality. Connection transforms meaning.**
-
-**Afirandin hê qediya nîne. Bixwîne. Vekole. Hilbijêre. Girêde. Commit bike. Fork bike. Veguherîne.**
+[Rêgezên çêkirina pirtûkê (bi îngilîzî)](../BOOK-CREATION.md)

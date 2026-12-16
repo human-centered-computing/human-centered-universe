@@ -6,7 +6,7 @@
 - HUMAN / LIGHT / DARK triangular state space
 - 30-criterion story classification
 - English canonical/default language with multilingual story layers
-- Story Node Builder
+- Local story writer and optional three-center handoff
 - Observer State stored locally and visualized as a time-ordered trail in the HUMAN / LIGHT / DARK triangle
 - personalized next-story recommendation
 - free Explore navigation

@@ -491,11 +491,9 @@ function renderExplore(){
 }
 
 function renderCreate(){
-  const repo=state.data.repository;
-  app.innerHTML=`<section><div class="explore-head"><div><h1>${t("create","Create")}</h1><p>${t("create_intro")}</p></div></div><div class="create-grid">
-    <article class="create-card"><h2>${t("story_builder","Story Node Builder")}</h2><p>${t("story_builder_description","Create a multilingual story package, calculate HUMAN/LIGHT/DARK position from 30 criteria, generate localized observer choices, and export GitHub-ready files.")}</p><a class="action-button primary" href="./story-node-builder.html">${t("story_builder","Story Node Builder")}</a></article>
-    <article class="create-card"><h2>${t("open_repository","Open repository")}</h2><p>${t("git_narrative_description","Git is part of the narrative architecture: commit creates reality; connection transforms meaning.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}" target="_blank" rel="noopener">${t("open_repository")}</a><a class="action-button" href="${repo}/fork" target="_blank" rel="noopener">${t("fork_universe")}</a></div></article>
-    <article class="create-card"><h2>${t("contribution_guide","Contribution guide")}</h2><p>${t("language_policy_description","English is the canonical source; any language can be a source or translation layer under the same story ID.")}</p><div class="create-actions"><a class="action-button primary" href="${repo}/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">${t("contribution_guide")}</a><a class="action-button" href="${repo}/issues" target="_blank" rel="noopener">${t("issues","Issues")}</a></div></article>
+  const simpleTitle=({en:"Write your story",tr:"Kendi hikâyeni yaz",de:"Schreib deine Geschichte",ar:"اكتب قصتك",ku:"Çîroka xwe binivîse",es:"Escribe tu historia",ja:"自分の物語を書く","zh-CN":"书写你的故事",fr:"Écris ton histoire",ru:"Напиши свою историю"})[state.locale]||"Write your story";
+  app.innerHTML=`<section><div class="create-grid">
+    <article class="create-card"><h1>${simpleTitle}</h1><a class="action-button primary" target="_top" href="./write-story.html?lang=${encodeURIComponent(state.locale)}&amp;story=${encodeURIComponent(state.storyId)}">${simpleTitle}</a></article>
   </div></section>`;
 }
 const entranceCopy={

@@ -19,7 +19,7 @@ The Human-Centered Universe reader is generated from the live story files and de
 
 ## CREATE
 
-- Opens the Story Node Builder.
+- Opens the simple story writer; the draft stays on the device.
 - Links to the repository, contribution guide, issues, and fork flow.
 
 ## Languages
