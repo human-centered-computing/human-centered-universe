@@ -262,7 +262,8 @@
     const mf = await manifest(c.lang);
     const entry = mf?.chapters?.find(x => x.id === c.story);
 
-    if (entry) build(c, entry, mf, storyContent);
+    const matched = c.story !== "BRG-0002" || (storyContent.dataset.textSha256 && entry?.source_sha256 === storyContent.dataset.textSha256);
+    if (entry && matched) build(c, entry, mf, storyContent);
     else buildPending(c, storyContent);
   }
 
