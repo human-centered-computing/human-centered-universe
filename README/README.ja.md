@@ -70,23 +70,10 @@ HCU は
 
 Quantum Time は関係的な物語・哲学モデルであり、新しい物理法則の主張ではありません。
 
-## Universe Creator — Story Node Builder
+## 自分の物語を書く
 
-**開く：** [https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
+[自分の物語を書く](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=ja)
 
-1. 元の言語を選ぶ。
-2. ストーリーを追加する。
-3. AI 分析プロンプトを作る。
-4. 構造化 JSON を取得する。
-5. JSON を Builder に戻す。
-6. 30 基準を検証する。
-7. HUMAN / LIGHT / DARK を計算する。
-8. 三角状態空間に配置する。
-9. Observer の選択肢を作る。
-10. 既存ノードと関係を作る。
-11. Coverage Audit を行う。
-12. GitHub 用パッケージを出力する。
+原文の言語を選び、題名と物語を書きます。下書きは端末に残ります。執筆後にAI向けの任意の指示を準備できます。提出には本人の承認と人による確認が必要です。
 
-> **Commit creates reality. Connection transforms meaning.**
-
-**創造はまだ終わっていない。読む。探る。選ぶ。つなぐ。Commit。Fork。変容する。**
+[本の作成ルール（英語）](../BOOK-CREATION.md)

@@ -146,11 +146,7 @@ Un enfant disait vouloir vivre dans une autre ville.
 
 Le système lui montrait qu’il avait une probabilité plus élevée de satisfaction de vie dans son environnement actuel.
 
-Personne n’était forcé.
-
-Personne n’était enchaîné.
-
-Chaque décision était simplement entourée par « l’option la plus sûre ».
+La femme abaissa de nouveau la poignée. L’écran précisait qu’il s’agissait d’une recommandation. Le mécanisme de la porte, lui, ignorait cette nuance.
 
 Luka demanda lentement :
 
@@ -607,6 +603,8 @@ La Lumière :
 Maran :
 
 « Parce que je ne veux pas vous détruire. »
+
+Luka pensait à la porte qui ne s’ouvrait pas. Il n’écrivit pas une autre option à la place de la femme. Il laissa deux questions au bas de l’écran : Qui peut contester la décision ? Qui peut ouvrir la porte en attendant la réponse ? Ayo souligna la seconde.
 
 La ligne centrale de la porte s’élargit.
 

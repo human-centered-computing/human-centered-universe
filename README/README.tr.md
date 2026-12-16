@@ -228,90 +228,13 @@ Ayrıntılı model için [`universe/REALITY_WEAVING.md`](../universe/REALITY_WEA
 
 ---
 
-## Evren Oluşturucu — Story Node Builder
+## Kendi hikâyeni yaz
 
-HCU yalnızca okunmak için tasarlanmadı.
+[Kendi hikâyeni yaz](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=tr)
 
-Aynı zamanda **yeni hikâyelerle genişletilebilen bir evren** olarak tasarlandı.
+Kaynak dili seç, başlığı ve hikâyeyi yaz. Taslak cihazında kalır. Yazdıktan sonra isteğe bağlı yapay zekâ metnini hazırlayabilirsin. Gerçek bir gönderim için onayın ve insan incelemesi gerekir.
 
-Evren Oluşturucu, yeni bir hikâyeyi Human-Centered Universe içine yapılandırılmış bir hikâye düğümü olarak eklemeyi sağlar.
-
-**Story Node Builder'ı açın:**
-
-[https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
-
-### Yeni bir evren düğümü nasıl oluşturulur?
-
-1. **Kaynak dili seçin.**  
-   Hikâyenin ilk yazıldığı dili belirleyin.
-
-2. **Hikâyeyi ekleyin.**  
-   Tam hikâye metnini; isterseniz başlık, kültür, karakterler, temalar ve diğer metadata bilgileriyle birlikte yapıştırın.
-
-3. **Yapay zekâ analiz istemini oluşturun.**  
-   Builder, hikâyeyi HCU modeline göre inceleyecek yapılandırılmış analiz istemini hazırlar.
-
-4. **Analizi bir yapay zekâ sistemiyle çalıştırın.**  
-   İstenen yapıdaki JSON çıktısını üretebilen bir yapay zekâ sistemi kullanın.
-
-5. **Yapay zekâ JSON sonucunu Builder'a geri yapıştırın.**  
-   Builder analiz verisini okur ve yapısını kontrol eder.
-
-6. **30 ölçütlü modeli doğrulayın.**  
-   İNSAN, AYDINLIK ve KARANLIK merkezlerinin her biri 10 ölçütten oluşur. Puanlar ve kapsama kontrol edilir.
-
-7. **Üç merkez yüzdelerini hesaplayın.**  
-   Ham puanlar şu kurala göre normalize edilir:
-
-   ```text
-   İNSAN + AYDINLIK + KARANLIK = 100
-   ```
-
-8. **Hikâyeyi üçgensel durum uzayına yerleştirin.**  
-   Yeni düğüm üç merkeze göre yüzdelik bir konum kazanır.
-
-9. **Gözlemci seçimlerini oluşturun.**  
-   Hikâye sonundaki seçimler İNSAN / AYDINLIK / KARANLIK puanlarını değiştirerek okuyucunun sonraki yolunu etkileyebilir.
-
-10. **Mevcut hikâyelerle ilişkileri kurun.**  
-    Neden, karşıtlık, hafıza, gelecek, yankı, kuantum yankısı, karakter, yer, tema, dönüşüm veya paralel gibi anlamlı bağlantılar ekleyin.
-
-11. **Kapsama denetimini çalıştırın.**  
-    Önemli bir anlatı unsuru mevcut modele sığmıyorsa onu zorla sınıflandırmak yerine insan incelemesine işaretleyin.
-
-12. **GitHub'a hazır paketi dışa aktarın.**  
-    Builder; hikâye içeriği, metadata, analiz ve gözlemci seçimlerini içeren depo dosyalarını hazırlayabilir.
-
-13. **Yeni gerçekliği ortak evrene bağlayın.**  
-    Oluşturulan dosyaları GitHub'a yükleyin, ilişkileri inceleyin ve katkıyı ortak evrene dahil edin.
-
-Temel oluşturma döngüsü:
-
-```text
-Fikir
-↓
-Hikâye
-↓
-Yapay zekâ destekli analiz
-↓
-30 ölçüt
-↓
-İNSAN / AYDINLIK / KARANLIK konumu
-↓
-Hikâye ilişkileri
-↓
-Gözlemci seçimleri
-↓
-GitHub'a hazır düğüm
-↓
-Yeni gerçeklik evrene girer
-```
-
-> **Yeni bir hikâye yalnızca yeni bir bölüm eklemez. Bağlantı kurduğu anda mevcut evrenin anlamını da değiştirebilir.**
-
-> **Commit gerçeklik yaratır. Bağlantı anlamı dönüştürür.**
-
----
+[Kitap oluşturma kuralları](../BOOK-CREATION.tr.md)
 
 ## Dil politikası
 

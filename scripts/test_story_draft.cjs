@@ -1,0 +1,119 @@
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const vm=require("node:vm");
+const source=fs.readFileSync("web/assets/story-draft.v1.js","utf8");
+const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
+  const elements=new Map();
+  function el(id){
+    if(!elements.has(id))elements.set(id,{
+      textContent:"",value:"",hidden:false,open:false,hooks:{},options:[],children:[],
+      addEventListener(event,handler){this.hooks[event]=handler;},
+      add(item){this.options.push(item);},
+      append(item){this.children.push(item);},focus(){}
+    });
+    return elements.get(id);
+  }
+  let copies=[];
+  const root={};
+  vm.runInNewContext(source,{
+    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol())},
+    window:{confirm:()=>true},location:{search:query},URLSearchParams,
+    Option:function(name,value){this.name=name;this.value=value;},
+    navigator:{clipboard:{writeText:async text=>{if(clipboardFail)throw Error("clipboard unavailable");copies.push(text);}}},
+    localStorage:{
+      getItem:k=>storage.get(k),
+      removeItem:k=>storage.delete(k),
+      setItem:(k,v)=>{if(fail)throw Error("quota");storage.set(k,v);}
+    }
+  });
+  return {el,root,copies,storage};
+};
+(async()=>{
+  const locales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
+  const titles=new Set(), dictationHints=new Set();
+  for (const locale of locales){
+    const app=setup("?lang="+locale);
+    titles.add(app.el("heading").textContent);
+    dictationHints.add(app.el("dictationHint").textContent);
+    assert.equal(app.root.lang,locale);
+    assert.equal(app.root.dir,locale==="ar"?"rtl":"ltr");
+    assert.equal(app.el("storyLanguage").options.length,10);
+    assert(app.el("handoff").hidden);
+    assert.equal(app.el("prompt").textContent,"");
+  }
+  assert.equal(titles.size,10);
+  assert.equal(dictationHints.size,10);
+  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder|Gemini|ChatGPT|location\.(?:assign|replace)/));
+  assert.equal(setup("?lang=unsupported").root.lang,"en");
+  const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
+  assert.equal(el("writerGuidance").textContent,"Önce başlığı ve hikâyeni yaz.");
+  assert.equal(el("dictationHint").textContent,"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.");
+  assert.match(el("back").href,/lang=tr.*BRG-0007/);
+  el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
+  assert(el("handoff").hidden);
+  const original="  Birinci satır.\n\n<img src=x onerror=alert(1)>\nÇîrok.  \n";
+  el("storyLanguage").value="ku";el("storyLanguage").hooks.change();
+  el("storyBody").value=original;el("storyBody").hooks.input();
+  assert.equal(el("handoff").hidden,false);
+  assert.equal(el("previewBody").textContent,original);
+  assert.equal(el("previewBody").children.length,0);
+  assert.equal(el("guide").textContent,"Hikâyeleştir");
+  assert.equal(el("preview").hidden,false);
+  assert.equal(el("prompt").textContent,"");
+  await el("guide").hooks.click();
+  assert.equal(el("prepared").hidden,false);
+  assert.equal(el("prepared").open,false);
+  const p=copies.pop();
+  assert.equal(el("prompt").textContent,p);
+  const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
+  assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original,prior_story_context:"BRG-0007"});
+  assert.match(p,/only after the author explicitly confirms/i);
+  assert.match(p,/interpretive editorial judgments, not measurements/);
+  assert.match(p,/b63d0a6b8e8c406d76ff536f008207cd3865e9ce/);
+  assert.match(p,/falsifiable real-world test/);
+  for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
+  assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
+  assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
+  assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
+  assert.match(el("inlineRules").textContent,/bir insan inceler/);
+  assert.equal(el("rules").href,undefined);
+  el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
+  assert(el("prepared").hidden);assert.equal(el("copyStatus").textContent,"");
+  el("storyBody").value=original;el("storyBody").hooks.input();
+  const again=setup("?lang=tr",storage);
+  assert.equal(again.el("storyBody").value,original);
+  assert.equal(again.el("storyLanguage").value,"ku");
+  again.el("storyTitle").value="";again.el("storyTitle").hooks.input();
+  again.el("storyBody").value="";again.el("storyBody").hooks.input();
+  assert(again.el("handoff").hidden);assert(again.el("preview").hidden);
+  const failure=setup("?lang=en",new Map(),true,true);
+  failure.el("storyTitle").value="Local title";failure.el("storyTitle").hooks.input();
+  assert.match(failure.el("status").textContent,/storage is unavailable/);
+  failure.el("storyBody").value=original;failure.el("storyBody").hooks.input();
+  await failure.el("guide").hooks.click();
+  assert.equal(failure.el("prepared").hidden,false);
+  assert.equal(failure.el("prepared").open,true);
+  assert.match(failure.el("copyStatus").textContent,/Clipboard unavailable/);
+  const standalone=failure.el("prompt").textContent;
+  assert.equal(JSON.parse(standalone.slice(standalone.lastIndexOf("\n\n")+2)).story,original);
+  assert(!standalone.includes("prior_story_context\""));
+  assert.equal(failure.el("storyBody").value,original);
+  const writerHtml=fs.readFileSync("web/write-story.html","utf8");
+  assert.equal((writerHtml.match(/<button\b/g)||[]).length,2);
+  assert.equal((writerHtml.match(/<button[^>]*class="primary"/g)||[]).length,1);
+  assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
+  assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
+  const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
+  assert.equal((createLeaf.match(/<a /g)||[]).length,1);
+  assert(!createLeaf.includes("story-node-builder.html")&&!createLeaf.includes("/issues"));
+  assert(!fs.readFileSync("web/write-story.html","utf8").includes("story-node-builder.html"));
+  const legacyScript=fs.readFileSync("web/assets/legacy-story-route.v1.js","utf8");
+  const legacyHtml=fs.readFileSync("web/story-node-builder.html","utf8");
+  assert(!/<(?:form|textarea|input|select)\b/i.test(legacyHtml));
+  let destination;
+  const alias=query=>{vm.runInNewContext(legacyScript,{URLSearchParams,location:{search:query,replace:url=>{destination=url;}}});return destination;};
+  assert.equal(alias("?lang=tr&story=BRG-0007"),"./write-story.html?lang=tr&story=BRG-0007");
+  assert.equal(alias("?lang=zh-CN&context=HUM-0011&next=https://example.invalid"),"./write-story.html?lang=zh-CN&story=HUM-0011");
+  assert.equal(alias("?lang=unsupported&story=../invalid"),"./write-story.html");
+  console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
+})().catch(error=>{console.error(error);process.exitCode=1;});

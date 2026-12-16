@@ -4,15 +4,9 @@ Human-Centered Universe is an open, living narrative graph. Contributions should
 
 ## Recommended workflow
 
-Use the **Story Node Builder** at `web/story-node-builder.html` whenever possible.
+Begin with the [story writer](https://human-centered-computing.github.io/human-centered-universe/write-story.html) and follow the [book creation rules](BOOK-CREATION.md). The source draft remains on the author's device. Only after writing the title and story may the author explicitly prepare an optional AI handoff. The human author decides whether to share it.
 
-1. Submit the story in any source language.
-2. Produce the canonical English text.
-3. Run the 30-criterion HUMAN / LIGHT / DARK analysis.
-4. Review the coverage audit.
-5. Add meaningful observer choices.
-6. Export the GitHub-ready package.
-7. Open a pull request.
+Before opening an authorized draft pull request, check the proposed story ID against the registry, confirm any inherited prior-story link, prepare the repository files, validate the required story metadata and build the reader. Human review and actual publication remain separate steps.
 
 ## Story requirements
 

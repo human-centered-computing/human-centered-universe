@@ -1,5 +1,18 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First Vibration · Reading Edition</title><style>
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 48% 10%,#344238,#18241e 72%);min-height:100vh;color:#eadcc0;font-family:system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:24px clamp(12px,4vw,60px) 38px}.mast,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.mast{padding-block:0 24px}.mark{font:600 .7rem/1.3 system-ui;text-transform:uppercase;letter-spacing:.22em;color:#e5cda1}.mast label{font-size:.79rem}select,button{color:inherit;background:#27372d;border:1px solid #82927e;padding:.65rem .9rem;border-radius:5px;font:inherit}button:not(:disabled){cursor:pointer}button:hover:not(:disabled){background:#415549}button:disabled{opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #f3c77e;outline-offset:3px}.book{position:relative;background:#71513b;border-radius:8px 10px 12px 9px;padding:3px 6px 8px;display:grid;grid-template-columns:1fr 1fr;perspective:1700px;box-shadow:0 20px 55px #050c09aa,0 4px 0 #38251d,0 8px 0 #5a3d30}.leaf{--paper:#f2e4c8;position:relative;display:flex;flex-direction:column;min-width:0;min-height:min(644px,80vh);padding:clamp(24px,4vw,64px) clamp(20px,4.1vw,55px) 32px;color:#332b23;background:repeating-linear-gradient(6deg,#61472c05 0 1px,transparent 1px 4px),radial-gradient(ellipse at 40% 10%,#fff8e7,transparent 72%),var(--paper);font:clamp(16px,1.5vw,19px)/1.6 Georgia,serif;box-shadow:inset 0 -1px #725d43,inset 0 -3px #f8edda,inset 0 -5px #b7a58a,inset 0 -7px #e9d9bd;overflow-wrap:anywhere}.leaf.left{border-radius:8px 2px 2px 8px;box-shadow:inset -22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf.right{border-radius:2px 8px 8px 2px;box-shadow:inset 22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf p,.leaf blockquote{margin:0 0 .8em}.leaf blockquote{font-style:italic;color:#6e4b36;border-inline-start:1px solid #ad7950;padding-inline-start:1em}.leaf h2,.leaf h3{font-weight:500;line-height:1.2;margin:.25em 0 .7em}.folio{margin-top:auto;padding-top:26px;text-align:center;color:#765331;font-size:.78rem}.title-leaf{text-align:center;justify-content:center}.title-leaf .folio{margin-top:14px}.title-leaf svg{width:min(230px,72%);margin:0 auto 12px;color:#875c3a}.title-leaf h1{font:500 clamp(1.85rem,4vw,3.4rem)/1.05 Georgia,serif;margin:.35em 0}.rubric{font:650 .63rem system-ui;letter-spacing:.18em;text-transform:uppercase;color:#6e4b36}.opening .body p:first-of-type::first-letter{float:left;font-size:3.3em;line-height:.87;padding:.08em .1em 0 0;color:#805135}.running{font:600 .63rem/1.35 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#785737;border-bottom:1px solid #bca681;padding-bottom:.65rem;margin-bottom:1.25rem}nav{margin-top:22px}output{font:italic 1rem Georgia;text-align:center}.flip{position:absolute;z-index:3;inset:3px 6px 8px 50%;transform-origin:left center;border-radius:3px 9px 9px 3px;background:linear-gradient(90deg,#d6bb92,#fcf1d7 68%,#b3966d);backface-visibility:hidden;pointer-events:none;animation:turn 445ms ease-in-out both}.book[data-dir=back] .flip{inset-inline:6px 50%;transform-origin:right center;animation-name:back}@keyframes turn{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(-166deg);opacity:0}}@keyframes back{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(166deg);opacity:0}}@media(max-width:730px){.book{grid-template-columns:1fr}.leaf{min-height:66vh}.leaf.right{border-radius:7px}.book .flip,.book[data-dir=back] .flip{inset-inline:6px}.mast{padding-block-end:16px}nav{gap:4px}button{padding-inline:.55rem}.title-leaf svg{max-width:160px}}@media(prefers-reduced-motion:reduce){.flip{display:none}}
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>First Vibration · Reading Edition</title><script>
+const writerHref=(locale,context)=>{
+ const locales=['en','tr','de','ar','ku','es','ja','zh-CN','fr','ru'];
+ const lang=locales.includes(locale)?locale:'en';
+ const story=/^[A-Z]{3}-[0-9]{4}$/.test(context||'')?context:'BRG-0002';
+ return './write-story.html?'+new URLSearchParams({lang,story});
+};
+const oldCreateLeaf=(()=>{
+ const params=new URLSearchParams(location.search);
+ if(params.get('leaf')!=='create')return false;
+ location.replace(writerHref(params.get('lang'),params.get('context')));
+ return true;
+})();
+</script><style>
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 48% 10%,#344238,#18241e 72%);min-height:100vh;color:#eadcc0;font-family:system-ui,sans-serif}main{max-width:1140px;margin:auto;padding:24px clamp(12px,4vw,60px) 38px}.mast,nav{display:flex;justify-content:space-between;align-items:center;gap:12px}.mast{padding-block:0 24px}.mark{font:600 .7rem/1.3 system-ui;text-transform:uppercase;letter-spacing:.22em;color:#e5cda1}.mast label{font-size:.79rem}select,button{color:inherit;background:#27372d;border:1px solid #82927e;padding:.65rem .9rem;border-radius:5px;font:inherit}button:not(:disabled){cursor:pointer}button:hover:not(:disabled){background:#415549}button:disabled{opacity:.45}button:focus-visible,select:focus-visible{outline:3px solid #f3c77e;outline-offset:3px}.book{position:relative;background:#71513b;border-radius:8px 10px 12px 9px;padding:3px 6px 8px;display:grid;grid-template-columns:1fr 1fr;perspective:1700px;box-shadow:0 20px 55px #050c09aa,0 4px 0 #38251d,0 8px 0 #5a3d30}.leaf{--paper:#f2e4c8;position:relative;display:flex;flex-direction:column;min-width:0;min-height:min(644px,80vh);padding:clamp(24px,4vw,64px) clamp(20px,4.1vw,55px) 32px;color:#332b23;background:repeating-linear-gradient(6deg,#61472c05 0 1px,transparent 1px 4px),radial-gradient(ellipse at 40% 10%,#fff8e7,transparent 72%),var(--paper);font:clamp(16px,1.5vw,19px)/1.6 Georgia,serif;box-shadow:inset 0 -1px #725d43,inset 0 -3px #f8edda,inset 0 -5px #b7a58a,inset 0 -7px #e9d9bd;overflow-wrap:anywhere}.leaf.left{border-radius:8px 2px 2px 8px;box-shadow:inset -22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf.right{border-radius:2px 8px 8px 2px;box-shadow:inset 22px 0 28px -24px #6e4e30,inset 0 -7px #dcceb6}.leaf p,.leaf blockquote{margin:0 0 .8em}.leaf blockquote{font-style:italic;color:#6e4b36;border-inline-start:1px solid #ad7950;padding-inline-start:1em}.leaf h2,.leaf h3{font-weight:500;line-height:1.2;margin:.25em 0 .7em}.folio{margin-top:auto;padding-top:26px;text-align:center;color:#765331;font-size:.78rem}.title-leaf{text-align:center;justify-content:center}.title-leaf .folio{margin-top:14px}.title-leaf svg{width:min(230px,72%);margin:0 auto 12px;color:#875c3a}.title-leaf h1{font:500 clamp(1.85rem,4vw,3.4rem)/1.05 Georgia,serif;margin:.35em 0}.rubric{font:650 .63rem system-ui;letter-spacing:.18em;color:#6e4b36}.opening .body p:first-of-type::first-letter{float:left;font-size:3.3em;line-height:.87;padding:.08em .1em 0 0;color:#805135}.running{font:600 .63rem/1.35 system-ui;letter-spacing:.12em;text-transform:uppercase;color:#785737;border-bottom:1px solid #bca681;padding-bottom:.65rem;margin-bottom:1.25rem}nav{margin-top:22px}output{font:italic 1rem Georgia;text-align:center}.flip{position:absolute;z-index:3;inset:3px 6px 8px 50%;transform-origin:left center;border-radius:3px 9px 9px 3px;background:linear-gradient(90deg,#d6bb92,#fcf1d7 68%,#b3966d);backface-visibility:hidden;pointer-events:none;animation:turn 445ms ease-in-out both}.book[data-dir=back] .flip{inset-inline:6px 50%;transform-origin:right center;animation-name:back}@keyframes turn{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(-166deg);opacity:0}}@keyframes back{from{transform:rotateY(0);opacity:.9}to{transform:rotateY(166deg);opacity:0}}@media(max-width:730px){.book{grid-template-columns:1fr}.leaf{min-height:66vh}.leaf.right{border-radius:7px}.book .flip,.book[data-dir=back] .flip{inset-inline:6px}.mast{padding-block-end:16px}nav{gap:4px}button{padding-inline:.55rem}.title-leaf svg{max-width:160px}}@media(prefers-reduced-motion:reduce){.flip{display:none}}
 
 /* Header and navigation consume their real height, leaving the rest to the paper. */
 main{height:100dvh;min-height:300px;display:grid;grid-template-rows:auto minmax(0,1fr) auto;gap:clamp(9px,2dvh,21px);padding-block:clamp(9px,2dvh,23px) clamp(13px,2.4dvh,30px)}
@@ -71,6 +84,11 @@ body{background:radial-gradient(ellipse at 52% 0,#513435,#201a20 75%);color:#f5e
 .native-chapter-cover .frontispiece-mark{min-height:0;margin-bottom:.6rem}
 .native-cover-art{display:block;max-height:32dvh;max-width:100%;object-fit:contain;margin:auto;border-radius:2px}
 .native-chapter-cover h1{background:#f8e7c3;color:#32251c;padding:.4rem .6rem;overflow-wrap:anywhere;box-shadow:none}
+/* Engraved motifs use the origin frontispiece's scale; full illustrations keep their own. */
+.native-cover-art:is([src$="/BRG-0004/threshold.svg"],[src$="/BRG-0007/threshold.svg"],[src$="/BRG-0008/threshold.svg"]){width:min(230px,72%);max-height:23dvh;border-radius:0}
+.native-chapter-cover:has(.native-cover-art:is([src$="/BRG-0004/threshold.svg"],[src$="/BRG-0007/threshold.svg"],[src$="/BRG-0008/threshold.svg"])) h1{background:transparent}
+@media(max-width:730px){.native-cover-art:is([src$="/BRG-0004/threshold.svg"],[src$="/BRG-0007/threshold.svg"],[src$="/BRG-0008/threshold.svg"]){max-width:160px;max-height:19dvh}}
+
 .native-book-error{color:#fff2db;margin:2rem;grid-column:1/-1}
 </style><link rel="stylesheet" href="./assets/codex.v1.css?v=4"></head><body class="codex-reader"><script>
 if(new URLSearchParams(location.search).get("handoff")==="1")document.body.classList.add("codex-arrival");
@@ -206,7 +224,8 @@ function ensureFit(d){
 function elementsFor(i,d,c){
  const a=el('article','leaf '+(mobile.matches?'right':i%2?'right':'left')); if(i===0){
   a.classList.add('title-leaf','frontispiece');
-  a.append(el('div','rubric',c.edition+' · Ⅰ'));
+  const byline=window.HCUNativeFolioData.coverAuthor(d.authors);
+  if(byline)a.append(el('div','rubric',byline));
   const figure=el('div','frontispiece-mark');
   if(nativeChapter){
    a.classList.add('native-chapter-cover');
@@ -261,17 +280,23 @@ function elementsFor(i,d,c){
   }else if(annexIndex===4){
    const tools=toolsCopy[lang.value]||toolsCopy.en, reader=storyURL('BRG-0002');
    body.append(el('h2','',tools[0]));
-   [[createCopy[lang.value]||createCopy.en,storyURL('BRG-0002','create')],[tools[1],reader+'#fv3d-title'],[tools[2],storyURL('BRG-0002','explore')],[tools[3],reader+'#story-projects-heading'],[tools[4],storyURL('BRG-0002','settings')]].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
+   [[createCopy[lang.value]||createCopy.en,writerHref(lang.value,toolContext)],[tools[1],reader+'#fv3d-title'],[tools[2],storyURL('BRG-0002','explore')],[tools[3],reader+'#story-projects-heading'],[tools[4],storyURL('BRG-0002','settings')]].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
   }else if(annexIndex>=7){
    const mode={7:'explore',8:'create',9:'settings',10:'read'}[annexIndex], names=bookmarkNames();
    a.classList.add('tool-leaf');
    const label=mode==='read'&&nativeChapter?companionLabel():mode==='read'?(lang.value==='tr'?'Hikâye':'Story'):names[annexIndex-5];
    const title=el('h2','',label);title.id='book-tool-'+mode;title.tabIndex=-1;
-   const frame=el('iframe','tool-frame');frame.title=label;
-   const url=new URL(storyURL(toolContext,mode));url.searchParams.set('bookView','1');
-   if(mode==='read'){url.searchParams.set('companion','1'); const focus=companionFocus||bookFocus; if(focus)url.hash=focus;}
-   frame.src=url.href;
-   body.append(frame);a.append(title);
+   a.append(title);
+   if(mode==='create'){
+    a.classList.remove('tool-leaf');
+    const entry=el('li');entry.append(link(label,writerHref(lang.value,toolContext)));list.append(entry);
+   }else{
+    const frame=el('iframe','tool-frame');frame.title=label;
+    const url=new URL(storyURL(toolContext,mode));url.searchParams.set('bookView','1');
+    if(mode==='read'){url.searchParams.set('companion','1'); const focus=companionFocus||bookFocus; if(focus)url.hash=focus;}
+    frame.src=url.href;
+    body.append(frame);
+   }
   }else{
    body.append(el('h2','',labels[6]));
    const modules=annexIndex===5?[['Next Life',''],['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Developer','nextdeveloper']]:[['Next Project','nextproject'],['Next Result','nextresult'],['Next Design','nextdesign'],['Next AI','nextai']];
@@ -414,6 +439,7 @@ function bookmarkNames(){const t=annex[lang.value]||annex.en;return [t.tabs[0],t
 function refreshControls(){const t=(annex[lang.value]||annex.en);atlasOpen.textContent=t.open;const labels=bookmarkNames();tabStrip.setAttribute('aria-label',(endCopy[lang.value]||endCopy.en)[0]);tabButtons.forEach((b,i)=>{b.textContent=labels[i];b.setAttribute('aria-pressed',String(Number(b.dataset.leaf)===activeLeaf || (nativeChapter&&Number(b.dataset.leaf)===1&&activeLeaf===10)))});const playing=readingVoice||!narration.paused;listen.textContent=playing?t.stop:(recorded?(recordedLabel[lang.value]||recordedLabel.en):t.listen);listen.setAttribute('aria-pressed',String(playing));listen.hidden=(chapterContext&&!nativeChapter)||(!window.speechSynthesis&&!recorded)}
 atlasOpen.onclick=()=>{tabIndex=1;renderAtlas();atlas.showModal()};tabButtons.forEach(b=>b.onclick=()=>{
  const requestedIndex=Number(b.dataset.leaf);
+ if(requestedIndex===8){location.assign(writerHref(lang.value,toolContext));return;}
  const index=nativeChapter&&requestedIndex===1?10:requestedIndex;
  if(index===10)companionFocus="observer-choices";
  const page=fitted.length+index, spread=mobile.matches||page>=firstTool()?page:page-page%2;
@@ -456,6 +482,7 @@ lang.addEventListener('change',()=>{
 window.addEventListener('pagehide',stopReading);
 window.addEventListener('focus',()=>refreshRecording());
 async function initializeBook(){
+if(oldCreateLeaf)return;
 if(nativeChapter){
  document.documentElement.lang=lang.value;
  document.documentElement.dir=lang.value==='ar'?'rtl':'ltr';

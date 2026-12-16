@@ -62,6 +62,12 @@ jobs:
       - name: Verify native folio texts and source isolation
         run: node scripts/test_native_story_folios.cjs
 
+      - name: Verify private story draft and AI handoff
+        run: node scripts/test_story_draft.cjs
+
+      - name: Verify local-only story dictation
+        run: node scripts/test_local_story_dictation.cjs
+
       - name: Test objection scene and reader integration
         run: node --test experiments/hum0009-objection/test.cjs experiments/hum0009-objection/browser.test.cjs scripts/test_objection_reader.cjs
 

@@ -78,23 +78,10 @@ HUMAN + LIGHT + DARK = 100
 
 Quantum Time نموذج سردي وفلسفي علائقي، وليس ادعاءً بقانون فيزيائي جديد.
 
-## منشئ الكون — Story Node Builder
+## اكتب قصتك
 
-**افتح:** [https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html](https://human-centered-computing.github.io/human-centered-universe/story-node-builder.html)
+[اكتب قصتك](https://human-centered-computing.github.io/human-centered-universe/write-story.html?lang=ar)
 
-1. اختر لغة المصدر.
-2. أضف القصة.
-3. أنشئ موجه تحليل AI.
-4. احصل على JSON منظم.
-5. أعد JSON إلى Builder.
-6. تحقّق من 30 معياراً.
-7. احسب HUMAN / LIGHT / DARK.
-8. ضع القصة في الفضاء المثلثي.
-9. أنشئ اختيارات Observer.
-10. اربطها بالعقد الموجودة.
-11. نفّذ Coverage Audit.
-12. صدّر حزمة GitHub.
+اختر لغة المصدر واكتب العنوان والقصة. تبقى المسودة على جهازك. بعد الكتابة يمكنك إعداد تعليمات اختيارية للذكاء الاصطناعي. يتطلب الإرسال موافقتك ومراجعة بشرية.
 
-> **Commit creates reality. Connection transforms meaning.**
-
-**الخلق لم يكتمل بعد. اقرأ. استكشف. اختر. اربط. Commit. Fork. تحوّل.**
+[قواعد إنشاء الكتاب (بالإنجليزية)](BOOK-CREATION.md)
