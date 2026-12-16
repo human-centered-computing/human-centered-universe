@@ -13,15 +13,16 @@
     "git_blob": "56cf5ae00098c95e606e2390d8d0048ee98704c0"
   },
   "translation_blobs": {
-    "en": "0b0e2f8f79baee5dc189d4f313c0121d3c05cba4"
+    "en": "0b0e2f8f79baee5dc189d4f313c0121d3c05cba4",
+    "de": "c225b78623b7ebae98905693978f25b569ba29b6"
   },
   "coverage": {
     "complete": [
       "tr",
-      "en"
+      "en",
+      "de"
     ],
     "planned": [
-      "de",
       "ar",
       "ku",
       "es",
