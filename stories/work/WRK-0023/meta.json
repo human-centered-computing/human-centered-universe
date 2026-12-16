@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -66,7 +101,28 @@
       "subtitle": "Work is soon forgotten when no trace of its contribution is kept."
     },
     "de": {
-      "title": "Verfolgen"
+      "title": "Spur"
+    },
+    "ar": {
+      "title": "أثر"
+    },
+    "ku": {
+      "title": "Şop"
+    },
+    "es": {
+      "title": "Huella"
+    },
+    "fr": {
+      "title": "Trace"
+    },
+    "ja": {
+      "title": "痕跡"
+    },
+    "zh-CN": {
+      "title": "痕迹"
+    },
+    "ru": {
+      "title": "След"
     }
   },
   "hero_image": {
@@ -81,6 +137,31 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "9006bf0c9c3b573a4462ca5d3bd46a666f6687e9",
+      "en": "da906415d351fc8cef67e7ec2372c55998e5e7d7",
+      "de": "0b77d95557c96d28c33ac9f2c8da54925df8ef40"
+    },
+    "draft_turkish_sha256": "4b4018bab1e3d3b0135467d1efafe39fb9307cb65ef106b2882a3031a23d5185",
+    "draft_content_sha256": {
+      "tr": "4b4018bab1e3d3b0135467d1efafe39fb9307cb65ef106b2882a3031a23d5185",
+      "en": "7bb50eececfabe510cf7283601cf351b2ebc182109cd6ca74aa9cc136325a490",
+      "de": "6312b67fee4c5decaf517c637bdf2875b089135fb837cf6ba0de05832a397604",
+      "ar": "0b308e6d3c7a785bfe512406ffb1f29187adf3123058f82e4bf9714f4b3766b7",
+      "ku": "6cd0de20cb14578d3c6655e18f31b5dea0cf32f335774cd6526ffb4c79d5310a",
+      "es": "490ad8fcdb7fba0fc1303918962b8a6b770dbf7adb63bdcc64cef4da9f2ae565",
+      "fr": "96d710fbd6d90944857d4111ac6fe03f38d67f064277219f64bfe21780b3805b",
+      "ja": "f9137d1cb028933ff2f974efd229b9f81e1486c4fbd48d18c60dd75c0a5b8504",
+      "zh-CN": "e83ec7a4686f1763c9b091cc454b71a15466be639a7a8352e6244a80bbaddc5a",
+      "ru": "f586ee996ef152a08a03b7ec1a7d94c7c2c0cedf6e30264a833dfde5254bdf0b"
     }
   }
 }
