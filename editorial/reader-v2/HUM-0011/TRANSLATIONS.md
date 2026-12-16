@@ -6,5 +6,6 @@ The Turkish source is unchanged from draft #125 (blob `de7eb7faaca111372f5137636
 |---|---|---|
 | tr | Pinned unchanged editorial source | `de7eb7faaca111372f5137636563d4280db748d9` |
 | en | Complete AI translation draft from Turkish; no human/native review | `83da028297d57d408e85b395d43c783929d3ab3a` |
+| es | Complete AI translation draft from Turkish; no human/native review | `e2099c2237ece1600a53d516f091c116d234f68d` |
 
 Each staged locale has 51 matching Markdown blocks, including nine section headings and two image references. Identical block count is a structural check, not proof of literary quality. Other locales are pending.
