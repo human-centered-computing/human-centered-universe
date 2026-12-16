@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Kâğıt",
-      "summary": "Dosyadan çıkarılırken hafifçe sürtünür, masanın üzerine bırakıldığında kısa bir ses çıkarırdı.",
+      "summary": "Kâğıdı çevirince küçük evin yerini işlem tarihi alıyor. Bu kez sayfayı masanın üstünde açık bırakıyorsun.",
       "link_notes": {},
       "subtitle": "Evraklar çoğaldıkça gerçek insan ve gerçek ihtiyaç görünmez hâle gelebilir."
     },
     "en": {
       "title": "Paper",
-      "summary": "A standalone memory of work, institutional power, and paper.",
+      "summary": "Turn the sheet and a transaction date takes the little house’s place. This time you leave the page open on the desk.",
       "subtitle": "As paperwork grows, the person and their real need can disappear from view."
     },
     "de": {
       "title": "Papier"
+    },
+    "ar": {
+      "title": "ورق"
+    },
+    "ku": {
+      "title": "Kaxez"
+    },
+    "es": {
+      "title": "Papel"
+    },
+    "fr": {
+      "title": "Papier"
+    },
+    "ja": {
+      "title": "紙"
+    },
+    "zh-CN": {
+      "title": "纸"
+    },
+    "ru": {
+      "title": "Бумага"
     }
   },
   "hero_image": {
@@ -73,6 +129,31 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "1a8cd69f69d39f1b4dee3bf025915e691505892b",
+      "en": "951a3ac9eed90ba6be39bf0850d34b798b06d212",
+      "de": "905ecf613d7dc060389d29f17e9deeed7541c1f6"
+    },
+    "draft_turkish_sha256": "9547355e69dec98a94757dccb101d28e7e213115cca389ac782fd9644df75f7b",
+    "draft_content_sha256": {
+      "tr": "9547355e69dec98a94757dccb101d28e7e213115cca389ac782fd9644df75f7b",
+      "en": "de9d9d3845a75b85d0879c38333ba7147c00a3d8df40408e3769f65f3ba5452a",
+      "de": "456ad821d48b83ee24ee42ee3ebb984a9a31fb80e34b82ae1995819d7dbf4f3e",
+      "ar": "44f30063547200a512c408557a027681023175ab3838d8281e9c104bf4c75405",
+      "ku": "47e9b018e0af9b8e04b40ce66d6f3ebf30a91d4488ec2263d7b07cfb2dd467d6",
+      "es": "3d3a81d7ab10c30cb4250e106bc190223b1b37e8b057c282dd499ef7b32489fd",
+      "fr": "1b62a152c9a7c22604ee36cb67e62a69fb69ccb086272603b42af0c4f57969a5",
+      "ja": "2e4115da7149e75b48b1e1ace9585997722b0b45feede1ad7303c894c0d7a9ad",
+      "zh-CN": "1de5753334479af05f05a776225a53cbcdb2e30160dab6a93f37cca7f56cae23",
+      "ru": "d8019273a1f2eac8a156a92192f875748ca7ab1bf002a80c2d7f39e2be4af357"
     }
   }
 }
