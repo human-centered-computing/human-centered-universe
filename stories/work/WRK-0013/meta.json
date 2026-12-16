@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Eksik",
-      "summary": "Dosyanın ilk sayfasında kırmızı bir damga vardı.",
+      "summary": "Kırmızı damga dosyada bir eksik olduğunu söylüyor. Ne istendiğini bulmak için hazır cevabın dışına çıkıyorsun.",
       "link_notes": {
         "WRK-0005": "Boşluk ve eksik kayıt"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Missing",
-      "summary": "A standalone memory of work, institutional power, and missing.",
+      "summary": "A red stamp says something is missing. You step away from the ready-made answer to find out what is actually being asked for.",
       "subtitle": "A system can evade responsibility by calling its own mistake a worker’s shortcoming."
     },
     "de": {
-      "title": "Fehlen"
+      "title": "Fehlt"
+    },
+    "ar": {
+      "title": "ناقص"
+    },
+    "ku": {
+      "title": "Kêm"
+    },
+    "es": {
+      "title": "Falta"
+    },
+    "fr": {
+      "title": "Il manque"
+    },
+    "ja": {
+      "title": "不備"
+    },
+    "zh-CN": {
+      "title": "缺件"
+    },
+    "ru": {
+      "title": "Не хватает"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "1e6b9422101c15669a47d531fed9f5c3aa5d28c8",
+      "en": "ea18fb7a3348055c5c9fe885e957a4c96f8b2cf3",
+      "de": "a4bafe3e27a9443049fb0920028c72d7405d148f"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "fdc3449565a9064c7a87047e4e4dfade6618e3e8",
+    "draft_turkish_sha256": "5734cbd4ccb28f72e60a791b16a54a5fb775c387a75b50b5eedc4b085c3b6d3c",
+    "draft_content_sha256": {
+      "tr": "5734cbd4ccb28f72e60a791b16a54a5fb775c387a75b50b5eedc4b085c3b6d3c",
+      "en": "f1d83050fc6bb2eefbbe730a05ce2946034f8b9d8ee93c88ae0267426a455070",
+      "de": "413fc1946ac48d7e04ee75e62176c69b13c3b85690686ddb83eceb81a52b1afc",
+      "ar": "35867bf7fb040275a43bf49028fb11e449ae95b77ecfb3651a3715586d1cfcbe",
+      "ku": "60564ed51425339d1c02ab4dcbfa6ee7922d406d426476a36bcff2b51ebba722",
+      "es": "c2710988f2be3401c76c061cf07108c94f5226dc6a2a23f5b52110089747312d",
+      "fr": "326d38be816324fd36f607c4f4226ed8349b8776cfb2d706021139ca2231c44a",
+      "ja": "115d9949928e11e87e9528e8c20cf74d6a1612d88638aa7d3dbe8da8d0e453f9",
+      "zh-CN": "830cf1510bf4efaed5a5e3c9f83b66b02882161bd2f38bf384acd4da1f5d1a9b",
+      "ru": "7753dfd2a2fb84000e293f230148ba284abd486aebd93b9fd13f8cfe3d73cca0"
     }
   }
 }
