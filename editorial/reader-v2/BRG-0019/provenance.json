@@ -14,21 +14,23 @@
   },
   "translation_blobs": {
     "en": "0b0e2f8f79baee5dc189d4f313c0121d3c05cba4",
-    "de": "c225b78623b7ebae98905693978f25b569ba29b6"
+    "de": "c225b78623b7ebae98905693978f25b569ba29b6",
+    "fr": "31099747ea3e82383ade8b198c4a4eba125f07e3",
+    "es": "5ca7800fcd915bef66ad7f525dc2454769ab7a33"
   },
   "coverage": {
     "complete": [
       "tr",
+      "de",
       "en",
-      "de"
+      "es",
+      "fr"
     ],
     "planned": [
       "ar",
       "ku",
-      "es",
       "ja",
       "zh-CN",
-      "fr",
       "ru"
     ],
     "markdown_blocks": 115,
