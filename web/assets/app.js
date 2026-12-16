@@ -177,7 +177,7 @@ function setUrl(){
   else url.searchParams.delete("story");
   url.searchParams.set("lang",state.locale); history.replaceState({},"",url);
 }
-const bookLocales=new Set(["en","tr","de","ar","ku","es","ja","zh-CN"]);
+const defaultReaderLocales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
 const bookTools=new Set(["explore","create","settings"]);
 function bookToolUrl(mode){
   const url=new URL("./first-vibration-book.html",location.href);
@@ -185,13 +185,10 @@ function bookToolUrl(mode){
   return url.href;
 }
 function setMode(mode){
-  if(mode==="read"&&state.storyId&&usesBook(state.storyId,state.locale)&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
-  if(bookTools.has(mode)&&bookLocales.has(state.locale)&&!bookView){location.assign(bookToolUrl(mode));return;}
+  if(mode==="read"&&state.storyId&&!bookView){location.assign(readingBookUrl(state.storyId,state.locale));return;}
+  if(bookTools.has(mode)&&!bookView){location.assign(bookToolUrl(mode));return;}
   state.mode=mode; modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode===mode)); setUrl(); render(); }
 const bookAnchors=new Set(["observer-choices","fv3d-title","story-projects-heading","story-agora-heading"]);
-function usesBook(id,locale){
-  return bookLocales.has(locale)||(id==="BRG-0002"&&["fr","ru"].includes(locale));
-}
 function readingBookUrl(id, locale, {hash="", page=""}={}){
   const url=new URL("./first-vibration-book.html",location.href);
   url.searchParams.set("lang",locale);
@@ -207,7 +204,7 @@ function readingBookUrl(id, locale, {hash="", page=""}={}){
 }
 function setStory(id,{record=true}={}){
   if(!storyById(id)) return;
-  if(!bookView&&usesBook(id,state.locale)){location.assign(readingBookUrl(id,state.locale));return;}
+  if(!bookView){location.assign(readingBookUrl(id,state.locale));return;}
   state.storyId=id; localStorage.setItem("hcu.lastStory",id); state.mode="read";
   if(record) recordPath(id);
   modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
@@ -343,6 +340,7 @@ function renderRead(){
   const story=currentStory(); if(!story) return;
   state.storyId=story.id; recordPath(story.id);
   const requested=story.content?.[state.locale]; const fallbackLang=story.source_language||state.data?.fallback_language||"en"; const content=requested||story.content?.[fallbackLang]||story.content?.en||""; const fallback=!requested;
+  const textLocale=requested?state.locale:(story.content?.[fallbackLang]?fallbackLang:"en");
   const seriesTitle=storySeriesTitle(story);
   const readingContent=content.replace(/^#\s+[^\n]+\n*/,"");
   const renderedContent=markdownToHtml(readingContent);
@@ -395,8 +393,8 @@ function renderRead(){
 
   app.innerHTML=`<section class="reader-layout">
     <article class="reader-card">
-      ${fallback?`<div class="fallback">${t("translation_unavailable")}</div>`:""}
-      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(requested?state.locale:fallbackLang)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,requested?state.locale:fallbackLang)}</span></div>
+      ${fallback?`<div class="fallback">${t("translation_unavailable")} <bdi lang="${escapeHtml(textLocale)}">${escapeHtml(displayLanguageName(textLocale))}</bdi></div>`:""}
+      <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(textLocale)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,textLocale)}</span></div>
       ${workHeading||standardHeading}
       ${storyCredit}
       <div class="story-profile"><strong>${t("center_profile","Center profile")}</strong>${weightBars(w)}</div>
@@ -405,7 +403,7 @@ function renderRead(){
       ${story.id==="BRG-0002"?choicePanel:""}
       ${notch3d}
       ${story.id==="HUM-0008"?choicePanel:""}
-      <div class="story-content">${renderedContent}</div>
+      <div class="story-content" lang="${escapeHtml(textLocale)}" dir="${textLocale==="ar"?"rtl":"ltr"}" data-text-sha256="${escapeHtml(story.content_sha256?.[textLocale]||"")}">${renderedContent}</div>
       ${["BRG-0002","HUM-0008"].includes(story.id)?"":choicePanel}
       ${storyProjectsPanel}
       ${storyAgoraPanel}
@@ -580,8 +578,7 @@ function renderHome(){
   const last=storyById(localStorage.getItem("hcu.lastStory"));
   const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
   const [openBook,experience,contents]=coverCopy[state.locale]||coverCopy.en;
-  const directBook=bookLocales.has(state.locale);
-  const bookHref=directBook?`./first-vibration-book.html?lang=${lang}`:`?mode=read&story=${origin}&lang=${lang}`;
+  const bookHref=`./first-vibration-book.html?lang=${lang}`;
   const entries=[
     [explore,`?mode=explore&lang=${lang}`],
     [t("create","Create"),`?mode=create&story=${origin}&lang=${lang}`],
@@ -637,12 +634,7 @@ function renderSettings(){
     </div></section>`;
   document.getElementById("restart-current-story")?.addEventListener("click",()=>{
     state.readIds.delete(state.storyId); saveObserver();
-    if(usesBook(state.storyId,state.locale)){
-      replaceReaderLocation(readingBookUrl(state.storyId,state.locale,{page:"1"}));
-      return;
-    }
-    state.mode="read";
-    modeButtons.forEach(b=>b.classList.toggle("active",b.dataset.mode==="read")); setUrl(); render(); window.scrollTo({top:0,behavior:"smooth"});
+    replaceReaderLocation(readingBookUrl(state.storyId,state.locale,{page:"1"}));
   });
   document.getElementById("export-journey")?.addEventListener("click",()=>{
     const profile=observerState();
@@ -705,20 +697,21 @@ async function boot(){
     localStorage.setItem("hcu.observerModelVersion",String(observerEngine.MODEL_VERSION));
   }
   const params=new URLSearchParams(location.search); const stored=localStorage.getItem("hcu.lang"); const requested=params.get("lang")||stored||state.data.default_language||"en";
-  state.locale=(state.data.languages||["en"]).includes(requested)?requested:"en";
-  languageSelect.innerHTML=(state.data.languages||["en"]).map(code=>`<option value="${escapeHtml(code)}">${escapeHtml(displayLanguageName(code))} — ${escapeHtml(code)}</option>`).join("");
+  const readerLocales=state.data.active_reader_languages||defaultReaderLocales;
+  state.locale=readerLocales.includes(requested)?requested:"en";
+  languageSelect.innerHTML=readerLocales.map(code=>`<option value="${escapeHtml(code)}">${escapeHtml(displayLanguageName(code))} — ${escapeHtml(code)}</option>`).join("");
   languageSelect.value=state.locale; languageSelect.addEventListener("change",()=>{ state.locale=languageSelect.value; localStorage.setItem("hcu.lang",state.locale); render(); window.dispatchEvent(new CustomEvent("hcu:languagechange",{detail:{lang:state.locale}})); });
   const requestedStory=params.get("story"); const last=localStorage.getItem("hcu.lastStory");
   state.storyId=storyById(requestedStory)?.id || storyById(last)?.id || state.data.origin_node;
   const requestedMode=params.get("mode"); state.mode=["home","read","explore","create","settings"].includes(requestedMode)?requestedMode:(requestedStory||params.get("intro")==="1"?"read":"home");
   modeButtons.forEach(button=>{ button.classList.toggle("active",button.dataset.mode===state.mode); button.addEventListener("click",()=>setMode(button.dataset.mode)); });
   if(state.mode==="read")recordPath(state.storyId);
-  if(bookTools.has(state.mode)&&bookLocales.has(state.locale)&&!bookView&&!location.hash){
+  if(bookTools.has(state.mode)&&!bookView){
     location.replace(bookToolUrl(state.mode));
     return;
   }
-  const useBook=state.mode==="read"&&usesBook(state.storyId,state.locale)&&
-    params.get("intro")!=="1"&&!bookView;
+  const originIntro=state.storyId===state.data.origin_node&&params.get("intro")==="1";
+  const useBook=state.mode==="read"&&!originIntro&&!bookView;
   if(useBook){
     location.replace(readingBookUrl(state.storyId,state.locale,{hash:location.hash,page:params.get("page")||""}));
     return;

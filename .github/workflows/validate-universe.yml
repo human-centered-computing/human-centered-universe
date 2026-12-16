@@ -56,6 +56,9 @@ jobs:
       - name: Build complete interactive reader
         run: python scripts/build_reader.py
 
+      - name: Verify the single reader and ten active locales
+        run: node scripts/test_single_reader_locale_routes.cjs
+
       - name: Test objection scene and reader integration
         run: node --test experiments/hum0009-objection/test.cjs experiments/hum0009-objection/browser.test.cjs scripts/test_objection_reader.cjs
 

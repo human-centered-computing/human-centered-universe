@@ -118,15 +118,11 @@
 
   function introExitUrl(href) {
     const url = new URL(href);
-    const lang = url.searchParams.get("lang") || "en";
-    if (["en","tr","de","ar","ku","es","ja","zh-CN"].includes(lang)) {
-      const book = new URL("./first-vibration-book.html",url);
-      book.search = new URLSearchParams({lang,handoff:"1"});
-      return book.href;
-    }
-    url.searchParams.delete("intro");
-    url.searchParams.delete("bookView");
-    return url.href;
+    const requested = url.searchParams.get("lang");
+    const lang = ["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"].includes(requested) ? requested : "en";
+    const book = new URL("./first-vibration-book.html",url);
+    book.search = new URLSearchParams({lang,handoff:"1"});
+    return book.href;
   }
 
   function closeIntro({ reload = false } = {}) {
@@ -244,7 +240,8 @@
       scene: "Interactive First Vibration: Three Centers"
     };
     const requestedLang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("hcu.lang");
-    let introLang=Object.hasOwn(ORIGIN_LANGS,requestedLang)?requestedLang:"en";
+    const activeIntroLocales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
+    let introLang=activeIntroLocales.includes(requestedLang)?requestedLang:"en";
     if (introLang === "tr") Object.assign(copy, {
       title:"İlk Titreşim",threshold:"Gözlerini aç. On iki taşın tam ortasındasın.",voice:"Her yer aydınlıktı. İlk titreşim bir aralık açtı. Karanlık orada belirdi.",prompt:"İlk yankını seç",note:"Aydınlık ve karanlık, iyi ve kötü demek değildir. Her seçim üç merkezi de açık tutar.",skip:"Kitabı aç",confirm:"Bu izi bırak",continue:"İlk izimle devam et",scene:"İlk Titreşim: Üç Merkez"
     });
@@ -284,7 +281,7 @@
         <div class="origin-setup-card">
           <p class="origin-place">${initialWords[12]}</p>
           <h2 id="origin-setup-title"></h2>
-          <label class="origin-language"><span></span><select name="language">${Object.entries(ORIGIN_LANGS).map(([lang,words])=>`<option value="${lang}">${words[0]}</option>`).join("")}</select></label>
+          <label class="origin-language"><span></span><select name="language">${activeIntroLocales.map(lang=>[lang,ORIGIN_LANGS[lang]]).map(([lang,words])=>`<option value="${lang}">${words[0]}</option>`).join("")}</select></label>
           <label class="origin-sound"><input name="sound" type="checkbox" checked><span></span></label>
           <button type="submit" class="origin-start"></button>
         </div>

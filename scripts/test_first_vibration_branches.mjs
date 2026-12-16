@@ -68,7 +68,7 @@ assert.match(app,/id="first-vibration-3d"/);
 assert.match(app,/id="observer-choices"/);
 const scenePlacement=app.indexOf('${scene3d}');
 const firstVibrationChoicePlacement=app.indexOf('${story.id==="BRG-0002"?choicePanel:""}');
-const storyContentPlacement=app.indexOf('<div class="story-content">');
+const storyContentPlacement=app.search(/<div class="story-content"(?:\s|>)/);
 assert.ok(scenePlacement>=0&&scenePlacement<firstVibrationChoicePlacement,"FIRST VIBRATION choices must follow the 3D scene");
 assert.ok(firstVibrationChoicePlacement<storyContentPlacement,"FIRST VIBRATION choices must remain visible before the long story body");
 assert.match(app,/fv3d\?\.setMode\(c\.key\)/);
