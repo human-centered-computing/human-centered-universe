@@ -1,0 +1,21 @@
+# Lugar
+
+Te sientas en el único escritorio libre desde el que se ve, por la ventana, el árbol del patio. Un empleado que pasa te detiene. «Ese es el sitio del director». «El director no está». «Por eso está libre». Al levantarte, empujas la silla hasta dejarla en su sitio. Aun vacía, le pertenece a alguien. Tú te sientas aquí a diario y a veces no sabes adónde han ido tus horas. No se lo dices. Sonaría como si estuvieras discutiendo por una silla.
+
+Al poco rato llega un hombre nuevo, se sienta en uno de los escritorios libres de la misma fila y abre su expediente. Nadie dice nada hasta que la mujer de enfrente levanta la cabeza. «Ese no es tu sitio». «¿No está libre?». «Sí. Pero es de alguien». «¿Quién se sienta aquí?», pregunta él. Como la mujer no responde, recoge el expediente y se pasa al lado. El escritorio de allí es más pequeño y una pata de la silla se mueve. El hombre sigue leyendo su papel.
+
+El cajón de tu escritorio se atasca. Al levantar un poco el frente y tirar, ves dos cajas de clips, una grapadora vieja y una llave pequeña sin inscripción. Pones la llave sobre la mesa. «No la uses», dice el hombre de al lado. «¿Por qué?». «Ahí se queda». Más tarde alguien la ve y le da una vuelta en la mano. Era de algún escritorio, al parecer; ya nadie sabe de cuál. La devuelves al cajón sin saber qué abre.
+
+Un expediente pasa por tu escritorio. En la tapa no está tu nombre, pero dentro hay una frase que escribiste tú. Alguien más ha firmado debajo. Se lo muestras a la persona de al lado. «Salió de aquí», dice. Miráis los dos la firma de la última página. Cuando preguntas quién preparó el expediente, te lo devuelve. «Está en tu escritorio». Ves a qué escritorio pasa después del tuyo. Tu frase se va con él.
+
+En el escritorio sin usar junto a la ventana hay una marca seca de un vaso, un bolígrafo sin tapón y unos papeles atrapados en un expediente. Arriba del todo pone: «Si lo hiciéramos así…». Más abajo, cifras, dibujos y unos cuantos nombres. En una hoja solo pone: «Pensarlo otra vez». Sacas la silla pero no te sientas. «Este sitio no está libre», dice el hombre de enfrente. «¿Quién lo usa?». Mira el escritorio. «Alguien lo sabrá». Esta vez no vuelves a preguntar.
+
+Cuando te trasladan de escritorio, traen el mismo expediente. En el anterior no te habían hecho ninguna pregunta. Ahora una mujer te dice: «¿Puedes revisar esto?». «¿Es tarea mía?». «Está en tu escritorio». Le dices que también estaba en el anterior. «Lo sé. Aquí lo preguntamos». Lees las mismas fechas, las mismas firmas, las mismas omisiones, y escribes al pie: «Revisado». La mujer pregunta por qué lo escribiste. «Lo he revisado». «Bien». Se lleva el expediente. Pareciera que en ese momento los dos habéis decidido que, aquí, con lo que has dicho basta.
+
+Un día te sientas en el escritorio de otra persona, de cara a la ventana. Entra un hombre, toma uno de los tres expedientes y lo vuelve a poner en el mismo sitio. «Déjale también este». «¿Va a venir?». «No». Sigue sin decir de quién es el escritorio. Cuando se va, pasas el dedo por la raya del borde, tan superficial como una marca de uña. «¿Quién la hizo?». «Nadie se acuerda», dice la persona de al lado, sin levantar los ojos de su expediente.
+
+Otro expediente que tienes delante dice por qué escritorios ha pasado. Números, nombres, quién lo recibió, quién lo devolvió. Puedes seguir todo el camino de los papeles desde el final. No encuentras a quien puso allí la primera hoja. En la última página queda una línea en blanco entre dos nombres. Coges el bolígrafo. Tu nombre cabe ahí. El de alguien más, también. Tapas el bolígrafo y cierras el expediente.
+
+Un día colocan una segunda silla junto a tu mesa. Preguntas quién se va a sentar; no lo saben. Al rato, alguien llega con unos expedientes. «¿Puedo sentarme aquí?». «Tú decides». La persona mira el escritorio. «¿Es tuyo?». «Ahora estoy aquí yo». Acerca la silla y, antes de sentarse, toca la raya en el borde. «¿Quién la hizo?». «Nadie se acuerda». Deja sus expedientes en la mesa y vuelve a preguntar: «¿Está libre este sitio?».
+
+Un vaso, un expediente, un cajón cerrado. Mueves un poco tu expediente a un lado, pero no respondes en su lugar. Esa persona tampoco se sienta enseguida.

@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Yer",
-      "summary": "Masaların birbirinden farkı yokmuş gibi görünüyordu.",
+      "summary": "Bir masa boşken de birine ait olabilir. İzi sürülebilen bir dosyada ise ilk sayfayı kimin koyduğu hâlâ bilinmeyebilir.",
       "link_notes": {},
       "subtitle": "Bir masaya sahip olmak, o yerde gerçekten ait ve değerli olmak demek değildir."
     },
     "en": {
       "title": "Place",
-      "summary": "A standalone memory of work, institutional power, and place.",
+      "summary": "An empty desk can still belong to someone. A file can be tracked from desk to desk without revealing who put down its first page.",
       "subtitle": "Having a desk does not mean truly belonging or being valued there."
     },
     "de": {
-      "title": "Ort"
+      "title": "Platz"
+    },
+    "ar": {
+      "title": "مكان"
+    },
+    "ku": {
+      "title": "Cih"
+    },
+    "es": {
+      "title": "Lugar"
+    },
+    "fr": {
+      "title": "La Place"
+    },
+    "ja": {
+      "title": "居場所"
+    },
+    "zh-CN": {
+      "title": "位置"
+    },
+    "ru": {
+      "title": "Место"
     }
   },
   "hero_image": {
@@ -73,6 +129,31 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "771a1cd132e1dfde119325d95e8e4fa82ef2c896",
+      "en": "cff45846c12586b2611eac5402d701ca6452679b",
+      "de": "e7891fde24f1ef12dd4f2d965a71ae76d33d0187"
+    },
+    "draft_turkish_sha256": "a15c00c9b822e422a947d15349d1081e54115096773c86fe85465203faf79946",
+    "draft_content_sha256": {
+      "tr": "a15c00c9b822e422a947d15349d1081e54115096773c86fe85465203faf79946",
+      "en": "5f675844ce2980d4206455c80cc08704177d5ddc7ce85bdf605a77663de078d1",
+      "de": "da31639c5ad9ac40defc448e8e2b8dd0dfdf5fb2f387d029100ea53223f5d797",
+      "ar": "d0c9efe0d97a0acb29b17339f3ca2495211925b0ed07dcfa876a91673d3c7c76",
+      "ku": "fb5ceba91456a7a89e607bc3bacd274fbaabff5b94a86d101f439b9d288d4667",
+      "es": "23adfa2edbcd31376217e2cf0e955868ecda588bf106f2479d225b68f0e33fe6",
+      "fr": "46b9949f51241b512018fb1638da2cfcbc6cd3b7f30b3f29b145ccf9e24b5ed6",
+      "ja": "1aede8073eac6a166a814aa1d486e2a401aec03292468bbacd2bc885c81cbc3e",
+      "zh-CN": "cf174c98026a9173867064f07760b218c3f45ab3b4c7508ffc615b0f980c387e",
+      "ru": "8e7641747fc7041732a6e62d61c5925b05bdedc4ee30ce7a77121b5ce9e6de8b"
     }
   }
 }
