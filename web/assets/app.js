@@ -354,7 +354,7 @@ function renderRead(){
   }).join(" · ");
   const storyCredit=authorLinks?`<div class="story-credit" aria-label="${escapeHtml(authorLabel)}"><span class="story-credit-label">${escapeHtml(authorLabel)}:</span> <strong>${authorLinks}</strong></div>`:"";
   const workHeading=seriesTitle?`<header class="work-heading"><h1>${escapeHtml(seriesTitle)}</h1><h2>${escapeHtml(storyTitle(story))}</h2>${storySubtitle(story)?`<p>${escapeHtml(storySubtitle(story))}</p>`:""}</header>`:"";
-  const illustratedOpening=bookView && story.id==="BRG-0004";
+  const illustratedOpening=bookView && bookOpenings.get(story.id);
   const standardHeading=seriesTitle?"":`<header class="story-heading"><h1>${escapeHtml(storyTitle(story))}</h1></header>`;
   const related=(story.links||[]).map(link=>({link,story:storyById(link.target)})).filter(x=>x.story);
   const w=storyWeights(story); const p=primaryCenter(story); const nextResult=recommendNext(story.id); const next=nextResult?.story;
@@ -393,7 +393,7 @@ function renderRead(){
   const recommendation=next?`<div class="recommendation"><span>${t("recommended_next","Recommended next story")}</span><button data-story="${next.id}"><strong>${escapeHtml(storyTitle(next))}</strong><small>${centerLabel(primaryCenter(next))} · ${formatWeights(storyWeights(next))}</small><small class="recommendation-reason">${escapeHtml(recommendationReason(nextResult))}</small></button></div>`:"";
 
   app.innerHTML=`<section class="reader-layout">
-    <article class="reader-card">
+    <article class="reader-card${bookView && story.id==="BRG-0006"?" four-names":""}">
       ${fallback?`<div class="fallback">${t("translation_unavailable")} <bdi lang="${escapeHtml(textLocale)}">${escapeHtml(displayLanguageName(textLocale))}</bdi></div>`:""}
       <div class="story-kicker"><span class="badge ${p}">${escapeHtml(centerLabel(p))}</span><span>${escapeHtml(story.id)}</span><span>·</span><span>${escapeHtml(textLocale)} · ${story.id==="BRG-0002"&&["tr","en"].includes(state.locale)?(state.locale==="tr"?"Yeni editoryal metin":"New editorial text"):translationStatus(story,textLocale)}</span></div>
       ${workHeading||standardHeading}
@@ -416,7 +416,7 @@ function renderRead(){
     <aside class="side-card"><strong>${t("story_connections","Story connections")}</strong><div class="connection-list">${connections}</div></aside>
   </section>`;
 
-  const opening=illustratedOpening ? mount0417Opening(app.querySelector(".story-heading")) : null;
+  const opening=illustratedOpening ? mountBookOpening(app.querySelector(".story-heading"),illustratedOpening) : null;
   mountStoryFolio(app.querySelector(".story-content"),opening);
   bindStoryNavigation();
   const fv3d=story.id==="BRG-0002"?sceneEngine?.mount({canvas:document.getElementById("first-vibration-3d"),fallback:document.querySelector(".fv3d-fallback"),mode:sceneMode}):null;
@@ -510,11 +510,15 @@ const folioCopy={
   ku:["← Rûpela berê","Rûpela din →","Rûpel"],es:["← Hoja anterior","Hoja siguiente →","Hoja"],
   ja:["← 前のページ","次のページ →","ページ"],"zh-CN":["← 上一页","下一页 →","页"]
 };
-function mount0417Opening(header){
+const bookOpenings=new Map([
+  ["BRG-0004","./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png"],
+  ["BRG-0006","./assets/images/stories/BRG-0006/threshold.svg"]
+]);
+function mountBookOpening(header,src){
   if(!header)return null;
   const art=document.createElement("img");
   art.alt="";
-  art.src="./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png";
+  art.src=src;
   art.width=1024;
   art.height=1536;
   header.classList.add("opening-0417");

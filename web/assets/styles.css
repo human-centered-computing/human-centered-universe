@@ -87,3 +87,13 @@
   text-wrap: balance;
   overflow-wrap: anywhere;
 }
+
+/* BRG-0006 · keep the title legible over the dark top of the parchment. */
+.book-view .reader-card.four-names .story-heading.opening-0417 h1 {
+  color: #fff4d9 !important;
+  font-size: clamp(1.15rem, 8cqi, 2.2rem);
+}
+.book-view .four-names .story-project-action {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}

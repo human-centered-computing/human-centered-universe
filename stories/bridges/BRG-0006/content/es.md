@@ -30,7 +30,7 @@ Ningún sueño se consideraba más real que otro.
 
 El sistema solo mostraba relaciones.
 
-Una noche toda la red volvió a escanearse.
+Una noche se volvió a leer el índice común de los registros que contaban con permiso para compartirse. Los registros personales siguieron en los dispositivos de sus dueños.
 
 Maran estaba sentado solo frente a la pantalla.
 
@@ -292,9 +292,7 @@ Rojin.
 
 Ninguno conocía a los demás.
 
-Maran tocó la conexión en su pantalla.
-
-Se abrieron tres imágenes separadas.
+Maran tocó la conexión en su pantalla. Lo primero que vio fue que su propia cámara estaba apagada. Retiró el dedo. La ventana esperaba un segundo toque para abrirse. Solo cuando él también decidió compartir su imagen se abrieron, una a una, las tres conexiones que ya contaban con el consentimiento de los demás.
 
 Un hombre estaba frente a un ordenador en una habitación oscura.
 
@@ -450,7 +448,7 @@ La parte regresó.
 
 Ayo cerró la conexión.
 
-Se apagó la segunda sección.
+Se apagó la segunda sección. Ninguno de los tres que quedaban pulsó botón alguno. Esta vez ni siquiera se miraron. Había una diferencia entre esperar a que alguien volviera y llamarlo para que volviese.
 
 Cuando Rojin se retiró, desapareció la tercera.
 
@@ -606,4 +604,4 @@ Después, una segunda línea:
 
 Y por primera vez comenzó una cuenta regresiva.
 
-La puerta volvía a hacerse visible en otro campo de relación.
+La puerta volvía a hacerse visible en otro campo de relación. Maran anotó la «primera condición» en su cuaderno, pero al lado escribió una pregunta más: ¿Seguirá valiendo lo dicho cuando queramos irnos?

@@ -30,7 +30,7 @@ Tu xewn ji yê din rasttir nehat hesibandin.
 
 Pergal tenê têkiliyan nîşan dida.
 
-Şevek hemû tor dîsa hat skan kirin.
+Şevekê pêrista hevpar a tomarên ku destûra parvekirina wan hatibû dayîn ji nû ve hat xwendin. Tomarên kesane li ser amûrên xwediyên xwe man.
 
 Maran tenê li pêş ekranê rûniştibû.
 
@@ -292,9 +292,7 @@ Rojin.
 
 Tu yek yê din nas nedikir.
 
-Maran li girêdana ekranê dest da.
-
-Sê wêneyên cuda vebûn.
+Maran dest li girêdana li ser ekrana xwe da. Pêşî dît ku kameraya wî girtî bû. Wî tiliya xwe kişand. Pencere li bendê bû ku ew cara duyem dest lê bide da ku vebe. Tenê dema ku wî jî hilbijart ku wêneyê xwe parve bike, sê girêdanên ku ji bo wan destûr hatibû dayîn yek bi yek vebûn.
 
 Zilamek li odeyek tarî li pêş kompîturê bû.
 
@@ -450,7 +448,7 @@ Beş vegeriya.
 
 Ayo girêdan girt.
 
-Beşa duyem vemirî.
+Beşa duyem vemirî. Ji wan sê kesên ku man, kesî pêl tu bişkokê nekir. Vê carê wan heta li hev jî nenêrî. Di navbera li benda vegera kesekî man û gazî wî kirin da ku vegere de ferq hebû.
 
 Dema Rojin derket beşa sêyem winda bû.
 
@@ -484,7 +482,7 @@ Rêzek nû:
 
 Paşê:
 
-**ÇAR KES DESTÛR DIDIN KU DERÎ HEBe.**
+**ÇAR KES DESTÛR DIDIN KU DERÎ HEBE.**
 
 Maran nêzî ekranê bû.
 
@@ -606,4 +604,4 @@ Paşê rêza duyem:
 
 Û cara yekem paşjimartin dest pê kir.
 
-Derî di qada têkiliyê ya din de dîsa xuya dibû.
+Derî di qada têkiliyê ya din de dîsa xuya dibû. Maran «şerta yekem» di deftera xwe de nivîsî, lê li kêleka wê pirseke din jî nivîsî: Dema ku em bixwazin ji hev veqetin jî ev gotin derbasdar e?
