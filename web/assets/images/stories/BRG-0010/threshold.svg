@@ -1,22 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="700" viewBox="0 0 960 700">
   <defs>
-    <radialGradient id="paper" cx=".48" cy=".45" r=".72">
-      <stop stop-color="#fff6dc"/>
-      <stop offset=".72" stop-color="#f4e1bb"/>
-      <stop offset="1" stop-color="#d7b684"/>
-    </radialGradient>
-    <filter id="grain">
-      <feTurbulence baseFrequency=".48" numOctaves="3" seed="17"/>
-      <feColorMatrix type="saturate" values="0"/>
-    </filter>
     <filter id="dust" x="-25%" y="-25%" width="150%" height="150%">
       <feTurbulence baseFrequency=".13" numOctaves="3" seed="5" result="grit"/>
       <feDisplacementMap in="SourceGraphic" in2="grit" scale="32" xChannelSelector="R" yChannelSelector="G"/>
     </filter>
     <path id="trace" d="M404 305 A158 158 0 1 0 408 397 M555 394 L551 515 858 508 849 193 553 200 555 307"/>
   </defs>
-  <path fill="url(#paper)" d="M0 0H960V700H0Z"/>
-  <path filter="url(#grain)" opacity=".24" d="M0 0H960V700H0Z"/>
   <g fill="none" stroke="#59412f" stroke-linecap="round">
     <g filter="url(#dust)">
       <use href="#trace" opacity=".14" stroke-width="34" stroke-dasharray="1 11 3 23"/>
