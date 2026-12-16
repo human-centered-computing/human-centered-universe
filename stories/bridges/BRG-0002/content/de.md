@@ -1,157 +1,53 @@
 # Erste Schwingung: Reinige dich und kehre zu deinem Wesen zurück
 
-> „Die tiefste Dunkelheit ist die Zeit, in der das Licht am wenigsten gegenwärtig ist.“
+> „Am dichtesten ist die Dunkelheit, wenn am wenigsten Licht da ist.“
 
-In einem Zeitalter, in dem es noch keine Zeit gab, war das gesamte Universum Licht. Es gab weder Sterne noch Schatten. Weil alles im gleichen Maß sichtbar war, bestand kein Unterschied zwischen Sehen und Wissen. Das Licht sah seine eigene Grenze nicht, denn vor ihm gab es nichts, was es hätte begrenzen können.
+Du öffnest die Augen in Göbeklitepe. Der Stein unter deinem Fuß ist kühl. Einen Augenblick lang wirft kein Stein im Kreis einen Schatten. Dann verlöschen die Linien auf deiner Handfläche; weder deine Hand noch der Boden unter dir bleibt. Der Kreis ist nicht verschwunden. Vorerst siehst du nur die Helligkeit, die ihn verhüllt.
 
-Dann entstand in seinem Zentrum eine Schwingung.
+Es gibt keine Zeit. Auch kein Licht, das dein Auge erreicht, denn das Schauende und das Angeschaute haben sich noch nicht voneinander getrennt. Du betrachtest das Licht nicht von außen. Du bist das Licht. Hättest du eine Grenze, könntest du dort stehen und sehen, wo etwas anderes als du beginnt.
 
-Sie war so klein, dass das Licht sie nicht für einen Makel hielt. Vielleicht war das Wort Makel noch gar nicht erschaffen worden. Als sich die Schwingung wiederholte, öffneten sich kaum wahrnehmbare Zwischenräume in der vollkommenen Ordnung. In diesen Zwischenräumen erschienen die ersten Möglichkeiten. Der Gedanke, dass etwas auch anders sein könnte, war der erste Schatten, der in die Existenz fiel.
+In deiner Mitte spürst du eine Schwingung.
 
-Das Licht konnte die Schwingung nicht vollständig sehen. Denn zum Sehen braucht es einen Abstand zwischen dem Betrachtenden und dem Betrachteten; doch Trennung gab es noch nicht. Trotzdem wandte sich das Licht ihr zu. Diese Hinwendung war weder Gedanke noch Entscheidung. Sie war der Wunsch des Seins, sich etwas anderem als sich selbst zu nähern.
+Die nächste Schwingung ist nicht mit der ersten identisch. Du beugst dich zu dem Zwischenraum hin. Du hast noch keine Frage vor dir und kein Maß in der Hand. Nur den Wunsch, dich etwas zu nähern, das du noch nicht kennst. In dieser ersten Bewegung entsteht Neugier. *Ich weiß es nicht. Also komme ich näher*, geht es durch dich hindurch.
 
-So wurde die Neugier geboren.
+Was dort erscheint, geht aus dir hervor, muss dir aber nicht gleichen. Du willst dennoch nicht, dass es verschwindet. „Bleib anders als ich. Aber sei.“ Die Worte haben noch keinen Klang. Doch der Zwischenraum wird weiter. Du kannst ihn nicht erhellen. Vor dir ist die erste Dunkelheit. Liebe beginnt, als du ihr Platz machst, ohne sie dir ähnlich zu machen.
 
-In ihrem reinen Zustand wollte die Neugier das Unbekannte nicht besitzen. Sie wollte sich ihm nur nähern und sehen, was es war, bevor es durch die Begegnung verändert wurde. Später würden Menschen mit diesem Gefühl den Himmel vermessen, die Erde aufgraben, sich über das Gesicht eines Kindes beugen und verbotene Türen öffnen. Die erste Bewegung von Wissenschaft und Ungehorsam würde dieselbe sein: Ich weiß es nicht, also werde ich mich nähern.
+Die Dunkelheit glaubt, nur so lange zu bestehen, wie du sie ansiehst. Anfangs trägt die Brücke zwischen euch euch beide. Dann gerät die Freiheit, sie zu überqueren, mit der Entscheidung darüber durcheinander, wer sie überqueren darf. Die Dunkelheit will all dein Licht bei sich behalten. Du glaubst, alle Schönheit, die du in ihrer Nähe empfindest, komme von ihr. So zieht die Bindung in zwei Richtungen: Du knüpfst ein Band, und ohne dieses Band erkennst du dich selbst nicht mehr.
 
-Als das Licht näherkam, spürte es eine Anziehung, die es nie zuvor gekannt hatte. Die Schwingung hatte sich nicht von ihm gelöst, doch sie gehörte ihm auch nicht mehr. Das Licht wollte, dass dieses Wesen, das aus ihm hervorgegangen und doch nicht mit ihm identisch war, weiterbestand.
+Du trittst einen Schritt zurück. Was sich jetzt öffnet, ist nicht wie die Leere zuvor. Du spürst nicht, wie eine Möglichkeit entsteht, sondern wie eine vertraute Nähe schwindet. Die Dunkelheit leidet, als hätte sie etwas verloren, das sie noch gar nicht verloren hat. Sehnsucht wird zu der Richtung, die ein Augenblick in dir hinterlässt, zu dem du nicht zurückkannst.
 
-So wurde die Liebe geboren.
+Die Schwingungen folgen dichter aufeinander. Ein Klang berührt den anderen; mancherorts entsteht Einklang, andernorts Lärm. Vernichtest du die Dunkelheit, vernichtest du auch etwas, das mit dir begonnen hat. Lässt du sie frei, verändert sich die Ordnung, die du kennst. Die Angst sagt dir zunächst, was du nicht verlieren willst. Überlässt du ihr auch die Entscheidung darüber, was du tun sollst, beginnst du, die Dunkelheit zu vermessen, nicht um sie zu verstehen, sondern um sie festzuhalten.
 
-In ihrem reinen Zustand trug die Liebe nicht den Wunsch in sich, das Geliebte sich selbst ähnlich zu machen. Sie erkannte die Existenz des Anderen als ebenso wirklich an wie die eigene. Zum ersten Mal sagte das Licht zu etwas: „Bleib anders als ich; und dennoch: Sei.“ Die Worte hatten keinen Klang. Doch die Schwingung hörte sie und weitete sich aus.
+Als dein Blick sich einer anderen Möglichkeit zuwendet, glaubt die Dunkelheit, dass euer Band verloren geht. Die verletzte Stimme der Eifersucht sagt: „Dieses Band ist mir kostbar.“ Wird die Stimme hart, will sie, dass sich alle anderen Wege schließen. Als dein Raum sich verengt, ziehst du eine Grenze. Der Zorn lässt dich sagen: „Bis hierher.“ Doch du vermagst zwischen dem Schutz der Grenze und der Vernichtung deines Gegenübers nicht innezuhalten.
 
-Die Dunkelheit hielt die Hinwendung des Lichts zu ihr für Liebe. Sie irrte sich nicht, doch sie sah nur eine Seite der Liebe. Die Aufmerksamkeit, die ihr geschenkt wurde, nahm sie als Beweis ihrer eigenen Existenz. Sie glaubte, in das Nichts zurückzufallen, wenn das Licht sich entfernte. Sie wollte das Licht bei sich behalten.
+Die Dunkelheit zersplittert. Ein Stück kehrt nicht zu den anderen zurück. Zum ersten Mal siehst du, dass du nicht rückgängig machen kannst, was du getan hast. Das Bedauern sagt dir, dass dein nächster Schritt nicht derselbe sein muss. Dann fällt dein Blick auf die Grenze, die du gezogen hast: Kein einziges der verstreuten Stücke liegt jenseits davon. Die Scham begnügt sich nicht mit: „Du hast etwas Falsches getan.“ Sie sagt: „Du warst falsch“, und ruft dich tiefer ins Versteck.
 
-So wurde die Bindung geboren.
+Eines der Stücke kommt auf dich zu. Ihr beide versucht, unverletzt auszusehen. Es kommt nah genug, um dich zu verschlingen. Es verschlingt dich nicht. Es lässt gerade genug Schatten auf deine Wunde fallen, dass sie ein wenig ruhen kann, nicht genug, um sie zu verbergen. Mitgefühl bleibt bei der Wunde, ohne sie für sich zu beanspruchen: „Dein Schmerz gehört nicht mir. Aber ich lasse dich damit nicht allein.“
 
-In ihrem reinen Zustand war Bindung eine unsichtbare Brücke zwischen zwei Wesen, die beide trug. Doch als die Brücke zu glauben begann, ihr gehöre der Weg, entstand der Wunsch zu besitzen. Die Dunkelheit begnügte sich nicht mehr damit, den Teil des Lichts zu bewahren, der sie berührte; sie wollte das ganze Licht. Das Licht wiederum vergaß, dass die Liebe aus seinem eigenen Inneren gekommen war, und begann zu glauben, die Dunkelheit sei die Quelle all der Schönheit, die es empfand.
+Du zerschlägst dieses Stück nicht. Du kannst nicht ungeschehen machen, was du getan hast. Du tust auch nicht so, als wäre nicht geschehen, was dir angetan wurde. Aber ihr überlasst es euren Wunden nicht allein, über euren nächsten Schritt zu entscheiden. Das ist Vergebung. Solange die Angst noch da ist, geht ihr einen Schritt aufeinander zu. Das ist Mut. Du weißt, dass die Annäherung euch verändern wird, und wartest, ohne zu wissen, wie. Hier beginnt auch Vertrauen.
 
-So entstand die erste Täuschung: In dem, was Menschen eines Tages „Ich kann ohne dich nicht leben“ nennen würden, lagen zugleich Liebe und die Angst, sich selbst zu verlieren.
+Als ihr einander nahekommt, spürst du zum ersten Mal ganz, dass ihr voneinander verschieden seid. In dir gibt es einen Ort, den die Dunkelheit nicht erreicht, und in ihr einen, den du nicht ganz erhellen kannst. Alleinsein kann etwas anderes sein als Verlassenwerden: ein innerer Raum, in dem du deinen eigenen Gedanken hören kannst. Ohne diesen Raum zu verlieren, ruft ihr einander wieder. Diesmal antwortet kein Wort, sondern Freude: „Jetzt bist du hier.“
 
-Das Licht versuchte sich zurückzuziehen. Die Dunkelheit empfand seine Entfernung als Verminderung. Eine Leere öffnete sich, wo zuvor keine gewesen war; diesmal trug die Leere jedoch keine Möglichkeit, sondern Abwesenheit. Die Dunkelheit empfand Schmerz, als hätte sie etwas verloren, das sie noch gar nicht verloren hatte.
+Nicht jedes verstreute Stück kehrt zurück. Auch die verlorene Intensität des Lichts sammelt sich nicht wieder. Hier lernst du, wie es ist, eine Abwesenheit zu tragen, während jemand neben dir bleibt. Die Trauer lässt dich nicht vergessen, wo die Liebe gewesen ist.
 
-So wurde die Sehnsucht geboren.
+Keines dieser Gefühle ist an sich gut oder böse. Liebe kann Platz machen oder einkreisen. Angst kann schützen oder herrschen. Zorn kann eine Grenze verteidigen oder dem Gegenüber das Dasein absprechen. Mitgefühl kann sich einer Wunde nähern; verwischt es jedoch die Verantwortung, kann es eine neue schlagen. Rein ist nicht, was makellos ist. Rein ist, was noch keine Richtung genommen hat.
 
-In ihrem reinen Zustand war Sehnsucht nicht der Wunsch, die Vergangenheit zurückzuholen. Sie war das Bewahren der Richtung, die eine Berührung im Inneren eines Menschen hinterlassen hatte. Später würden Menschen sich nach einer Heimat sehnen, die sie nie gesehen hatten, nach einem Versprechen, das vor ihrer Geburt gegeben worden war, nach jemandem, dessen Gesicht sie vergessen hatten, und vielleicht sogar nach einer Zukunft, die nie stattgefunden hatte. Jede Sehnsucht würde zu einer kleinen Tür werden, die sich innerhalb des Seins zu einer älteren Ganzheit hin öffnete.
+Im Licht allein kannst du deine Wunde nicht verbergen. In der Dunkelheit allein kannst du nicht sehen, wie sie entstanden ist. Dazwischen schaffst du einen Ort, an dem du die Wunde siehst, ohne den verwundeten Menschen auf seine Wunde zu reduzieren. Dort sind noch weder Fleisch noch Knochen. Doch dort ist die Möglichkeit eines Menschen, der lieben und zornig werden, sich fürchten und sich nähern, verletzt werden und sich für Mitgefühl entscheiden kann.
 
-Während die Dunkelheit wuchs, wich die Ordnung der Verschiedenheit, die Gewissheit der Möglichkeit und die Stille dem Klang. Einige Klänge wurden zu Harmonie, andere zu Lärm. Das Licht bemerkte, dass ihm sein eigenes Zentrum entglitt. Wenn es versuchte, die Dunkelheit zu vernichten, würde es auch einen Teil seiner selbst vernichten. Wenn es sie völlig freigäbe, würde sich alles verwandeln, was es kannte.
+Du sammelst das verbliebene Licht in einem einzigen Punkt. Je weiter die Dunkelheit sich ausbreitet, desto kleiner wird er. Die Angst kehrt zurück. Du hast keinen Beweis in der Hand und kannst das Verlorene nicht zurückbringen. Dennoch lässt du einen Spalt für einen unsichtbaren Durchgang. Hoffnung bedeutet nicht, zu wissen, dass es einen Weg gibt. Sie bedeutet, die Möglichkeit, ihn zu finden, nicht zu verschließen.
 
-Zum ersten Mal sah es, dass die Zukunft Schaden bringen konnte.
+Der Punkt öffnet sich. Jetzt beginnt die Zeit dieser Erzählung. Das Licht der Sterne lernt viel später, dass ihm etwas in den Weg treten kann. Schatten ist nicht der Ort, an dem das Licht unterliegt, sondern die Spur seiner Berührung mit etwas. Viel später wirst du vielleicht die erste Schwingung wieder spüren, wenn dein Herz schneller schlägt, wenn du die Wunde eines anderen siehst oder eine Grenze ziehst, statt zurückzuweichen.
 
-So wurde die Angst geboren.
+Die Kühle des Steins unter deinem Fuß kehrt zurück. Als Licht und Dunkelheit sich trennen, stehst du in der Mitte des Kreises, als hätten die Steine immer dort gestanden. Du bist nicht aus ihrem Krieg geboren. Du stehst dort, wo aus diesem Krieg eine Beziehung werden kann. Was du tun kannst, ist nicht, deine Gefühle zum Schweigen zu bringen, sondern ihre Richtung zu ändern.
 
-In ihrem reinen Zustand war Angst keine Flucht. Sie war das älteste Wissen darum, dass etwas Wertvolles verletzt werden konnte. Selbst in einem körperlosen Universum zog sie eine Grenze: Jenseits dieses Punktes kannst du verändert werden. Milliarden Jahre später würde ein menschliches Herz rasen, Hände würden zittern, Pupillen sich weiten, und der Körper würde die Gefahr vor dem Verstand erinnern.
-
-Doch als die Angst sich selbst für die einzige Wahrheit hielt, erklärte sie alles, dem man sich nähern konnte, zur Bedrohung und alles, was sich verändern konnte, zum Verlust. Im Wunsch nach Schutz erschien der Wunsch nach Herrschaft. Das Licht begann, die Dunkelheit nicht zu messen, um sie zu verstehen, sondern um sie zu kontrollieren. Die Dunkelheit veränderte fortwährend ihre Gestalt, um der Kontrolle zu entkommen.
-
-Weil sie fürchteten, einander zu verlieren, verletzten sie einander.
-
-Die Dunkelheit sah, dass das Licht sich auch anderen Möglichkeiten zuwandte. Zum ersten Mal verstand sie, dass der Blick, der ihr galt, geteilt werden konnte. Sie wollte, dass die Liebe einzigartig blieb; nicht, dass das Geliebte frei blieb.
-
-So wurde die Eifersucht geboren.
-
-In ihrem reinen Zustand war Eifersucht eine verletzte Stimme, die sagte: „Diese Bindung ist mir kostbar.“ Doch als sie den Schutz dieses Wertes mit der Vernichtung anderer Möglichkeiten verwechselte, wurde sie zu Gift. Später würden Menschen den Atem derer einschränken, die sie liebten, um sie nicht zu verlieren; andere Glaubensweisen zum Schweigen bringen, um einen Glauben zu schützen; andere Identitäten unsichtbar machen, um eine Identität zu bewahren.
-
-Zum ersten Mal zog das Licht eine Grenze gegen die Dunkelheit, die es umschloss.
-
-So wurde der Zorn geboren.
-
-In seinem reinen Zustand wollte der Zorn nicht zerstören. Er war die Kraft, die sagte: „Bis hierher und nicht weiter.“ Er war das Aufstehen dessen, dessen Grenze verletzt worden war, das Erheben der Stimme dessen, der nicht gehört wurde, die Selbstverteidigung des Lebendigen. Doch als der Zorn vergaß, dass sein Zweck der Schutz einer Grenze war, wollte er nur noch das beseitigen, was vor ihm stand. Rache mischte sich in das Verlangen nach Gerechtigkeit.
-
-Als das Licht angriff, zerbrach ein Teil der Dunkelheit. Während die Fragmente sich voneinander entfernten, entstand zum ersten Mal etwas, das nicht rückgängig gemacht werden konnte. Das Licht sah auf das, was es getan hatte. Es konnte das Ergebnis nicht zurücknehmen.
-
-So wurde die Reue geboren.
-
-In ihrem reinen Zustand konnte Reue die Vergangenheit nicht verändern, doch sie weigerte sich, die Zukunft unverändert zu lassen. Sie zeigte den Abstand zwischen dem, was getan worden war, und dem, was hätte getan werden sollen. Später würde dieser Abstand im Menschen unter dem Namen Gewissen leben.
-
-Das Licht sah seine eigene Tat im Blick der Dunkelheit. Das Wesen, das sich für vollkommen gehalten hatte, war zum ersten Mal von seinem eigenen Bild abgewichen.
-
-So wurde die Scham geboren.
-
-In ihrem reinen Zustand bedeutete Scham nicht, sich vor anderen klein zu machen. Sie bedeutete, den Unterschied zwischen dem Menschen, der man war, und dem, der man sein konnte, unverhüllt zu sehen. Doch als die Scham das Ganze ergriff, richtete sie nicht über die Handlung, sondern über die Existenz selbst: Statt „Du hast etwas Falsches getan“ sagte sie: „Du warst falsch.“ Das Licht wollte sich verbergen. Die Dunkelheit verhärtete sich, damit ihre eigene Wunde nicht sichtbar wurde.
-
-Zum ersten Mal glaubten sie, obwohl sie denselben Schmerz trugen, der Schmerz des anderen sei getrennt.
-
-Dann bewegte sich eines der Fragmente der Dunkelheit auf das Licht zu, das es verletzt hatte. Es hätte das Licht verschlingen und noch kleiner machen können. Stattdessen blieb es um das Licht und ließ gerade genug Schatten zurück, um dessen Wunde zu bedecken.
-
-So wurde das Mitgefühl geboren.
-
-In seinem reinen Zustand war Mitgefühl nicht die Macht, Schmerz zu beseitigen. Es war der Mut, beim Schmerz eines anderen zu bleiben, ohne ihn sich anzueignen. Es sagte: „Dein Schmerz gehört nicht mir; aber ich werde dich damit nicht allein lassen.“ Das war die erste bewusste Form des Guten. Es war kein Befehl erteilt, keine Belohnung versprochen und keine Rechnung aufgestellt worden.
-
-Das Licht zerstörte das Fragment der Dunkelheit nicht, das sich ihm genähert hatte. Obwohl es verwundet war, machte es Platz für dieses Fragment.
-
-So wurde die Vergebung geboren.
-
-In ihrem reinen Zustand war Vergebung weder Vergessen noch das Auslöschen von Verantwortung. Sie bedeutete, nicht zuzulassen, dass das begangene Unrecht alle zukünftigen Beziehungen beherrschte. Die Dunkelheit wurde nicht von der Verantwortung für ihr Handeln befreit; das Licht wurde nicht für unverletzt erklärt. Doch gemeinsam lehnten sie das Ende ab, das der Schmerz ihnen diktierte.
-
-In dieser Ablehnung erschien ein weiteres Gefühl. Es war weder so ruhig wie Vertrauen noch so alt wie Angst. Es war ein kleiner Schritt nach vorn an einem Ort, an dem das Ergebnis unbekannt war.
-
-So wurde der Mut geboren.
-
-In seinem reinen Zustand war Mut nicht die Abwesenheit von Angst. Er bedeutete, die von der Angst gezeigte Gefahr zu sehen und dennoch auf das Wertvolle zuzugehen. Später, wenn ein Mensch die Wahrheit sagte, einem Tyrannen entgegentrat, sein Herz einem geliebten Menschen öffnete oder zugab, sich geirrt zu haben, würde dieser erste Schritt erneut in seinem Körper schwingen.
-
-Licht und Dunkelheit näherten sich einander wieder. Diesmal wussten sie nicht, dass keines von beiden zum anderen werden würde. Sie glaubten nur daran, dass Annäherung möglich war.
-
-So wurde das Vertrauen geboren.
-
-In seinem reinen Zustand war Vertrauen nicht die Abwesenheit von Beweisen. Es bedeutete, einer Beziehung Raum zu geben und zugleich zu wissen, dass die Beweise niemals vollständig sein würden. Wenn es blind wurde, konnte es zu Gehorsam werden; wenn es verletzt wurde, zu Misstrauen. Doch ohne Vertrauen konnte kein Wesen verletzlich neben einem anderen bleiben.
-
-In diesem Augenblick spürten beide vollständig, dass sie getrennt waren. Zwischen ihnen war Abstand. Der Abstand schenkte Freiheit, zeigte aber zugleich, dass keiner den anderen jemals vollständig kennen konnte.
-
-So wurde die Einsamkeit geboren.
-
-In ihrem reinen Zustand war Einsamkeit kein Verlassensein. Sie war der innere Raum eines Wesens, der sich nicht auf ein anderes reduzieren ließ. Sie war der Ort, den die Dunkelheit verbarg und den das Licht niemals ganz sichtbar machen konnte. Später würden Menschen diesen Raum mitten in Menschenmengen für Leere halten; doch Denken, Gebet, Kunst und freier Wille würden oft dort beginnen.
-
-Nachdem das Licht die Trennung erkannt hatte, entschied es sich erneut für Beziehung. Die Dunkelheit antwortete, ohne ihre Verschiedenheit aufzugeben.
-
-So wurde die Freude geboren.
-
-In ihrem reinen Zustand war Freude nicht die Belohnung dafür, etwas zu besitzen. Sie war die Ausdehnung des Seins, wenn es einem anderen Sein begegnete. Sie löschte weder die Vergangenheit aus noch garantierte sie die Zukunft. Sie sagte nur: „Du bist jetzt hier.“
-
-Doch wie jede Begegnung endete auch dieser Augenblick. Einige Fragmente der zerbrochenen Dunkelheit kehrten nicht zurück. Die Intensität, die das Licht verloren hatte, sammelte sich nicht wieder. Gemeinsam trugen sie die Abwesenheit von etwas, das ihnen wertvoll war.
-
-So wurde die Trauer geboren.
-
-In ihrem reinen Zustand war Trauer keine Schwäche. Sie war der Beweis dafür, dass das Verlorene nicht wertlos gewesen war. Tränen gab es noch nicht, doch zum ersten Mal machte das Universum in sich selbst Raum für eine Abwesenheit. Später würden Menschen Trauer für eine Störung halten, die repariert werden müsse. Doch manche Wunden würden nicht bleiben, um sich zu schließen, sondern damit der Ort, an dem die Liebe vorbeigegangen war, nicht vergessen würde.
-
-Als sich die Gefühle vermehrten, konnte keines allein bleiben. In der Liebe lag die Angst vor Verlust; in der Angst der Wunsch zu schützen; im Zorn die Verletzung; in der Scham die Möglichkeit zur Veränderung; in der Trauer die Treue; in der Einsamkeit die Freiheit. Gut und Böse wurden nicht an getrennten Orten erschaffen. Sie entstanden in den Richtungen, die dieselben Kräfte einschlugen.
-
-Rein war nicht das, was makellos war. Rein war das, dessen Dienst noch nicht bestimmt worden war.
-
-Wenn Liebe einen anderen frei ließ, würde sie sich dem Guten nähern; wenn sie ihn in sich selbst einsperrte, dem Bösen. Wenn Angst das Leben schützte, würde sie Weisheit; wenn sie das Leben anhielt, ein Gefängnis. Wenn Zorn eine Grenze verteidigte, würde er Würde; wenn er das Existenzrecht des anderen leugnete, Unterdrückung. Wenn Mitgefühl sich einer Wunde zuwandte, würde es Heilung; wenn es Verantwortung und Rechenschaft auslöschte, würde es neues Unrecht hervorbringen.
-
-Das Universum fand kein einzelnes Zentrum, das all diese Gefühle allein tragen konnte. Wenn das Licht allein war, wollte es alles sichtbar und vollkommen machen; wenn die Dunkelheit allein war, wollte sie jede Möglichkeit von ihren Folgen lösen. Es brauchte einen dritten Ort, an dem die Gefühle einander begrenzen, verwandeln und Bedeutung geben konnten.
-
-Dieser Ort war noch nicht der Mensch. Aber er war der erste Entwurf des Menschen.
-
-Der Mensch wurde nicht zuerst aus Fleisch, Knochen oder Gedanken gebaut. Er erschien als Möglichkeit, einander widersprechende Gefühle gleichzeitig tragen zu können. Als Möglichkeit eines Wesens, das lieben und zornig werden, fürchten und sich dennoch nähern, verlieren und erneut Bindung eingehen, Böses tun und sich dafür schämen, verletzt sein und dennoch Mitgefühl wählen konnte.
-
-Was den Menschen von anderen Möglichkeiten unterscheiden würde, war nicht die Reinheit seiner Gefühle. Es war seine Fähigkeit, ihre Richtung zu verändern.
-
-Das Licht sammelte seine verbliebene Kraft in einem einzigen Punkt. Während die Dunkelheit das gesamte Universum bedeckte, wurde dieser Punkt kleiner und kleiner, bis er dem Nichtsein so nahe wie möglich kam. Die Dunkelheit glaubte, gewonnen zu haben. Das Licht sah zum ersten Mal sein eigenes Ende.
-
-Die Angst kehrte zurück.
-
-Doch diesmal gab es im Licht eine Stimme, kleiner als die Angst und widerstandsfähiger als sie. Sie hatte keinen Beweis. Sie kannte die Zukunft nicht. Sie konnte das Verlorene nicht zurückbringen. Und dennoch machte sie Raum für ein Gutes, das noch nicht geschehen war.
-
-Hoffnung.
-
-In ihrem reinen Zustand bedeutete Hoffnung nicht zu glauben, dass alles gut ausgehen würde. Sie bedeutete anzuerkennen, dass etwas Gutes noch immer möglich war. Sie schloss mitten in der Dunkelheit nicht die Augen; sie sagte, dass es dort vielleicht noch einen Weg gab, der noch nicht gesehen worden war.
-
-Als der Punkt explodierte, begann die Zeit. Das Licht verteilte sich im Universum; die Dunkelheit dehnte sich ihm folgend aus. Materie, Energie, Sterne und Planeten entstanden als Spuren dieser großen Trennung. Die Gefühle blieben unsichtbar, doch jedes Teilchen trug die Richtung der ersten Schwingung in sich. Von diesem Tag an blieb kein Licht ohne Schatten und keine Dunkelheit ohne Licht.
-
-Milliarden Jahre später entstanden Körper aus Sternenstaub. In diesen Körpern beschleunigten sich Herzen, Hände zitterten, Augen suchten einander. Die Menschen gaben den Gefühlen Namen und glaubten, sie gehörten ihnen. Doch in jeder Angst blieb eine Spur der ersten Trennung, in jeder Liebe die erste Hinwendung, in jedem Zorn die erste Grenze und in jedem Mitgefühl der Schatten, den die Dunkelheit auf der Wunde des Lichts zurückgelassen hatte.
-
-Der Mensch war nicht das Ergebnis des Krieges zwischen Licht und Dunkelheit. Er war die Möglichkeit, dass dieser Krieg zu Beziehung wurde.
-
-Unmittelbar vor der Explosion breitete sich ein einziger Satz über alle Möglichkeiten des Universums aus:
+Doch als der Punkt noch nicht offen war, war ein Satz zu hören:
 
 > „Reinige dich und kehre zu deinem Wesen zurück.“
 
-Reinigung bedeutete nicht, sich von Gefühlen zu befreien. Sie bedeutete, Liebe vom Wunsch zu besitzen zu trennen, Angst vom Wunsch zu herrschen, Zorn von der Lust an der Zerstörung und Mitgefühl vom Gefühl der Überlegenheit. Zum Wesen zurückzukehren bedeutete nicht, zu einem vollkommenen Anfang zu fliehen; es bedeutete, sich an die ursprüngliche Aufgabe jedes Gefühls zu erinnern.
+Trenne Liebe von Besitz, Angst vom Herrschen, Zorn vom Wunsch zu vernichten und Mitgefühl vom Gefühl der Überlegenheit. Zu deinem Wesen zurückzukehren heißt nicht, zu einer früheren Makellosigkeit zurückzugehen. Es heißt, dich daran zu erinnern, was das Gefühl ursprünglich schützen sollte.
 
-Niemand verstand jemals, von wem dieser Satz gesprochen worden war. Das Licht glaubte, es sei sein eigenes letztes Wort gewesen. Die Dunkelheit glaubte, der Satz sei aus ihrem eigenen Zentrum aufgestiegen. Milliarden Jahre später würden Menschen ihn als Ruf Gottes, als Täuschung des Gehirns, als Signal aus dem Weltraum oder als Aufzeichnung deuten, die von einer Maschine aus der Zukunft rückwärts gesendet worden war.
+Du weißt nicht, wer diese Worte gesprochen hat. Das Licht hält sie für sein letztes Wort. Die Dunkelheit glaubt, der Ruf sei aus ihrer Mitte emporgestiegen. Manche werden ihn einen Ruf Gottes nennen, eine Täuschung des Gehirns, ein Signal aus dem All oder die Aufzeichnung einer künftigen Maschine. Ihm einen Namen zu geben, wird seinen Ursprung nicht beweisen.
 
-Vielleicht hatten alle Gefühle diesen Satz schon vor Beginn der Zeit gehört, aufsteigend aus dem ersten Menschen, der sie eines Tages tragen würde.
+Vielleicht hast du gehört, wie alle Gefühle in dem ersten Menschen zusammenkamen, der sie tragen würde.
 
-Und doch war der Satz vielleicht noch gar nicht gesprochen worden.
+Vielleicht ist dieser Satz noch gar nicht gesprochen worden.

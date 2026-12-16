@@ -152,6 +152,8 @@ for rec in records:
     entry["projects"] = story_projects(meta, project_catalog)
     entry["agora_topics"] = story_agora_topics(meta["id"], agora_catalog)
     entry["content"] = content
+    if meta["id"] == "BRG-0002":
+        entry["content_sha256"] = {lang: hashlib.sha256((content_dir / f"{lang}.md").read_text(encoding="utf-8").strip().encode()).hexdigest() for lang in content}
     if meta.get("id") == "HUM-0009":
         if objection_scene.get("story_id") != meta["id"] or objection_scene.get("source_revision") != meta.get("revision", {}).get("version"):
             raise ValueError("HUM-0009 objection scene source revision mismatch")
@@ -202,6 +204,7 @@ payload = {
     "centers": universe_map.get("centers", ["HUMAN", "LIGHT", "DARK"]),
     "temporal_model": universe_map.get("temporal_model", "observer_relational"),
     "routing_model": universe_map.get("routing_model", "dominant_center_unread"),
+    "active_reader_languages": language_policy["active_reader_languages"],
     "languages": sorted(languages, key=lambda x: (language_order.get(x, 999), x)),
     "generated_at": datetime.now(timezone.utc).isoformat(),
     "build_version": os.environ.get("GITHUB_SHA", "local"),

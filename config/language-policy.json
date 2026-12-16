@@ -17,6 +17,7 @@
     "ku",
     "pt"
   ],
+  "active_reader_languages": ["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"],
   "rtl_languages": [
     "ar"
   ],

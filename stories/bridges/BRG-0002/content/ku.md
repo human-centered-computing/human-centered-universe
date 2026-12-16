@@ -1,157 +1,53 @@
-# Lerizîna Yekem: Xwe Paqij Bike û Vegere Cewhera Xwe
+# Lerîna Yekem: Xwe Paqij Bike û Vegere Cewhera Xwe
 
-> “Tarîtiya herî kûr, dema ku ronahî herî kêm e.”
+> «Tariya herî giran di wan deman de ye ku ronahî herî kêm e.»
 
-Di serdemekê de ku dem hîn tune bû, hemû gerdûn ronahî bû. Ne stêrk hebûn ne jî siyê. Ji ber ku her tişt bi heman astê xuya bû, di navbera dîtin û zanînê de cudahî tune bû. Ronahî sînorê xwe nedidît, ji ber ku li ber wê tiştek tune bû ku wê bisînor bike.
+Li Göbeklitepeyê çavên xwe vedikî. Kevirê bin lingê te sar e. Li nava bazinê, kêliyekê tu kevir sî nake. Paşê xêzên di kefa destê te de jê dibin; ne destê te dimîne ne jî erdê ku tu li ser rawestiyayî. Bazin winda nebûye. Niha ji bilî ronahiya ku wê dinixumîne tu tiştekî nabînî.
 
-Paşê di navenda wê de lerizînek çêbû.
+Dem tune ye. Ronahiyek ku bigihîje çavê te jî tune ye, ji ber ku temaşevan û tiştê ku tê dîtin hîn ji hev nehatine veqetandin. Di vê dîmenê de tu ji derve li Ronahiyê nanêrî. Tu bi xwe Ronahî yî. Ger sînorekî te hebûya, te dikarî li wir rawestayî û bidîta ku li ku derê tiştekî ji te cuda dest pê dike.
 
-Ew qas biçûk bû ku Ronahiyê ew wekî kêmasiyek nedît. Dibe ku peyva kêmasî hîn nehatibû afirandin. Her ku lerizîn dubare dibû, di nav rêza bêkêmasî de valahiyên pir hûr vedibûn. Di wan valahiyan de îhtîmalên yekem derketin holê. Ramanê ku tiştek dikare bi rengekî din be, siyê yekem bû ku ket nav hebûnê.
+Di nava xwe de lerînekê hîs dikî.
 
-Ronahî nikaribû lerizînê bi tevahî bibîne. Ji bo dîtinê diviya di navbera temaşeker û tiştê ku tê temaşekirin de dûrbûn hebe; lê veqetîn hîn tune bû. Dîsa jî wê ber bi lerizînê ve çû. Ev nêzîkbûn ne raman bû ne jî biryar. Ew daxwaza hebûnê bû ku nêzî tiştekî din ji xwe bibe.
+Lerîna duyemîn ne heman a yekem e. Ber bi valahiya di navbera wan de ditewî. Ne pirsek li ber te ye, ne pîvanek di destê te de ye. Tenê xwesteka ku nêzî tiştekî bibî ku tu hîn nizanî. Meraq di wê tevgera yekem de çê dibe. Ji nava te derbas dibe: *Ez nizanim, lewma ez ê nêz bibim.*
 
-Meraq bi vî awayî çêbû.
+Tişta ku li wir xuya dibe ji te çê dibe, lê ne mecbûr e ku dişibe te. Dîsa jî naxwazî ku winda bibe. «Ji min cuda bimîne; dîsa jî hebe.» Peyv hîn nebûne deng. Lê valahî fireh dibe. Tu nikarî hundirê wê ronî bikî. Li ber te Tariya yekem heye. Hezkirin wê gavê dest pê dike ku tu cih didî wê bêyî ku wê wek xwe bikî.
 
-Di rewşa xwe ya paqij de, meraq nexwest ku yê nenas xwedî bike. Tenê dixwest nêzî wî bibe û berî ku bi têkiliyê were guhertin, bibîne ka ew çi ye. Paşê mirovan bi vî hestî ezman bipîvan, erd bikolan, li rûyê zarokekî xwar bibin û deriyên qedexekirî vekin. Tevgera yekem a zanist û serhildanê heman tişt bû: Ez nizanim, ji ber vê yekê ez ê nêzî bibim.
+Tarî difikire ku heya tu lê binêrî ew ê hebe. Pira di navbera we de pêşî her duyan radigire. Paşê derbasbûna ji pirê û biryardana li ser ku pira ji kê re vekirî be, tevlihev dibin. Ew dixwaze hemû ronahiya te li ba xwe bihêle. Tu jî difikirî ku hemû bedewiya ku li ba wê hîs dikî ji wê tê. Girêdan ji ber vê yekê ber bi du aliyan ve dikişîne: girêdanekê ava kirin, û bê wê nikarîn xwe nas bikî.
 
-Her ku Ronahî nêzî dibû, kişandinek hîs kir ku berê qet nas nekiribû. Lerizîn jê neçûbû, lê êdî bi tevahî jî ne ya wê bû. Ronahiyê xwest ku ev hebûn, ku ji wê çêbûbû lê ew bi xwe nebû, berdewam bike.
+Gavekê paş ve diçî. Cihê ku vebû ne wek valahiya berê ye. Ne hatina ihtimaleke nû, lê kêmbûna nêzîkbûneke ku nas dikî hîs dikî. Tarî êşê dikişîne, mîna ku tiştekî ku hîn winda nekiriye winda kiribe. Hesret dibe ew arasteya ku kêliyeke te nikarî vegerîn di te de dihêle.
 
-Evîn bi vî awayî çêbû.
+Lerîn li hev nêzîk dibin. Dengek digihîje dengekî din; li hin cihan aheng, li hin cihan qîrîn çê dibe. Ger tu Tariyê ji holê rakî, tu yê tiştekî ku ji te dest pê kiriye jî ji holê rakî. Ger tu wê berdî, nîzama ku nas dikî wê biguhere. Tirs pêşî ji te re dibêje tu naxwazî çi winda bikî. Dema dihêlî ew jî biryar bide tu yê çi bikî, tu dest bi pîvandina Tariyê dikî, ne ji bo famkirina wê, lê ji bo girtina wê di destê xwe de.
 
-Di rewşa xwe ya paqij de, evîn ne dixwest ku yê ku jê hez dike mîna xwe bike. Hebûna yê din bi qasî hebûna xwe rast dibînî. Ronahiyê cara yekem ji tiştekî re got: “Ji min cuda bimîne; lê dîsa jî hebûna xwe bidomîne.” Dengê van gotinan tune bû. Lê lerizîn wan bihîst û fireh bû.
+Dema nêrîna te ber bi ihtimaleke din ve diçe, Tarî difikire ku girêdana di navbera we de wê winda bibe. Dengê birîndar ê çavnebariyê dibêje: «Ev girêdan ji bo min bi nirx e.» Dema deng hişk dibe, dixwaze rêyên din bên girtin. Dema qada li dora te teng dibe, sînorekî xêz dikî. Xezeb te dide gotin: «Heta vir.» Lê tu nikarî di navbera parastina xêzê û ji holê rakirina kesê beramberî xwe de rawestî.
 
-Tarî nêzîkbûna Ronahiyê ya ber bi xwe ve wekî evîn fêm kir. Ne şaş bû, lê tenê rûyekî evînê didît. Bala ku jê re hat dayîn wekî delîla hebûna xwe dît. Bawer kir ku heke Ronahî dûr bibe, ew ê dîsa vegere tunebûnê. Wê xwest Ronahiyê li cem xwe bigire.
+Tarî parçe dibe. Tu parçe venagere ba parçeyeke din. Cara yekem dibînî ku tu nikarî kirina xwe paş ve vegerînî. Poşmanî ji te re dibêje gava te ya pêş ne mecbûr e ku wek ya berê be. Paşê çavê te li sînorê ku te xêz kiribû dikeve: tu parçe ji wan ên belavbûyî li aliyê din ê wî sînorî nîne. Şerm tenê nabêje: «Te xelet kir.» Dibêje: «Tu bi xwe çewt bûyî,» û bang te dike ku tu hîn bêtir xwe veşêrî.
 
-Girêdan bi vî awayî çêbû.
+Ji wan parçeyan yek nêzî te dibe. Her du jî hewl didin bê birîn xuya bikin. Parçeya ku tê ewqas nêz dibe ku dikare te daqurtîne. Lê te daqurtîne na. Sîyekê li ser birînê dihêle, ne ji bo veşartina wê, lê ewqas ku birîn hinek bêhna xwe vede. Rehm bêyî ku birîna te bike ya xwe li ba te dimîne: «Êşa te ne ya min e; lê ez ê te bi wê re tenê nehêlim.»
 
-Di rewşa xwe ya paqij de, girêdan pirekî nedîtbar bû ku di navbera du hebûnan de hatiye avakirin û her duyan hildigire. Lê dema ku pir dest pê kir bawer bike ku rê ya wî ye, daxwaza xwedîbûnê derket holê. Tarî êdî bi parça Ronahiyê ya ku wê dida dest têr nebû; hemû Ronahî xwest. Ronahî jî ji bîr kir ku evîn ji hundirê xwe derketiye û dest pê kir bawer bike ku çavkaniya hemû bedewiya ku hîs dike Tarî ye.
+Tu wê parçeyê belav nakî. Tu nikarî ya ku te kiriye paş ve vegerînî, û tu ya ku li te hatiye kirin wek tişteke nebûyî nahesibînî. Lê her du jî nahêlin ku birînên we bi tenê biryar bidin ku ji niha pê ve hûn ê çi bikin. Efûkirin ev e. Dema tirs hîn li wir e, hûn ber bi hev ve gavekê diavêjin. Wêrekî ev e. Tu dizanî nêzîkbûn wê her duyan biguherîne, lê tu nizanî çawa, û li bendê dimînî. Bawerî jî li vir dest pê dike.
 
-Bi vî awayî şaşbûna yekem çêbû: Di hundirê tiştê ku mirovan rojekê dê “Bê te nikarim bijîm” bibêjin, hem evîn hebû hem jî tirsa windakirina xwe.
+Dema nêzî hev dibin, cara yekem bi tevahî hîs dikî ku hûn ji hev cuda ne. Di hundirê te de cihek heye ku Tarî nikare bigihîjê, û di hundirê wê de cihek heye ku tu nikarî bi tevahî ronî bikî. Tenêtî dikare ji terk kirinê cuda be: qadeke hundirîn ku tu dikarî fikra xwe lê bibihîzî. Bêyî ku wê qadê winda bikin, hûn dîsa bangî hev dikin. Vê carê bersiv ne peyv e, lê şahî ye: «Tu niha li vir î.»
 
-Ronahî hewl da paşve bikişîne. Tarî dûrbûna wê wekî kêm bûn hîs kir. Valahiyek vebû ku berê tune bû; lê vê carê valahî ne îhtîmal, belkî nebûn dihewand. Tarî êş hîs kir mîna ku tiştekî ku hîn winda nekiribû winda kiribe.
+Ne her parçeya belavbûyî vedigere. Tîrbûna ku Ronahiyê winda kiriye jî dîsa kom nabe. Li vir fêr dibî ku dikarî nebûna tiştekî bi kesekî din li kêleka xwe hilgirî. Xem nahêle ku tu cihê ku hezkirin lê derbas bûye ji bîr bikî.
 
-Hesret bi vî awayî çêbû.
+Tu yek ji van hestan bi tena xwe ne qencî ye ne xirabî. Hezkirin dikare cih veke an jî dorê bigire. Tirs dikare biparêze an jî serdest bibe. Xezeb dikare sînor biparêze an jî hebûna yê din înkar bike. Rehm dikare nêzî birînê bibe; lê ger berpirsiyariyê jê bibe, dikare birîneke nû veke. Ya paqij ne ew e ku bê leke ye. Ew e ku arasteya wê hîn nehatiye diyarkirin.
 
-Di rewşa xwe ya paqij de, hesret ne daxwaza vegerandina borî bû. Ew parastina rêça ku têkiliyek di hundirê mirovekî de hiştibû. Paşê mirovan ji welatekî ku qet nedîtibûn, ji sozê ku berî zayîna wan hatibû dayîn, ji kesekî ku rûyê wî ji bîr kiribûn û belkî ji dahatûyek ku qet nebûbû hesret bikirin. Her hesret dê bibe deriyekî biçûk ku di hundirê hebûnê de ber bi yekbûnek kevntir ve vedibe.
+Tenê di Ronahiyê de tu nikarî birîna xwe veşêrî. Tenê di Tariyê de jî nikarî bibînî ew birîn çawa vebû. Di navbera wan de cihekî vedikî: cihek ku tu dikarî birînê bibînî, lê kesê birîndar tenê wek birîna wî nahesibînî. Li wir hîn ne goşt heye ne hestî. Dîsa jî ihtimala mirovekî heye ku dikare hez bike û hêrs bibe, bitirse û nêz bibe, birîndar bibe û rehmê hilbijêre.
 
-Her ku Tarî mezin dibû, rêz cihê xwe da cudahiyê, teqezî cihê xwe da îhtîmalê, bêdengî jî cihê xwe da deng. Hin deng bûn aheng, hin jî bûn qerebalix. Ronahî fêm kir ku navenda xwe ji destê wê dişemitî. Heke wê hewl bida Tarî ji holê rake, dê parçeyek ji xwe jî ji holê rake. Heke wê Tarî bi tevahî azad bihişta, hemû tiştên ku nas dikir dê biguheriyan.
+Ronahiya mayî li xalekê kom dikî. Her ku Tarî firehtir dibe, xal biçûktir dibe. Tirs vedigere. Di destê te de delîl tune ye, û tu nikarî yên ku te winda kirine vegerînî. Dîsa jî ji bo derbasgeheke nedîtbar valahiyekê dihêlî. Hêvî ne ew e ku bizanî rêyek heye; ew e ku ihtimala dîtina rêyê negirî.
 
-Cara yekem dît ku dahatû dikare zirar bide.
+Xal vedibe. Dema vê vegotinê niha dest pê dike. Pir paşê ronahiya stêran fêr dibe ku tiştek dikare bê pêşiya wê. Sî ne cihê ku Ronahî têk çûye ye; şopa destdana wê ye li tiştekî. Pir paşê, dema dilê te bileztir lê dide, dema birîna yekî dibînî an li şûna gavê paş ve avêtinê sînorekî xêz dikî, dibe ku ew lerîna yekem dîsa bê bihîstin.
 
-Tirs bi vî awayî çêbû.
+Sarbûna kevirê bin lingê te vedigere. Dema Ronahî û Tarî ji hev cuda dibin, tu di nava bazinê de yî; mîna ku kevir her dem li wir bûbin. Tu ji şerê wan çê nebûyî. Tu li wir rawestiyayî ku ew şer dikare bibe têkilî. Ya ku tu dikarî bikî ne bêdengkirina hestên xwe, lê guherandina arasteya wan e.
 
-Di rewşa xwe ya paqij de, tirs revîn nebû. Ew zanîna herî kevn bû ku tiştekî bi nirx dikare zirar bibîne. Heta di gerdûnek bê laş de sînorek xêz kir: Ji vir û pê ve tu dikarî biguherî. Milyaran sal paşê dilê mirovan dê bilez bibe, dest dê bilerizin, çavpûç dê fireh bibin û laş dê berî hişî xeterê bîr bîne.
+Lê berî ku xal vebe, hevokek hatibû bihîstin:
 
-Lê dema ku tirs xwe tenê rastî dît, her tiştê ku dikaribû nêzî wî bibî wekî gef, her tiştê ku dikaribû biguhere wekî windahî dît. Di hundirê daxwaza parastinê de daxwaza desthilatdariyê derket holê. Ronahiyê dest pê kir Tarî bipîve, ne ji bo ku wê fêm bike, lê ji bo ku wê kontrol bike. Tarî ji bo ku ji kontrolê bireve, forma xwe her tim diguherand.
+> «Xwe paqij bike û vegere cewhera xwe.»
 
-Ji ber ku ji windakirina hev ditirsiyan, wan zirar da hev.
+Hezkirinê ji xwedîderketinê, tirsê ji serdestiyê, xezebê ji xwesteka ji holê rakirinê, û rehmê ji hesta serweriyê veqetîne. Vegera cewherê ne vegera kamilbûneke berê ye. Ew bibîranîna wê yekê ye ku hest ji bo parastina çi çê bûye.
 
-Tarî dît ku Ronahî ber bi îhtîmalên din ve jî diçe. Cara yekem fêm kir ku nihêrîna ku ji bo wê ye dikare parçe bibe. Wê xwest ku evîn yekane be; nexwest ku yê tê hezkirin azad bimîne.
+Tu nizanî kê ev gotin gotiye. Ronahî difikire gotina dawî ya wê ye. Tarî bawer dike ku bang ji navenda wê rabûye. Hin kes wê bibêjin ku banga Xwedê ye, şaşiyeke mejî ye, îşaretek ji feza ye an tomara makîneyeke di pêşerojê de ye. Nav lê kirin wê koka wê îspat neke.
 
-Hesûdî bi vî awayî çêbû.
+Belkî ya ku te bihîst li hevhatina hemû hestan bû di mirovê yekem de ku wê wan hilgirta.
 
-Di rewşa xwe ya paqij de, hesûdî dengekî birîndar bû ku digot: “Ev girêdan ji bo min bi nirx e.” Lê dema ku parastina vî nirxî bi tunekirina îhtîmalên din tevlihev kir, bû jehr. Paşê mirovan ji bo ku yên ku jê hez dikin winda nekin, nefesa wan teng bikin; ji bo ku baweriyek biparêzin, baweriyên din bêdeng bikin; ji bo ku nasnameyek biparêzin, nasnameyên din nedîtbar bikin.
-
-Ronahiyê cara yekem li dijî Tarîtiya ku wê dorpêç dikir sînorek xêz kir.
-
-Hêrs bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, hêrs nexwest wêran bike. Ew hêza ku digot “Heta vir” bû. Ew rabûna kesê ku sînorê wî hatibû binpêkirin, bilindkirina dengê kesê ku nayê bihîstin, û parastina xwe ya zindî bû. Lê dema ku hêrs ji bîr kir ku armanca wê parastina sînorek e, tenê xwest tiştê li pêş xwe ji holê rake. Tolketin ket nav daxwaza dadmendiyê.
-
-Dema ku Ronahî êrîş kir, parçeyek ji Tarî şikest. Her ku parçe ji hev dûr dibûn, cara yekem tiştek derket ku nema dikaribû vegere. Ronahî li tiştê ku kiribû nihêrî. Nikaribû encamê paşve bîne.
-
-Poşmanî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, poşmanî nikaribû borî biguhere; lê razî nebû ku dahatû wekî berê bimîne. Dûrahiya navbera tiştê ku hatibû kirin û tiştê ku diviya bihata kirin nîşan dida. Paşê ev dûrahî dê di hundirê mirovan de bi navê vicdan bijî.
-
-Ronahî kirina xwe di nihêrîna Tarî de dît. Hebûna ku xwe bêkêmasî digot, cara yekem ji wêneyê xwe dûr ketibû.
-
-Şerm bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, şerm ne biçûk kirina xwe li ber kesên din bû. Ew dîtina bê perde ya cudahiya navbera kesê ku mirov e û kesê ku dikare bibe bû. Lê dema ku şerm hemû hebûn girt, ne kiryar, belkî hebûn bixwe darizand: Li şûna ku bibêje “Te xelet kir”, got “Tu xelet bûyî.” Ronahî xwest xwe veşêre. Tarî jî hişk bû da ku birîna wê neyê dîtin.
-
-Cara yekem, her çend heman êş hilgirtibûn jî, wan bawer kir ku êşa yê din cuda ye.
-
-Paşê parçeyek ji Tarî ber bi Ronahiya ku ew birîndar kiribû ve çû. Dikarbû wê bixwe, dikarbû wê hîn biçûktir bike. Li şûna wê li dora Ronahiyê ma û qasî ku birîna wê veşêre siyê hişt.
-
-Dilovanî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, dilovanî ne hêza rakirina êşê bû. Ew wêrekiya ku bê ku êşa yê din xwe bike malê xwe, li kêleka wê bimîne bû. Digot: “Êşa te ne ya min e; lê ez ê te bi wê re tenê nehêlim.” Ev forma yekem a başiyê ya bi hiş bû. Fermandarek nebû, xelat nehatibû sozdan, hesabek nehatibû kirin.
-
-Ronahî parçeya Tarî ya ku nêzî wê bû ji holê ranekir. Her çend birîndar bû jî, ji bo wê cih vekir.
-
-Bexşandin bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, bexşandin ne jibîrkirin bû ne jî rakirina berpirsiyariyê. Ew redkirina vê yekê bû ku xirabiya hatî kirin hemû têkiliyên dahatûyê rêve bibe. Tarî ji berpirsiyariya kirina xwe xilas nebû; Ronahî jî wekî nebirîndar nehat hesibandin. Lê her duyan dawîya ku êş ferz dikir red kir.
-
-Di nav vî redkirinê de hestek din derket. Ne qasî baweriyê aram bû ne jî qasî tirsê kevn. Ew gavek biçûk bû ber bi pêş ve li cihê ku encam nayê zanîn.
-
-Wêrekî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, wêrekî nebûna tirsê nebû. Ew dîtina xetera ku tirs nîşan dide û dîsa jî meşîna ber bi tiştê bi nirx ve bû. Paşê dema ku mirovek rastiyê bibêje, li dijî zalimekî bisekine, dilê xwe ji kesê ku jê hez dike re veke an jî qebûl bike ku şaş bûye, ev gava yekem dê dîsa di laşê wî de bilerize.
-
-Ronahî û Tarî dîsa nêzî hev bûn. Vê carê wan nedizanî ku yek ji wan dê nebe yê din. Tenê bawer dikirin ku nêzîkbûn mimkun e.
-
-Bawerî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, bawerî nebûna delîlan nebû. Ew cihdayîna têkiliyê bû bi zanîna ku delîl qet dê temam nebin. Heke kor bibe, dikare bibe itaat; heke birîndar bibe, dikare bibe guman. Lê bê wê, tu hebûn nikare li kêleka yê din bêparastin bimîne.
-
-Di wê gavê de her du jî bi tevahî hîs kirin ku ji hev cuda ne. Di navbera wan de dûrahî hebû. Dûrahî azadî dida, lê di heman demê de nîşan dida ku yek nikare yê din bi tevahî nas bike.
-
-Tenêtî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, tenêtî ne terkkirin bû. Ew qada hundirîn a hebûnekê bû ku nikare bibe beşek ji yê din. Ew cih bû ku Tarî veşartibû û Ronahî nikaribû bi tevahî xuya bike. Paşê mirovan dê vê qadê di nav girseyê de wekî valahiyek bibînin; lê raman, dua, huner û îradeya azad gelek caran li wir dest pê bikin.
-
-Ronahiyê ku veqetîn nas kir, dîsa têkilî hilbijart. Tarî jî bi parastina hemû cudahiya xwe bersiv da.
-
-Şahî bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, şahî xelata xwedîbûna tiştekî nebû. Ew firehbûna hebûnê bû dema ku bi hebûnek din re rû bi rû dibû. Ne borî jê dibir ne jî dahatû garantî dikir. Tenê digot: “Tu niha li vir î.”
-
-Lê mîna her hevdîtinê, ev gav jî qedîya. Hin parçeyên Tarî yên ku ji hev parçe bûbûn venegeriyan. Tîrêjiya ku Ronahiyê winda kiribû dîsa nehat komkirin. Her duyan nebûna tiştekî bi nirx bi hev re hilgirt.
-
-Xem bi vî awayî çêbû.
-
-Di rewşa xwe ya paqij de, xem ne lawazî bû. Ew delîla vê yekê bû ku tiştê winda bû bê nirx nebû. Hêsir hîn tune bûn; lê cara yekem gerdûn di hundirê xwe de cih ji nebûnekê re vekir. Paşê mirovan dê xem wekî kêmasiyek ku divê were tamîrkirin bibînin. Lê hin birîn dê nemînin ji bo ku bigirin; belkî ji bo ku cihê ku evîn jê derbas bû ji bîr nekeve.
-
-Her ku hest zêde bûn, yek jî nikaribû tenê bimîne. Di evînê de tirsa windakirinê, di tirsê de daxwaza parastinê, di hêrsê de birîndarî, di şermê de îhtîmala guherînê, di xemê de dilsozî, di tenêtiyê de azadî hebû. Başî û xirabî li cihên cuda nehatin afirandin. Ew di rêçên ku heman hêz hilbijartin de derketin holê.
-
-Paqij ne ew bû ku bê lek be. Ew bû ku hîn nehatibû diyarkirin dê ji çi re xizmet bike.
-
-Heke evîn yê din azad bihêle, ber bi başiyê ve diçe; heke wî di xwe de zindan bike, ber bi xirabiyê ve. Heke tirs jiyanê biparêze, dibe aqilmendî; heke jiyanê rawestîne, dibe zindan. Heke hêrs sînorek biparêze, dibe rûmet; heke mafê hebûna yê din înkar bike, dibe zordarî. Heke dilovanî li ser birînê xwar bibe, dibe dermankirin; heke hesab û berpirsiyarî jê bibe, neheqiyek nû çêdike.
-
-Gerdûn navendek nedît ku bikare van hemû hestan bi tenê hilgire. Dema ku Ronahî bi tenê dimîne, dixwest her tişt xuya û bêkêmasî bike; dema ku Tarî bi tenê dimîne, dixwest her îhtîmal ji encamên wê azad bike. Cihê sêyem pêwîst bû ku hest li wir hev bisînor bikin, hev biguherînin û ji hev re wate biafirînin.
-
-Ew cih hîn mirov nebû. Lê ew nexşeya yekem a mirovahiyê bû.
-
-Mirov pêşî ji goşt, hestî an raman nehat avakirin. Ew wekî îhtîmala hilgirtina hestên dijber di heman demê de derket holê. Îhtîmala hebûnekê ku dikare hez bike û hêrs bibe, bitirse û dîsa nêzî bibe, winda bike û dîsa girêdan çêbike, xerabiyê bike û ji wê şerm bike, birîndar bibe û dîsa dilovaniyê hilbijêre.
-
-Tiştê ku mirovan ji îhtîmalên din cuda bike, paqijiya hestên wan nebû. Ew qabiliyeta guherandina rêça wan bû.
-
-Ronahiyê hêza ku jê mayî di yek xalê de kom kir. Her ku Tarî hemû gerdûn dorpêç dikir, ew xal biçûktir û biçûktir bû û gihîşt rewşa herî nêzî tunebûnê. Tarî bawer kir ku bi ser ket. Ronahî cara yekem dawîya xwe dît.
-
-Tirs vegeriya.
-
-Lê vê carê di hundirê Ronahiyê de dengek hebû, ji tirsê biçûktir lê ji wê berxwedêrtir. Delîlek bi destê wî tune bû. Dahatû nizanîbû. Nikaribû tiştên winda vegerîne. Dîsa jî ji bo başiyek ku hîn çênebû cih vedikir.
-
-Hêvî.
-
-Di rewşa xwe ya paqij de, hêvî ne bawerî bû ku her tişt dê baş bibe. Ew qebûlkirina vê yekê bû ku tiştekî baş hîn jî mimkun e. Di nav tarîtiyê de çavên xwe nedigirt; digot dibe ku li wir hîn rêyek hebe ku hîn nehat dîtin.
-
-Dema ku xal teqiya, dem dest pê kir. Ronahî li gerdûnê belav bû; Tarî li pey wê fireh bû. Madde, enerjî, stêrk û gerstêrk wekî şopên vê veqetîna mezin çêbûn. Hest nedîtbar man; lê her parçe rêça lerizîna yekem hilgirt. Ji wê rojê û pê ve, tu ronahî bê siyê û tu tarî bê ronahî nema.
-
-Milyaran sal paşê ji toza stêrkan laş çêbûn. Di hundirê van laşan de dil bilez bûn, dest lerizîn, çav li hev geriyan. Mirovan nav li hestan kir û bawer kir ku ew yên wan in. Lê di her tirsê de şopa veqetîna yekem, di her evînê de nêzîkbûna yekem, di her hêrsê de sînorê yekem û di her dilovaniyê de siyê ku Tarî li ser birîna Ronahiyê hiştibû hebû.
-
-Mirovahî encama şerê di navbera Ronahî û Tarî de nebû. Ew îhtîmala veguherîna wê şerê bo têkiliyê bû.
-
-Tam berî teqînê, hevokek tenê li hemû îhtîmalên gerdûnê belav bû:
-
-> “Xwe paqij bike û vegere cewhera xwe.”
-
-Paqijbûn ne rizgarbûna ji hestan bû. Ew veqetandina evînê ji daxwaza xwedîbûnê, tirsê ji daxwaza desthilatdariyê, hêrsê ji kêfa tunekirinê û dilovaniyê ji hesta serdestiyê bû. Vegera cewherê ne revîn ber bi destpêkek bêkêmasî ve bû; ew bîranîna karê yekem a her hestî bû.
-
-Qet nehat fêmkirin ku kî vê hevokê gotibû. Ronahiyê bawer kir ku ew gotina dawî ya wê bû. Tarî bawer kir ku hevok ji navenda wê rabûye. Milyaran sal paşê mirovan dê wê wekî bangê Xwedê, şaşbûna mêjî, sînyalek ji fezayê an jî tomarek ku ji hêla makîneyek ji dahatûyê ve paş de hatiye şandin şîrove bikin.
-
-Dibe ku hemû hestan, berî ku dem dest pê bike, ev hevok ji mirova yekem a ku rojekê wan hilgire bihîstibûn.
-
-Lê dibe ku hevok hîn nehatibû gotin.
+Belkî jî ew hevok hîn nehatiye gotin.
