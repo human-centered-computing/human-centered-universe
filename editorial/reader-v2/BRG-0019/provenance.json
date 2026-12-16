@@ -1,7 +1,7 @@
 {
   "story_id": "BRG-0019",
   "edition_variant": "reader-v2",
-  "status": "incomplete_locale_drafts",
+  "status": "complete_unreviewed_locale_drafts",
   "scope": "Inactive editorial manuscripts only. No publication, audio, canonical or live book changes.",
   "original_story_credit": "Murat DELEN",
   "human_reviewed": false,
@@ -20,7 +20,8 @@
     "ru": "b3b5245d09efdb8dc217700d79642d2bf0639fe9",
     "ar": "190748c6c4c7338382255f6d3239070d0cafc056",
     "ja": "c3fdc1d475ef8513178d6b9097b97f2fd0b461ef",
-    "zh-CN": "fe91d5f7a9c0c57b9a8ddb45961d33a9e6f8a94f"
+    "zh-CN": "fe91d5f7a9c0c57b9a8ddb45961d33a9e6f8a94f",
+    "ku": "a4279c9c8c9defa630419e8ee447b8fe510c7a87"
   },
   "coverage": {
     "complete": [
@@ -31,12 +32,11 @@
       "es",
       "fr",
       "ja",
+      "ku",
       "ru",
       "zh-CN"
     ],
-    "planned": [
-      "ku"
-    ],
+    "planned": [],
     "markdown_blocks": 115,
     "separators": 6
   }
