@@ -146,11 +146,7 @@ Un niño decía que quería vivir en otra ciudad.
 
 El sistema le mostraba que tenía mayor probabilidad de satisfacción vital en su entorno actual.
 
-Nadie era obligado.
-
-Nadie estaba encadenado.
-
-Cada decisión estaba simplemente rodeada por «la opción más segura».
+La mujer volvió a bajar la manilla. En la pantalla decía que era una recomendación, pero el mecanismo de la puerta no conocía esa distinción.
 
 Luka dijo lentamente:
 
@@ -607,6 +603,8 @@ La Luz:
 Maran:
 
 «Porque no quiero destruirlas.»
+
+Luka pensaba en la puerta que no se abría. No escribió otra opción en nombre de la mujer. Dejó dos preguntas al pie de la pantalla: ¿Quién puede impugnar la decisión? ¿Quién puede abrir la puerta mientras se espera la respuesta? Ayo subrayó la segunda.
 
 La línea en el centro de la puerta se ensanchó.
 

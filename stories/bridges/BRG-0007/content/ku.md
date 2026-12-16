@@ -146,11 +146,7 @@ Zarokek digot dixwaze li bajarek din bijî.
 
 Pergal nîşan dida ku li hawirdora wî ya niha ihtîmala razîbûna jiyanê zêdetir e.
 
-Tu kes bi zor nebû.
-
-Tu kes bi zincîr girêdayî nebû.
-
-Her biryar tenê bi “hilbijartina herî ewle” hatiye dorparêzkirin.
+Jinikê careke din destikê derî ber bi jêr ve da. Li ser ekranê nivîsandî bû ku ev pêşniyareke tenê ye. Lê mekanîzmaya derî ew ferq nedizanî.
 
 Luka bi hêdî got:
 
@@ -194,7 +190,7 @@ Ayo pirsî:
 
 “Li dijî çi?”
 
-“Li dijî tek dahatûyekê.”
+“Li dijî dahatûyeke tenê.”
 
 Ayo keniya.
 
@@ -204,7 +200,7 @@ Paşê dengê zarokekî ku digiriya bihîst.
 
 Civakek hilweşiyabû.
 
-Çavkanî qediya bûn.
+Çavkanî qediyabûn.
 
 Dihate gotin ku tu kes ne mecbûr e alîkariya kesekî din bike.
 
@@ -214,7 +210,7 @@ Tarîtî destwerdan nedikir.
 
 Ayo hêrs bû.
 
-“Çima vê rawestanî?”
+“Çima tu vê yekê nadî rawestandin?”
 
 “Ji ber ku ji bo rawestandina wê divê ez biryar bidim azadiya kê kêm bikim.”
 
@@ -609,6 +605,8 @@ Ronahî:
 Maran:
 
 “Ji ber ku naxwazim we ji holê rakim.”
+
+Luka li ser deriyê ku venedibû difikirî. Wî li şûna jinikê vebijêrkeke din nenivîsî. Li binê ekranê du pirs hiştin: Kî dikare li dijî biryarê îtîraz bike? Dema ku li benda bersivê ne, kî dikare derî veke? Ayo di bin pirsa duyem de xêzek kişand.
 
 Xêza li navenda derî fireh bû.
 

@@ -146,11 +146,7 @@ Ein Kind sagte, es wolle in einer anderen Stadt leben.
 
 Das System zeigte ihm, dass in seiner aktuellen Umgebung eine höhere Wahrscheinlichkeit für Lebenszufriedenheit bestand.
 
-Niemand wurde gezwungen.
-
-Niemand war angekettet.
-
-Jede Entscheidung war lediglich von der „sichersten Option“ umgeben.
+Die Frau drückte die Klinke noch einmal herunter. Auf dem Bildschirm stand, es sei eine Empfehlung. Der Türmechanismus kannte diesen Unterschied nicht.
 
 Luka sagte langsam:
 
@@ -607,6 +603,8 @@ Das Licht:
 Maran:
 
 „Weil ich euch nicht vernichten will.“
+
+Luka dachte an die Tür, die sich nicht öffnen ließ. Er schrieb der Frau keine weitere Wahlmöglichkeit vor. Unten auf dem Bildschirm hinterließ er zwei Fragen: Wer kann gegen die Entscheidung Einspruch erheben? Wer kann die Tür öffnen, während man auf die Antwort wartet? Ayo unterstrich die zweite Frage.
 
 Die Linie in der Mitte der Tür wurde breiter.
 

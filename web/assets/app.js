@@ -512,7 +512,8 @@ const folioCopy={
 };
 const bookOpenings=new Map([
   ["BRG-0004","./assets/images/stories/BRG-0004/BRG-0004-0417-book-illustration.png"],
-  ["BRG-0006","./assets/images/stories/BRG-0006/threshold.svg"]
+  ["BRG-0006","./assets/images/stories/BRG-0006/threshold.svg"],
+  ["BRG-0007","./assets/images/stories/BRG-0007/threshold.svg"]
 ]);
 function mountBookOpening(header,src){
   if(!header)return null;
