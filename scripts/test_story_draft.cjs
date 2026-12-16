@@ -43,14 +43,14 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   }
   assert.equal(titles.size,10);
   assert.equal(dictationHints.size,10);
-  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder/));
+  assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder|Gemini|location\.(?:assign|replace)/));
   assert.equal(setup("?lang=unsupported").root.lang,"en");
   const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
   assert.equal(el("dictationHint").textContent,"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.");
   assert.match(el("back").href,/lang=tr.*BRG-0007/);
   el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
   assert(el("handoff").hidden);
-  const original="Birinci satır.\n\n<img src=x onerror=alert(1)>\nÇîrok.";
+  const original="  Birinci satır.\n\n<img src=x onerror=alert(1)>\nÇîrok.  \n";
   el("storyLanguage").value="ku";el("storyLanguage").hooks.change();
   el("storyBody").value=original;el("storyBody").hooks.input();
   assert.equal(el("handoff").hidden,false);
@@ -60,8 +60,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(el("preview").hidden,false);
   assert.equal(el("prompt").textContent,"");
   await el("guide").hooks.click();
-  assert.equal(el("prompt").hidden,true);
+  assert.equal(el("prompt").hidden,false);
   const p=copies.pop();
+  assert.equal(el("prompt").textContent,p);
   const data=JSON.parse(p.slice(p.lastIndexOf("\n\n")+2));
   assert.deepEqual(data,{source_language:"ku",title:"  Bir başlık  ",story:original,prior_story_context:"BRG-0007"});
   assert.match(p,/only after the author explicitly confirms/i);
@@ -70,7 +71,7 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.match(p,/falsifiable real-world test/);
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
-  assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi Gemini’ye yapıştır.");
+  assert.equal(el("copyStatus").textContent,"Kopyalandı. Şimdi seçtiğin yapay zekâ aracına yapıştır.");
   assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
   assert.match(el("inlineRules").textContent,/bir insan inceler/);
   assert.equal(el("rules").href,undefined);
