@@ -1,0 +1,17 @@
+# Voz
+
+Oyes la silla antes de llegar a la puerta. En la sala contigua, el trabajador nuevo pregunta para qué sirve el texto que le han puesto delante. «Hazlo tal como te lo han dado», dice el jefe. «Entonces, ¿cómo sabré si lo he hecho mal?». Sujetando los papeles bajo el brazo, esperas la respuesta. Se abre un cajón. A la mañana siguiente, el trabajador nuevo no repite la pregunta. Escribe el texto dos veces y deja las dos versiones sobre la mesa.
+
+Aquí reconoces a la gente por cómo se acerca, antes de verla: quien llama dos veces, quien arrastra un zapato, quien se detiene a respirar junto a la puerta. Un día, dos personas levantan la voz al discutir quién dijo qué; las dos buscan con la mirada un testigo. «Pónganlo por escrito», dice alguien. Después ves dos frases en el papel: se mantuvo la conversación necesaria; se informó a las partes. No dice qué palabras llevaron a las dos personas hasta la puerta.
+
+Una mujer abre su expediente en tu mesa. «Esto ya lo expliqué antes», dice. En la página está su solicitud. No está lo que contó. «La persona que me escuchó dijo que era importante». «Aquí no está escrito», dices. La mujer recoge el expediente y se detiene en la puerta. «Entonces será que no lo dije». Abres la boca para llamarla, pero la puerta se cierra.
+
+Alguien lleva una grabadora pequeña a una reunión. «¿Estamos grabando?». «Sí». A partir de entonces se acortan las frases. Más tarde escuchas la grabación desde el principio, con un lado de los auriculares resbalándote de la oreja. Una tos, una silla, un silencio largo. Una voz dice: «No lo hagamos así». Las palabras están ahí, pero no oyes a qué se oponía esa voz justo antes.
+
+Otro día alguien te tiende el bolígrafo. «Tú dijiste que había que hacerlo así. Pongámoslo por escrito». Hay una diferencia entre lo que recuerdas haber dicho y la frase que quieren que escribas, pero no logras señalarla de inmediato. «No dije lo que quería decir», dices. «¿Importa?». No devuelves el papel, pero tampoco lo firmas. Durante un rato, el bolígrafo queda entre los dos.
+
+Abres un expediente con el sello REPETIR estampado tres veces. En la primera hay una fecha; en la segunda, otra firma; en la tercera, solo el sello. El hombre que lo trajo pregunta qué falta. «Dice “repetir”». «¿Para qué?». Vuelves a mirar los sellos. Como no encuentras respuesta, el hombre recoge el expediente. «Lo haremos otra vez». A mediodía, otra persona cuenta un incidente. «¿Y tú qué hiciste?». «Nada. No sabía qué hacer». Esta vez nadie formula otra frase en su lugar.
+
+Otro día, una mujer dice que su expediente no recoge sus palabras. Esta vez la escuchas sin pasar las páginas. Luego señala un espacio en blanco. «¿Podemos escribirlo aquí?». Le tiendes el bolígrafo, pero no lo coge. «Escribe tú. Lo que he dicho». Le preguntas por qué frase empezar. Durante un rato, los dos guardáis silencio. «Déjelo en blanco», dice al final. Cuando se va, no copias allí una de las frases prefabricadas que alguien había puesto antes.
+
+Al anochecer, el hombre de la mesa de al lado, que ha acabado todos sus expedientes sin hablar en todo el día, se pone el abrigo. «Hoy no has hablado». «No hay nada que decir». Mira a la puerta y añade: «Sí que hay. Nadie escucha». Después de que se va, das la vuelta al expediente que tienes en la mesa. Delante dice CONFORME; detrás, con letra pequeña: «¿Quién dijo esto?». Todavía sostienes el bolígrafo cuando se abre una puerta en el pasillo. Oyes a alguien hablar, pero no lo que dice. Dejas el bolígrafo. El reverso del papel queda hacia arriba.
