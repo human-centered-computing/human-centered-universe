@@ -1,0 +1,33 @@
+{
+  "story_id": "WRK-0029",
+  "language": "tr",
+  "status": "unreviewed_transformation_draft",
+  "human_reviewed": false,
+  "method": "AI-assisted editorial adaptation from the identified canon source; not a publication.",
+  "edition_variant": "reader-v2",
+  "source": {
+    "commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "path": "stories/work/WRK-0029/content/tr.md",
+    "git_blob": "59dfbcbeebf0e62fa0712a83707c13f68def70a1"
+  },
+  "draft_sha256": "d38d0dab27357a82e5d9d5657fcaa9341f982a5ab9d74481896220c2261046d1",
+  "scope": "Inactive editorial manuscripts only; no publication, audio or live story metadata changes.",
+  "translation_status": "AI-assisted full draft translations; no native or human review",
+  "translation_source": {
+    "commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "path": "editorial/reader-v2/WRK-0029/tr.md",
+    "git_blob": "c017c69ca8f2428e5ee4fde63f3f49de6a1d0451"
+  },
+  "translation_blobs": {
+    "en": "5d69ff19359657cf1d053203166fedef0f547dce",
+    "fr": "ade135fbed3871501824cadee68c3575886eb8e4",
+    "es": "71d644c5c981f24080ff555bf12da9039d06ecab",
+    "de": "f2fc6b406ba7d0372e4a2ed06f7437684597b67b",
+    "ru": "460932558af070a731cd676ec2beb1d250a5dbf9",
+    "ar": "9662bedef83d8f927833c57600a011cd712cf51f",
+    "ja": "231e0e7f842345be5bab0a075e4920d3fc5cac82",
+    "zh-CN": "77c2dec4b01c9791faae7f736f1f51c3f6129c9e",
+    "ku": "2ab46919edc400e80700381429248ff07e8d0348"
+  },
+  "translation_human_reviewed": false
+}
