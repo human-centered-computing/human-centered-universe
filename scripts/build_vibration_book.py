@@ -5,7 +5,8 @@ story=root/'stories'/'bridges'/'BRG-0002'
 site=root/'site'
 data={}
 meta=json.loads((story/'meta.json').read_text())
-registry={item['id']: item for item in json.loads((site/'data'/'universe.json').read_text(encoding='utf-8'))['stories']}
+payload=json.loads((site/'data'/'universe.json').read_text(encoding='utf-8'))
+registry={item['id']: item for item in payload['stories']}
 def linked_title(story_id,lang):
     entry=registry[story_id]
     return entry.get('localized',{}).get(lang,{}).get('title') or entry['title']
@@ -29,6 +30,8 @@ for lang in policy['active_reader_languages']:
   ui={**json.loads((root/'locales'/'en.json').read_text()),**json.loads((root/'locales'/(lang+'.json')).read_text())}
   data[lang]={'authors':registry['BRG-0002'].get('authors',[]),'status':meta['translations'][lang]['status'],'source_sha256':hashlib.sha256(source.encode()).hexdigest(),
    'title':title.lstrip('# '),'pages':pages,
+   'sourcePath':registry['BRG-0002']['content_source_paths'].get(lang),
+   'sourceRevision':payload.get('build_version'),
    'choiceUi':{key:ui[key] for key in ('confirm_choice','cancel','choice_recorded','confirm_observer_choice')},
    'choices':[{'key':c['key'],'canonicalLabel':c['labels']['en'],'label':c['labels'].get(lang,c['labels']['en']),'effects':c['effects'],'target':c['branch']['target'],'title':c['branch']['heading'].get(lang,c['branch']['heading']['en']),'outcome':c['branch']['outcome'].get(lang,c['branch']['outcome']['en']),'cta':c['branch']['cta'].get(lang,c['branch']['cta']['en'])} for c in meta['observer_choices']],
    'links':[{'target':l['target'],'label':linked_title(l['target'],lang),'type':l['type'],'note':meta['localized'][lang].get('link_notes',{}).get(l['target'],l['note'])} for l in meta['links']],

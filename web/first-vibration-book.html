@@ -320,11 +320,20 @@ function elementsFor(i,d,c){
    const item=el('li');item.append(b);list.append(item);
    const home=new URL(base);home.searchParams.set('lang',lang.value);
    const repo='https://github.com/human-centered-computing/human-centered-universe';
-   [[labels[2],storyURL('BRG-0002','explore')],[labels[3],home.href],[labels[4],repo],[labels[5],repo+'/blob/main/stories/bridges/BRG-0002/content/'+lang.value+'.md']].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
+   const source=window.HCUNativeFolioData.storySourceUrl(d.sourcePath,d.sourceRevision,toolContext,lang.value);
+   const items=[[labels[2],storyURL(toolContext,'explore')],[labels[3],home.href],[labels[4],repo]];
+   if(source)items.push([labels[5],source]);
+   items.forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
   }else if(annexIndex===4){
-   const tools=toolsCopy[lang.value]||toolsCopy.en, reader=storyURL('BRG-0002');
+   const tools=toolsCopy[lang.value]||toolsCopy.en, reader=storyURL(toolContext);
    body.append(el('h2','',tools[0]));
-   [[createCopy[lang.value]||createCopy.en,writerHref(lang.value,toolContext)],[tools[1],reader+'#fv3d-title'],[tools[2],storyURL('BRG-0002','explore')],[tools[3],reader+'#story-projects-heading'],[tools[4],storyURL('BRG-0002','settings')]].forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
+   const items=[[createCopy[lang.value]||createCopy.en,writerHref(lang.value,toolContext)]];
+   // This anchor only exists in First Vibration. Other chapters retain their actual interactions.
+   if(toolContext==='BRG-0002')items.push([tools[1],reader+'#fv3d-title']);
+   items.push([tools[2],storyURL(toolContext,'explore')]);
+   if(d.projects.length)items.push([tools[3],reader+'#story-projects-heading']);
+   items.push([tools[4],storyURL(toolContext,'settings')]);
+   items.forEach(([title,href])=>{const item=el('li');item.append(link(title,href));list.append(item)});
   }else if(annexIndex>=7){
    const mode={7:'explore',8:'create',9:'settings',10:'read'}[annexIndex], names=bookmarkNames();
    a.classList.add('tool-leaf');
@@ -428,15 +437,16 @@ function renderAtlas(focus=false){
  const area=$('#atlas-body'),list=el('ul');area.replaceChildren();
  function row(heading,body,href,tag){const li=el('li');if(tag)li.append(el('div','kicker',tag));li.append(href?link(heading,href):el('strong','',heading));if(body)li.append(el('p','',body));list.append(li);return li}
  if(tabIndex===0){area.append(el('p','',t.choiceIntro));d.choices.forEach((c,i)=>{const li=el('li'),b=el('button','branch',c.label);b.type='button';b.setAttribute('aria-expanded',String(i===choiceIndex));b.onclick=()=>{choiceIndex=choiceIndex===i?-1:i;renderAtlas();$('#atlas-body').querySelectorAll('.branch')[i]?.focus({preventScroll:true})};li.append(b);if(i===choiceIndex){const result=el('div','choice-result');result.append(el('strong','',c.title),el('p','',c.outcome),el('p','',t.effects+': '+['HUMAN','LIGHT','DARK'].map((key,j)=>t.centers[j]+' +'+c.effects[key]).join(' · ')),link(c.cta,storyURL(c.target)));li.append(result)}list.append(li)});}
- if(tabIndex===1){(d.incoming||[]).forEach(x=>row(x.label,"",storyURL(x.target),t.doorway));d.links.forEach(x=>row(x.label,x.note,storyURL(x.target),x.type==='quantum_echo'?t.quantum:t.echo));(d.editorial_echoes||[]).forEach(x=>row(x.title,x.note,storyURL(x.target),t.passage))}
+ if(tabIndex===1){(d.incoming||[]).forEach(x=>row(x.label,"",storyURL(x.target),t.doorway));d.links.forEach(x=>row(x.label,x.note,x.available===false?null:storyURL(x.target),x.type==='quantum_echo'?t.quantum:t.echo));(d.editorial_echoes||[]).forEach(x=>row(x.title,x.note,storyURL(x.target),t.passage))}
  if(tabIndex===2){
    d.projects.forEach(x=>row(x.name,x.description,x.url));
    [['Next Voice','nextvoice'],['Next Agora','nextagora'],['Next Project','nextproject']].forEach(([title,path],i)=>row(title,t.questions[i],'https://nextlife.harran.edu.tr/'+path+'/','Next Life'));
  }
  if(tabIndex===3){d.notes.forEach(([label,note])=>row(label,note));d.sources.forEach(x=>row(x.title,'',x.uri));}
  area.append(list);
- if(tabIndex===1)area.append(link(t.explore,storyURL('BRG-0002','explore')));
- if(tabIndex===0||tabIndex===3)area.append(link(t.full,storyURL('BRG-0002')));
+ if(tabIndex===1)area.append(link(t.explore,storyURL(toolContext,'explore')));
+ if((tabIndex===0||tabIndex===3)&&!nativeChapter)area.append(link(t.full,storyURL(toolContext)));
+ if(tabIndex===0&&nativeChapter)area.append(link(companionLabel(),storyURL(toolContext)+'#observer-choices'));
  if(focus)tabs.children[tabIndex]?.focus();
 }
 let readingVoice=false,spoken=[],spokenIndex=0,nextSpeech;

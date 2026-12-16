@@ -9,6 +9,14 @@
       .filter(Boolean);
     return [...new Set(names)].join(", ");
   }
+  function storySourceUrl(path, revision, id, locale) {
+    if (!STORY_ID.test(id) || typeof locale!=="string" || !/^[a-z]{2}(?:-[A-Z]{2})?$/.test(locale) ||
+        typeof revision!=="string" || !/^[0-9a-f]{40}$/.test(revision) || typeof path!=="string") return undefined;
+    const parts=path.split("/");
+    if (parts.length!==5 || parts[0]!=="stories" || !/^[a-z0-9][a-z0-9_-]*$/.test(parts[1]) ||
+        parts[2]!==id || parts[3]!=="content" || parts[4]!==locale+".md") return undefined;
+    return "https://github.com/human-centered-computing/human-centered-universe/blob/"+revision+"/"+parts.map(encodeURIComponent).join("/");
+  }
   function select(registry, id, locale) {
     if (!STORY_ID.test(id) || !registry.active_reader_languages?.includes(locale)) return null;
     const story=registry.stories?.find(item=>item.id===id);
@@ -22,6 +30,7 @@
     const localized=story.localized?.[locale] || {};
     const links=(story.links||[]).filter(row=>STORY_ID.test(row.target)).map(row=>({
       target:row.target,label:registry.stories.find(item=>item.id===row.target)?.localized?.[locale]?.title||row.target,
+      available:registry.stories.some(item=>item.id===row.target&&typeof item.content?.[locale]==="string"&&item.content[locale].trim()),
       type:row.type,note:localized.link_notes?.[row.target]||""
     }));
     const artName=typeof story.book_opening_art==="string" ? story.book_opening_art.split('/').at(-1) : "";
@@ -38,10 +47,11 @@
     }));
     return {
       id, locale, title, pages:[blocks], artPath, authors:story.authors,
+      sourcePath:story.content_source_paths?.[locale], sourceRevision:registry.build_version,
       status:story.translations?.[locale]?.status,
       choices:[], notes, sources, incoming:[], editorial_echoes:[], links, projects,
       provenance:story.source_language,
     };
   }
-  window.HCUNativeFolioData={select,coverAuthor};
+  window.HCUNativeFolioData={select,coverAuthor,storySourceUrl};
 })();
