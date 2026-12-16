@@ -112,7 +112,7 @@ Sur d’autres encore, aucun signal physique visible.
 
 Mais sur trente-sept appareils apparaissait un motif très bref et similaire.
 
-Luka se concentra dessus.
+Luka retrouva le premier fichier que Kenji avait envoyé depuis la cour. Les deux lignes étaient toujours là, l’heure de l’appareil et le témoignage recueilli dans la cour. Il plaça les trente-sept relevés à côté de la première ligne. La ressemblance persistait, mais les fichiers ne lui permettaient pas de savoir sur quelle référence les ordinateurs avaient réglé leurs horloges au même instant.
 
 Le système demanda :
 
@@ -512,7 +512,7 @@ Soutien communautaire.
 
 Temps.
 
-Le système plaça les trois écrans côte à côte.
+Le système plaça les trois écrans côte à côte. La personne au centre se pencha vers la fiche tout à gauche. Ce n’était plus son adresse. Ayo toucha l’écran pour la corriger. Le curseur ne bougea pas. Le tribunal avait consigné le degré de risque que présentait cette personne à ses yeux. Il ne lui avait laissé aucun espace pour dire ce qui était faux à son sujet.
 
 Le même humain.
 
