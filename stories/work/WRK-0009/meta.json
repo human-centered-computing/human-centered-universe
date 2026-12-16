@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Başka Bir İsim",
-      "summary": "O odada herkesin emek verdiği bir çalışma tanıtılıyordu. Kimin başladığı, kimin değiştirdiği ve kimin sonuçlandırdığı aynı cümleyle anlatılacak kadar basit değildi. Arka sıradan dinlerken kendi suskunluğumun da bu…",
+      "summary": "Önce adını arıyorsun. Sonra sayfayı çevirip kime ait olduğunu henüz bilmediğin satıra dönüyorsun.",
       "link_notes": {
         "WRK-0010": "İsmin görünmesi ve alkışın dağılımı"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Another Name",
-      "summary": "A standalone memory of work, institutional power, and another name.",
+      "summary": "You look for your own name, then turn the sheet over to a line whose writer you don’t know.",
       "subtitle": "Work presented under another person’s name estranges its creator from it."
     },
     "de": {
       "title": "Ein anderer Name"
+    },
+    "ar": {
+      "title": "اسم آخر"
+    },
+    "ku": {
+      "title": "Navekî Din"
+    },
+    "es": {
+      "title": "Otro nombre"
+    },
+    "fr": {
+      "title": "Un autre nom"
+    },
+    "ja": {
+      "title": "別の名前"
+    },
+    "zh-CN": {
+      "title": "另一个名字"
+    },
+    "ru": {
+      "title": "Другое имя"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "7b4e8dd4527411b7ccfdf8e4fca219e528489038",
+      "en": "02f1e297c6d8ac94842bf0aea91b2b84233a6f78",
+      "de": "73dceb75037b0ccf47bde4937d57fe2ea071a662"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "94eee59852f47e806cb95066dbf11a813e25d11a",
+    "draft_turkish_sha256": "75c1035de717a2b0dd8e7df6b2eba0824f2d3c29b682a479c9fed5d22d0e87af",
+    "draft_content_sha256": {
+      "tr": "75c1035de717a2b0dd8e7df6b2eba0824f2d3c29b682a479c9fed5d22d0e87af",
+      "en": "f39b438c6d3d667a78d3e616149630bde0f5aa77ac0fa6039395c9926cac675a",
+      "de": "13ffaca50e795f2fbad52f8d94c29f5539d9ee42c2a9e76f7e0b9b672efdff82",
+      "ar": "4035c5df5eb18ff8a5211a257b8518a6fe675e202947baa2639d14adf7e1c3dd",
+      "ku": "32d14e4178895083d97607d2038dfc8f10b242a71f15ee1b811cee8ad9ed09c8",
+      "es": "987476302f9affaff865e7279340a8a9f6ef4e624c7bf638ad464b9f21af20ba",
+      "fr": "bde7126848c63be63026927038aecd59e7ba8ef5f95a9069fac909fcb68e10a4",
+      "ja": "3620046b5ec14c1c2932d5298951654ade072de14883c31e5a8869b1cfda89ce",
+      "zh-CN": "2ff4c895e25cfff0a8217da0cd9a6206099035dda1c0b160d5883f764511ae7f",
+      "ru": "18f1c49d3e32779063484a1c91be15c6510cbe47d7180fb7f793d4b728536a51"
     }
   }
 }
