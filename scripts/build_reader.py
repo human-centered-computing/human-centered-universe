@@ -141,17 +141,20 @@ for rec in records:
 
     content_dir = rec["meta_path"].parent / "content"
     content = {}
+    source_paths = {}
     if content_dir.exists():
         for content_file in content_dir.glob("*.md"):
             content[content_file.stem] = migrate_legacy_terms(
                 content_file.read_text(encoding="utf-8"), content_file.stem
             )
+            source_paths[content_file.stem] = content_file.relative_to(ROOT).as_posix()
             languages.add(content_file.stem)
 
     entry = migrate_legacy_terms(dict(meta))
     entry["projects"] = story_projects(meta, project_catalog)
     entry["agora_topics"] = story_agora_topics(meta["id"], agora_catalog)
     entry["content"] = content
+    entry["content_source_paths"] = source_paths
     art_folder = WEB / "assets" / "images" / "stories" / meta["id"]
     if art_folder.is_dir():
         candidates = [item for item in art_folder.iterdir()
