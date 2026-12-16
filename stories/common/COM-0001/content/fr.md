@@ -900,7 +900,7 @@ Lumière :
 
 Maran :
 
-« Même l'humain ne décide pas toujours seul du dernier mot. »
+« Mettre l’humain au centre ne signifie pas confier le jugement à une seule personne. Le système peut présenter une option, voire s’arrêter à une limite de sécurité que nous avons fixée à l’avance. Mais il faut savoir qui devra justifier le résultat et qui pourra le contester. »
 
 Lumière :
 
