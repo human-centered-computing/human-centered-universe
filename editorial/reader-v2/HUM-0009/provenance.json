@@ -52,5 +52,61 @@
     "HUM-0008",
     "HUM-0007"
   ],
-  "editorial_note": "AI-assisted reader-led draft, separate from canonical publication. Not translated or independently reviewed."
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. Not canonical publication; no independent human or native-language review. The original author remains unverified. The characters speak from their own experience, not as representatives or a factual authority for any tradition. Kurmancî especially needs a native editorial pass.",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "3f43d09a6d312a8ee3edbf4db317cd2270bbdbcd",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "c44030259246ecdb7f2ae64aacaf7d74f2b04b03",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "c1d42dba686b7852668812c19930e6b3cf46ed75",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "cb93eb2bf5539f8cf776b6dc3d0afea7cf4ace70",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "ec39478e258f9bf492e95e6b6f6ffe647607a887",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "f87318253b9e8658407a634d798b28845d4f0e6d",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "31fcf0c603285fa85fb08fbf7a9bb8ac0ecde712",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "0f074a5362fec4328a9934486a9a1db1fecbbe46",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "917d8733ec160f73d7a763528fe753ff157532d0",
+      "human_reviewed": false
+    }
+  }
 }
