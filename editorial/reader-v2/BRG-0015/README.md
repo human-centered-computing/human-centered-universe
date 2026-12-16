@@ -6,9 +6,11 @@ Durum: İnsan incelemesi bekleyen editoryal v2; yayımdaki metin veya çeviri ka
 - Tarihsel kaynak Git blobu: `19ab2c1a2389cd2efe4470ded8d94306f53f870b`.
 - [Bu çalışma için sabitlenen ana dal karşılaştırması](https://github.com/human-centered-computing/human-centered-universe/blob/ccd13ae18312daa50b39a0bab8e920dae27124f0/stories/bridges/BRG-0015/content/tr.md): `19ab2c1a2389cd2efe4470ded8d94306f53f870b`. Aynı özgün Türkçe blob.
 
-## Translation drafts (3/10, including Turkish)
+## Translation drafts (5/10, including Turkish)
 
 These independently unreviewed machine-assisted drafts align to the 34 blocks of the Turkish source above. The school and outcomes are fictional. No change to the published story or its metadata is implied.
 
 - [en](en.md), Git blob `b84823ee208dc1457b231cecfefaccaea0021d8d`
 - [de](de.md), Git blob `24e255480cb93c13ff2077a02a0fef44e2161014`
+- [es](es.md), Git blob `31a1dbc1cb98f55d3dc18ce3dedbe2dc4ecda90d`
+- [fr](fr.md), Git blob `888025f7feb6daaf0b924c01421e084f582b2233`
