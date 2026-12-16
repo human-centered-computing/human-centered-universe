@@ -163,5 +163,27 @@
       "zh-CN": "e83ec7a4686f1763c9b091cc454b71a15466be639a7a8352e6244a80bbaddc5a",
       "ru": "f586ee996ef152a08a03b7ec1a7d94c7c2c0cedf6e30264a833dfde5254bdf0b"
     }
-  }
+  },
+  "projects": [
+    {
+      "name": "NextContribution",
+      "github_url": "https://github.com/human-centered-computing/nextcontribution",
+      "description": {
+        "tr": "Hangi katkının kimden geldiğini dayanağıyla kaydetme ve gerektiğinde atfı düzeltme tasarımı. Bir iz, tek başına katkı sahibini göstermez.",
+        "en": "Design for recording who contributed what with supporting evidence and correcting attribution when needed. A trace alone does not identify a contributor.",
+        "de": "Entwurf zur beleggestützten Erfassung und Korrektur von Beitragszuordnungen. Eine Spur allein identifiziert keinen Beitragenden.",
+        "ar": "تصميم يسجل من قدّم كل مساهمة مع دليلها ويتيح تصحيح النسبة عند الحاجة. الأثر وحده لا يحدد المساهم."
+      }
+    },
+    {
+      "name": "NextLedger",
+      "github_url": "https://github.com/human-centered-computing/nextledger",
+      "description": {
+        "tr": "İzinli kayıtların eski ve yeni sürümlerini birbirine bağlayan bütünlük pilotu. Sürüm kanıtı, atfın veya yazılan bilginin doğruluğunu tek başına kanıtlamaz.",
+        "en": "Record-integrity pilot linking prior and new authorized revisions. Revision evidence alone proves neither attribution nor the truth of the underlying entry.",
+        "de": "Pilot zur Integrität von Aufzeichnungen, der frühere und neue berechtigte Revisionen verknüpft. Ein Revisionsnachweis beweist weder Zuschreibung noch Wahrheit.",
+        "ar": "مشروع تجريبي لسلامة السجلات يربط النسخ المصرح بها القديمة والجديدة. لا يثبت دليل النسخة وحده النسبة ولا صحة المعلومة الأصلية."
+      }
+    }
+  ]
 }
