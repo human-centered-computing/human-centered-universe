@@ -39,7 +39,7 @@
   };
   const localRules={
     en:["This draft is only in this browser on this device, not in an account, on a server or on GitHub. Downloading saves a separate file. Clearing the draft does not affect your Downloads or clipboard. Nothing is sent automatically.","Write the story yourself. Only share the prepared text if you choose to, and remove personal data first. A human reviews the story before it is published."],
-    tr:["Taslak yalnızca bu tarayıcıda kalır. Otomatik gönderilmez.","Hikâyeni kendin yaz. Hazırlanan metni ancak sen istersen paylaş; önce kişisel bilgileri çıkar. Yayımdan önce hikâyeyi bir insan inceler."],
+    tr:["Taslak yalnızca bu tarayıcıda kalır. Otomatik gönderilmez.","Paylaşmadan önce kişisel bilgileri çıkar. Yayımdan önce katkıyı bir insan inceler."],
     de:["Der Entwurf bleibt nur in diesem Browser auf diesem Gerät, nicht in einem Konto, auf einem Server oder auf GitHub. Beim Herunterladen entsteht eine separate Datei. Löschen betrifft weder Downloads noch Zwischenablage. Nichts wird automatisch gesendet.","Schreibe selbst. Teile den vorbereiteten Text nur, wenn du möchtest, und entferne vorher personenbezogene Daten. Vor der Veröffentlichung prüft ein Mensch die Geschichte."],
     ar:["المسودة في متصفح هذا الجهاز فقط، وليست في حساب أو على خادم أو في GitHub. التنزيل يحفظ ملفًا منفصلًا. مسح المسودة لا يمس التنزيلات أو الحافظة. لا يُرسل شيء تلقائيًا.","اكتب القصة بنفسك. لا تشارك النص المُجهّز إلا باختيارك، واحذف البيانات الشخصية أولًا. يراجع إنسان القصة قبل نشرها."],
     ku:["Pêşnivîs tenê di geroka vê amûrê de ye, ne di hesabê te de, ne li serverê û ne li GitHub. Daxistin pelekî cuda tomar dike. Jêbirin bandorê li pelên daxistî an clipboardê nake. Tiştek bixweber nayê şandin.","Çîrokê bi xwe binivîse. Tenê heke bixwazî nivîsa amadekirî parve bike; berê daneyên kesane derxe. Berî weşandinê mirovek çîrokê vedikole."],
@@ -133,7 +133,8 @@
   $("back").href="./first-vibration-book.html?"+new URLSearchParams({lang:locale,leaf:"story",context:contextStory||"BRG-0002"});
   const handoff=handoffCopy[locale], action=actionCopy[locale];
   $("guide").textContent=action[0];
-  $("handoffWarning").textContent=handoff[0];$("rules").textContent=handoff[1];
+  $("handoffWarning").textContent=handoff[0];
+  $("rules").textContent=({en:"Information",tr:"Bilgilendirme",de:"Informationen",ar:"معلومات",ku:"Agahdarî",es:"Información",ja:"ご案内","zh-CN":"说明",fr:"Informations",ru:"Информация"})[locale]||"Information";
   $("privacy").textContent=localRules[locale][0];
   const contributionRule={
     en:"Your original contribution is yours. You are responsible for the text and images you share and for having permission to share them.",
