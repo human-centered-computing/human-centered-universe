@@ -96,6 +96,8 @@ footer{border-top:1px solid var(--line);color:var(--muted)}
 .origin-film-caption{position:absolute;inset:5.5% 14px auto;animation:origin-caption var(--origin-duration) both;pointer-events:none}
 .origin-film-caption h2{margin:0;font:400 clamp(1.6rem,5vmin,3.1rem)/1.15 var(--edition-serif)}
 .origin-film-caption p{margin:.45rem auto 0;font:400 clamp(.85rem,2vmin,1.12rem)/1.4 var(--edition-serif);max-width:45ch}
+/* Keep the Turkish origin-film sentence intact without affecting other locales. */
+.origin-film:lang(tr) .origin-film-caption p{max-width:none;white-space:nowrap;font-size:min(1.12rem,2.7vw)}
 .origin-film-controls{position:absolute;inset:auto 14px max(14px,env(safe-area-inset-bottom));text-align:end}
 .origin-continue{font:650 .8rem/1.3 system-ui;color:#f7e9cf;background:#252820;border:1px solid #9a8969;padding:.65rem .9rem;border-radius:4px;cursor:pointer}
 .origin-continue:hover{background:#3f4636}
