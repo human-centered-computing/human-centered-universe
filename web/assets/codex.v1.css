@@ -226,3 +226,34 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
   .codex-entry .home-leather-cover .entrance-text { padding-inline:22px; }
   .codex-entry .home-leather-cover .codex-reference { margin-inline:12px; }
 }
+
+/* Archive-leather texture only on the outer, full-width home cover. */
+.codex-entry .home-leather-cover {
+  background-color:#361a16;
+  background-image:linear-gradient(180deg,#21100921,#1c0c0b51),url("./home-archival-leather.v1.webp");
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center;
+}
+.codex-entry .home-seal-header {
+  padding-block-start:clamp(17px,4vw,40px);
+}
+.codex-entry .home-seal-header .entrance-art { max-width:560px; }
+.codex-entry .home-seal-header .entrance-art figcaption {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:start;
+  direction:ltr;
+  text-align:center;
+  gap:clamp(4px,2vw,22px);
+  padding-inline:2px;
+}
+.codex-entry .home-seal-header .entrance-art figcaption span {
+  overflow-wrap:anywhere; unicode-bidi:isolate; line-height:1.35;
+}
+.codex-entry .home-seal-header .entrance-art figcaption span::before { content:none; }
+.codex-entry .home-seal-header .entrance-art figcaption .seal-human { color:#ffe3a1; font-weight:700; }
+.codex-entry .home-leather-cover .entrance-text h1 { line-height:1.10; }
+.codex-entry .home-leather-cover .entrance-description {
+  text-shadow:0 1px 2px #190803,0 0 6px #190803;
+}

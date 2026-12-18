@@ -561,7 +561,7 @@ function renderHome(){
       <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
-    </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    </svg><figcaption>${["DARK","HUMAN","LIGHT"].map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
     </header>
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
