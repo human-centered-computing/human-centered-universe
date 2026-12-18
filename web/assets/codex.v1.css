@@ -177,3 +177,52 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 }
 .universe-entrance .entrance-text h1,
 .universe-entrance .entrance-text .entrance-description { max-width:none; }
+
+/* One continuous leather front cover, not two paper leaves. Home only. */
+.codex-entry .home-leather-cover {
+  --cover-gold:#f1ca89; --cover-ink:#fff0d6; --cover-line:#c28e525f;
+  position:relative; isolation:isolate; grid-template-columns:minmax(0,1fr);
+  background:
+    radial-gradient(ellipse at 50% 5%,#8a483464 0%,transparent 55%),
+    repeating-linear-gradient(112deg,#1b09082e 0 1px,transparent 1px 6px),
+    repeating-linear-gradient(39deg,transparent 0 2px,#d88d4920 3px 4px,transparent 5px 9px),
+    linear-gradient(146deg,#4a241f,#311716 72%,#45221b);
+  color:var(--cover-ink); border:1px solid #a66e46; border-radius:8px;
+  box-shadow:inset 3px 0 22px #1709089c,inset -3px 0 16px #16080769,0 0 0 4px #281513,0 18px 44px #0e080ab8;
+}
+.codex-entry .home-leather-cover::before {
+  content:""; position:absolute; inset:clamp(8px,1.2vw,18px); z-index:-1;
+  border:3px double var(--cover-line); border-radius:4px; pointer-events:none;
+}
+.codex-entry .home-leather-cover :is(.entrance-text,.codex-reference,.entrance-centers,.cover-index) {
+  background:transparent; border:0; box-shadow:none; color:var(--cover-ink);
+}
+.codex-entry .home-leather-cover .entrance-text {
+  padding:clamp(18px,3vw,40px) clamp(24px,6vw,110px) clamp(10px,3vw,30px);
+}
+.codex-entry .home-leather-cover :is(.entrance-text h1,.edition-kicker,h2) {
+  color:var(--cover-gold); max-width:none;
+  text-shadow:0 1px 0 #220e0a,0 -1px 0 #ffdfaa34,0 2px 3px #1f0b08;
+}
+.codex-entry .home-leather-cover .entrance-text .edition-kicker { border-top:0; color:#edc796; padding-top:0; }
+.codex-entry .home-leather-cover .entrance-description { color:var(--cover-ink); max-width:none; }
+.codex-entry .home-leather-cover .codex-reference {
+  margin:0 clamp(20px,5vw,94px) clamp(16px,3vw,38px);
+  border-block-start:1px solid var(--cover-line);
+}
+.codex-entry .home-leather-cover .entrance-centers { border-block-start:1px solid var(--cover-line); }
+.codex-entry .home-leather-cover .entrance-centers p { color:var(--cover-ink); }
+.codex-entry .home-leather-cover :is(.seal-dark,.seal-light,.seal-human) { color:var(--cover-gold); }
+.codex-entry .home-leather-cover .entrance-art :is(.plate-grid,.plate-triangle,.plate-wave) { stroke:#e6b575; }
+.codex-entry .home-leather-cover .entrance-art .plate-pillars { fill:#c49259; stroke:#f2c88a; }
+.codex-entry .home-leather-cover .entrance-art .plate-dark { fill:#d2a5d7; }
+.codex-entry .home-leather-cover .entrance-art .plate-light { fill:#e9d59b; }
+.codex-entry .home-leather-cover .entrance-art .plate-human { fill:#e6a477; }
+.codex-entry .home-leather-cover .cover-index a { color:var(--cover-ink); border-color:var(--cover-line); }
+.codex-entry .home-leather-cover .entry-button { color:#352214; background:#efcb90; }
+.codex-entry .home-leather-cover :is(.entry-button,.cover-read):hover { text-decoration:underline; }
+.codex-entry .home-leather-cover :focus-visible { outline:2px solid #ffdf9c !important; outline-offset:3px; }
+@media (max-width:620px) {
+  .codex-entry .home-leather-cover .entrance-text { padding-inline:22px; }
+  .codex-entry .home-leather-cover .codex-reference { margin-inline:12px; }
+}
