@@ -557,7 +557,7 @@ function renderHome(){
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
       <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
       <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
-      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/><path d="M28 245H195M305 245H472M250 23V215M250 271V467"/></g>
+      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/></g>
       <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
       <path class="plate-triangle" d="M160 195h180l-90 146z"/>${[["dark",160,195],["light",340,195],["human",250,341]].map(([kind,x,y]) => `<g class="center-gem gem-${kind}" transform="translate(${x} ${y})">
         <circle class="gem-setting" r="16"/>
