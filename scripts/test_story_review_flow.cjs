@@ -27,7 +27,7 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  const d=new Map(), get=id=>{if(!d.has(id))d.set(id,new El());return d.get(id);};
  const state={writes:[],clipboard:[],urls:[],clicked:[],decode:[],closed:0, width:20};
  const docHooks={};
- const doc={addEventListener(n,f){docHooks[n]=f;},dispatchEvent(e){docHooks[e.type]?.();},getElementById:get,documentElement:{lang:"en"},body:{append(){}},createElement(tag){
+ const doc={addEventListener(n,f){(docHooks[n]??=[]).push(f);},dispatchEvent(e){for(const f of docHooks[e.type]||[])f(e);},getElementById:get,documentElement:{lang:"en"},body:{append(){}},createElement(tag){
   if(tag==="a") {const e=new El();e.click=()=>state.clicked.push([e.download,e.href]);return e;}
   assert.equal(tag,"canvas");
   return{getContext(){return {drawImage(b){assert.equal(b.width,state.width);}}},toBlob(resolve,type){resolve(new Blob([outputPNG],{type}));}};
