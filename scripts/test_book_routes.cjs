@@ -76,11 +76,13 @@ for(const [locale, content] of Object.entries(cover)) {
 }
 assert.equal(cover.tr[1], 'İnsan Merkezli Evren');
 assert.equal(cover.en[1], 'Human-Centered Universe');
-assert.equal(cover.tr[2].split('\n\n').length, 4);
-assert.equal(cover.en[2].split('\n\n').length, 4);
+assert.equal(cover.tr[2].split('\n\n').length, 6);
+assert.equal(cover.en[2].split('\n\n').length, 6);
 assert(cover.tr[2].includes('bu bağlar üzerinden ilerleyen anlatı zamanına kuantumsal zaman'));
 assert(cover.tr[2].includes('altın oranın kurduğu sessiz bir düzen'));
 assert(cover.tr[2].includes('İlk aşkın kıvılcımı'));
+assert(cover.tr[2].includes('İkisinin de bir parçasıydı'));
+assert(cover.tr[2].includes('bir köşesini boş bırakıyorsun'));
 assert(cover.tr[2].includes('seni buraya getiren hikâyeye bağlanıyor'));
 assert(cover.tr[0].startsWith('Xirabreşk'));
 assert(cover.tr[2].includes('herkes kendi dilinde anlatabilsin'));
