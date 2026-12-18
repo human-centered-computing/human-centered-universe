@@ -552,7 +552,7 @@ function renderHome(){
     [t("settings","Settings"),`?mode=settings&story=${origin}&lang=${lang}`]
   ];
   const centers=["DARK","LIGHT","HUMAN"];
-  app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
+  app.innerHTML=`<section class="universe-entrance home-leather-cover" aria-labelledby="entrance-title">
     <header class="home-seal-header">
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
       <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
@@ -569,7 +569,6 @@ function renderHome(){
     <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
     <a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(experience)} <span aria-hidden="true">→</span></a>
     ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
-    </section>
     <div class="codex-reference"><section class="cover-index" aria-labelledby="cover-index-title">
       <h2 id="cover-index-title">${escapeHtml(contents)}</h2>
       <ol>${entries.map(([label,href],i)=>`<li><a href="${href}"><span aria-hidden="true">${["Ⅰ","Ⅱ","Ⅲ"][i]}</span>${escapeHtml(label)} <b aria-hidden="true">↗</b></a></li>`).join("")}</ol>
@@ -577,7 +576,8 @@ function renderHome(){
     <section class="entrance-centers" aria-labelledby="entrance-centers-title">
       <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>
       <ul>${centers.map((center,i)=>`<li class="seal-${center.toLowerCase()}"><span>${["Ⅰ","Ⅱ","Ⅲ"][i]}</span><h3>${escapeHtml(centerLabel(center))}</h3><p>${escapeHtml(questions[i])}</p></li>`).join("")}</ul>
-    </section></div>`;
+    </section></div>
+    </section>`;
   if(!bookView)window.HCUHomeNarration?.mount({
     root:app.querySelector("[data-home-narration]"),
     locale:state.locale,
