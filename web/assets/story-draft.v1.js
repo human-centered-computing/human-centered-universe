@@ -90,6 +90,18 @@
   const legacyKey="hcu.story-draft.v1";
   const key=legacyKey+":"+(contextStory||"standalone");
   const title=$("storyTitle"), body=$("storyBody"), lang=$("storyLanguage"), status=$("status"), preview=$("preview");
+  body.placeholder=({
+    en:"Write or paste your story here.",
+    tr:"Hikâyeni buraya yaz veya yapıştır.",
+    de:"Schreibe oder füge deine Geschichte hier ein.",
+    ar:"اكتب قصتك أو الصقها هنا.",
+    ku:"Çîroka xwe li vir binivîse an bizeliqîne.",
+    es:"Escribe o pega tu historia aquí.",
+    ja:"ここに物語を書くか、貼り付けてください。",
+    "zh-CN":"在这里撰写或粘贴你的故事。",
+    fr:"Écris ou colle ton histoire ici.",
+    ru:"Напиши или вставь свою историю сюда."
+  })[locale];
   let customSourceOption=null;
   function setSourceLanguage(value){
     if(!supportsSource(value))return false;
