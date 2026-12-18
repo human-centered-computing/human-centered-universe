@@ -311,7 +311,7 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 }
 .codex-entry .home-leather-cover .entrance-art .center-gem.gem-dark { --gem-core:#141417; --gem-light:#505053; --gem-shade:#070709; }
 .codex-entry .home-leather-cover .entrance-art .center-gem.gem-light { --gem-core:#d9aa5a; --gem-light:#ffe5a4; --gem-shade:#916530; }
-.codex-entry .home-leather-cover .entrance-art .center-gem.gem-human { --gem-core:#9a2444; --gem-light:#ed7492; --gem-shade:#541126; }
+.codex-entry .home-leather-cover .entrance-art .center-gem.gem-human { --gem-core:#159095; --gem-light:#84ded8; --gem-shade:#10444f; }
 .codex-entry .home-leather-cover .entrance-art .gem-setting { fill:#25110e; stroke:#bb895c; stroke-width:1.35; }
 .codex-entry .home-leather-cover .entrance-art .gem-core { fill:var(--gem-core); }
 .codex-entry .home-leather-cover .entrance-art .center-gem > .gem-light { fill:var(--gem-light); opacity:.85; }
