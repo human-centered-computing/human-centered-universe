@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="en">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src blob:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Write your story</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#24332a;color:#fff0cf;font:1rem/1.5 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,3rem)}a{color:inherit}header a,button{display:inline-block;margin:.25rem 0;padding:.65rem .85rem}h1{font:clamp(1.9rem,6vw,3.25rem) Georgia,serif;margin:.5rem 0}fieldset,details,.paper{margin:1rem 0;padding:1rem;border:1px solid #b9a17b;border-radius:.45rem;min-inline-size:0}label{display:block;font-weight:600;margin:.8rem 0 .2rem}input,select,textarea,button{font:inherit;max-width:100%}input,select,textarea{background:#fff7e7;color:#2c241c;border:1px solid #795f45;border-radius:.3rem;padding:.65rem;width:100%}textarea{min-height:12rem;resize:vertical}button{color:#271d14;background:#eed9ae;border:1px solid #a28b69;border-radius:.35rem;cursor:pointer}button.primary{background:#f4dda6;border:2px solid #fff0cd;font-weight:700}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #e5a944;outline-offset:3px}.paper{color:#30261e;background:#f3e5c8;font:1.12rem/1.65 Georgia,serif;padding:clamp(1rem,4vw,2.5rem);white-space:pre-wrap;overflow-wrap:anywhere}.paper h2{margin:0;white-space:normal}pre{max-width:100%;user-select:text;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.voice-row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.voice-control{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:.4rem;color:#f8e6bd;background:transparent;border:1px solid #b9a17b}.voice-control[aria-pressed=true]{background:#f4dda6;color:#271d14}.voice-control[hidden]{display:none}.voice-control svg{width:20px;height:20px}.voice-status:empty{margin:0}summary{cursor:pointer}#status{min-height:1.5em}#preview[hidden]{display:none}
+*{box-sizing:border-box}body{margin:0;background:#24332a;color:#fff0cf;font:1rem/1.5 system-ui,sans-serif}main{max-width:58rem;margin:auto;padding:clamp(1rem,4vw,3rem)}a{color:inherit}header a,button{display:inline-block;margin:.25rem 0;padding:.65rem .85rem}h1{font:clamp(1.9rem,6vw,3.25rem) Georgia,serif;margin:.5rem 0}fieldset,details,.paper{margin:1rem 0;padding:1rem;border:1px solid #b9a17b;border-radius:.45rem;min-inline-size:0}label{display:block;font-weight:600;margin:.8rem 0 .2rem}input,select,textarea,button{font:inherit;max-width:100%}input,select,textarea{background:#fff7e7;color:#2c241c;border:1px solid #795f45;border-radius:.3rem;padding:.65rem;width:100%}textarea{min-height:12rem;resize:vertical}button{color:#271d14;background:#eed9ae;border:1px solid #a28b69;border-radius:.35rem;cursor:pointer}button.primary{background:#f4dda6;border:2px solid #fff0cd;font-weight:700}button:disabled{opacity:.6;cursor:default}:focus-visible{outline:3px solid #e5a944;outline-offset:3px}.paper{color:#30261e;background:#f3e5c8;font:1.12rem/1.65 Georgia,serif;padding:clamp(1rem,4vw,2.5rem);white-space:pre-wrap;overflow-wrap:anywhere}.paper h2{margin:0;white-space:normal}pre{max-width:100%;user-select:text;white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}.voice-row{display:flex;justify-content:space-between;align-items:center;gap:.5rem}.voice-control{display:inline-grid;place-items:center;min-width:44px;min-height:44px;padding:.4rem;color:#f8e6bd;background:transparent;border:1px solid #b9a17b}.voice-control[aria-pressed=true]{background:#f4dda6;color:#271d14}.voice-control[hidden]{display:none}.voice-control svg{width:20px;height:20px}.voice-status:empty{margin:0}summary{cursor:pointer}#status{min-height:1.5em}#preview[hidden]{display:none}#intakePicture{display:block;max-width:100%;height:auto;margin-top:.8rem}#intakeSample{padding:.6rem;border:1px solid #b9a17b;max-height:12rem;overflow:auto}
 </style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><p id="privacy"></p></header>
@@ -21,9 +21,22 @@
 <p id="copyStatus" role="status" aria-live="polite"></p><details id="prepared" hidden><summary id="preparedLabel"></summary><pre id="prompt" tabindex="0"></pre></details>
 </section>
 <article id="preview" class="paper" hidden><h2 id="previewTitle"></h2><div id="previewBody"></div></article>
+<details id="reviewIntake" hidden aria-describedby="intakeInfo">
+<summary id="intakeHeading"></summary>
+<p id="intakeInfo"></p>
+<label id="intakeTextLabel" for="intakeText"></label><input id="intakeText" type="file" accept=".txt,.md,text/plain,text/markdown" aria-describedby="intakeTextHelp">
+<small id="intakeTextHelp"></small>
+<div id="intakePending" hidden><pre id="intakeSample" tabindex="0"></pre><button type="button" id="intakeUse"></button> <button type="button" id="intakeCancel"></button></div>
+<label id="intakeCoverLabel" for="intakeCover"></label><input id="intakeCover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="intakeCoverHelp">
+<small id="intakeCoverHelp"></small>
+<div id="intakeCoverReady" hidden><img id="intakePicture" alt="" width="160"><label id="intakeAltLabel" for="intakeAlt"></label><input id="intakeAlt" maxlength="240" autocomplete="off"><button type="button" id="intakeRemove"></button></div>
+<p><button type="button" id="intakeExport"></button></p>
+<p id="intakeStatus" role="status" aria-live="polite"></p>
+</details>
 <details><summary id="rules"></summary><p id="inlineRules"></p></details>
 <noscript>This on-device editor needs JavaScript.</noscript>
 </main>
 <script src="./assets/story-draft.v1.js"></script>
 <script src="./assets/local-story-dictation.v1.js"></script>
+<script src="./assets/story-review-intake.v1.js"></script>
 </html>
