@@ -14,10 +14,10 @@
   if (!fallback || !signIn || typeof globalThis.hcuReadReviewCover !== "function") return;
   const tr = document.documentElement.lang === "tr";
   const msg = {
-    login: tr ? "Gönder" : "Send",
+    login: tr ? "Hikâyemi incelemeye gönder" : "Send for review",
     first: tr ? "Özel incelemeye göndermek için önce GitHub hesabınla giriş yaparsın. Giriş yapmak hikâyeni göndermez." : "To send for private review, first sign in with GitHub. Signing in does not send your story.",
     consent: tr ? "Başlık, hikâye, dil, varsa kapak ve GitHub kimliğin özel inceleme kuyruğuna gönderilir. Yayımlanmaz." : "Your title, story, language, cover (if any) and GitHub identity go to a private review queue. Nothing is published.",
-    confirm: tr ? "Gönder" : "Send",
+    confirm: tr ? "Hikâyemi incelemeye gönder" : "Send for review",
     cancel: tr ? "Vazgeç" : "Cancel",
     waiting: tr ? "Girişi açılan pencerede tamamla." : "Complete sign-in in the popup.",
     blocked: tr ? "Giriş penceresi açılamadı." : "The sign-in popup could not open.",
