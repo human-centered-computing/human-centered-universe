@@ -32,6 +32,8 @@
     "Clear","Clear only this story’s saved draft, idea notes and cover?","This draft and cover were cleared.","Browser storage could not fully be cleared.","Sign up for GitHub","Return to this tab to continue. Links do not submit your story.","Changes could not be saved."
   ];
   $("storyClear").textContent=maintain[0];
+  $("storySignUp").textContent=uiLocale==="tr"?"GitHub’a kaydol":maintain[4];
+  $("storyAccountHelpLabel").textContent=({en:"Help",tr:"Yardım",de:"Hilfe",ar:"مساعدة",ku:"Alîkarî",es:"Ayuda",ja:"ヘルプ","zh-CN":"帮助",fr:"Aide",ru:"Помощь"})[uiLocale]||"Help";
   $("storyReturn").textContent=maintain[5];
   const persistence=$("storyPersistence");
 
