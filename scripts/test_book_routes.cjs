@@ -65,7 +65,7 @@ assert.deepEqual(shell('?mode=read&bookView=1&lang=tr'),['codex-routing']);
 assert.deepEqual(shell('?mode=read',{saved:'fr'}),['codex-routing']);
 assert(index.includes('assets/codex.v1.css')&&book.includes('assets/codex.v1.css'));
 assert(css.includes('.codex-entry .mode-nav { display: none }'));
-assert(app.includes('düzenin içinde bir olasılık doğdu'));
+assert(app.includes('düzenin içinde ilk titreşim duyuldu ve o ana dek var olmayan bir olasılık doğdu'));
 assert(app.includes('escapeHtml(paragraph)'));
 console.log('Codex surface verified: cover, ten-language deep links, embedded leaves and fallback.');
 const cover=vm.runInNewContext(app.slice(app.indexOf('const entranceCopy='),app.indexOf('const coverCopy='))+'\nentranceCopy');
