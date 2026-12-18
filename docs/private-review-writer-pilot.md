@@ -1,0 +1,11 @@
+# Public draft PR writer pilot
+
+The browser endpoint is blank and the writer CSP forbids connections. Until reviewed and explicitly configured, existing manual actions remain unchanged. This experimental branch does not enable OAuth or send anything from the current live site.
+
+In an approved test environment only, provide the exact HTTPS API origin in `configuredOrigin` inside `web/assets/story-private-review-pilot.v1.js` and replace `connect-src 'none'` in the writer CSP with that exact origin. Keep the writer origin guard, server CORS, and opening/callback window compatible. Do not put an OAuth secret, access token, or installation credential in frontend configuration.
+
+The configured client offers one native primary “Hikâyemi incelemeye gönder” action at a time. The first click opens a sign-in popup only with no active ticket; the editor does not navigate. After OAuth, show the verified GitHub account and the public repository, branch, and draft PR disclosure. Sign-in by itself sends no story. Only a deliberate second click sends `publicDisclosureConsent:true` to `POST /public-pr-submissions` with title, story, language and the optional sanitized local PNG. No separate signup, ZIP, creation of a new repository, direct publication or merge. The public branch can remain visible even if creating a draft PR fails. The client opens no new page on success; it renders a safe link only for a canonical draft PR URL in the exact existing repo and the correct receipt status.
+
+The ticket lives in memory and is bound to one submission. An unclear delivery is retried with the exact same snapshot and never automatically redirected. If the ticket expires after an unclear response, check the public branch/PR before repeating. Confirm only with synthetic content in a real pilot smoke test. This client does not expose a private endpoint or reuse private consent. Turkish and fallback English UI copy should be localized ahead of broader use.
+
+Run `node scripts/test_story_private_review_pilot.cjs` for the mocked test. Hosting, same-window integration, scoped GitHub App, branch safeguards, audit of draft/branch workflows, and synthetic browser-to-draft testing are still required for rollout. No live sign-in or submission was attempted.

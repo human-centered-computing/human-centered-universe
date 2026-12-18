@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src blob:; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src blob:; connect-src 'none'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Write your story</title>
 <style>
@@ -14,7 +14,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 .writer-standalone-preview .book-preview h2{font-size:clamp(1.55rem,5vw,2.75rem);line-height:1.2;overflow-wrap:anywhere}
 .writer-standalone-preview .book-shelf{margin-top:0}
 .language-results{list-style:none;padding:0;margin:.4rem 0;max-height:18rem;overflow-y:auto}.language-results li button{display:block;width:100%;text-align:start;min-height:44px}.language-results small{display:block}.language-hint{margin:.3rem 0}
-.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}#storySubmission #handoff{display:none}.writer-paste-note{margin:.8rem 0;padding:.7rem .9rem;background:#eee0b91c;border-inline-start:2px solid #d1ad69;color:#fff0cf}.writer-paste-note[hidden]{display:none}</style>
+.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}#storySubmission #handoff{display:none}.writer-paste-note{margin:.8rem 0;padding:.7rem .9rem;background:#eee0b91c;border-inline-start:2px solid #d1ad69;color:#fff0cf}.writer-paste-note[hidden]{display:none}#privateReviewPilot [hidden],#storySignIn[hidden],#storySignUp[hidden],#intakeExport[hidden],#storyGitHubHelp[hidden]{display:none}</style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><button type="button" id="storyClear" hidden></button><p id="storyPersistence" class="writer-storage" role="status" aria-live="polite"></p></header>
 <section id="storyStandalonePreview" class="writer-standalone-preview" aria-label="Book preview" hidden></section><nav id="storySteps" aria-label="Story steps" hidden><ol class="steps"><li><button type="button" id="storyStepOne" aria-controls="storyIdea"></button></li><li><button type="button" id="storyStepTwo" aria-controls="storyEdit"></button></li><li><button type="button" id="storyStepThree" aria-controls="storyReview"></button></li></ol></nav>
@@ -60,7 +60,8 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <script src="./assets/story-draft.v1.js?v=writer-info-8"></script>
 <script src="./assets/story-source-picker.v1.js"></script>
 <script src="./assets/local-story-dictation.v1.js"></script>
-<script src="./assets/story-review-intake.v1.js?v=writer-direct-paste-10"></script>
+<script src="./assets/story-review-intake.v1.js?v=writer-private-cover-11"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
 <script src="./assets/story-review-flow.v1.js?v=writer-inline-paste-13"></script>
+<script src="./assets/story-private-review-pilot.v1.js"></script>
 </html>

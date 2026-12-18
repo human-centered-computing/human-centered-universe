@@ -200,5 +200,6 @@
       setTimeout(()=>URL.revokeObjectURL(url),60000); say(18,true);
     } catch { say(19,true); }
   });
+  globalThis.hcuReadReviewCover = () => Object.freeze({busy:coverBusy,blob:cover,alt:alt.value.trim()});
   panel.hidden = false;
 })();
