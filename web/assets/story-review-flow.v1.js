@@ -5,7 +5,7 @@
   if (!nav) return;
   const strings={
     en:["Explore your idea","Add text and cover","Preview and submit","You can skip these questions. No account is needed to draft.","Two optional questions","What should the reader feel?","What might change for someone in the story?","Prepare and copy AI prompt","Copied. Paste it into the AI tool you choose.","Copy the text below manually.","Check the exact title, text, cover and source. Nothing has been sent.","There is no submission service on this page. Download the ZIP first. GitHub sign-in happens on GitHub; a maintainer reviews any public contribution before publication.","GitHub review instructions","Sign in on GitHub","No previous story provided.","Previous story (from the published index):","Previous story not verified:","Source story author(s) not listed.","New story authorship: confirmed by the reviewer on GitHub, not by this page.","Story steps"],
-    tr:["Fikrini oluştur","Metin ve görsel ekle","Önizle","","İsteğe bağlı sorular","Okur ne hissetsin?","Bir karakterin başına ne geliyor?","Yapay zekâ metnini hazırla ve kopyala","Kopyalandı. Kendi yapay zekâna yapıştır. Dönen hikâyeyi ve kapağı ikinci bölüme ekle.","Aşağıdaki metni elle kopyala.","Hikâyenin sayfada nasıl göründüğüne bak.","Bu sayfadan doğrudan başvuru gönderilmez. Önce ZIP’i indir. Oturum GitHub’da açılır; yayımdan önce yetkili bir kişi katkıyı inceler.","GitHub inceleme yönergesi","GitHub’da oturum aç","Önceki hikâye belirtilmedi.","Önceki hikâye (yayımlanmış dizinden):","Önceki hikâye doğrulanamadı:","Kaynak hikâyenin yazarı dizinde belirtilmemiş.","Yeni hikâyenin yazarı bu ekranda değil, GitHub incelemesinde doğrulanır.","Hikâye adımları"],
+    tr:["Fikrini oluştur","Metin ve görsel ekle","Önizle","","İsteğe bağlı sorular","Okur ne hissetsin?","Bir karakterin başına ne geliyor?","Yapay zekâ metnini hazırla ve kopyala","Kopyalandı.","Aşağıdaki metni elle kopyala.","Hikâyenin sayfada nasıl göründüğüne bak.","Bu sayfadan doğrudan başvuru gönderilmez. Önce ZIP’i indir. Oturum GitHub’da açılır; yayımdan önce yetkili bir kişi katkıyı inceler.","GitHub inceleme yönergesi","GitHub’da oturum aç","Önceki hikâye belirtilmedi.","Önceki hikâye (yayımlanmış dizinden):","Önceki hikâye doğrulanamadı:","Kaynak hikâyenin yazarı dizinde belirtilmemiş.","Yeni hikâyenin yazarı bu ekranda değil, GitHub incelemesinde doğrulanır.","Hikâye adımları"],
     de:["Idee entwickeln","Text und Bild hinzufügen","Vorschau und Einreichung","Du kannst die Fragen überspringen. Für den Entwurf ist kein Konto nötig.","Zwei optionale Fragen","Was sollen Leserinnen und Leser empfinden?","Was könnte sich für jemanden in der Geschichte ändern?","KI-Anfrage vorbereiten und kopieren","Kopiert. Füge den Text im KI-Werkzeug deiner Wahl ein.","Kopiere den Text unten von Hand.","Prüfe Titel, Text, Cover und Quelle. Es wurde nichts gesendet.","Diese Seite nimmt keine Einreichungen an. Lade zuerst das ZIP herunter. Die Anmeldung erfolgt bei GitHub; vor der Veröffentlichung prüft eine zuständige Person den Beitrag.","GitHub-Anleitung zur Prüfung","Bei GitHub anmelden","Keine vorherige Geschichte angegeben.","Vorherige Geschichte (aus dem veröffentlichten Verzeichnis):","Vorherige Geschichte nicht geprüft:","Im Verzeichnis fehlt die Autorenschaft der Quellgeschichte.","Die Autorenschaft der neuen Geschichte wird erst bei der Prüfung auf GitHub bestätigt.","Schritte für die Geschichte"],
     ar:["طوّر فكرتك","أضف النص والصورة","عاين وقدّم","يمكنك تخطي الأسئلة. لا تحتاج إلى حساب لكتابة المسودة.","سؤالان اختياريان","بماذا تريد أن يشعر القارئ؟","ما الذي قد يتغير لشخص ما في القصة؟","جهّز تعليمات الذكاء الاصطناعي وانسخها","تم النسخ. ألصق النص في الأداة التي تختارها.","انسخ النص أدناه يدويًا.","راجع العنوان والنص والغلاف والمصدر. لم يُرسل شيء.","لا يوجد إرسال مباشر من هذه الصفحة. نزّل ملف ZIP أولًا. سجّل الدخول في GitHub نفسه؛ وتراجع الجهة المسؤولة المساهمة قبل النشر.","إرشادات المراجعة على GitHub","تسجيل الدخول إلى GitHub","لم تُذكر قصة سابقة.","القصة السابقة (من الفهرس المنشور):","تعذر التحقق من القصة السابقة:","مؤلف القصة المصدر غير مذكور في الفهرس.","يُتحقق من مؤلف القصة الجديدة أثناء المراجعة على GitHub، وليس في هذه الصفحة.","خطوات القصة"],
     ku:["Ramana xwe ava bike","Nivîs û wêneyê zêde bike","Pêşdîtin û radestkirin","Tu dikarî pirsan derbas bikî. Ji bo pêşnivîsê hesab ne pêwîst e.","Du pirsên vebijarkî","Tu dixwazî xwendevan çi hîs bike?","Ji bo kesekî di çîrokê de çi dikare biguhere?","Nivîsa ji bo ZÇ amade û kopî bike","Hat kopîkirin. Li amûra ku tu hilbijêrî bizeliqîne.","Nivîsa jêrîn bi destan kopî bike.","Sernav, nivîs, berga û çavkaniyê kontrol bike. Tiştek nehatiye şandin.","Ji vê rûpelê radestkirina rasterast tune. Pêşî ZIPê daxîne. Têketin li GitHub e; berpirsiyarek berî weşanê beşdariyê dinirxîne.","Rêberiya nirxandina GitHub","Li GitHub bikeve","Çîroka berê nehatiye destnîşankirin.","Çîroka berê (ji pêrista weşandî):","Çîroka berê nehat piştrastkirin:","Navê nivîskarê çavkaniyê di pêristê de tune.","Nivîskarê çîroka nû di nirxandina GitHub de tê piştrastkirin, ne li vir.","Gavên çîrokê"],
@@ -137,7 +137,19 @@
   tabs.forEach((tab,i)=>tab.addEventListener("click",()=>step(i,true)));
   $("storyToEdit").addEventListener("click",()=>step(1,true));
   $("storyToReview").addEventListener("click",()=>step(2,true));
-  const prompt=$("storyIdeaPrompt"), status=$("storyIdeaStatus");
+  const prompt=$("storyIdeaPrompt"), status=$("storyIdeaStatus"), pasteHelp=$("aiPasteHelp");
+  const pasteGuide={
+    en:"Paste the prompt into your AI. Then paste the story it creates into the box below.",
+    tr:"Metni yapay zekâna yapıştır. Hazırladığı hikâyeyi aşağıdaki kutuya yapıştır.",
+    de:"Füge den Text in deine KI ein. Füge dann die fertige Geschichte in das Feld unten ein.",
+    ar:"الصق النص في أداة الذكاء الاصطناعي. ثم الصق القصة الناتجة في الحقل أدناه.",
+    ku:"Metnê li AI-ya xwe bizeliqîne. Paşê çîroka amade li qutiya jêr bizeliqîne.",
+    es:"Pega el texto en tu IA. Luego pega la historia que genere en el campo de abajo.",
+    ja:"この文章をお使いのAIに貼り付け、完成した物語を下の欄に貼り付けてください。",
+    "zh-CN":"把这段提示粘贴到你的 AI 中，然后将它生成的故事粘贴到下方文本框。",
+    fr:"Colle le texte dans ton IA, puis colle le récit obtenu dans le champ ci-dessous.",
+    ru:"Вставь текст в свой ИИ, а затем вставь готовую историю в поле ниже."
+  }[uiLocale]||"Paste the prompt into your AI. Then paste the story into the box below.";
   const ideaFields=["storyFeeling","storyChange"].map($);
   let idearevision=0;
   const clearIdea=()=>{++idearevision;prompt.textContent="";prompt.hidden=true;status.textContent="";};
@@ -161,6 +173,7 @@
       JSON.stringify(payload,null,2)
     ].join("\n\n");
     prompt.textContent=instructions; prompt.hidden=false;
+    pasteHelp.hidden=false;pasteHelp.textContent=pasteGuide;
     try{await navigator.clipboard.writeText(instructions);if(n===idearevision)status.textContent=s[8];}
     catch{if(n===idearevision)status.textContent=s[9];}
   });
@@ -173,7 +186,7 @@
       const result=globalThis.hcuClearReviewIntake?.();
       document.dispatchEvent(new Event("hcu-clear-story-text"));
       ideaFields.forEach(el=>{el.value="";});
-      seed.value="";
+      seed.value="";pasteHelp.hidden=true;pasteHelp.textContent="";
       clearIdea();
       try{
         localStorage.removeItem(extraKey);
