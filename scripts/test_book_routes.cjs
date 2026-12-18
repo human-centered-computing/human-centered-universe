@@ -65,8 +65,8 @@ assert.deepEqual(shell('?mode=read&bookView=1&lang=tr'),['codex-routing']);
 assert.deepEqual(shell('?mode=read',{saved:'fr'}),['codex-routing']);
 assert(index.includes('assets/codex.v1.css')&&book.includes('assets/codex.v1.css'));
 assert(css.includes('.codex-entry .mode-nav { display: none }'));
-assert(app.includes('düzenin içinde bir olasılık doğdu'));
-assert(app.includes('Kuantum zamanında hikâyeni okumaya başla.'));
+assert(app.includes('düzenin içinde ilk titreşim duyuldu ve o ana dek var olmayan bir olasılık doğdu'));
+assert(app.includes('escapeHtml(paragraph)'));
 console.log('Codex surface verified: cover, ten-language deep links, embedded leaves and fallback.');
 const cover=vm.runInNewContext(app.slice(app.indexOf('const entranceCopy='),app.indexOf('const coverCopy='))+'\nentranceCopy');
 assert.equal(Object.keys(cover).length,12);
@@ -74,9 +74,21 @@ for(const [locale, content] of Object.entries(cover)) {
   assert.equal(content.length,10,locale);
   assert(Array.from(content[2]).length>65,locale);
 }
-assert(cover.tr[2].includes('Geçmişi, bugünü ve geleceği tek bir zamanda'));
+assert.equal(cover.tr[1], 'Zamandan önce bir titreşim vardı.');
+assert(cover.tr[2].startsWith('İlk titreşimden önce her yer aydınlıktı. '));
+assert(!cover.tr[2].includes('Kuantum zamanında hikâyeni okumaya başla'));
+assert.equal(cover.en[1], 'Before there was time, there was a vibration.');
+assert(cover.en[2].startsWith('Before the first vibration, everything was light. '));
+assert.equal(cover.tr[2].split('\n\n').length, 6);
+assert.equal(cover.en[2].split('\n\n').length, 6);
+assert(cover.tr[2].includes('bu bağlar üzerinden ilerleyen anlatı zamanına kuantumsal zaman'));
+assert(cover.tr[2].includes('altın oranın kurduğu sessiz bir düzen'));
+assert(cover.tr[2].includes('İlk aşkın kıvılcımı'));
+assert(cover.tr[2].includes('İkisinin de bir parçasıydı'));
+assert(cover.tr[2].includes('bir köşesini boş bırakıyorsun'));
+assert(cover.tr[2].includes('seni buraya getiren hikâyeye bağlanıyor'));
 assert(cover.tr[0].startsWith('Xirabreşk'));
-assert(cover.tr[2].includes('Xirabreşk’te (Göbeklitepe)'));
+assert(cover.tr[2].includes('herkes kendi dilinde anlatabilsin'));
 
 // Execute the real settings handlers against synthetic state. The reset must leave the
 // embedded leaf, retain the locale, and not carry stale page, iframe or fragment state.
@@ -201,3 +213,14 @@ console.log('Novel typography keeps words and separate dialogue, merging short p
 assert(book.includes("classList.add('title-leaf','frontispiece')"));
 assert(css.includes('.frontispiece::before'));
 assert(book.includes('frontispiece-place'));
+
+const homeNarrationEntry=fs.readFileSync(root+'index.html','utf8');
+assert(homeNarrationEntry.indexOf('home-narration-manifest.v1.js')>=0);
+assert(homeNarrationEntry.indexOf('home-narration-manifest.v1.js')<homeNarrationEntry.indexOf('home-narration.v1.js'));
+assert(homeNarrationEntry.indexOf('home-narration.v1.js')<homeNarrationEntry.indexOf('./assets/app.js'));
+const mountedHome=app.slice(app.indexOf('function renderHome'),app.indexOf('function replaceReaderLocation'));
+assert(mountedHome.includes('data-home-narration'));
+assert(mountedHome.includes('if(!bookView)window.HCUHomeNarration?.mount'));
+assert(mountedHome.includes('text:Object.hasOwn(entranceCopy,state.locale)?title+"\\n\\n"+description:""'));
+assert.match(app,/function render\(\)\{ if\(!state\.data\)return; window\.HCUHomeNarration\?\.destroy\(\)/);
+require('node:child_process').execFileSync(process.execPath,[require('node:path').join(__dirname,'test_home_narration.cjs')],{stdio:'inherit'});
