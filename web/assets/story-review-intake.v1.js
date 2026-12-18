@@ -5,7 +5,7 @@
   if (!panel || !(globalThis.TextEncoder && URL.createObjectURL)) return;
   const copy = {
     en: ["Prepare files for GitHub review","Only you choose what to submit to GitHub. This step neither sends nor publishes anything. Check text and image for private information and make sure you can share them.","Choose story text (.txt or .md)","UTF-8, up to 100,000 characters; choosing a file does not change your draft.","Replace story text with this file","Cancel import","Choose a cover (optional)","PNG, JPEG or WebP, up to 5 MB; the packaged copy is recreated as PNG without the original file metadata. The cover and description are saved only in this browser when storage is available. You can also paste an image into the cover area.","Describe the cover for readers who cannot see it","Remove cover","Download review files (.zip)","Review the excerpt, then choose whether to replace the current story text. The title and language will stay as they are.","Story text imported. Check your title and story.","Could not read this text file. Choose non-empty UTF-8 .txt or .md within the limit.","Cover ready. Add a short description.","Could not use this cover. Choose a valid PNG, JPEG or WebP no larger than 5 MB or 4096 × 4096 pixels.","Enter a title and the story before downloading.","Describe the cover or remove it before downloading.","Download requested. Review the ZIP before submitting anything to GitHub.","Could not prepare the download. Nothing was sent.","Wait for the selected cover to finish loading."],
-    tr: ["Metin dosyası ekle","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak kullanılamadı. 5 MB’ı veya 4096 × 4096 pikseli aşmayan geçerli bir PNG, JPEG ya da WebP seç.","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
+    tr: ["Metin dosyası ekle","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak açılamadı. Görseli önce Fotoğraflar’a veya Dosyalar’a kaydet, sonra buradan PNG, JPEG ya da WebP olarak seç (en fazla 5 MB ve 4096 × 4096 piksel).","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
   };
   const locale = document.documentElement.lang === "tr" ? "tr" : "en";
   panel.lang = locale;
@@ -36,6 +36,9 @@
   $("intakePasteHint").textContent=storageMessage[0];
   $("intakePasteHint").lang=documentLang;
   $("intakePasteHint").dir=documentLang==="ar"?"rtl":"ltr";
+  const pasteTarget=$("intakeCoverPaste");
+  pasteTarget.setAttribute("aria-label",storageMessage[0]);
+  pasteTarget.addEventListener("input",()=>{pasteTarget.value="";});
   function warnStorage(){ $("intakeStatus").textContent=storageMessage[1]; }
   let reviewDB;
   function db(){
@@ -73,23 +76,40 @@
     if (match(0,82,73,70,70) && match(8,87,69,66,80)) return "image/webp";
     throw new Error("not a raster");
   }
+  function decodeWithImage(blob){
+    return new Promise((resolve,reject)=>{
+      const url=URL.createObjectURL(blob), img=new Image();
+      const release=()=>URL.revokeObjectURL(url);
+      img.onload=()=>resolve({drawable:img,width:img.naturalWidth,height:img.naturalHeight,release});
+      img.onerror=()=>{release();reject(new Error("image decode"));};
+      img.src=url;
+    });
+  }
+  async function decodeCover(blob){
+    if(typeof createImageBitmap==="function"){
+      try{
+        const bitmap=await createImageBitmap(blob);
+        return {drawable:bitmap,width:bitmap.width,height:bitmap.height,release:()=>bitmap.close?.()};
+      }catch{/* Some mobile browsers can decode the same image through an HTML image. */}
+    }
+    return decodeWithImage(blob);
+  }
   async function sanitizeCover(file) {
     if (!file.size || file.size > coverLimit) throw new Error("input size");
     const bytes = await file.arrayBuffer(), type = rasterType(new Uint8Array(bytes));
     if (!["image/png","image/jpeg","image/webp"].includes(type)) throw new Error("format");
-    if (typeof createImageBitmap !== "function") throw new Error("decoder");
-    const bitmap = await createImageBitmap(new Blob([bytes],{type}));
+    const bitmap = await decodeCover(new Blob([bytes],{type}));
     try {
       if (!bitmap.width || !bitmap.height || bitmap.width > pixelLimit || bitmap.height > pixelLimit) throw new Error("dimensions");
       const canvas = document.createElement("canvas");
       canvas.width = bitmap.width; canvas.height = bitmap.height;
       const ctx=canvas.getContext("2d");
       if (!ctx) throw new Error("canvas");
-      ctx.drawImage(bitmap,0,0);
+      ctx.drawImage(bitmap.drawable,0,0);
       const png = await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));
       if (!png || png.type !== "image/png" || png.size > 20000000) throw new Error("encoded size");
       return png;
-    } finally { bitmap.close(); }
+    } finally { bitmap.release(); }
   }
   function showCover(blob,description=""){
     removeCover();
@@ -115,10 +135,14 @@
   $("storyEdit").addEventListener("paste",event=>{
     const data=event.clipboardData;
     if($("storyEdit").hidden||!data)return;
-    if(event.target!==$("intakePasteHint") && Array.from(data.types||[]).includes("text/plain"))return;
-    const item=Array.from(data.items||[]).find(item=>item.kind==="file" && item.type.startsWith("image/"));
-    const file=item?.getAsFile();
-    if(!file)return;
+    const inCover=event.target===pasteTarget||event.target===$("intakePasteHint")||panel.contains?.(event.target);
+    if(!inCover && Array.from(data.types||[]).includes("text/plain"))return;
+    const item=Array.from(data.items||[]).find(item=>item.kind==="file" && (!item.type||item.type.startsWith("image/")));
+    const file=item?.getAsFile()||Array.from(data.files||[]).find(f=>!f.type||f.type.startsWith("image/"));
+    if(!file){
+      if(event.target===pasteTarget){event.preventDefault();say(15);}
+      return;
+    }
     event.preventDefault();
     void chooseCover(file);
   });
