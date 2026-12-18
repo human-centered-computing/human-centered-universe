@@ -46,9 +46,9 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <small id="intakeCoverHelp" hidden></small><p id="intakePasteHint" tabindex="0"></p>
 <div id="intakeCoverReady" hidden><img id="intakePicture" alt="" width="160"><label id="intakeAltLabel" for="intakeAlt"></label><input id="intakeAlt" maxlength="240" autocomplete="off"><button type="button" id="intakeRemove"></button></div>
 <p id="intakeStatus" role="status" aria-live="polite"></p>
-</fieldset><p id="storyBookPreviewAction" class="step-actions" hidden><a class="writer-preview-link" id="storyBookPreviewLink" target="_blank" rel="noopener noreferrer"></a></p><p class="step-actions" hidden><button type="button" id="storyToReview" class="primary"></button></p></section>
+</fieldset><section id="storyReviewPreviewSlot" aria-labelledby="storyInlinePreviewLabel" hidden><h3 id="storyInlinePreviewLabel"></h3><article id="preview" class="paper book-preview" aria-labelledby="previewTitle" hidden><p class="book-shelf">Human-Centered Universe</p><h2 id="previewTitle"></h2><img id="storyReviewCover" alt="" width="240" hidden><div id="previewBody" class="book-prose"></div></article></section><p class="step-actions" hidden><button type="button" id="storyToReview" class="primary"></button></p></section>
 <section id="storyReview" aria-labelledby="storySubmissionLabel" hidden><h2 id="storyReviewHeading" tabindex="-1" hidden></h2>
-<div id="storyReviewPreviewSlot" hidden><article id="preview" class="paper book-preview" aria-labelledby="previewTitle" hidden><p class="book-shelf">Human-Centered Universe</p><h2 id="previewTitle"></h2><img id="storyReviewCover" alt="" width="240" hidden><div id="previewBody" class="book-prose"></div></article></div>
+
 <details id="storySubmission"><summary id="storySubmissionLabel"></summary><p id="storyReviewHelp" hidden></p><p id="storySource"></p><section id="handoff" hidden>
 <p id="handoffWarning"></p><button type="button" id="guide"></button>
 <p id="copyStatus" role="status" aria-live="polite"></p><details id="prepared" hidden><summary id="preparedLabel"></summary><pre id="prompt" tabindex="0"></pre></details>
@@ -66,5 +66,5 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <script src="./assets/local-story-dictation.v1.js"></script>
 <script src="./assets/story-review-intake.v1.js?v=writer-clean-7"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
-<script src="./assets/story-review-flow.v1.js?v=writer-clean-7"></script>
+<script src="./assets/story-review-flow.v1.js?v=writer-live-preview-9"></script>
 </html>
