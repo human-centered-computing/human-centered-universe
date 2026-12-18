@@ -6,6 +6,8 @@ Human-Centered Universe is an open, living narrative graph. Contributions should
 
 Begin with the [story writer](https://human-centered-computing.github.io/human-centered-universe/write-story.html) and follow the [book creation rules](BOOK-CREATION.md). The source draft remains on the author's device. Only after writing the title and story may the author explicitly prepare an optional AI handoff. The human author decides whether to share it.
 
+The writer’s optional idea questions only prepare copyable brainstorming text; nothing is sent to an AI or to GitHub. You can paste the chosen manuscript or import a local UTF-8 text file, add a cover and its description, and download a local review ZIP. The preview distinguishes an inherited story’s published credit from the new creator, whose identity the reviewer must confirm. If the source is not in the public index, it remains unverified. This static site has no authenticated review-submission service. Sign in to GitHub there if needed; the ZIP stays on your device until you submit content you have reviewed and are authorized to share.
+
 Before opening an authorized draft pull request, check the proposed story ID against the registry, confirm any inherited prior-story link, prepare the repository files, validate the required story metadata and build the reader. Human review and actual publication remain separate steps.
 
 ## Story requirements
