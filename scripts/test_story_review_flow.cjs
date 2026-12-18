@@ -47,14 +47,10 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  for(const lc of ["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"])assert(newEnv(lc,false,null).get("storyStepOne").textContent.length>4);
  assert.equal(get("reviewIntake").hidden,false); assert.equal(get("reviewIntake").lang,"tr");
  assert.match(get("back").href,/BRG-0007/); assert.equal(get("storyBody").value,"Existing draft");
- const text=get("intakeText"),cover=get("intakeCover"),story=get("storyBody");
- text.files=[{name:"new.md",size:35,arrayBuffer:async()=>new TextEncoder().encode("<script>not markup</script>\r\nKurmancî").buffer}];
- await text.go("change");assert.equal(story.value,"Existing draft");assert.match(get("intakeSample").textContent,/^<script>/);assert.equal(state.writes.length,0);
- await get("intakeCancel").go("click");assert.equal(story.value,"Existing draft");assert.equal(get("intakePending").hidden,true);
- await text.go("change");await get("intakeUse").go("click");assert.equal(get("storyTitle").value,"Existing");assert.equal(story.value,"<script>not markup</script>\nKurmancî");assert.equal(state.writes.length,1);assert.equal(get("previewBody").textContent,story.value);assert.equal(story.focused,true);
- text.files=[{name:"bad.html",size:1,arrayBuffer:async()=>{throw Error("read must not happen");}}];await text.go("change");assert.equal(get("intakePending").hidden,true);assert.match(get("intakeStatus").textContent,/okunamadı/);
- text.files=[{name:"bad.txt",size:1,arrayBuffer:async()=>Uint8Array.of(255).buffer}];await text.go("change");assert.match(get("intakeStatus").textContent,/okunamadı/);
- text.files=[{name:"big.txt",size:100001,arrayBuffer:async()=>new TextEncoder().encode("a".repeat(100001)).buffer}];await text.go("change");assert.match(get("intakeStatus").textContent,/okunamadı/);
+ const cover=get("intakeCover"),story=get("storyBody");
+ assert.doesNotMatch(html,/id="intakeText"/);
+ story.value="<script>not markup</script>\nKurmancî";await story.go("input");
+ assert.equal(get("storyTitle").value,"Existing");assert.equal(get("previewBody").textContent,story.value);assert.equal(state.clicked.length,0);
  cover.files=[{name:"a.svg",size:1,arrayBuffer:async()=>Uint8Array.of(60,115,118,103).buffer}];await cover.go("change");assert.equal(state.decode.length,0);
  state.width=5000;cover.files=[pngFile];await cover.go("change");assert.equal(state.closed,1);assert.equal(get("intakeCoverReady").hidden,true);
  state.width=20;await cover.go("change");assert.equal(state.closed,2);assert.equal(get("intakeCoverReady").hidden,false);
@@ -86,5 +82,5 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  clearTarget.state.confirm=true;await clearTarget.get("storyClear").go("click");assert.equal(clearTarget.get("storyBody").value,"");assert.equal(clearTarget.get("storyIdea").hidden,false);assert.equal(local.has("hcu.story-draft.v1:BRG-0007"),false);assert.equal(images.has("BRG-0007"),false);assert.equal(local.has("hcu.story-review-alt.v1:BRG-0007"),false);assert.equal(local.has("hcu.story-review-ui.v1:BRG-0007"),false);assert(local.has("hcu.story-draft.v1:BRG-0008"));assert(images.has("BRG-0008"));
  assert.match(html,/href="https:\/\/github\.com\/login" target="_blank" rel="noopener noreferrer"/);
  assert.match(html,/href="https:\/\/github\.com\/signup" target="_blank" rel="noopener noreferrer"/);assert.doesNotMatch(snippets[2],/fetch\(|XMLHttpRequest|sendBeacon/);
- console.log("Single-page local writer, all navigation locales, known/unverified origin, no automatic submission, explicit import, safe cover and ZIP passed.");
+ console.log("Single-page local writer, all navigation locales, known/unverified origin, no automatic submission, direct text paste, safe cover and ZIP passed.");
 })().catch(e=>{console.error(e);process.exitCode=1});
