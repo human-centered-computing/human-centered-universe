@@ -14,14 +14,15 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 .writer-standalone-preview .book-preview h2{font-size:clamp(1.55rem,5vw,2.75rem);line-height:1.2;overflow-wrap:anywhere}
 .writer-standalone-preview .book-shelf{margin-top:0}
 .language-results{list-style:none;padding:0;margin:.4rem 0;max-height:18rem;overflow-y:auto}.language-results li button{display:block;width:100%;text-align:start;min-height:44px}.language-results small{display:block}.language-hint{margin:.3rem 0}
-</style>
+.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}</style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><p id="privacy"></p><button type="button" id="storyClear" hidden></button><p id="storyPersistence" class="writer-storage" role="status" aria-live="polite"></p></header>
 <section id="storyStandalonePreview" class="writer-standalone-preview" aria-label="Book preview" hidden></section><nav id="storySteps" aria-label="Story steps" hidden><ol class="steps"><li><button type="button" id="storyStepOne" aria-controls="storyIdea"></button></li><li><button type="button" id="storyStepTwo" aria-controls="storyEdit"></button></li><li><button type="button" id="storyStepThree" aria-controls="storyReview"></button></li></ol></nav>
-<section id="storyIdea" aria-labelledby="storyIdeaHeading" hidden><h2 id="storyIdeaHeading" tabindex="-1"></h2><p id="storyIdeaHelp" hidden></p><div id="storyIdeaBodySlot"></div><div id="storyIdeaPreviewSlot"></div><p id="storyBookPreviewAction" class="step-actions" hidden><a class="writer-preview-link" id="storyBookPreviewLink" target="_blank" rel="noopener noreferrer"></a></p>
+<section id="storyIdea" aria-labelledby="storyIdeaHeading" hidden><div class="writer-phase writer-phase-draft"><h2 id="storyIdeaHeading" tabindex="-1"></h2><p id="storyIdeaHelp" hidden></p><div id="storyIdeaBodySlot"></div><div id="storyIdeaPreviewSlot"></div></div>
+<section class="writer-phase writer-phase-ai" aria-labelledby="writerAIHeading"><h2 id="writerAIHeading"></h2>
 <details><summary id="storyIdeaOptions"></summary><label id="storyFeelingLabel" for="storyFeeling"></label><textarea class="compact" id="storyFeeling" maxlength="240"></textarea><label id="storyChangeLabel" for="storyChange"></label><textarea class="compact" id="storyChange" maxlength="240"></textarea></details><div class="step-actions"><button type="button" id="storyIdeaCopy"></button></div><p id="storyIdeaStatus" role="status" aria-live="polite"></p><pre id="storyIdeaPrompt" tabindex="0" hidden></pre>
-<p class="step-actions" hidden><button type="button" id="storyToEdit" class="primary"></button></p></section>
-<section id="storyEdit" aria-labelledby="intakeCoverLabel"><h2 id="storyEditHeading" tabindex="-1" hidden></h2>
+</section><p class="step-actions" hidden><button type="button" id="storyToEdit" class="primary"></button></p></section>
+<section id="storyEdit" class="writer-phase writer-phase-finish" aria-labelledby="storyEditHeading"><h2 id="storyEditHeading" tabindex="-1"></h2><p id="writerFinishHint"></p>
 <fieldset id="storyEditTextFallback">
 <p id="writerGuidance"></p>
 <div id="storyEditBodySlot"><div id="draftStoryField"><label id="languageLabel" for="storyLanguage"></label><select id="storyLanguage" aria-describedby="sourceLanguageScope"></select>
@@ -46,7 +47,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <small id="intakeCoverHelp"></small><p id="intakePasteHint" tabindex="0"></p>
 <div id="intakeCoverReady" hidden><img id="intakePicture" alt="" width="160"><label id="intakeAltLabel" for="intakeAlt"></label><input id="intakeAlt" maxlength="240" autocomplete="off"><button type="button" id="intakeRemove"></button></div>
 <p id="intakeStatus" role="status" aria-live="polite"></p>
-</fieldset><p class="step-actions" hidden><button type="button" id="storyToReview" class="primary"></button></p></section>
+</fieldset><p id="storyBookPreviewAction" class="step-actions" hidden><a class="writer-preview-link" id="storyBookPreviewLink" target="_blank" rel="noopener noreferrer"></a></p><p class="step-actions" hidden><button type="button" id="storyToReview" class="primary"></button></p></section>
 <section id="storyReview" aria-labelledby="storySubmissionLabel" hidden><h2 id="storyReviewHeading" tabindex="-1" hidden></h2>
 <div id="storyReviewPreviewSlot"><article id="preview" class="paper book-preview" aria-labelledby="previewTitle" hidden><p class="book-shelf">Human-Centered Universe</p><h2 id="previewTitle"></h2><img id="storyReviewCover" alt="" width="240" hidden><div id="previewBody" class="book-prose"></div></article></div>
 <details id="storySubmission"><summary id="storySubmissionLabel"></summary><p id="storyReviewHelp" hidden></p><p id="storySource"></p><section id="handoff" hidden>
@@ -66,5 +67,5 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <script src="./assets/local-story-dictation.v1.js"></script>
 <script src="./assets/story-review-intake.v1.js?v=writer-simple-1"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
-<script src="./assets/story-review-flow.v1.js?v=writer-handoff-4"></script>
+<script src="./assets/story-review-flow.v1.js?v=writer-phases-5"></script>
 </html>
