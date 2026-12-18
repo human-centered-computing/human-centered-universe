@@ -15,7 +15,27 @@
     fr:["Construis ton idée","Ajoute le texte et l’image","Aperçu et envoi","Tu peux passer ces questions. Aucun compte n’est requis pour rédiger.","Deux questions facultatives","Que veux-tu faire ressentir aux lecteurs ?","Qu’est-ce qui pourrait changer pour un personnage ?","Préparer et copier le texte pour l’IA","Copié. Colle le texte dans l’outil d’IA de ton choix.","Copie manuellement le texte ci-dessous.","Vérifie le titre, le texte, la couverture et la source. Rien n’a été envoyé.","Cette page ne soumet rien. Télécharge d’abord le ZIP. La connexion se fait sur GitHub ; une personne responsable examine la contribution avant publication.","Consignes de relecture sur GitHub","Se connecter à GitHub","Aucune histoire précédente indiquée.","Histoire précédente (index publié) :","Histoire précédente non vérifiée :","L’index ne mentionne pas l’auteur de l’histoire source.","L’auteur du nouveau récit est confirmé lors de la relecture sur GitHub, pas sur cette page.","Étapes du récit"],
     ru:["Продумай идею","Добавь текст и изображение","Предпросмотр и отправка","Вопросы можно пропустить. Для черновика аккаунт не нужен.","Два необязательных вопроса","Что должен почувствовать читатель?","Что может измениться для кого-то в истории?","Подготовить и скопировать запрос для ИИ","Скопировано. Вставь текст в выбранный инструмент ИИ.","Скопируй текст ниже вручную.","Проверь название, текст, обложку и источник. Ничего не отправлено.","С этой страницы отправить заявку нельзя. Сначала скачай ZIP. Вход выполняется на GitHub, а перед публикацией материал проверяет ответственный человек.","Порядок проверки на GitHub","Войти на GitHub","Предыдущая история не указана.","Предыдущая история (из опубликованного списка):","Не удалось проверить предыдущую историю:","Автор исходной истории не указан в списке.","Автора новой истории подтверждают при проверке на GitHub, а не на этой странице.","Шаги создания истории"]
   };
-  const s=strings[document.documentElement.lang]||strings.en;
+  const uiLocale=document.documentElement.lang;
+  const s=strings[uiLocale]||strings.en;
+  const maintain={
+    en:["Clear","Clear only this story’s saved draft, idea notes and cover? Downloaded files and other drafts stay as they are.","This draft and cover were cleared from this browser.","Could not fully clear browser storage. Other drafts were not changed.","Sign up for GitHub","GitHub opens in a separate tab. Return to this tab to continue; links do not send your story.","Changes could not be saved in this browser."],
+    tr:["Temizle","Yalnızca bu hikâyenin bu tarayıcıdaki taslağı, fikir notları ve kapağı silinsin mi? İndirilen dosyalar ve diğer taslaklar değişmez.","Bu hikâyenin taslağı ve kapağı tarayıcıdan temizlendi.","Tarayıcıdaki kayıtlar bütünüyle temizlenemedi. Diğer taslaklar değiştirilmedi.","GitHub’a kaydol","GitHub ayrı bir sekmede açılır. Devam etmek için bu sekmeye dön. Bağlantılar hikâyeni göndermez.","Değişiklikler bu tarayıcıda saklanamadı."],
+    de:["Löschen","Nur den Entwurf, die Ideennotizen und das Cover dieser Geschichte löschen? Downloads und andere Entwürfe bleiben unverändert.","Dieser Entwurf und das Cover wurden aus dem Browser gelöscht.","Der Browserspeicher konnte nicht vollständig geleert werden. Andere Entwürfe wurden nicht verändert.","Bei GitHub registrieren","GitHub öffnet sich in einem separaten Tab. Kehre zum Fortsetzen hierher zurück; die Links senden die Geschichte nicht.","Änderungen konnten in diesem Browser nicht gespeichert werden."],
+    ar:["مسح","هل تريد حذف مسودة هذه القصة والأفكار والغلاف فقط؟ لا تتأثر التنزيلات والمسودات الأخرى.","حُذفت هذه المسودة وغلافها من المتصفح.","تعذر المسح الكامل؛ لم تتغير المسودات الأخرى.","التسجيل في GitHub","يفتح GitHub في علامة تبويب منفصلة. ارجع إلى هنا للمتابعة؛ لا ترسل الروابط قصتك.","تعذّر حفظ التغييرات في هذا المتصفح."],
+    ku:["Paqij bike","Tenê pêşnivîs, notên ramanê û berga vê çîrokê jê bibin? Pelên daxistî û pêşnivîsên din nayên guherandin.","Pêşnivîs û berg ji gerokê hatin rakirin.","Qeydên gerokê bi tevahî nehatin rakirin. Pêşnivîsên din nehatin guherandin.","Li GitHub qeyd bibe","GitHub di hilpekeke cuda de vedibe. Ji bo berdewamiyê vegere vê hilpekê; girêdan çîrokê naşînin.","Guherîn di vê gerokê de nehatin tomarkirin."],
+    es:["Borrar","¿Borrar solo este borrador, las notas de ideas y la portada? Las descargas y otros borradores no se modifican.","Se borraron el borrador y su portada de este navegador.","No se pudo borrar todo del navegador. Los demás borradores no cambiaron.","Registrarse en GitHub","GitHub abre en otra pestaña. Vuelve a esta para continuar; los enlaces no envían tu historia.","No se pudieron guardar los cambios en este navegador."],
+    ja:["消去","この物語の下書き、アイデアメモ、表紙だけを消去しますか？ ダウンロード済みのファイルや他の下書きは変更されません。","この下書きと表紙をブラウザーから消去しました。","ブラウザー内のデータを完全には消去できませんでした。他の下書きは変更していません。","GitHubに登録","GitHubは別のタブで開きます。続けるにはこのタブに戻ってください。リンクを開いても物語は送信されません。","変更をこのブラウザーに保存できませんでした。"],
+    "zh-CN":["清除","只清除此故事的草稿、构思笔记和封面吗？下载的文件和其他草稿不会改变。","已从浏览器清除本故事草稿和封面。","未能完全清除浏览器中的记录，其他草稿未被更改。","注册 GitHub","GitHub 在新标签页打开。回到此页继续，链接不会发送你的故事。","无法在此浏览器保存更改。"],
+    fr:["Effacer","Effacer uniquement le brouillon, les notes d’idée et la couverture de cette histoire ? Les téléchargements et les autres brouillons seront conservés.","Le brouillon et sa couverture ont été effacés du navigateur.","Le stockage du navigateur n’a pas pu être entièrement effacé. Les autres brouillons restent inchangés.","S’inscrire sur GitHub","GitHub s’ouvre dans un autre onglet. Reviens ici pour continuer ; ces liens n’envoient pas ton récit.","Impossible d’enregistrer les modifications dans ce navigateur."],
+    ru:["Очистить","Удалить только черновик, заметки и обложку этой истории? Загруженные файлы и другие черновики не изменятся.","Черновик этой истории и её обложка удалены из браузера.","Не удалось полностью очистить хранилище браузера. Другие черновики не изменены.","Зарегистрироваться на GitHub","GitHub открывается в отдельной вкладке. Вернись сюда для продолжения; ссылки не отправляют историю.","Не удалось сохранить изменения в этом браузере."]
+  }[uiLocale]||[
+    "Clear","Clear only this story’s saved draft, idea notes and cover?","This draft and cover were cleared.","Browser storage could not fully be cleared.","Sign up for GitHub","Return to this tab to continue. Links do not submit your story.","Changes could not be saved."
+  ];
+  $("storyClear").textContent=maintain[0];
+  $("storySignUp").textContent=maintain[4];
+  $("storyReturn").textContent=maintain[5];
+  const persistence=$("storyPersistence");
+
   const tabs=["storyStepOne","storyStepTwo","storyStepThree"].map($);
   const sections=["storyIdea","storyEdit","storyReview"].map($);
   const heads=["storyIdeaHeading","storyEditHeading","storyReviewHeading"].map($);
@@ -28,6 +48,14 @@
 
   const params=new URLSearchParams(location.search), fromStory=params.get("story");
   const safeId=typeof fromStory==="string" && /^[A-Z]{3}-\d{4}$/.test(fromStory) ? fromStory : null;
+  const scope=safeId||"standalone", extraKey="hcu.story-review-ui.v1:"+scope, textKey="hcu.story-draft.v1:"+scope;
+  let stored={};
+  try{stored=JSON.parse(localStorage.getItem(extraKey)||"{}")||{};}catch{/* Optional UI stays usable. */}
+  let active=0;
+  const saveExtras=()=>{
+    try{localStorage.setItem(extraKey,JSON.stringify({step:active,feeling:$("storyFeeling").value,change:$("storyChange").value}));}
+    catch{persistence.textContent=maintain[6];}
+  };
   const catalog=globalThis.hcuStoryReviewCatalog;
   const rec=safeId && catalog && Object.hasOwn(catalog,safeId) ? catalog[safeId] : null;
   const origin=safeId ? {id:safeId,verified:Boolean(rec),...(rec?{
@@ -56,9 +84,10 @@
   document.addEventListener("hcu-cover-changed",syncCover);
   $("intakeAlt").addEventListener("input",syncCover);
   function step(i,user=false){
+    active=i;
     [0,1,2].forEach(j=>{sections[j].hidden=j!==i;if(j===i)tabs[j].setAttribute("aria-current","step");else tabs[j].removeAttribute("aria-current");});
     if(i===2)syncCover();
-    if(user)heads[i].focus();
+    if(user){saveExtras();heads[i].focus();}
   }
   tabs.forEach((tab,i)=>tab.addEventListener("click",()=>step(i,true)));
   $("storyToEdit").addEventListener("click",()=>step(1,true));
@@ -67,7 +96,11 @@
   const ideaFields=["storyFeeling","storyChange"].map($);
   let idearevision=0;
   const clearIdea=()=>{++idearevision;prompt.textContent="";prompt.hidden=true;status.textContent="";};
-  [...ideaFields,$("storyLanguage")].forEach((el,index)=>el.addEventListener(index===2?"change":"input",clearIdea));
+  for(const [i,key] of ["feeling","change"].entries()){
+    if(typeof stored[key]==="string")ideaFields[i].value=stored[key].slice(0,240);
+  }
+  ideaFields.forEach(el=>el.addEventListener("input",()=>{clearIdea();saveExtras();}));
+  $("storyLanguage").addEventListener("change",clearIdea);
   $("storyIdeaCopy").addEventListener("click",async ()=>{
     const n=++idearevision;
     const payload={story_language:$("storyLanguage").value||document.documentElement.lang,reader_feeling:ideaFields[0].value.trim(),possible_change:ideaFields[1].value.trim()};
@@ -80,6 +113,29 @@
     try{await navigator.clipboard.writeText(instructions);if(n===idearevision)status.textContent=s[8];}
     catch{if(n===idearevision)status.textContent=s[9];}
   });
+  const clear=$("storyClear");
+  clear.addEventListener("click",async()=>{
+    if(!window.confirm(maintain[1]))return;
+    clear.disabled=true;
+    let ok=true;
+    try{
+      const result=globalThis.hcuClearReviewIntake?.();
+      document.dispatchEvent(new Event("hcu-clear-story-text"));
+      ideaFields.forEach(el=>{el.value="";});
+      clearIdea();
+      try{
+        localStorage.removeItem(extraKey);
+        if(localStorage.getItem(textKey)!==null)ok=false;
+        if(scope==="standalone" && localStorage.getItem("hcu.story-draft.v1")!==null)ok=false;
+      }catch{ok=false;}
+      step(0);
+      heads[0].focus();
+      if(result && !await result)ok=false;
+    }catch{ok=false;}
+    finally{persistence.textContent=maintain[ok?2:3];clear.disabled=false;}
+  });
+  clear.hidden=false;
   nav.hidden=false;
-  step($("storyTitle").value || $("storyBody").value ? 1 : 0);
+  const initial=[0,1,2].includes(stored.step)?stored.step:($("storyTitle").value||$("storyBody").value?1:0);
+  step(initial);
 })();
