@@ -196,6 +196,26 @@ for rec in records:
 
 stories.sort(key=lambda x: (x.get("observation_order", 9999), x["id"]))
 
+# Public, lightweight source attribution for the local story writer. Only expose
+# already published entries and authorship fields; never load draft/story bodies.
+writer_catalog = {}
+for entry in stories:
+    authors = [
+        {"name": author["name"], **({"github": author["github"]} if isinstance(author.get("github"), str) else {})}
+        for author in (entry.get("authors") or [])
+        if isinstance(author, dict) and isinstance(author.get("name"), str)
+    ]
+    writer_catalog[entry["id"]] = {
+        "title": entry.get("title"),
+        "original_title": entry.get("original_title"),
+        "source_language": entry.get("source_language"),
+        "authors": authors,
+    }
+(SITE / "assets" / "story-review-catalog.v1.js").write_text(
+    "globalThis.hcuStoryReviewCatalog = " + json.dumps(writer_catalog, ensure_ascii=True) + ";\n",
+    encoding="utf-8",
+)
+
 language_order = {code: i for i, code in enumerate(supported_languages)}
 editorial_path = ROOT / "universe" / "editorial-echoes.json"
 editorial_data = json.loads(editorial_path.read_text(encoding="utf-8"))
