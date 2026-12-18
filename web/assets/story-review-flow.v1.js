@@ -85,12 +85,16 @@
   document.addEventListener("hcu-cover-changed",syncCover);
   $("intakeAlt").addEventListener("input",syncCover);
   function step(i,user=false){
-    active=i;
-    if(i!==2){const slot=$(i===0?"storyIdeaBodySlot":"storyEditBodySlot");const field=$("draftStoryField");if(field.parentElement!==slot)slot.append(field);}
-    [0,1,2].forEach(j=>{sections[j].hidden=j!==i;if(j===i)tabs[j].setAttribute("aria-current","step");else tabs[j].removeAttribute("aria-current");});
-    const livePreview=$("preview");
-    if(i!==1){const target=$((i===0?"storyIdea":"storyReview")+"PreviewSlot"); if(livePreview.parentElement!==target)target.append(livePreview);syncCover();}
-    if(user){saveExtras();heads[i].focus();}
+    active=0;
+    sections.forEach(section=>{section.hidden=false;});
+    const target=$("storyIdeaBodySlot"),field=$("draftStoryField");
+    if(field.parentElement!==target)target.append(field);
+    const status=$("status"); if(status.parentElement!==field)field.append(status);
+    $("storyEditTextFallback").hidden=true;
+    const slot=$("storyIdeaPreviewSlot"),preview=$("preview");
+    if(preview.parentElement!==slot)slot.append(preview);
+    syncCover();
+    if(user){saveExtras();heads[0].focus();}
   }
   tabs.forEach((tab,i)=>tab.addEventListener("click",()=>step(i,true)));
   $("storyToEdit").addEventListener("click",()=>step(1,true));
@@ -139,7 +143,6 @@
     finally{persistence.textContent=maintain[ok?2:3];clear.disabled=false;}
   });
   clear.hidden=false;
-  nav.hidden=false;
-  const initial=[0,1,2].includes(stored.step)?stored.step:($("storyTitle").value||$("storyBody").value?1:0);
-  step(initial);
+  nav.hidden=true;
+  step(0);
 })();
