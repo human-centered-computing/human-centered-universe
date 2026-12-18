@@ -201,8 +201,14 @@ export function createPilot({ origin = WRITER_ORIGIN, redirect, clientId, client
         try {
           const item = validateSubmission(await readJson(req),languages);
           if (session.end <= now()) throw fail(401,'expired_ticket');
+          // The same valid ticket reuses an immutable record if the queue response is lost.
           const receipt = session.pendingReceipt ||= randomUUID();
-          await enqueue({receipt,status:'in_review',submittedAt:new Date(now()).toISOString(),
+          const itemFingerprint = digest(JSON.stringify(item));
+          if (session.pendingFingerprint && session.pendingFingerprint !== itemFingerprint)
+            throw fail(409,'submission_payload_changed');
+          session.pendingFingerprint = itemFingerprint;
+          session.pendingTimestamp ||= new Date(now()).toISOString();
+          await enqueue({receipt,status:'in_review',submittedAt:session.pendingTimestamp,
             author:{githubId:session.identity.id,githubLogin:session.identity.login},...item});
           session.receipt = receipt;
           return json(res,201,{receipt,status:'in_review'},cors);
@@ -220,12 +226,24 @@ export function createPilot({ origin = WRITER_ORIGIN, redirect, clientId, client
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
   // The catalog is repository-owned and loaded locally. No runtime lookup sends story content out.
-  if (!process.env.HCU_QUEUE_DIR || !process.env.HCU_PILOT_GITHUB_IDS) throw new Error('HCU_QUEUE_DIR is required, outside all served directories');
+  if (!process.env.HCU_PILOT_GITHUB_IDS) throw new Error('HCU_PILOT_GITHUB_IDS is required');
+  const queueMode = process.env.HCU_QUEUE_BACKEND ?? 'local';
+  let enqueue;
+  if (queueMode === 'local') {
+    if (!process.env.HCU_QUEUE_DIR) throw new Error('HCU_QUEUE_DIR is required, outside all served directories');
+    enqueue = await privateFileQueue(process.env.HCU_QUEUE_DIR);
+  } else if (queueMode === 'github-private') {
+    const { githubPrivateQueue } = await import('./github-private-queue.mjs');
+    enqueue = githubPrivateQueue({appId:process.env.HCU_INTAKE_APP_ID,
+      installationId:process.env.HCU_INTAKE_INSTALLATION_ID,repoId:process.env.HCU_INTAKE_REPOSITORY_ID,
+      owner:process.env.HCU_INTAKE_OWNER,repo:process.env.HCU_INTAKE_REPOSITORY,
+      branch:process.env.HCU_INTAKE_BRANCH,key:process.env.HCU_INTAKE_APP_PEM});
+  } else throw new Error('Unknown HCU_QUEUE_BACKEND');
   await import('../../web/assets/story-source-languages.v1.js');
   const languages = new Set(Object.keys(globalThis.HCUStorySourceLanguages || {}));
   const ids = (process.env.HCU_PILOT_GITHUB_IDS||'').split(',').map(s=>Number(s.trim())).filter(n=>Number.isSafeInteger(n)&&n>0);
   const server = createPilot({redirect:process.env.HCU_GITHUB_REDIRECT,clientId:process.env.HCU_GITHUB_CLIENT_ID,
     clientSecret:process.env.HCU_GITHUB_CLIENT_SECRET,pilotIds:new Set(ids),languages,
-    enqueue:await privateFileQueue(process.env.HCU_QUEUE_DIR)});
+    enqueue});
   server.listen(Number(process.env.PORT||8737),'127.0.0.1');
 }
