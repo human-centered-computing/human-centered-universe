@@ -32,16 +32,17 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <ul id="sourceLanguageResults" class="language-results"></ul>
 </div>
 <label id="titleLabel" for="storyTitle"></label><input id="storyTitle" maxlength="160" autocomplete="off">
-<div class="voice-row"><label id="bodyLabel" for="storyBody"></label><button type="button" id="dictate" class="voice-control" aria-pressed="false" aria-controls="storyBody" aria-describedby="dictationHint voiceStatus" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg></button></div><textarea id="storyBody" maxlength="100000" aria-describedby="dictationHint"></textarea><small id="dictationHint"></small><p id="voiceStatus" class="voice-status" role="status" aria-live="polite"></p></div></div>
-<p id="status" role="status" aria-live="polite"></p>
-</fieldset>
 <details id="reviewIntake" hidden aria-describedby="intakeInfo">
 <summary id="intakeHeading"></summary>
 <p id="intakeInfo"></p>
 <label id="intakeTextLabel" for="intakeText"></label><input id="intakeText" type="file" accept=".txt,.md,text/plain,text/markdown" aria-describedby="intakeTextHelp">
 <small id="intakeTextHelp"></small>
 <div id="intakePending" hidden><pre id="intakeSample" tabindex="0"></pre><button type="button" id="intakeUse"></button> <button type="button" id="intakeCancel"></button></div>
-</details><fieldset id="writerCoverFields"><label id="intakeCoverLabel" for="intakeCover"></label><input id="intakeCover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="intakeCoverHelp">
+</details>
+<div class="voice-row"><label id="bodyLabel" for="storyBody"></label><button type="button" id="dictate" class="voice-control" aria-pressed="false" aria-controls="storyBody" aria-describedby="dictationHint voiceStatus" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg></button></div><textarea id="storyBody" maxlength="100000" aria-describedby="dictationHint"></textarea><small id="dictationHint"></small><p id="voiceStatus" class="voice-status" role="status" aria-live="polite"></p></div></div>
+<p id="status" role="status" aria-live="polite"></p>
+</fieldset>
+<fieldset id="writerCoverFields"><label id="intakeCoverLabel" for="intakeCover"></label><input id="intakeCover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="intakeCoverHelp">
 <small id="intakeCoverHelp"></small><p id="intakePasteHint" tabindex="0"></p>
 <div id="intakeCoverReady" hidden><img id="intakePicture" alt="" width="160"><label id="intakeAltLabel" for="intakeAlt"></label><input id="intakeAlt" maxlength="240" autocomplete="off"><button type="button" id="intakeRemove"></button></div>
 <p id="intakeStatus" role="status" aria-live="polite"></p>
@@ -60,7 +61,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <noscript>This on-device editor needs JavaScript.</noscript>
 </main>
 <script src="./assets/story-source-languages.v1.js"></script>
-<script src="./assets/story-draft.v1.js?v=writer-simple-1"></script>
+<script src="./assets/story-draft.v1.js?v=writer-paste-1"></script>
 <script src="./assets/story-source-picker.v1.js"></script>
 <script src="./assets/local-story-dictation.v1.js"></script>
 <script src="./assets/story-review-intake.v1.js?v=writer-simple-1"></script>
