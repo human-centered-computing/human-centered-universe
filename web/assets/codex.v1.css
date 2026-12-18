@@ -338,26 +338,33 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
   .codex-entry .home-leather-cover .home-seal-header figcaption :is(.seal-dark,.seal-light) { justify-self:center; }
 }
 
-/* A warm, stamped brass inscription for the Home narration action. */
-.codex-entry .home-leather-cover .home-narration-control { align-items:center; }
+/* Lightly worn gold with an engraved live, localized label. Cover audio only. */
+.codex-entry .home-leather-cover .home-narration-control {
+  align-items:center; justify-content:center; text-align:center;
+}
 .codex-entry .home-leather-cover .home-narration-control > .action-button {
-  position:relative; isolation:isolate; display:inline-flex; align-items:center;
-  gap:.58rem; min-height:44px; padding:.54rem 1.05rem; border:1px solid #c39462;
-  border-radius:3px 9px 3px 9px; background:#36180fc7; color:#ffe5b2;
-  box-shadow:inset 0 1px 1px #d9a97850,inset 0 -2px 3px #0d0503,0 1px 2px #160804b0;
-  font:600 1rem/1.25 var(--edition-serif,Georgia,serif); text-shadow:0 1px 1px #190905;
+  position:relative; isolation:isolate; display:inline-flex; align-items:center; justify-content:center;
+  gap:.58rem; min-height:44px; max-inline-size:100%; padding:.54rem 1.05rem;
+  border:1px solid #b98b4e; border-radius:5px 11px 5px 11px;
+  background:
+    radial-gradient(circle at 20% 34%,#6f461e28 0 .55px,transparent .9px) 0 0/13px 17px,
+    radial-gradient(circle at 79% 67%,#77481f22 0 .55px,transparent .9px) 3px 0/19px 13px,
+    linear-gradient(180deg,#c59b54,#dec079 23%,#b48945 61%,#a47336);
+  color:#321906; box-shadow:inset 0 1px 1px #f7d995bd,inset 0 -2px 3px #65401280,0 2px 3px #160804c0;
+  font:600 1rem/1.25 var(--edition-serif,Georgia,serif); text-shadow:0 1px .5px #f2d098d9;
+  white-space:normal; overflow-wrap:anywhere;
 }
 .codex-entry .home-leather-cover .home-narration-control > .action-button::before {
   content:""; flex:none; inline-size:.82rem; block-size:.82rem; background:currentColor;
   clip-path:polygon(50% 0,69% 31%,100% 50%,69% 69%,50% 100%,31% 69%,0 50%,31% 31%);
 }
 .codex-entry .home-leather-cover .home-narration-control > .action-button::after {
-  content:""; position:absolute; inset:3px; border:1px solid #d4a67658;
-  border-radius:2px 7px 2px 7px; pointer-events:none;
+  content:""; position:absolute; inset:3px; border:1px solid #65401273;
+  border-radius:3px 8px 3px 8px; pointer-events:none;
 }
 .codex-entry .home-leather-cover .home-narration-control > .action-button:enabled:hover {
-  background:#5c2d16; color:#fff0ca; border-color:#f0bd7f;
+  filter:brightness(1.08); border-color:#e9c789;
 }
 .codex-entry .home-leather-cover .home-narration-control > .action-button:enabled:active {
-  box-shadow:inset 0 1px 4px #100706;
+  box-shadow:inset 0 1px 4px #61401c;
 }
