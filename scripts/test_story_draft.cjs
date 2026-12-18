@@ -16,12 +16,12 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   let copies=[];
   const root={};
   vm.runInNewContext(source,{
-    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol())},
+    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol()),addEventListener(){}},
     window:{confirm:()=>true},location:{search:query},URLSearchParams,
     Option:function(name,value){this.name=name;this.value=value;},
     navigator:{clipboard:{writeText:async text=>{if(clipboardFail)throw Error("clipboard unavailable");copies.push(text);}}},
     localStorage:{
-      getItem:k=>storage.get(k),
+      getItem:k=>storage.get(k)??null,
       removeItem:k=>storage.delete(k),
       setItem:(k,v)=>{if(fail)throw Error("quota");storage.set(k,v);}
     }
@@ -89,7 +89,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
   assert(el("prepared").hidden);assert.equal(el("copyStatus").textContent,"");
   el("storyBody").value=original;el("storyBody").hooks.input();
-  const again=setup("?lang=tr",storage);
+  const other=setup("?lang=tr&story=BRG-0008",storage);
+  assert.equal(other.el("storyBody").value,"");
+  const again=setup("?lang=tr&story=BRG-0007",storage);
   assert.equal(again.el("storyBody").value,original);
   assert.equal(again.el("storyLanguage").value,"ku");
   again.el("storyTitle").value="";again.el("storyTitle").hooks.input();
@@ -132,5 +134,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(alias("?lang=tr&story=BRG-0007"),"./write-story.html?lang=tr&story=BRG-0007");
   assert.equal(alias("?lang=zh-CN&context=HUM-0011&next=https://example.invalid"),"./write-story.html?lang=zh-CN&story=HUM-0011");
   assert.equal(alias("?lang=unsupported&story=../invalid"),"./write-story.html");
+  const legacyStore=new Map([["hcu.story-draft.v1",JSON.stringify({title:"Legacy",body:"Existing unscoped",locale:"ku"})],["other-app","keep"]]);
+  assert.equal(setup("?lang=tr&story=BRG-0007",legacyStore).el("storyBody").value,"");
+  assert.equal(setup("?lang=tr",legacyStore).el("storyBody").value,"Existing unscoped");
+  assert(!legacyStore.has("hcu.story-draft.v1"));assert.equal(legacyStore.get("other-app"),"keep");
   console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
