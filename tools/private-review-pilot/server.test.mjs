@@ -22,7 +22,7 @@ test('limits, consent, catalog, and client identity rejection',()=>{
 
 test('GitHub state and PKCE, origin, explicit consent, private receipt, expiry and retry',async t=>{
   let time = Date.now(), profileId = 1234, challenge;
-  const writes=[], outbound=[];
+  const writes=[], publicWrites=[], outbound=[];
   const fetchFn = async (url, opts) => {
     outbound.push(url);
     if(url==='https://github.com/login/oauth/access_token'){
@@ -37,7 +37,7 @@ test('GitHub state and PKCE, origin, explicit consent, private receipt, expiry a
     return new Response(JSON.stringify({id:profileId,login:'example-user',email:'unused@example.test'}),{status:200});
   };
   const server=createPilot({redirect,clientId:'example-client',clientSecret:'fake-secret-for-test',
-    languages:language,pilotIds:new Set([1234]),now:()=>time,enqueue:async x=>writes.push(x),fetchFn});
+    languages:language,pilotIds:new Set([1234]),now:()=>time,enqueue:async x=>writes.push(x),enqueuePublic:async item=>{publicWrites.push(item);return 'https://github.com/human-centered-computing/human-centered-universe/pull/99';},fetchFn});
   server.listen(0,'127.0.0.1');
   await once(server,'listening');
   t.after(()=>server.close());
@@ -54,7 +54,7 @@ test('GitHub state and PKCE, origin, explicit consent, private receipt, expiry a
     assert.ok(challenge);
     return '/auth/callback?state='+u.searchParams.get('state')+'&code=test-only';
   };
-  const post=(ticket,obj,origin=WRITER_ORIGIN)=>fetch(base+'/submissions',{method:'POST',headers:{
+  const post=(ticket,obj,origin=WRITER_ORIGIN,path='/submissions')=>fetch(base+path,{method:'POST',headers:{
     Origin:origin,'Content-Type':'application/json',Authorization:'Bearer '+ticket},body:JSON.stringify(obj)});
   assert.equal((await get('/auth/callback?state='+nonce+'&code=test-only')).status,400);
   assert.equal(outbound.length,0);
@@ -81,6 +81,22 @@ test('GitHub state and PKCE, origin, explicit consent, private receipt, expiry a
   assert.doesNotMatch(JSON.stringify(writes),/unused@example|fake-/);
   assert.deepEqual(await (await post(ticket,payload)).json(),receipt);
   assert.equal(writes.length,1);
+  const publicPath='/public-pr-submissions';
+  const publicTicket=(await (await get(await start())).text()).match(/"ticket":"([A-Za-z0-9_-]+)"/)[1];
+  const {consent:discard, ...fields}=payload;
+  assert.equal((await post(publicTicket,payload,WRITER_ORIGIN,publicPath)).status,400);
+  assert.equal((await post(publicTicket,{...fields,publicDisclosureConsent:true})).status,400);
+  assert.equal(publicWrites.length,0);
+  const publicFields={...fields,publicDisclosureConsent:true};
+  const publicResult=await post(publicTicket,publicFields,WRITER_ORIGIN,publicPath);
+  assert.equal(publicResult.status,201);
+  const publicReceipt=await publicResult.json();
+  assert.equal(publicReceipt.status,'public_draft_review');
+  assert.match(publicReceipt.prUrl,/\/pull\/99$/);
+  assert.equal(publicWrites[0].author.githubLogin,'example-user');
+  assert.equal((await post(publicTicket,payload)).status,409);
+  assert.deepEqual(await (await post(publicTicket,publicFields,WRITER_ORIGIN,publicPath)).json(),publicReceipt);
+  assert.equal(publicWrites.length,1);
   time += 310000;
   assert.equal((await post(ticket,payload)).status,401);
   profileId=4321;
