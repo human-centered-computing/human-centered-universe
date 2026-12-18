@@ -539,20 +539,6 @@ const coverCopy={
   pt:["Abra o livro","Sinta a primeira vibração","Folhas do códice"],
   ru:["Открыть книгу","Почувствовать первую вибрацию","Листы кодекса"]
 };
-const homeWritingActions = {
-  "en": "Write your story",
-  "tr": "Kendi hikâyeni yaz",
-  "de": "Schreib deine Geschichte",
-  "es": "Escribe tu historia",
-  "fr": "Écris ton histoire",
-  "it": "Scrivi la tua storia",
-  "pt": "Escreva sua história",
-  "ru": "Напиши свою историю",
-  "zh-CN": "写下你的故事",
-  "ja": "あなたの物語を書く",
-  "ar": "اكتب قصتك",
-  "ku": "Çîroka xwe binivîse"
-};
 function renderHome(){
   const [kicker,title,description,,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
   const lang=encodeURIComponent(state.locale);
@@ -566,7 +552,6 @@ function renderHome(){
     [t("settings","Settings"),`?mode=settings&story=${origin}&lang=${lang}`]
   ];
   const centers=["DARK","LIGHT","HUMAN"];
-  const writingAction=homeWritingActions[state.locale]||homeWritingActions.en;
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
     <header class="home-seal-header">
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
@@ -577,9 +562,6 @@ function renderHome(){
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
-      <div class="home-writing-link">
-        <a href="${entries[1][1]}">${escapeHtml(writingAction)} <span aria-hidden="true">↗</span></a>
-      </div>
     </header>
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
