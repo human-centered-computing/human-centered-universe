@@ -2,7 +2,7 @@
   "use strict";
   const $ = id => document.getElementById(id);
   const panel = $("reviewIntake");
-  if (!panel || !(globalThis.TextDecoder && globalThis.TextEncoder && URL.createObjectURL)) return;
+  if (!panel || !(globalThis.TextEncoder && URL.createObjectURL)) return;
   const copy = {
     en: ["Prepare files for GitHub review","Only you choose what to submit to GitHub. This step neither sends nor publishes anything. Check text and image for private information and make sure you can share them.","Choose story text (.txt or .md)","UTF-8, up to 100,000 characters; choosing a file does not change your draft.","Replace story text with this file","Cancel import","Choose a cover (optional)","PNG, JPEG or WebP, up to 5 MB; the packaged copy is recreated as PNG without the original file metadata. The cover and description are saved only in this browser when storage is available. You can also paste an image into the cover area.","Describe the cover for readers who cannot see it","Remove cover","Download review files (.zip)","Review the excerpt, then choose whether to replace the current story text. The title and language will stay as they are.","Story text imported. Check your title and story.","Could not read this text file. Choose non-empty UTF-8 .txt or .md within the limit.","Cover ready. Add a short description.","Could not use this cover. Choose a valid PNG, JPEG or WebP no larger than 5 MB or 4096 × 4096 pixels.","Enter a title and the story before downloading.","Describe the cover or remove it before downloading.","Download requested. Review the ZIP before submitting anything to GitHub.","Could not prepare the download. Nothing was sent.","Wait for the selected cover to finish loading."],
     tr: ["Metin dosyası ekle","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak kullanılamadı. 5 MB’ı veya 4096 × 4096 pikseli aşmayan geçerli bir PNG, JPEG ya da WebP seç.","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
@@ -11,12 +11,12 @@
   panel.lang = locale;
   panel.dir = "ltr";
   const strings = copy[locale];
-  const labelIds = ["intakeHeading","intakeInfo","intakeTextLabel","intakeTextHelp","intakeUse","intakeCancel","intakeCoverLabel","intakeCoverHelp","intakeAltLabel","intakeRemove","intakeExport"];
-  labelIds.forEach((id,index) => { $(id).textContent = strings[index]; });
+  const labelIds = ["intakeCoverLabel","intakeCoverHelp","intakeAltLabel","intakeRemove","intakeExport"];
+  labelIds.forEach((id,index) => { $(id).textContent = strings[index+6]; });
   const say = (index,exportStage=false) => { $(exportStage?"intakeExportStatus":"intakeStatus").textContent = strings[index] || ""; };
-  const textInput = $("intakeText"), coverInput = $("intakeCover"), draft = $("storyBody"), alt = $("intakeAlt"), image = $("intakePicture");
-  let pending = null, pendingRevision = 0, coverRevision = 0, cover = null, previewUrl = null, coverBusy = false;
-  const textLimit = 100000, coverLimit = 5000000, pixelLimit = 4096;
+  const coverInput = $("intakeCover"), draft = $("storyBody"), alt = $("intakeAlt"), image = $("intakePicture");
+  let coverRevision = 0, cover = null, previewUrl = null, coverBusy = false;
+  const coverLimit = 5000000, pixelLimit = 4096;
   const storyKey = new URLSearchParams(location.search).get("story");
   const scope = /^[A-Z]{3}-\d{4}$/.test(storyKey||"") ? storyKey : "standalone";
   const altKey = "hcu.story-review-alt.v1:"+scope;
@@ -61,41 +61,11 @@
     });
   }
   const announceCover = () => document.dispatchEvent(new Event("hcu-cover-changed"));
-  const removePending = () => {
-    pending = null; textInput.value = ""; $("intakeSample").textContent = ""; $("intakePending").hidden = true;
-  };
   function removeCover() {
     cover = null;
     if (previewUrl) URL.revokeObjectURL(previewUrl);
     previewUrl = null; image.removeAttribute("src"); image.alt = ""; alt.value = ""; $("intakeCoverReady").hidden = true; announceCover();
   }
-  function normalizeText(buffer) {
-    const s = new TextDecoder("utf-8",{fatal:true,ignoreBOM:true}).decode(buffer).replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n");
-    if (!s.trim() || s.length > textLimit || /[\x00-\x08\x0B\x0C\x0E-\x1F]/.test(s)) throw new Error("text");
-    return s;
-  }
-  textInput.addEventListener("change", async () => {
-    const file = textInput.files[0], revision = ++pendingRevision;
-    removePending();
-    if (!file) return;
-    try {
-      if (!/\.(txt|md)$/i.test(file.name) || file.size > textLimit * 4 + 3) throw new Error("size or format");
-      const next = normalizeText(await file.arrayBuffer());
-      if (revision !== pendingRevision) return;
-      pending = next;
-      $("intakeSample").textContent = next.slice(0,1000) + (next.length > 1000 ? "\n…" : "");
-      $("intakePending").hidden = false;
-      say(11);
-    } catch { if (revision === pendingRevision) say(13); }
-  });
-  $("intakeCancel").addEventListener("click", () => { ++pendingRevision; removePending(); say(); textInput.focus(); });
-  $("intakeUse").addEventListener("click", () => {
-    if (pending === null) return;
-    draft.value = pending;
-    ++pendingRevision; removePending();
-    draft.dispatchEvent(new Event("input",{bubbles:true}));
-    say(12); draft.focus();
-  });
   function rasterType(b) {
     const match=(i,...a)=>a.every((v,j)=>b[i+j]===v);
     if (match(0,137,80,78,71,13,10,26,10)) return "image/png";
@@ -173,7 +143,7 @@
     say();coverInput.focus();if(!await eraseCover())warnStorage();
   });
   globalThis.hcuClearReviewIntake = async () => {
-    ++pendingRevision;removePending();say();say(undefined,true);
+    say();say(undefined,true);
     return eraseCover();
   };
   const restoreRevision = coverRevision;
