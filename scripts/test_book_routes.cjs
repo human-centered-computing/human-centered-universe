@@ -74,8 +74,10 @@ for(const [locale, content] of Object.entries(cover)) {
   assert.equal(content.length,10,locale);
   assert(Array.from(content[2]).length>65,locale);
 }
-assert.equal(cover.tr[1], 'İnsan Merkezli Evren');
-assert.equal(cover.en[1], 'Human-Centered Universe');
+assert.equal(cover.tr[1], 'Zamandan önce bir titreşim vardı.');
+assert(cover.tr[2].startsWith('Her yer aydınlıktı. '));
+assert.equal(cover.en[1], 'Before there was time, there was a vibration.');
+assert(cover.en[2].startsWith('At first, everything was light. '));
 assert.equal(cover.tr[2].split('\n\n').length, 6);
 assert.equal(cover.en[2].split('\n\n').length, 6);
 assert(cover.tr[2].includes('bu bağlar üzerinden ilerleyen anlatı zamanına kuantumsal zaman'));
