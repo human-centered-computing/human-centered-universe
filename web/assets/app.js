@@ -540,7 +540,7 @@ const coverCopy={
   ru:["Открыть книгу","Почувствовать первую вибрацию","Листы кодекса"]
 };
 function renderHome(){
-  const [kicker,title,description,,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
+  const [,title,description,,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
   const lang=encodeURIComponent(state.locale);
   const last=storyById(localStorage.getItem("hcu.lastStory"));
   const origin=encodeURIComponent(state.data.origin_node||"BRG-0002");
@@ -557,13 +557,13 @@ function renderHome(){
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
       <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
       <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
-      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/><path d="M28 245H472M250 23V467M90 85l320 320m0-320L90 405"/></g>
+      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/><path d="M28 245H472M250 23V467"/></g>
       <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${["DARK","HUMAN","LIGHT"].map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
     </header>
-    <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
+    <div class="entrance-text"><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
     <div class="entrance-summary">${description.split("\n\n").map(paragraph=>`<p class="entrance-description">${escapeHtml(paragraph)}</p>`).join("")}</div>
     <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
