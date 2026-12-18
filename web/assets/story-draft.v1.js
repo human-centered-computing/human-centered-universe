@@ -80,13 +80,37 @@
   const $=id=>document.getElementById(id);
   const params=new URLSearchParams(location.search);
   const requested=params.get("lang");
-  const supported=value=>Object.hasOwn(labels,value);
-  const locale=supported(requested)?requested:"en";
+  const supportedUI=value=>Object.hasOwn(labels,value);
+  const sourceCatalog=globalThis.HCUStorySourceLanguages||{};
+  const supportsSource=value=>typeof value==="string" && (Object.hasOwn(languages,value)||Object.hasOwn(sourceCatalog,value));
+  const sourceName=value=>languages[value]||sourceCatalog[value]?.[0]||value;
+  const locale=supportedUI(requested)?requested:"en";
   const c=labels[locale];
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
   const legacyKey="hcu.story-draft.v1";
   const key=legacyKey+":"+(contextStory||"standalone");
   const title=$("storyTitle"), body=$("storyBody"), lang=$("storyLanguage"), status=$("status"), preview=$("preview");
+  let customSourceOption=null;
+  function setSourceLanguage(value){
+    if(!supportsSource(value))return false;
+    if(!Object.hasOwn(languages,value)){
+      if(customSourceOption?.value!==value){
+        customSourceOption?.remove?.();
+        customSourceOption = new Option(sourceName(value)+" · "+value,value);
+        lang.add(customSourceOption);
+      }
+    }
+    lang.value=value;
+    if(Object.hasOwn(languages,value) && customSourceOption){
+      customSourceOption.remove?.(); customSourceOption=null;
+    }
+    return true;
+  }
+  globalThis.hcuSetSourceLanguage=value=>{
+    if(!setSourceLanguage(value))return false;
+    lang.dispatchEvent(new Event("change",{bubbles:true}));
+    return true;
+  };
   document.documentElement.lang=locale;
   document.documentElement.dir=locale==="ar"?"rtl":"ltr";
   document.title=c[0];
@@ -114,8 +138,8 @@
   };
   const makePackage=()=>[
     "STORY LAB — Human-written source and book preparation request",
-    "0. Talk to the author in the selected story language throughout this conversation and write the story candidate in it, regardless of the writer interface language. The selected source_language is "+lang.value+" ("+languages[lang.value]+"). Use natural everyday language. Do not show this package, internal workflow, schemas, code, or analysis scaffolding to the author; give technical files only when explicitly requested.",
-    "Open in the selected story language with just one brief, natural sentence per lens: Dark opens possibilities; Light brings coherence and verifiable clarity; Human centers lived agency and meaning. Do not treat the lenses as moral labels, give a lecture, use a questionnaire, or mention provider brands. If the human source is not already included or shared, request their source first and wait; if available, never ask them to repeat or paste it again. Then ask and wait for the author's answer: "+firstQuestion[lang.value],
+    "0. Talk to the author in the selected story language throughout this conversation and write the story candidate in it, regardless of the writer interface language. The selected source_language is "+lang.value+" ("+sourceName(lang.value)+"). Use natural everyday language. Do not show this package, internal workflow, schemas, code, or analysis scaffolding to the author; give technical files only when explicitly requested.",
+    "Open in the selected story language with just one brief, natural sentence per lens: Dark opens possibilities; Light brings coherence and verifiable clarity; Human centers lived agency and meaning. Do not treat the lenses as moral labels, give a lecture, use a questionnaire, or mention provider brands. If the human source is not already included or shared, request their source first and wait; if available, never ask them to repeat or paste it again. Then ask and wait for the author's answer: "+(firstQuestion[lang.value]||"Express this question naturally in the selected story language (do not copy the English phrasing): "+firstQuestion.en),
     "STAGE A — STORY TEXT ONLY. If the author chooses to keep it as written or declines collaboration, skip the creative questions and immediately show the exact original title and full story for review. If the choice is ambiguous, ask one focused question to clarify; do not assume consent.",
     "If the author opts in, establish their preferred kind or genre, form (for example a narrative, letter, or dialogue), tone, and target length or amount of extension. Ask at most three high-value story-development questions before the first candidate, one short natural question at a time, only about choices not already clear. Combine related choices naturally when helpful and use choices the author has already supplied. Ask about a scene, feeling or reader choice only when it helps. Wait for each real answer; never invent the author's responses or choices. Once you have enough direction, write and show the actual full revised or extended story in the selected language; do not just repeat the source, suggest an outline, or describe work you might do. Use all three lenses to improve the prose: Dark opens meaningful possibilities, Light keeps the story coherent and distinguishes factual claims, Human protects the reader's agency and the consequences of their choices. Let these lenses be visible through the story itself, without exposing editorial scaffolding. Unless the author chooses otherwise, make the reader the protagonist and use restrained, emotionally resonant prose. Keep the exact original title, body and language unchanged as provenance; the candidate is separate.",
     "Show the chosen title and full story text and ask whether the author approves it as shown or wants revisions. If they request revisions, show the revised text for approval; if they return to the original, show that exact version. Do not ask to approve the same exact text twice if the author already expressly approved it. A request to collaborate or explore a revision does not approve the wording of an as-yet-unseen draft.",
@@ -153,12 +177,12 @@
       const draft=JSON.parse(raw);
       if (typeof draft?.title==="string")title.value=draft.title.slice(0,160);
       if (typeof draft?.body==="string")body.value=draft.body.slice(0,100000);
-      if (supported(draft?.locale))lang.value=draft.locale;
+      if (supportsSource(draft?.locale))setSourceLanguage(draft.locale);
     }
   } catch {storageOK=false;}
   const hasDraft=()=>Boolean(title.value.trim()||body.value.trim());
   function updateView(){
-    [title,body,preview].forEach(el=>{el.lang=lang.value;el.dir=lang.value==="ar"?"rtl":"ltr";});
+    [title,body,preview].forEach(el=>{el.lang=lang.value;el.dir=lang.value==="ar"?"rtl":"auto";});
     $("previewTitle").textContent=title.value;
     $("previewBody").textContent=body.value;
     preview.hidden=!hasDraft();
@@ -178,10 +202,10 @@
     } catch {setStatus(action[4]);}
   }
   document.addEventListener("hcu-clear-story-text",()=>{
-    title.value="";body.value="";lang.value=locale;save();
+    title.value="";body.value="";setSourceLanguage(locale);save();
   });
   [title,body].forEach(el=>el.addEventListener("input",save));
-  lang.addEventListener("change",save);
+  lang.addEventListener("change",()=>{setSourceLanguage(lang.value);save();});
   $("guide").addEventListener("click",async()=>{
     if(!title.value.trim()||!body.value.trim())return;
     const started=++revision, prepared=makePackage();
