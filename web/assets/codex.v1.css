@@ -269,10 +269,10 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 }
 .codex-entry .home-leather-cover .entrance-art svg > circle[fill="url(#pulse)"] { display:none; }
 /* Fine tooling is behind the recessed symbol, not a second border or X. */
-.codex-entry .home-leather-cover .entrance-art :is(.plate-grid,.plate-wave) {
+.codex-entry .home-leather-cover .entrance-art .plate-grid > circle {
   fill:none; stroke:#c19066; stroke-width:1.35; opacity:.60; filter:none;
 }
-.codex-entry .home-leather-cover .entrance-art .plate-triangle {
+.codex-entry .home-leather-cover .entrance-art :is(.plate-triangle,.plate-grid > path,.plate-wave) {
   fill:none; stroke:#2e110b; stroke-width:2.4;
   filter:drop-shadow(0 .9px .35px #d2a16caa);
 }
