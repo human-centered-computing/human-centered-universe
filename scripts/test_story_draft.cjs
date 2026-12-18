@@ -16,12 +16,12 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   let copies=[];
   const root={};
   vm.runInNewContext(source,{
-    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol())},
+    document:{getElementById:el,documentElement:root,createElement:()=>el(Symbol()),addEventListener(){}},
     window:{confirm:()=>true},location:{search:query},URLSearchParams,
     Option:function(name,value){this.name=name;this.value=value;},
     navigator:{clipboard:{writeText:async text=>{if(clipboardFail)throw Error("clipboard unavailable");copies.push(text);}}},
     localStorage:{
-      getItem:k=>storage.get(k),
+      getItem:k=>storage.get(k)??null,
       removeItem:k=>storage.delete(k),
       setItem:(k,v)=>{if(fail)throw Error("quota");storage.set(k,v);}
     }
@@ -79,6 +79,7 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.match(p,/PUBLIC STORY:.*after human review and deployment.*official host human-centered-computing\.github\.io/);
   assert.match(p,/expected story ID, matching localized title and language, exact deployed build and translation\/source revision/);
   assert.match(p,/give no invented public story URL/);
+  assert.match(p,/candidate reference, not a verified relationship or the authorship/);
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/314ed53d58c00c650049e2cf843158f79bb0c297/home/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
@@ -88,7 +89,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
   assert(el("prepared").hidden);assert.equal(el("copyStatus").textContent,"");
   el("storyBody").value=original;el("storyBody").hooks.input();
-  const again=setup("?lang=tr",storage);
+  const other=setup("?lang=tr&story=BRG-0008",storage);
+  assert.equal(other.el("storyBody").value,"");
+  const again=setup("?lang=tr&story=BRG-0007",storage);
   assert.equal(again.el("storyBody").value,original);
   assert.equal(again.el("storyLanguage").value,"ku");
   again.el("storyTitle").value="";again.el("storyTitle").hooks.input();
@@ -107,8 +110,16 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert(!standalone.includes("prior_story_context\""));
   assert.equal(failure.el("storyBody").value,original);
   const writerHtml=fs.readFileSync("web/write-story.html","utf8");
-  assert.equal((writerHtml.match(/<button\b/g)||[]).length,2);
-  assert.equal((writerHtml.match(/<button[^>]*class="primary"/g)||[]).length,1);
+  // The writer has no submit form. Local step controls must remain ordinary buttons.
+  assert(!/<form\b/i.test(writerHtml));
+  const buttons=[...writerHtml.matchAll(/<button\b[^>]*>/g)].map(m=>m[0]);
+  assert(buttons.length>=2 && buttons.every(tag=>tag.includes('type="button"')));
+  for(const id of ["storyStepOne","storyStepTwo","storyStepThree","guide","dictate","intakeExport"]){
+    assert.equal(buttons.filter(tag=>tag.includes('id="'+id+'"')).length,1);
+  }
+  assert.match(writerHtml,/id="storyReview"[\s\S]*?id="intakeExport"/);
+  assert.match(writerHtml,/img-src blob:;/);
+  assert(!writerHtml.includes("connect-src"));
   assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
   assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
   const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
@@ -123,5 +134,9 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.equal(alias("?lang=tr&story=BRG-0007"),"./write-story.html?lang=tr&story=BRG-0007");
   assert.equal(alias("?lang=zh-CN&context=HUM-0011&next=https://example.invalid"),"./write-story.html?lang=zh-CN&story=HUM-0011");
   assert.equal(alias("?lang=unsupported&story=../invalid"),"./write-story.html");
+  const legacyStore=new Map([["hcu.story-draft.v1",JSON.stringify({title:"Legacy",body:"Existing unscoped",locale:"ku"})],["other-app","keep"]]);
+  assert.equal(setup("?lang=tr&story=BRG-0007",legacyStore).el("storyBody").value,"");
+  assert.equal(setup("?lang=tr",legacyStore).el("storyBody").value,"Existing unscoped");
+  assert(!legacyStore.has("hcu.story-draft.v1"));assert.equal(legacyStore.get("other-app"),"keep");
   console.log("Story draft: ten locales, unsupported fallback, local autosave/restore/clear, private handoff gating, exact draft text, source URLs, storage error and safe preview passed.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
