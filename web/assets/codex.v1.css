@@ -262,7 +262,7 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .home-seal-header .entrance-art {
   --seal-size:clamp(145px,47%,355px);
   position:relative; display:block; max-width:850px;
-  padding:0 0 1.45rem;
+  padding:0 0 1.45rem; border:0; box-shadow:none;
 }
 .codex-entry .home-leather-cover .home-seal-header .entrance-art svg {
   width:var(--seal-size); height:auto; max-height:none; margin-inline:auto;
@@ -272,7 +272,7 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .entrance-art .plate-grid > circle {
   fill:none; stroke:#c19066; stroke-width:1.35; opacity:.60; filter:none;
 }
-.codex-entry .home-leather-cover .entrance-art :is(.plate-triangle,.plate-grid > path,.plate-wave) {
+.codex-entry .home-leather-cover .entrance-art :is(.plate-triangle,.plate-wave) {
   fill:none; stroke:#2e110b; stroke-width:2.4;
   filter:drop-shadow(0 .9px .35px #d2a16caa);
 }
@@ -287,7 +287,7 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .entrance-art .plate-light { fill:#93603d; }
 .codex-entry .home-leather-cover .entrance-art .plate-human { fill:#6d3b25; }
 .codex-entry .home-leather-cover .home-seal-header .entrance-art figcaption {
-  position:absolute; inset:0; padding:0; pointer-events:none;
+  position:absolute; inset:0; padding:0; border:0; pointer-events:none;
   display:grid; grid-template-columns:minmax(0,1fr) var(--seal-size) minmax(0,1fr);
   grid-template-rows:minmax(0,1fr) minmax(1.45rem,auto);
   gap:0; align-items:center; direction:ltr; text-align:center;
@@ -299,3 +299,16 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .home-seal-header figcaption .seal-dark { grid-column:1; grid-row:1; }
 .codex-entry .home-leather-cover .home-seal-header figcaption .seal-light { grid-column:3; grid-row:1; }
 .codex-entry .home-leather-cover .home-seal-header figcaption .seal-human { grid-column:2; grid-row:2; }
+
+/* Hand-set center stones and a single copper pulse inside the triangle. */
+.codex-entry .home-leather-cover .entrance-art .plate-wave {
+  fill:none; stroke:#e8b67d; stroke-width:2.3; stroke-linecap:round; stroke-linejoin:round;
+  opacity:.92; filter:drop-shadow(0 .6px .25px #2a1008b0);
+}
+.codex-entry .home-leather-cover .entrance-art .center-gem.gem-dark { --gem-core:#141417; --gem-light:#505053; --gem-shade:#070709; }
+.codex-entry .home-leather-cover .entrance-art .center-gem.gem-light { --gem-core:#d9aa5a; --gem-light:#ffe5a4; --gem-shade:#916530; }
+.codex-entry .home-leather-cover .entrance-art .center-gem.gem-human { --gem-core:#9a2444; --gem-light:#ed7492; --gem-shade:#541126; }
+.codex-entry .home-leather-cover .entrance-art .gem-setting { fill:#25110e; stroke:#bb895c; stroke-width:1.35; }
+.codex-entry .home-leather-cover .entrance-art .gem-core { fill:var(--gem-core); }
+.codex-entry .home-leather-cover .entrance-art .center-gem > .gem-light { fill:var(--gem-light); opacity:.85; }
+.codex-entry .home-leather-cover .entrance-art .gem-shade { fill:var(--gem-shade); opacity:.80; }
