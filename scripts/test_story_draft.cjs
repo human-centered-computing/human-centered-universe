@@ -46,7 +46,8 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert(!source.match(/getUserMedia|SpeechRecognition|MediaRecorder|Gemini|ChatGPT|location\.(?:assign|replace)/));
   assert.equal(setup("?lang=unsupported").root.lang,"en");
   const {el,copies,storage}=setup("?lang=tr&story=BRG-0007");
-  assert.equal(el("writerGuidance").textContent,"Önce başlığı ve hikâyeni yaz.");
+  assert.equal(el("writerGuidance").textContent,"");
+  assert.equal(el("bodyLabel").textContent,"Hikâyeni yaz");
   assert.equal(el("dictationHint").textContent,"Konuşarak yazmak için telefon klavyendeki mikrofonu veya Mac’te Dikte’yi kullan.");
   assert.match(el("back").href,/lang=tr.*BRG-0007/);
   el("storyTitle").value="  Bir başlık  ";el("storyTitle").hooks.input();
@@ -83,7 +84,7 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/314ed53d58c00c650049e2cf843158f79bb0c297/home/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
-  assert.match(el("privacy").textContent,/indirdiklerini veya panonu silmez/);
+  assert.match(el("privacy").textContent,/yalnızca bu tarayıcıda kalır.*Otomatik gönderilmez/);
   assert.match(el("inlineRules").textContent,/bir insan inceler/);
   assert.equal(el("rules").href,undefined);
   el("storyBody").value=original+" Edit";el("storyBody").hooks.input();
