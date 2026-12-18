@@ -14,7 +14,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 .writer-standalone-preview .book-preview h2{font-size:clamp(1.55rem,5vw,2.75rem);line-height:1.2;overflow-wrap:anywhere}
 .writer-standalone-preview .book-shelf{margin-top:0}
 .language-results{list-style:none;padding:0;margin:.4rem 0;max-height:18rem;overflow-y:auto}.language-results li button{display:block;width:100%;text-align:start;min-height:44px}.language-results small{display:block}.language-hint{margin:.3rem 0}
-.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}</style>
+.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}#storySubmission #handoff{display:none}</style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><p id="privacy"></p><button type="button" id="storyClear" hidden></button><p id="storyPersistence" class="writer-storage" role="status" aria-live="polite"></p></header>
 <section id="storyStandalonePreview" class="writer-standalone-preview" aria-label="Book preview" hidden></section><nav id="storySteps" aria-label="Story steps" hidden><ol class="steps"><li><button type="button" id="storyStepOne" aria-controls="storyIdea"></button></li><li><button type="button" id="storyStepTwo" aria-controls="storyEdit"></button></li><li><button type="button" id="storyStepThree" aria-controls="storyReview"></button></li></ol></nav>
@@ -34,7 +34,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <label id="titleLabel" for="storyTitle"></label><input id="storyTitle" maxlength="160" autocomplete="off">
 <details id="reviewIntake" hidden aria-describedby="intakeInfo">
 <summary id="intakeHeading"></summary>
-<p id="intakeInfo"></p>
+<p id="intakeInfo" hidden></p>
 <label id="intakeTextLabel" for="intakeText"></label><input id="intakeText" type="file" accept=".txt,.md,text/plain,text/markdown" aria-describedby="intakeTextHelp">
 <small id="intakeTextHelp"></small>
 <div id="intakePending" hidden><pre id="intakeSample" tabindex="0"></pre><button type="button" id="intakeUse"></button> <button type="button" id="intakeCancel"></button></div>
@@ -55,16 +55,16 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 </section>
 <p id="storyGitHubPrivacy"></p>
 <div class="step-actions"><button type="button" id="intakeExport" class="primary"></button> <a id="storySignIn" href="https://github.com/login" target="_blank" rel="noopener noreferrer"></a></div>
-<details id="storyGitHubHelp"><summary id="storyGitHubHelpLabel"></summary><p><a id="storySignUp" href="https://github.com/signup" target="_blank" rel="noopener noreferrer"></a></p><p id="storyReturn"></p></details><p id="intakeExportStatus" role="status" aria-live="polite"></p></details>
+<details id="storyGitHubHelp"><summary id="storyGitHubHelpLabel"></summary><p><a id="storySignUp" href="https://github.com/signup" target="_blank" rel="noopener noreferrer"></a></p><p id="storyReturn" hidden></p></details><p id="intakeExportStatus" role="status" aria-live="polite"></p></details>
 </section>
 <details id="bookRulesPanel" open><summary id="rules"></summary><p id="inlineRules"></p></details>
 <noscript>This on-device editor needs JavaScript.</noscript>
 </main>
 <script src="./assets/story-source-languages.v1.js"></script>
-<script src="./assets/story-draft.v1.js?v=writer-paste-2"></script>
+<script src="./assets/story-draft.v1.js?v=writer-clean-7"></script>
 <script src="./assets/story-source-picker.v1.js"></script>
 <script src="./assets/local-story-dictation.v1.js"></script>
-<script src="./assets/story-review-intake.v1.js?v=writer-simple-1"></script>
+<script src="./assets/story-review-intake.v1.js?v=writer-clean-7"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
-<script src="./assets/story-review-flow.v1.js?v=writer-phases-6"></script>
+<script src="./assets/story-review-flow.v1.js?v=writer-clean-7"></script>
 </html>
