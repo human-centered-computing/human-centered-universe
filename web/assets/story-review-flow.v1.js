@@ -40,7 +40,7 @@
   const sections=["storyIdea","storyEdit","storyReview"].map($);
   const heads=["storyIdeaHeading","storyEditHeading","storyReviewHeading"].map($);
   ["storyIdeaHelp","storyIdeaOptions","storyFeelingLabel","storyChangeLabel","storyIdeaCopy"].forEach((id,i)=>{$(id).textContent=s[i+3];});
-  ["storyReviewHelp","storyGitHubPrivacy","storyGitHub","storySignIn"].forEach((id,i)=>{$(id).textContent=s[i+10];});
+  [["storyReviewHelp",10],["storyGitHubPrivacy",11]].forEach(([id,i])=>{$(id).textContent=s[i];});
   const reviewLabels={
     en:["GitHub review","Continue on GitHub","Help"],
     tr:["GitHub ile inceleme","GitHub’da devam et","Yardım"],
