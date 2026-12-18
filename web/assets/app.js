@@ -554,8 +554,8 @@ function renderHome(){
   const centers=["DARK","LIGHT","HUMAN"];
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
-    <div class="entrance-summary">${description.split("\n\n").map(paragraph=>`<p class="entrance-description">${escapeHtml(paragraph)}</p>`).join("")}</div>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
+    <div class="entrance-summary">${description.split("\n\n").map(paragraph=>`<p class="entrance-description">${escapeHtml(paragraph)}</p>`).join("")}</div>
     <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
     <a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(experience)} <span aria-hidden="true">→</span></a>
     ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
