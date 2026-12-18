@@ -10,13 +10,14 @@
       location.origin !== writerOrigin || !globalThis.crypto?.getRandomValues) return;
 
   const $ = id => document.getElementById(id);
-  const fallback = $("intakeExport"), signIn = $("storySignIn");
+  const fallback = $("intakeExport"), signIn = $("storySignIn"), signUp = $("storySignUp");
   if (!fallback || !signIn || typeof globalThis.hcuReadReviewCover !== "function") return;
   const tr = document.documentElement.lang === "tr";
   const msg = {
-    login: tr ? "GitHub ile giriş yap" : "Sign in with GitHub",
+    login: tr ? "Gönder" : "Send",
+    first: tr ? "Özel incelemeye göndermek için önce GitHub hesabınla giriş yaparsın. Giriş yapmak hikâyeni göndermez." : "To send for private review, first sign in with GitHub. Signing in does not send your story.",
     consent: tr ? "Başlık, hikâye, dil, varsa kapak ve GitHub kimliğin özel inceleme kuyruğuna gönderilir. Yayımlanmaz." : "Your title, story, language, cover (if any) and GitHub identity go to a private review queue. Nothing is published.",
-    confirm: tr ? "Onayla ve incelemeye gönder" : "Confirm and send for review",
+    confirm: tr ? "Gönder" : "Send",
     cancel: tr ? "Vazgeç" : "Cancel",
     waiting: tr ? "Girişi açılan pencerede tamamla." : "Complete sign-in in the popup.",
     blocked: tr ? "Giriş penceresi açılamadı." : "The sign-in popup could not open.",
@@ -38,6 +39,7 @@
   signIn.after(panel);
   fallback.hidden = true;
   signIn.hidden = true;
+  if (signUp) signUp.hidden = true;
   const help = $("storyGitHubHelp");
   if (help) help.hidden = true;
   let popup, nonce, ticket, snapshot, timer, pending = false, uncertain = false;
@@ -60,7 +62,7 @@
     start.hidden = false; start.disabled = confirm.disabled = cancel.disabled = false;
     set(message);
   }
-  reset();
+  reset(msg.first);
 
   function draft() {
     const title = $("storyTitle").value.trim(), body = $("storyBody").value,
@@ -80,7 +82,7 @@
     if (!popup) return reset(msg.blocked);
     start.hidden = true; cancel.hidden = false; set(msg.waiting); deadline();
   });
-  cancel.addEventListener("click",() => { if (!pending && !uncertain) reset(); });
+  cancel.addEventListener("click",() => { if (!pending && !uncertain) reset(msg.first); });
   window.addEventListener("message",event=>{
     if (!popup || event.source !== popup || event.origin !== api.origin || !nonce) return;
     const data = event.data;
