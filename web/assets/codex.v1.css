@@ -268,9 +268,13 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
   width:var(--seal-size); height:auto; max-height:none; margin-inline:auto;
 }
 .codex-entry .home-leather-cover .entrance-art svg > circle[fill="url(#pulse)"] { display:none; }
-/* Fine tooling is behind the recessed symbol, not a second border or X. */
+/* The ring through the T-pillars remains shallow; recess the inner and outer rings. */
 .codex-entry .home-leather-cover .entrance-art .plate-grid > circle {
   fill:none; stroke:#c19066; stroke-width:1.35; opacity:.60; filter:none;
+}
+.codex-entry .home-leather-cover .entrance-art .plate-grid > :is(circle:first-child,circle:last-child) {
+  stroke:#31160f; stroke-width:3.15; opacity:.98;
+  filter:drop-shadow(0 1px .35px #d6a274d9) drop-shadow(0 -1px .45px #190a07b3);
 }
 .codex-entry .home-leather-cover .entrance-art :is(.plate-triangle,.plate-wave) {
   fill:none; stroke:#2e110b; stroke-width:2.4;
@@ -307,7 +311,7 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 }
 .codex-entry .home-leather-cover .entrance-art .center-gem.gem-dark { --gem-core:#141417; --gem-light:#505053; --gem-shade:#070709; }
 .codex-entry .home-leather-cover .entrance-art .center-gem.gem-light { --gem-core:#d9aa5a; --gem-light:#ffe5a4; --gem-shade:#916530; }
-.codex-entry .home-leather-cover .entrance-art .center-gem.gem-human { --gem-core:#9a2444; --gem-light:#ed7492; --gem-shade:#541126; }
+.codex-entry .home-leather-cover .entrance-art .center-gem.gem-human { --gem-core:#159095; --gem-light:#84ded8; --gem-shade:#10444f; }
 .codex-entry .home-leather-cover .entrance-art .gem-setting { fill:#25110e; stroke:#bb895c; stroke-width:1.35; }
 .codex-entry .home-leather-cover .entrance-art .gem-core { fill:var(--gem-core); }
 .codex-entry .home-leather-cover .entrance-art .center-gem > .gem-light { fill:var(--gem-light); opacity:.85; }
