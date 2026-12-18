@@ -79,6 +79,7 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert.match(p,/PUBLIC STORY:.*after human review and deployment.*official host human-centered-computing\.github\.io/);
   assert.match(p,/expected story ID, matching localized title and language, exact deployed build and translation\/source revision/);
   assert.match(p,/give no invented public story URL/);
+  assert.match(p,/candidate reference, not a verified relationship or the authorship/);
   for(const path of ["dark-center","light-center","human-center"])assert(p.includes("/314ed53d58c00c650049e2cf843158f79bb0c297/home/"+path+"/README.md"));
   assert(p.includes("https://github.com/human-centered-computing/human-centered-universe"));
   assert.equal(el("copyStatus").textContent,"Kopyalandı. Yapay zekânıza yapıştırabilirsiniz.");
@@ -107,8 +108,16 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   assert(!standalone.includes("prior_story_context\""));
   assert.equal(failure.el("storyBody").value,original);
   const writerHtml=fs.readFileSync("web/write-story.html","utf8");
-  assert.equal((writerHtml.match(/<button\b/g)||[]).length,2);
-  assert.equal((writerHtml.match(/<button[^>]*class="primary"/g)||[]).length,1);
+  // The writer has no submit form. Local step controls must remain ordinary buttons.
+  assert(!/<form\b/i.test(writerHtml));
+  const buttons=[...writerHtml.matchAll(/<button\b[^>]*>/g)].map(m=>m[0]);
+  assert(buttons.length>=2 && buttons.every(tag=>tag.includes('type="button"')));
+  for(const id of ["storyStepOne","storyStepTwo","storyStepThree","guide","dictate","intakeExport"]){
+    assert.equal(buttons.filter(tag=>tag.includes('id="'+id+'"')).length,1);
+  }
+  assert.match(writerHtml,/id="storyReview"[\s\S]*?id="intakeExport"/);
+  assert.match(writerHtml,/img-src blob:;/);
+  assert(!writerHtml.includes("connect-src"));
   assert.match(fs.readFileSync("web/write-story.html","utf8"),/form-action 'none'/);
   assert.match(fs.readFileSync("web/assets/app.js","utf8"),/target="_top" href="\.\/write-story\.html\?lang=/);
   const createLeaf=fs.readFileSync("web/assets/app.js","utf8").split("function renderCreate(){")[1].split("const entranceCopy=")[0];
