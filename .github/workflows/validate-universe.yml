@@ -66,6 +66,8 @@ jobs:
 
       - name: Verify private story draft and AI handoff
         run: node scripts/test_story_draft.cjs
+      - name: Verify local story intake and review steps
+        run: node scripts/test_story_review_flow.cjs
 
       - name: Verify local-only story dictation
         run: node scripts/test_local_story_dictation.cjs
