@@ -41,7 +41,20 @@
   const heads=["storyIdeaHeading","storyEditHeading","storyReviewHeading"].map($);
   ["storyIdeaHelp","storyIdeaOptions","storyFeelingLabel","storyChangeLabel","storyIdeaCopy"].forEach((id,i)=>{$(id).textContent=s[i+3];});
   ["storyReviewHelp","storyGitHubPrivacy","storyGitHub","storySignIn"].forEach((id,i)=>{$(id).textContent=s[i+10];});
-  $("storySubmissionLabel").textContent=s[12];
+  const reviewLabels={
+    en:["GitHub review","Continue on GitHub","Help"],
+    tr:["GitHub ile inceleme","GitHub’da devam et","Yardım"],
+    de:["Prüfung auf GitHub","Auf GitHub fortfahren","Hilfe"],
+    ar:["المراجعة عبر GitHub","المتابعة على GitHub","مساعدة"],
+    ku:["Vekolîn li GitHub","Li GitHub bidomîne","Alîkarî"],
+    es:["Revisión en GitHub","Continuar en GitHub","Ayuda"],
+    ja:["GitHub でのレビュー","GitHub で続ける","ヘルプ"],
+    "zh-CN":["在 GitHub 上审核","在 GitHub 上继续","帮助"],
+    fr:["Révision sur GitHub","Continuer sur GitHub","Aide"],
+    ru:["Проверка на GitHub","Продолжить на GitHub","Помощь"]
+  }[uiLocale]||["GitHub review","Continue on GitHub","Help"];
+  ["storySubmissionLabel","storySignIn","storyGitHubHelpLabel"].forEach((id,i)=>{$(id).textContent=reviewLabels[i];});
+  if(uiLocale==="tr")$("storyGitHubPrivacy").textContent="İnceleme için paketi indir. Buradan otomatik gönderim yapılmaz.";
   nav.setAttribute("aria-label",s[19]);
   [0,1,2].forEach(i=>{tabs[i].textContent=(i+1)+". "+s[i];heads[i].textContent=s[i];});
   $("storyToEdit").textContent=s[1];
