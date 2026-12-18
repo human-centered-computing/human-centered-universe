@@ -130,3 +130,19 @@ for (const [lang, expected] of Object.entries(displayLabels)) {
 }
 assert.doesNotMatch(source, /Göbekli|Xerawreşk|Girê Miraza/i, "Changing language after starting must not reintroduce a site name");
 console.log("OK: localized center names replace site names in the animation.");
+
+const fullscreenHelpers = source.slice(source.indexOf("  function activeIntroFullscreen"),source.indexOf("  function closeIntro"));
+const nativeDoc = {fullscreenEnabled:true,fullscreenElement:null,exitFullscreen(){this.fullscreenElement=null;}};
+let requests=0;
+const root={classList:classList(),requestFullscreen(){requests++;nativeDoc.fullscreenElement=this;return Promise.resolve();}};
+const {enter,exit}=vm.runInNewContext(fullscreenHelpers+"\n({enter:requestIntroFullscreen,exit:exitIntroFullscreen})",{document:nativeDoc});
+enter(root);enter(root);
+assert.equal(requests,1);assert.equal(nativeDoc.fullscreenElement,root);
+exit(root);assert.equal(nativeDoc.fullscreenElement,null);
+nativeDoc.fullscreenElement={elsewhere:true};exit(root);assert.equal(nativeDoc.fullscreenElement.elsewhere,true);
+nativeDoc.fullscreenElement=null;nativeDoc.fullscreenEnabled=false;enter(root);assert.equal(requests,1);
+nativeDoc.fullscreenEnabled=true;enter({classList:classList(),requestFullscreen(){return Promise.reject(new Error("Denied"));}});
+await new Promise(resolve=>setImmediate(resolve));
+assert.equal(nativeDoc.fullscreenElement,null);
+assert.match(source,/film\.hidden=false;\s*requestIntroFullscreen\(intro\);/);
+console.log("First Vibration: fullscreen Start, denial fallback and owned exit verified.");
