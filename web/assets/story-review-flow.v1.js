@@ -59,6 +59,20 @@
   [0,1,2].forEach(i=>{tabs[i].textContent=(i+1)+". "+s[i];heads[i].textContent=s[i];});
   $("storyToEdit").textContent=s[1];
   $("storyToReview").textContent=s[2];
+  const phases={
+    en:["Start your story","Develop it with AI (optional)","Add the final version and preview","Paste the final story into the box above, then add the cover here."],
+    tr:["Hikâyene başla","Yapay zekâyla geliştir (isteğe bağlı)","Son hâlini ekle ve önizle","Son metni yukarıdaki hikâye kutusuna yapıştır, kapağı buraya ekle."],
+    de:["Beginne deine Geschichte","Mit KI weiterentwickeln (optional)","Endfassung hinzufügen und ansehen","Füge den fertigen Text oben ein und lade hier das Cover hoch."],
+    ar:["ابدأ قصتك","طوّرها بالذكاء الاصطناعي (اختياري)","أضف النسخة النهائية وعاينها","الصق النص النهائي في الحقل أعلاه وأضف الغلاف هنا."],
+    ku:["Dest bi çîroka xwe bike","Bi alîkariya AI pêş bixe (vebijarkî)","Guhertoya dawî lê zêde bike û bibîne","Nivîsa dawî li qutiya jor bizeliqîne û bergê li vir zêde bike."],
+    es:["Empieza tu historia","Desarróllala con IA (opcional)","Añade la versión final y previsualiza","Pega el texto final arriba y añade la portada aquí."],
+    ja:["物語を書き始める","AIで磨く（任意）","最終版を追加してプレビュー","完成した文章を上の欄に貼り付け、表紙をここに追加します。"],
+    "zh-CN":["开始写故事","用 AI 润色（可选）","添加终稿并预览","将最终文本粘贴到上方的文本框，并在这里添加封面。"],
+    fr:["Commence ton histoire","Développe-la avec l’IA (facultatif)","Ajoute la version finale et prévisualise-la","Colle le texte final dans le champ au-dessus et ajoute la couverture ici."],
+    ru:["Начни свою историю","Доработай с ИИ (необязательно)","Добавь финальную версию и просмотри","Вставь итоговый текст в поле выше, а обложку добавь здесь."]
+  }[uiLocale] || ["Start your story","Develop it with AI (optional)","Add the final version and preview","Paste the final story above and add the cover here."];
+  ["storyIdeaHeading","writerAIHeading","storyEditHeading"].forEach((id,i)=>{$(id).textContent=(i+1)+". "+phases[i];});
+  $("writerFinishHint").textContent=phases[3];
 
   const params=new URLSearchParams(location.search), fromStory=params.get("story");
   const safeId=typeof fromStory==="string" && /^[A-Z]{3}-\d{4}$/.test(fromStory) ? fromStory : null;
