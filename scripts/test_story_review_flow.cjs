@@ -35,11 +35,22 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  const base={document:doc,location:{search:"?lang="+lang+(story?"&story="+story:"")},hcuStoryReviewCatalog:catalog?{"BRG-0007":{title:"A known story",original_title:"Bilinen hikâye",source_language:"tr",authors:[{name:"Original author",github:"actual-author"}]}}:undefined,URLSearchParams,Option:class{},TextDecoder,TextEncoder,Blob,Event,
  setTimeout:()=>1,indexedDB:{open:storageOpen},window:{confirm:()=>state.confirm!==false},localStorage:{getItem:k=>local.get(k)??null,setItem(k,v){local.set(k,v);state.writes.push([k,v]);},removeItem:k=>local.delete(k)},
  navigator:{clipboard:{async writeText(t){state.clipboard.push(t);}}},URL:{createObjectURL(b){state.urls.push(b);return "blob:synthetic-"+state.urls.length;},revokeObjectURL(){}},
- async createImageBitmap(blob){state.decode.push(new Uint8Array(await blob.arrayBuffer()));return{width:state.width,height:12,close(){state.closed++;}}}};
+ Image:class{set src(value){this.width=this.naturalWidth=20;this.height=this.naturalHeight=12;state.fallback=(state.fallback||0)+1;queueMicrotask(()=>this.onload());}},
+ async createImageBitmap(blob){if(state.bitmapFails)throw Error("mobile bitmap");state.decode.push(new Uint8Array(await blob.arrayBuffer()));return{width:state.width,height:12,close(){state.closed++;}}}};
  const ctx=vm.createContext(base);snippets.forEach(s=>vm.runInContext(s,ctx));return {get,state,doc,ctx,local,images};
 };
 (async()=>{
  const {get,state,ctx,local,images}=newEnv(); await pause();
+ const safari=newEnv("tr",false,"BRG-0009");await pause();safari.state.bitmapFails=true;
+ const jpeg={type:"image/jpeg",size:5,arrayBuffer:async()=>Uint8Array.of(255,216,255,2,4).buffer};
+ safari.get("intakeCover").files=[jpeg];await safari.get("intakeCover").go("change");
+ assert.equal(safari.state.fallback,1);assert.equal(safari.get("intakeCoverReady").hidden,false);
+ let photoPastePrevented=false;
+ await safari.get("storyEdit").go("paste",{target:safari.get("intakeCoverPaste"),clipboardData:{types:["Files","text/plain"],items:[],files:[jpeg]},preventDefault(){photoPastePrevented=true;}});
+ await pause();assert.equal(photoPastePrevented,true);assert.equal(safari.state.fallback,2);
+ safari.get("storySeed").value="Yenilemede kalan fikir";await safari.get("storySeed").go("change");
+ const safariReload=newEnv("tr",false,"BRG-0009",true,{local:safari.local,images:safari.images});await pause();
+ assert.equal(safariReload.get("storySeed").value,"Yenilemede kalan fikir");assert.equal(safariReload.get("intakeCoverReady").hidden,false);
  assert.equal(get("storyEdit").hidden,false);assert.equal(get("storySteps").hidden,true);assert.equal(ctx.hcuStoryReviewOrigin.verified,true);assert.equal(ctx.hcuStoryReviewOrigin.authors[0].name,"Original author");
  const fresh=newEnv("tr",false,null); await pause();assert.equal(fresh.get("storyIdea").hidden,false);assert.equal(fresh.get("storyReview").hidden,false);assert.equal(fresh.get("storySteps").hidden,true);
  fresh.get("storyFeeling").value="Wonder";await fresh.get("storyIdeaCopy").go("click");assert.match(fresh.state.clipboard[0],/Wonder/);assert.doesNotMatch(fresh.state.clipboard[0],/Existing draft/);assert.equal(fresh.ctx.hcuStoryReviewOrigin,undefined);
