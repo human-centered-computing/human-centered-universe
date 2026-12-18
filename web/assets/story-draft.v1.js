@@ -39,7 +39,7 @@
   };
   const localRules={
     en:["This draft is only in this browser on this device, not in an account, on a server or on GitHub. Downloading saves a separate file. Clearing the draft does not affect your Downloads or clipboard. Nothing is sent automatically.","Write the story yourself. Only share the prepared text if you choose to, and remove personal data first. A human reviews the story before it is published."],
-    tr:["Taslak yalnızca bu tarayıcıda kalır. Otomatik gönderilmez.","Hikâyeni kendin yaz. Hazırlanan metni ancak sen istersen paylaş; önce kişisel bilgileri çıkar. Yayımdan önce hikâyeyi bir insan inceler."],
+    tr:["Taslak yalnızca bu tarayıcıda kalır. Otomatik gönderilmez.","Paylaşmadan önce kişisel bilgileri çıkar. Yayımdan önce katkıyı bir insan inceler."],
     de:["Der Entwurf bleibt nur in diesem Browser auf diesem Gerät, nicht in einem Konto, auf einem Server oder auf GitHub. Beim Herunterladen entsteht eine separate Datei. Löschen betrifft weder Downloads noch Zwischenablage. Nichts wird automatisch gesendet.","Schreibe selbst. Teile den vorbereiteten Text nur, wenn du möchtest, und entferne vorher personenbezogene Daten. Vor der Veröffentlichung prüft ein Mensch die Geschichte."],
     ar:["المسودة في متصفح هذا الجهاز فقط، وليست في حساب أو على خادم أو في GitHub. التنزيل يحفظ ملفًا منفصلًا. مسح المسودة لا يمس التنزيلات أو الحافظة. لا يُرسل شيء تلقائيًا.","اكتب القصة بنفسك. لا تشارك النص المُجهّز إلا باختيارك، واحذف البيانات الشخصية أولًا. يراجع إنسان القصة قبل نشرها."],
     ku:["Pêşnivîs tenê di geroka vê amûrê de ye, ne di hesabê te de, ne li serverê û ne li GitHub. Daxistin pelekî cuda tomar dike. Jêbirin bandorê li pelên daxistî an clipboardê nake. Tiştek bixweber nayê şandin.","Çîrokê bi xwe binivîse. Tenê heke bixwazî nivîsa amadekirî parve bike; berê daneyên kesane derxe. Berî weşandinê mirovek çîrokê vedikole."],
@@ -90,6 +90,18 @@
   const legacyKey="hcu.story-draft.v1";
   const key=legacyKey+":"+(contextStory||"standalone");
   const title=$("storyTitle"), body=$("storyBody"), lang=$("storyLanguage"), status=$("status"), preview=$("preview");
+  body.placeholder=({
+    en:"Write or paste your story here.",
+    tr:"Hikâyeni buraya yaz veya yapıştır.",
+    de:"Schreibe oder füge deine Geschichte hier ein.",
+    ar:"اكتب قصتك أو الصقها هنا.",
+    ku:"Çîroka xwe li vir binivîse an bizeliqîne.",
+    es:"Escribe o pega tu historia aquí.",
+    ja:"ここに物語を書くか、貼り付けてください。",
+    "zh-CN":"在这里撰写或粘贴你的故事。",
+    fr:"Écris ou colle ton histoire ici.",
+    ru:"Напиши или вставь свою историю сюда."
+  })[locale];
   let customSourceOption=null;
   function setSourceLanguage(value){
     if(!supportsSource(value))return false;
@@ -121,8 +133,22 @@
   $("back").href="./first-vibration-book.html?"+new URLSearchParams({lang:locale,leaf:"story",context:contextStory||"BRG-0002"});
   const handoff=handoffCopy[locale], action=actionCopy[locale];
   $("guide").textContent=action[0];
-  $("handoffWarning").textContent=handoff[0];$("rules").textContent=handoff[1];
-  $("privacy").textContent=localRules[locale][0];$("inlineRules").textContent=localRules[locale][1];
+  $("handoffWarning").textContent=handoff[0];
+  $("rules").textContent=({en:"Information",tr:"Bilgilendirme",de:"Informationen",ar:"معلومات",ku:"Agahdarî",es:"Información",ja:"ご案内","zh-CN":"说明",fr:"Informations",ru:"Информация"})[locale]||"Information";
+  $("privacy").textContent=localRules[locale][0];
+  const contributionRule={
+    en:"Your original contribution is yours. You are responsible for the text and images you share and for having permission to share them.",
+    tr:"Özgün katkın sana aittir. Paylaştığın metin ve görsellerden ve bunları paylaşma izninden sen sorumlusun.",
+    de:"Dein eigener Beitrag gehört dir. Du bist für die geteilten Texte und Bilder verantwortlich und musst sie teilen dürfen.",
+    ar:"مساهمتك الأصلية لك. أنت مسؤول عن النصوص والصور التي تشاركها وعن امتلاك الإذن بمشاركتها.",
+    ku:"Beşdariya te ya resen ya te ye. Tu ji nivîs û wêneyên ku parve dikî û ji destûra parvekirina wan berpirsiyar î.",
+    es:"Tu aportación original es tuya. Eres responsable de los textos e imágenes que compartas y de contar con permiso para hacerlo.",
+    ja:"あなた自身の創作部分はあなたのものです。共有する文章や画像の内容と、共有に必要な許可については、あなたが責任を負います。",
+    "zh-CN":"你的原创贡献归你所有。你对分享的文字和图片负责，并须确认你有权分享。",
+    fr:"Ta contribution originale t’appartient. Tu es responsable des textes et images que tu partages et tu dois avoir l’autorisation de les partager.",
+    ru:"Твой оригинальный вклад принадлежит тебе. Ты отвечаешь за тексты и изображения, которыми делишься, и за наличие разрешения на их публикацию."
+  };
+  $("inlineRules").textContent=contributionRule[locale]+" "+localRules[locale][1];
   const guideUrls=paths.map(path=>guideBase+path+"/README.md");
   const firstQuestion={
     en:"Would you like to keep your story exactly as written, or would you like us to deepen, extend or rewrite it together?",
