@@ -286,9 +286,6 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .entrance-art .plate-dark { fill:#311208; }
 .codex-entry .home-leather-cover .entrance-art .plate-light { fill:#93603d; }
 .codex-entry .home-leather-cover .entrance-art .plate-human { fill:#6d3b25; }
-.codex-entry .home-leather-cover .entrance-art .plate-scratch {
-  fill:none; stroke:#d6a57b; stroke-width:.95; stroke-linecap:round; opacity:.38;
-}
 .codex-entry .home-leather-cover .home-seal-header .entrance-art figcaption {
   position:absolute; inset:0; padding:0; pointer-events:none;
   display:grid; grid-template-columns:minmax(0,1fr) var(--seal-size) minmax(0,1fr);
