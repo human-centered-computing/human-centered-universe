@@ -31,8 +31,8 @@ function editor(config = pilot, origin = writer) {
   }
   const e=editor();
   const [start,consent,confirm,cancel,status]=e.output.children;
-  assert(e.inputs.intakeExport.hidden); assert(e.inputs.storySignIn.hidden); assert(!e.inputs.storySignUp.hidden);
-  assert(confirm.hidden); await confirm.events.click(); assert.equal(e.calls.length,0);
+  assert(e.inputs.intakeExport.hidden); assert(e.inputs.storySignIn.hidden); assert(e.inputs.storySignUp.hidden);
+  assert(confirm.hidden); assert.equal(start.textContent,"Gönder"); assert.match(status.textContent,/Özel incelemeye/); await confirm.events.click(); assert.equal(e.calls.length,0);
   start.events.click();
   assert.equal(e.count(),1); const url=new URL(e.calls[0]); assert.equal(url.pathname,"/auth/start");
   assert.deepEqual([...url.searchParams.keys()],["nonce"]);
@@ -41,7 +41,7 @@ function editor(config = pilot, origin = writer) {
     {origin:pilot,source:e.popup,data:{...data,nonce:"other"}}]) e.events.message(event);
   assert(confirm.hidden); assert.equal(e.calls.length,1);
   e.events.message({origin:pilot,source:e.popup,data});
-  assert(!confirm.hidden); assert.match(consent.textContent,/@pilot-user/); assert.equal(e.calls.length,1);
+  assert(!confirm.hidden); assert(start.hidden); assert.equal(confirm.textContent,"Gönder"); assert.match(consent.textContent,/@pilot-user.*özel inceleme/); assert.equal(e.calls.length,1);
   await confirm.events.click();
   const first=e.calls[1];
   assert.equal(first.url,pilot+"/submissions");
@@ -49,8 +49,8 @@ function editor(config = pilot, origin = writer) {
   assert.equal(first.init.headers.Authorization,"Bearer "+data.ticket);
   assert.deepEqual(JSON.parse(first.init.body),{title:"Testing",body:e.inputs.storyBody.value,language:"tr",
     cover:{pngBase64:Buffer.from("fake-test-bytes").toString("base64"),alt:"test cover"},consent:true});
-  assert(cancel.hidden); e.inputs.storyBody.value="Never substitute altered contents on retry";
-  await confirm.events.click(); assert.equal(e.calls[2].init.body,first.init.body);
+  assert(cancel.hidden); assert.equal(e.count(),1); e.inputs.storyBody.value="Never substitute altered contents on retry";
+  await confirm.events.click(); assert.equal(e.calls[2].init.body,first.init.body); assert.equal(e.count(),1);
   assert.match(status.textContent,/01234567-1234-1234-1234-0123456789ab/); assert(confirm.hidden); assert(start.hidden);
   console.log("PASS: disabled fallback, strict popup binding, explicit consent, sanitized-cover contract, immutable retry and receipt.");
 })().catch(error=>{console.error(error);process.exitCode=1;});
