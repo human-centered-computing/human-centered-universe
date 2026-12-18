@@ -555,6 +555,7 @@ function renderHome(){
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-summary">${description.split("\n\n").map(paragraph=>`<p class="entrance-description">${escapeHtml(paragraph)}</p>`).join("")}</div>
+    <div class="entrance-actions home-narration-control" data-home-narration></div>
     <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
     <a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(experience)} <span aria-hidden="true">→</span></a>
     ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
@@ -575,6 +576,11 @@ function renderHome(){
       <h2 id="entrance-centers-title">${escapeHtml(centerHeading)}</h2>
       <ul>${centers.map((center,i)=>`<li class="seal-${center.toLowerCase()}"><span>${["Ⅰ","Ⅱ","Ⅲ"][i]}</span><h3>${escapeHtml(centerLabel(center))}</h3><p>${escapeHtml(questions[i])}</p></li>`).join("")}</ul>
     </section></div>`;
+  if(!bookView)window.HCUHomeNarration?.mount({
+    root:app.querySelector("[data-home-narration]"),
+    locale:state.locale,
+    text:Object.hasOwn(entranceCopy,state.locale)?title+"\n\n"+description:""
+  });
   app.querySelector(".entry-button")?.addEventListener("click",event=>{
     if(event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||!window.HCUOpenOrigin)return;
     event.preventDefault();
@@ -649,7 +655,7 @@ function renderSettings(){
     replaceReaderLocation(readerIntroUrl(state.data.origin_node||"BRG-0002",state.locale));
   });
 }
-function render(){ if(!state.data)return; window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; document.documentElement.classList.toggle("codex-entry",state.mode==="home"&&!bookView); if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
+function render(){ if(!state.data)return; window.HCUHomeNarration?.destroy(); window.HCUFirstVibration3D?.destroy(); window.HCUThirteenthNotch3D?.destroy(); updateStaticUi(); document.body.dataset.universeMode=state.mode; document.documentElement.classList.toggle("codex-entry",state.mode==="home"&&!bookView); if(state.mode==="home")renderHome(); else if(state.mode==="explore")renderExplore(); else if(state.mode==="create")renderCreate(); else if(state.mode==="settings")renderSettings(); else renderRead(); setUrl(); }
 
 function displayLanguageName(code){
   try { return new Intl.DisplayNames(["en"],{type:"language"}).of(code) || code; } catch { return code; }
