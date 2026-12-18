@@ -554,19 +554,7 @@ function renderHome(){
   const centers=["DARK","LIGHT","HUMAN"];
   app.innerHTML=`<section class="universe-entrance home-leather-cover" aria-labelledby="entrance-title">
     <header class="home-seal-header">
-    <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
-      <defs><radialGradient id="pulse"><stop stop-color="#dca55f" stop-opacity=".38"/><stop offset="1" stop-color="#dca55f" stop-opacity="0"/></radialGradient></defs>
-      <circle cx="250" cy="245" r="238" fill="url(#pulse)"/>
-      <g class="plate-grid"><circle cx="250" cy="245" r="202"/><circle cx="250" cy="245" r="161"/><circle cx="250" cy="245" r="105"/></g>
-      <g class="plate-pillars">${Array.from({length:12},(_,i)=>`<path transform="rotate(${30*i} 250 245)" d="M234 66h32v11h-11v29h-10V77h-11z"/>`).join("")}</g>
-      <path class="plate-triangle" d="M160 195h180l-90 146z"/>${[["dark",160,195],["light",340,195],["human",250,341]].map(([kind,x,y]) => `<g class="center-gem gem-${kind}" transform="translate(${x} ${y})">
-        <circle class="gem-setting" r="16"/>
-        <path class="gem-core" d="M0 -12 9 -8 13 0 9 8 0 12 -9 8 -13 0 -9 -8Z"/>
-        <path class="gem-light" d="M0 -12 9 -8 5 -3 -5 -3 -9 -8Z M-13 0 -5 -3 -2 5 -9 8Z"/>
-        <path class="gem-shade" d="M13 0 5 -3 -2 5 0 12 9 8Z"/>
-      </g>`).join("")}
-      <path class="plate-wave" d="M207 245h17l6-10 9 20 9-33 10 42 8-26 7 7h20"/>
-    </svg><figcaption>${["DARK","HUMAN","LIGHT"].map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
+    <figure class="entrance-art"><img class="home-seal-artwork" src="./assets/home-engraved-seal.v1.webp" width="1152" height="768" alt="" fetchpriority="high"><figcaption>${["DARK","HUMAN","LIGHT"].map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
     </header>
     <div class="entrance-text"><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
