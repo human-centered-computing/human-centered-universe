@@ -213,7 +213,7 @@
   // name, language, sound, start, title, caption, light, dark, human, branch, mute, unmute, center group
   const ORIGIN_LANGS={
     en:["English","Language","Sound","Start","First Vibration","Darkness from within the light. From between them, the human.","Light Center","Dark Center","Human Center","Begin the story here","Mute sound","Enable sound","Three Centers"],
-    tr:["Türkçe","Dil","Ses","Başla","İlk Titreşim","Aydınlığın içinden karanlık, ikisinin arasından insan.","Aydınlık Merkez","Karanlık Merkez","İnsan Merkezi","Hikâyeye buradan başla","Sesi kapat","Sesi aç","Üç Merkez"],
+    tr:["Türkçe","Dil","Ses","Başla","İlk Titreşim","Karanlık aydınlığın içinde belirdi; insanda ise ikisinin de izi kaldı.","Aydınlık Merkez","Karanlık Merkez","İnsan Merkezi","Hikâyeye buradan başla","Sesi kapat","Sesi aç","Üç Merkez"],
     de:["Deutsch","Sprache","Ton","Starten","Erste Schwingung","Aus dem Licht entsteht Dunkelheit. Dazwischen der Mensch.","Lichtzentrum","Dunkelzentrum","Menschliches Zentrum","Hier beginnt die Geschichte","Ton aus","Ton an","Drei Zentren"],
     es:["Español","Idioma","Sonido","Empezar","Primera vibración","De la luz nace la oscuridad. Entre ambas, el ser humano.","Centro de la Luz","Centro de la Oscuridad","Centro Humano","Empieza aquí la historia","Silenciar","Activar sonido","Tres centros"],
     fr:["Français","Langue","Son","Commencer","Première vibration","La nuit naît de la lumière. Entre les deux, l’humain.","Centre de la Lumière","Centre de l’Obscurité","Centre Humain","Commencer l’histoire ici","Couper le son","Activer le son","Trois centres"],
@@ -302,7 +302,7 @@
         </div>
         <div class="origin-film-caption">
           <h2 id="origin-film-title">${introLang==="tr"?"İlk Titreşim":"First Vibration"}</h2>
-          <p>${introLang==="tr"?"Aydınlığın içinden karanlık, ikisinin arasından insan.":"Darkness from within the light. From between them, the human."}</p>
+          <p>${introLang==="tr"?"Karanlık aydınlığın içinde belirdi; insanda ise ikisinin de izi kaldı.":"Darkness from within the light. From between them, the human."}</p>
         </div>
         <div class="origin-pick" aria-label="${introLang==="tr"?"Hikâyeye nereden gireceksin?":"Where will you enter the story?"}">
           ${["LIGHT","DARK","HUMAN"].map((center,index)=>`<button type="button" class="origin-center origin-center-${center.toLowerCase()}" data-origin-center="${center}"><strong>${initialWords[6+index]}</strong><small>${introLang==="tr"?"Hikâyeye buradan başla":"Begin the story here"}</small></button>`).join("")}
