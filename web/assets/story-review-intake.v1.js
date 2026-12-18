@@ -1,0 +1,144 @@
+(() => {
+  "use strict";
+  const $ = id => document.getElementById(id);
+  const panel = $("reviewIntake");
+  if (!panel || !(globalThis.TextDecoder && globalThis.TextEncoder && URL.createObjectURL)) return;
+  const copy = {
+    en: ["Prepare files for GitHub review","Only you choose what to submit to GitHub. This step neither sends nor publishes anything. Check text and image for private information and make sure you can share them.","Choose story text (.txt or .md)","UTF-8, up to 100,000 characters; choosing a file does not change your draft.","Replace story text with this file","Cancel import","Choose a cover (optional)","PNG, JPEG or WebP, up to 5 MB; the packaged copy is recreated as PNG without the original file metadata. The cover and description are kept only while this page is open.","Describe the cover for readers who cannot see it","Remove cover","Download review files (.zip)","Review the excerpt, then choose whether to replace the current story text. The title and language will stay as they are.","Story text imported. Check your title and story.","Could not read this text file. Choose non-empty UTF-8 .txt or .md within the limit.","Cover ready. Add a short description.","Could not use this cover. Choose a valid PNG, JPEG or WebP no larger than 5 MB or 4096 × 4096 pixels.","Enter a title and the story before downloading.","Describe the cover or remove it before downloading.","Download requested. Review the ZIP before submitting anything to GitHub.","Could not prepare the download. Nothing was sent.","Wait for the selected cover to finish loading."],
+    tr: ["GitHub incelemesi için dosyaları hazırla","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB. Paketteki kopya, özgün dosyanın üst verileri olmadan yeniden PNG olarak oluşturulur. Kapak ve açıklama yalnızca bu sayfa açıkken tutulur.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak kullanılamadı. 5 MB’ı veya 4096 × 4096 pikseli aşmayan geçerli bir PNG, JPEG ya da WebP seç.","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
+  };
+  const locale = document.documentElement.lang === "tr" ? "tr" : "en";
+  panel.lang = locale;
+  panel.dir = "ltr";
+  const strings = copy[locale];
+  const labelIds = ["intakeHeading","intakeInfo","intakeTextLabel","intakeTextHelp","intakeUse","intakeCancel","intakeCoverLabel","intakeCoverHelp","intakeAltLabel","intakeRemove","intakeExport"];
+  labelIds.forEach((id,index) => { $(id).textContent = strings[index]; });
+  const say = index => { $("intakeStatus").textContent = strings[index] || ""; };
+  const textInput = $("intakeText"), coverInput = $("intakeCover"), draft = $("storyBody"), alt = $("intakeAlt"), image = $("intakePicture");
+  let pending = null, pendingRevision = 0, coverRevision = 0, cover = null, previewUrl = null, coverBusy = false;
+  const textLimit = 100000, coverLimit = 5000000, pixelLimit = 4096;
+  const removePending = () => {
+    pending = null; textInput.value = ""; $("intakeSample").textContent = ""; $("intakePending").hidden = true;
+  };
+  function removeCover() {
+    cover = null;
+    if (previewUrl) URL.revokeObjectURL(previewUrl);
+    previewUrl = null; image.removeAttribute("src"); image.alt = ""; alt.value = ""; $("intakeCoverReady").hidden = true;
+  }
+  function normalizeText(buffer) {
+    const s = new TextDecoder("utf-8",{fatal:true,ignoreBOM:true}).decode(buffer).replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n");
+    if (!s.trim() || s.length > textLimit || /[\x00-\x08\x0B\x0C\x0E-\x1F]/.test(s)) throw new Error("text");
+    return s;
+  }
+  textInput.addEventListener("change", async () => {
+    const file = textInput.files[0], revision = ++pendingRevision;
+    removePending();
+    if (!file) return;
+    try {
+      if (!/\.(txt|md)$/i.test(file.name) || file.size > textLimit * 4 + 3) throw new Error("size or format");
+      const next = normalizeText(await file.arrayBuffer());
+      if (revision !== pendingRevision) return;
+      pending = next;
+      $("intakeSample").textContent = next.slice(0,1000) + (next.length > 1000 ? "\n…" : "");
+      $("intakePending").hidden = false;
+      say(11);
+    } catch { if (revision === pendingRevision) say(13); }
+  });
+  $("intakeCancel").addEventListener("click", () => { ++pendingRevision; removePending(); say(); textInput.focus(); });
+  $("intakeUse").addEventListener("click", () => {
+    if (pending === null) return;
+    draft.value = pending;
+    ++pendingRevision; removePending();
+    draft.dispatchEvent(new Event("input",{bubbles:true}));
+    say(12); draft.focus();
+  });
+  function rasterType(b) {
+    const match=(i,...a)=>a.every((v,j)=>b[i+j]===v);
+    if (match(0,137,80,78,71,13,10,26,10)) return "image/png";
+    if (match(0,255,216,255)) return "image/jpeg";
+    if (match(0,82,73,70,70) && match(8,87,69,66,80)) return "image/webp";
+    throw new Error("not a raster");
+  }
+  async function sanitizeCover(file) {
+    if (!file.size || file.size > coverLimit) throw new Error("input size");
+    const bytes = await file.arrayBuffer(), type = rasterType(new Uint8Array(bytes));
+    if (!["image/png","image/jpeg","image/webp"].includes(type)) throw new Error("format");
+    if (typeof createImageBitmap !== "function") throw new Error("decoder");
+    const bitmap = await createImageBitmap(new Blob([bytes],{type}));
+    try {
+      if (!bitmap.width || !bitmap.height || bitmap.width > pixelLimit || bitmap.height > pixelLimit) throw new Error("dimensions");
+      const canvas = document.createElement("canvas");
+      canvas.width = bitmap.width; canvas.height = bitmap.height;
+      const ctx=canvas.getContext("2d");
+      if (!ctx) throw new Error("canvas");
+      ctx.drawImage(bitmap,0,0);
+      const png = await new Promise(resolve=>canvas.toBlob(resolve,"image/png"));
+      if (!png || png.type !== "image/png" || png.size > 20000000) throw new Error("encoded size");
+      return png;
+    } finally { bitmap.close(); }
+  }
+  coverInput.addEventListener("change", async () => {
+    const file = coverInput.files[0], revision = ++coverRevision;
+    coverBusy = Boolean(file);
+    coverInput.value = "";
+    if (!file) return;
+    try {
+      const next = await sanitizeCover(file);
+      if (revision !== coverRevision) return;
+      removeCover();
+      cover = next; previewUrl = URL.createObjectURL(cover); image.src = previewUrl;
+      $("intakeCoverReady").hidden = false; say(14);
+    } catch { if (revision === coverRevision) say(15); }
+    finally { if (revision === coverRevision) coverBusy = false; }
+  });
+  alt.addEventListener("input", () => { image.alt = alt.value; });
+  $("intakeRemove").addEventListener("click", () => {
+    ++coverRevision; coverBusy = false; coverInput.value = ""; removeCover(); say(); coverInput.focus();
+  });
+  const encoder = new TextEncoder();
+  const crcTable = Uint32Array.from({length:256},(_,n)=>{
+    for(let i=0;i<8;i++) n=(n>>>1)^((n&1)?0xedb88320:0);
+    return n>>>0;
+  });
+  const crc32 = b => {
+    let n=0xffffffff;
+    for (const v of b) n=(n>>>8)^crcTable[(n^v)&255];
+    return (n^0xffffffff)>>>0;
+  };
+  // ZIP STORE (no compression): only fixed ASCII member names and bounded lengths.
+  function makeZip(files) {
+    const local=[], central=[]; let offset=0, directorySize=0;
+    for(const [name,bytes] of files) {
+      const key=encoder.encode(name), sum=crc32(bytes), size=bytes.length;
+      const a=new Uint8Array(30+key.length), b=new Uint8Array(46+key.length);
+      const av=new DataView(a.buffer), bv=new DataView(b.buffer);
+      av.setUint32(0,0x04034b50,true); av.setUint16(4,20,true); av.setUint16(12,33,true);
+      av.setUint32(14,sum,true); av.setUint32(18,size,true); av.setUint32(22,size,true);
+      av.setUint16(26,key.length,true); a.set(key,30);
+      bv.setUint32(0,0x02014b50,true); bv.setUint16(4,20,true); bv.setUint16(6,20,true); bv.setUint16(14,33,true);
+      bv.setUint32(16,sum,true); bv.setUint32(20,size,true); bv.setUint32(24,size,true);
+      bv.setUint16(28,key.length,true); bv.setUint32(42,offset,true); b.set(key,46);
+      local.push(a,bytes); central.push(b); offset+=a.length+size; directorySize+=b.length;
+    }
+    const end=new Uint8Array(22), view=new DataView(end.buffer);
+    view.setUint32(0,0x06054b50,true); view.setUint16(8,files.length,true); view.setUint16(10,files.length,true);
+    view.setUint32(12,directorySize,true); view.setUint32(16,offset,true);
+    return new Blob([...local,...central,end],{type:"application/zip"});
+  }
+  $("intakeExport").addEventListener("click", async () => {
+    const title=$("storyTitle").value, text=draft.value, language=$("storyLanguage").value, description=alt.value.trim();
+    if (!title.trim() || !text.trim()) return say(16);
+    if (coverBusy) return say(20);
+    const selected=cover;
+    if (selected && !description) return say(17);
+    try {
+      const data={format:"hcu-local-review-v1",status:"not_submitted",title,source_language:language,story:"story.txt",cover:selected?{file:"cover.png",alt:description}:null};
+      const files=[["story.txt",encoder.encode(text)],["review.json",encoder.encode(JSON.stringify(data,null,2)+"\n")]];
+      if (selected) files.push(["cover.png",new Uint8Array(await selected.arrayBuffer())]);
+      const url=URL.createObjectURL(makeZip(files)), link=document.createElement("a");
+      link.href=url; link.download="hcu-story-review.zip"; document.body.append(link); link.click(); link.remove();
+      setTimeout(()=>URL.revokeObjectURL(url),60000); say(18);
+    } catch { say(19); }
+  });
+  panel.hidden = false;
+})();
