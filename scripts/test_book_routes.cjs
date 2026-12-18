@@ -210,3 +210,14 @@ console.log('Novel typography keeps words and separate dialogue, merging short p
 assert(book.includes("classList.add('title-leaf','frontispiece')"));
 assert(css.includes('.frontispiece::before'));
 assert(book.includes('frontispiece-place'));
+
+const homeNarrationEntry=fs.readFileSync(root+'index.html','utf8');
+assert(homeNarrationEntry.indexOf('home-narration-manifest.v1.js')>=0);
+assert(homeNarrationEntry.indexOf('home-narration-manifest.v1.js')<homeNarrationEntry.indexOf('home-narration.v1.js'));
+assert(homeNarrationEntry.indexOf('home-narration.v1.js')<homeNarrationEntry.indexOf('./assets/app.js'));
+const mountedHome=app.slice(app.indexOf('function renderHome'),app.indexOf('function replaceReaderLocation'));
+assert(mountedHome.includes('data-home-narration'));
+assert(mountedHome.includes('if(!bookView)window.HCUHomeNarration?.mount'));
+assert(mountedHome.includes('text:Object.hasOwn(entranceCopy,state.locale)?title+"\\n\\n"+description:""'));
+assert.match(app,/function render\(\)\{ if\(!state\.data\)return; window\.HCUHomeNarration\?\.destroy\(\)/);
+require('node:child_process').execFileSync(process.execPath,[require('node:path').join(__dirname,'test_home_narration.cjs')],{stdio:'inherit'});
