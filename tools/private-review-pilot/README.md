@@ -78,3 +78,18 @@ explicit reviewer RBAC, stricter quotas and operational monitoring. No automatic
 publication path may be added to the receipt endpoint.
 
 Primary reference: [GitHub OAuth authorization flow](https://docs.github.com/en/apps/oauth-apps/building-oauth-apps/authorizing-oauth-apps).
+
+## Optional GitHub private review intake
+
+The default remains the owner-only local queue. To enable the GitHub-backed pilot, an owner must choose a **dedicated private, non-fork intake repository**, never the public book repo or another repository with publishing, Actions, webhooks, or synchronization. Provision a named review branch with an initial commit and a separate GitHub App installed on only that repository. Give the app repository Contents: write and Metadata: read, no organization or other repository permissions. GitHub App contents permission is not filesystem-path scoped; the dedicated repository isolates that permission. Keep ordinary submitter OAuth and server-to-server App credentials separate. Reviewers must be explicitly authorized; repository collaborators can read queued content.
+
+- Set `HCU_QUEUE_BACKEND=github-private`.
+- Set `HCU_INTAKE_APP_ID`, `HCU_INTAKE_INSTALLATION_ID`, `HCU_INTAKE_REPOSITORY_ID` (immutable numeric values), exact case `HCU_INTAKE_OWNER` and `HCU_INTAKE_REPOSITORY`, and the pre-existing `HCU_INTAKE_BRANCH`.
+- Inject the GitHub App PEM in `HCU_INTAKE_APP_PEM` via the server secret manager. Never copy it into frontend, repository, or logs.
+- Disable Actions, Pages, external integrations and public visibility changes; enforce private-only repository visibility as an organization policy. GitHub metadata checks and a Contents write are separate requests, not an atomic privacy lock. Don't enable this mode in an organization that cannot enforce privacy. Set documented consent/data retention and a repository-history/backup deletion protocol; deleting a file from the latest branch does **not** purge Git history. An owner must review these rules before storing real manuscripts.
+
+The adapter mints a short-lived, least-privilege App token for the single numeric repository and verifies that GitHub returned exactly that private repository. It checks pinned repository identity, private visibility and no Pages shortly before creating `intake/<receipt>.json`. A create uses no existing-file SHA, never edits an existing receipt, and never publishes, opens PRs, or merges. For a lost response or conflict it checks exact bytes on the configured branch; same-ticket retries retain the first record and timestamp within the pilot process. If the process restarts, the in-memory OAuth ticket/receipt binding expires; don't authenticate and re-submit a pending story until a reviewer checks the queue. No arbitrary repo, branch, or path is taken from the writer. Failed GitHub-mode submissions do not silently fall back to disk. The private destination and GitHub storage should be disclosed before submission in any release enabling this mode.
+
+`node --test tools/private-review-pilot/*.test.mjs` runs mocked tests. No real OAuth, installation token, repo or queue was used in these tests.
+
+GitHub references: [App JWT](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-a-json-web-token-jwt-for-a-github-app), [scoped installation token](https://docs.github.com/en/apps/creating-github-apps/authenticating-with-a-github-app/generating-an-installation-access-token-for-a-github-app), [repository contents](https://docs.github.com/en/rest/repos/contents).
