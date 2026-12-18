@@ -386,5 +386,123 @@
       "pt": "A História que o Solo Nunca Escreveu"
     }
   },
-  "translation_working_source_language": "tr"
+  "translation_working_source_language": "tr",
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0011",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "c77040adbd85717b34c21e8a8886f0f0ead634e4",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "9f70e3f8fdd59882247bf2d79c8e5fbe99aa2f31",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "6c500737b7faee56da4afb580ee8191652357e00",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "04dcba695819f4ac455b64fd9b1831214641e8cb",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "a20c203dc8ed7ee478d8b420f3a05497e7b8d5f6",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "edaa50c7259bc6099d3d9f0fea811a0ec9ebf07a",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "cb6ab092538a17f1d96a986c1ce1c35fff461dc7",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "774669f8646d54ff0252e06244e4cfc7e17b95aa",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "5d6b03ae2d2eb4806f63ff1c281a701919085265",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "ea4c76c01240970bc08e832e4e4deb74365eb833",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "f2d501f7c99cefb28b5790273bf7630d843441b8",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "18a973c98ba5b7dc4fb18ee592155fb799a6fa3d",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
+  }
 }

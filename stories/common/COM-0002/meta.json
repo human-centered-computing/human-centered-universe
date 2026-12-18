@@ -245,5 +245,123 @@
       "title": "Maran: Um aviso vindo da própria voz",
       "summary": "Maran enfrenta fé, dúvida, memória e um arquivo pessoal impossível. Um sistema que usa seu nome o identifica como um nó adequado para conexão, enquanto uma gravação aparentemente vinda do futuro, com a própria voz de Maran, o adverte a não construir o centro."
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "COM-0002",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "b035ef5128b3b9fd40fedee4cc1cbe6a1dc28829",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "d84eb3e23febbfc7e2479a2b981e32d94ec8ce75",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "e9aca9b00e0c150401f108601992fe66e0fd3cbd",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "eec8978fe5eeac168cf4805835cccfeb385e156b",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "866f228793a981ba1eb67b7cb4627091d9fb0ae8",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "d7c4783d12464187fadbf32d70d7d1cea7bea526",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "b30e6ddc95ef56fa96b743904aededc9111c7d2f",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "dfc17cc8a533418595a23029409fbd27af1c5e48",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "1c433354f1b26d5be38f4df1ddae071a697cef35",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "42986e46b22eec31aef0bfad00208b7d3c5ff956",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "b83cc1f266eea5a4e2f0532a37a02f23d4711db9",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "cc19ad4f81ceab78e6d7d62bb4de13c13869dafa",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

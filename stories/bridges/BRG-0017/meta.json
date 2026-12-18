@@ -217,5 +217,123 @@
     "source": "Harran Üniversitesi Bilişim ve İnsan Merkezli Dönüşüm Koordinatörlüğü Yönergesi V17 — çalışma taslağı",
     "type": "fictionalized institutional trajectory",
     "note": "The uploaded V17 document defines a scientific, technical and administrative Ministry Model proposal only; the actual ministry-establishment phase described in this story is a fictional future event inside Human-Centered Universe."
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0017",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "e99bdd036249aa72b74cbd3b73fd686566b85881",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "8aa5be225b470e5d094b5e50eabb5fffc5a5b95f",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "32610419aaa76b1d77d06eccc678763890eaad28",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "2d06eb47a5ffb16b08bf85636e1354d073c58ed5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "cb931b938d4c4f61b51aca1af5e0446b25530d25",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "17cb72e7415d8da18226c0908ae33ba27809493e",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "b40d130da3a4fd6437e4e6efb0a28d2a669eceab",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "d892f33679d0f7ac7b88c0f90994f8dfe334d4e5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "fa038a0c3529cfa64a6941e722c98f9021729374",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "f71d3e79d55dea8da29da0f07e11d70636746a00",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "9e275a1a6d32a052d9f08ad113ec3f7fe9156d0a",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "be1fe630885a6418df16fb9edd88b4ed93048e31",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

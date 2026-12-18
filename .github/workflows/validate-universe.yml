@@ -15,11 +15,23 @@ jobs:
         uses: actions/checkout@v7
         with:
           filter: blob:none
+          fetch-depth: 2
+          persist-credentials: false
 
       - name: Setup Python
         uses: actions/setup-python@v7
         with:
           python-version: "3.x"
+
+      - name: Validate story creator and edition records
+        env:
+          CREDIT_COMPARE_BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          if [ -n "$CREDIT_COMPARE_BASE" ]; then
+            python scripts/validate_story_contributions.py --base "$CREDIT_COMPARE_BASE"
+          else
+            python scripts/validate_story_contributions.py
+          fi
 
       - name: Validate stories and translations
         run: python scripts/validate_universe.py

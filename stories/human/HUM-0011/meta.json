@@ -226,5 +226,45 @@
     "emergent_question": "Does a collective entity composed of human brains remain human, and who can legitimately oversee it?"
   },
   "core": "WORK",
-  "translation_policy": "source_only_until_reviewed"
+  "translation_policy": "source_only_until_reviewed",
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0011",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-concept",
+            "narrative-direction"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "story_metadata",
+        "path": "stories/human/HUM-0011/meta.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "93f1a3de87ad01b93b4510ca223f20b31f10aba6",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "e247074257508874cb1647f3fbb475f7ca5b71a0",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr"
+      }
+    }
+  }
 }

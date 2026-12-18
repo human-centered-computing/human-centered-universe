@@ -130,5 +130,123 @@
       "summary": "Um sinal de arquivo impossível conecta a memória familiar de Maran, Göbekli Tepe, múltiplos idiomas e a pergunta em aberto sobre que corpo pode carregar um espírito compartilhado, levando-o de Berlim de volta a Riha."
     }
   },
-  "deprecation_note": "Retained as an experimental historical node; excluded from the current 21-node live observation graph."
+  "deprecation_note": "Retained as an experimental historical node; excluded from the current 21-node live observation graph.",
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0003",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "e8662ecaa8e0c96e7788a14c827d12adf0905c60",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "edd2787f62706dbe504bdf8a9737a9d59e90e359",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "9352d35747f702a38c074bbc65fe575346fc56be",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "428aa324020a41078abdb8dea0247ac26083f910",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "880b985776975859583f197f5a7b0db5ee438269",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "539bab212a41d07a110e44506be2bbd2a6ba6ef1",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "480dab4b920fcd3838649615d15630924affe723",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "0e088c0ea0742d7e414e2895c822469bc9ef1472",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "fb36b422a5efe88930869ba6c3997a4efd9996b5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "486738c476e4cf8db947e68939fd1188b95c141d",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "28c79fdfbac36918fc30bccff79932dd04836e5c",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "54b6ae4f737e0e2d954495e29faccf5893f91bcc",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
+  }
 }

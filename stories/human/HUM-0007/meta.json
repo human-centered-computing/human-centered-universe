@@ -189,5 +189,52 @@
         "tr": "Yıllar sonra Lina, yapay zekânın olasılıklar sunduğu ve insanların neden diye sormayı öğrendiği bir sınıfta çocuklara rehberlik ediyor."
       }
     }
-  ]
+  ],
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0007",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "dd78cf0edabe277d1fbac087eaf3832eb8b902fe",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "en",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "6bec2e0c6da4d8676384824c0c2d9c04544e26e1",
+        "edition_status": "canonical"
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "d7dc68ac1da45518b87e36caba67ddb3b5ab7c04",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      }
+    }
+  }
 }

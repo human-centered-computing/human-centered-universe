@@ -152,5 +152,123 @@
       "title": "Quatro nomes, uma porta",
       "summary": "Às 04:17, a rede distribuída se reduz a quatro pessoas reais: Maran, Luka, Ayo e Rojin. Conexão, verificação, relação e memória revelam que o Protocolo de Criação não pode ser propriedade de um indivíduo nem uma porta que uma única pessoa possa abrir."
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0006",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "f77b920eff71369445e1561a3a70e52fc1ae166f",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "48287ee356c5ec6ed6de81ad0f8efcdd514927f5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "fdee9f4451fa673c7b5d92ea712b4b9135001231",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "8357f2c3580291465c42397cbf71c90a5639eadd",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "7554bdcf3d8ff42450f88bba4ff4c592d32ee44e",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "343e8a742460e59a7a6536039fbe6900d07f3201",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "01c6e4ef1eee519c728c36bc9a35112f4b2678fc",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "5cce8f06b35295343b0930e7fd927974f4dd8de9",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "f675fb2db2c43a85db7a4ef04a40a01dc9837373",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "cc16ddfed13359c7110cbbfa55c43a8b5048a842",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "7c8c3847a4cc8dc9b45f1895c90a46feb1d2fb7f",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "d430bf0975c97bdd322754a0c2af3a7a6cd8c546",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

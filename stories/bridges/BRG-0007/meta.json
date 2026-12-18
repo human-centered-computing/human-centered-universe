@@ -281,5 +281,123 @@
       "title": "04:17 — Eu não escolho",
       "summary": "Às 04:17, Maran, Luka, Ayo e Rojin enfrentam Luz e Escuridão como lógicas de sistema concorrentes. A recusa de Maran em escolher não é indecisão, mas rejeição de uma falsa dicotomia. Os quatro definem o Centro Humano como método relacional baseado em dignidade, consentimento, responsabilidade, evidência, memória e direito de contestação."
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0007",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "bd60a734177967754c01f35384f0a4e2467b4a6e",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "4a50865af13ca78c2d4e4d250f0b2c5a6a67074e",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "01f2fa59c9498f682bd66e583a9292aa9d534cc2",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "495b58650e7dbf90363327e14610657eb1358f04",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "a688d2e242738c0103e180e3fc8e069f2ae7a13b",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "93a2b9211b22d357f6e198e79d7bf21154871f83",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "a233dd8df37b2b117b48e4ce3b01c10f2df7cea0",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "d7d52a58b546408b3d7c75912433887f4292f208",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "ea35bf2600ec1f2e38bc1628b9a91d8c98ad7844",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "133b261c71fcc836da137ff1dfc48cc827ee9981",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "e918cefe7b489505f24d4f739d0c15a24d96a332",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "829a9e568104896b6426b4559055947216141a8a",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

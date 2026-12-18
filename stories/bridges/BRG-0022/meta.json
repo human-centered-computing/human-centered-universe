@@ -78,5 +78,52 @@
     "de": {
       "title": "Der Vorsitzende"
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0022",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "abd7b69de7b9cf6764b357639a37b96de680bfd1",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "en",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "64d94372e000a28b89bec617f19ab9c30479bc69",
+        "edition_status": "canonical"
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "00ad83addd920fe8ac166ea38eeefcc24b1d20fa",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      }
+    }
   }
 }

@@ -142,5 +142,123 @@
       "title": "A Rede de Pedra: Onde as pedras respondem",
       "summary": "Uma missão de drone repetível em baixa iluminação é analisada com Tapetum Sentinel. Sua camada local de perguntas e respostas baseada em evidências conduz a equipe de anomalias aéreas a varreduras subterrâneas, uma topologia de pedra distribuída em sete partes e um nó matematicamente ausente, sem afirmar a existência de um computador antigo nem de entrelaçamento quântico físico."
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0001",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "a54baafefa9904685bdc4a39a930e59f4e484551",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "819c28079010308692e5ea065f131724249c6e5e",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "5495b1f19d550a656a8e55bb2c9075d457e3e063",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "a7387872df324d48d3213ba58b8fb21dfff90c79",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "397d4d851635076697e140d0dfe27ca4de0ff151",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "8aafb89de77e1f4814719b2d886793be162948b6",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "904ced4a3140c5d6af92107bf8388359755b22a1",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "d106594fa7020177198328588ae5f00bcff7048d",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "d7e63f25bdca2b3989b7e3f6fce11cc1fae47a2b",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "3de911bb788ba3720df92fe7ad82734a78d4da36",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "ace2c33769b119dfe6d3f3c9e3e795cc69fa9c89",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "2144bf22865245029d01dc5e14f00b53961257db",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

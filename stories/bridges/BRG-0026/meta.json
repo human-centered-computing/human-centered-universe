@@ -78,5 +78,52 @@
     "de": {
       "title": "Die Zahl"
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0026",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "7c049b9229cb8e86044ee5813083b344e45a8ef0",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "en",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "f7ba8f844a68970746f21dda73c8a6a8e6fc6b1d",
+        "edition_status": "canonical"
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "3c41ed252f1c3841c5c7f33f82424a73f2cca56a",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      }
+    }
   }
 }

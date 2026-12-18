@@ -211,5 +211,45 @@
         "en": "In a circular stone space spanning a prehistoric fire and a future distribution center, the observer touches the final unfinished notch beside Maran while an unrecorded child waits at the right."
       }
     }
-  ]
+  ],
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0008",
+    "creator": {
+      "state": "historical_identity_unknown",
+      "people": [],
+      "provenance": {
+        "kind": "story_metadata",
+        "path": "stories/human/HUM-0008/meta.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "1caa97abaabce52377f5d8e065aa2c70a9033246",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "67a2001d263e31c6d73c52db550e974b497bd207",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "205791e80c325a9d2a16708f1e6a028585de8901",
+        "edition_status": "reviewed",
+        "recorded_source_locale": "tr"
+      }
+    }
+  }
 }

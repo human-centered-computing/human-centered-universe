@@ -82,7 +82,12 @@ def migrate_legacy_terms(value, lang=None):
 def read_story_record(meta_path: Path):
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     authorship = story_authorship.get(meta.get("id"), {})
-    if authorship.get("authors") is not None:
+    contribution_creator = (meta.get("contribution") or {}).get("creator") or {}
+    if contribution_creator.get("state") == "preserved_repository_credit":
+        meta["authors"] = contribution_creator["people"]
+    elif meta.get("contribution"):
+        meta["authors"] = []
+    elif authorship.get("authors") is not None:
         meta["authors"] = authorship["authors"]
     if authorship.get("contributors") is not None:
         meta["contributors"] = authorship["contributors"]
@@ -116,6 +121,7 @@ for rec in records:
         "center_weights": analysis.get("center_weights", mapped.get("center_weights", meta.get("center_weights"))),
         "content_languages": rec["content_languages"],
         "authors": meta.get("authors", []),
+        "contribution": meta.get("contribution"),
         "path": rec["meta_path"].parent.relative_to(ROOT).as_posix(),
     })
 
