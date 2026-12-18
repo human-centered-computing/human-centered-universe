@@ -17,7 +17,7 @@ class El {
 const rawPNG=Uint8Array.from([137,80,78,71,13,10,26,10,50,1,1]), outputPNG=Uint8Array.from([137,80,78,71,13,10,26,10,88,2,3]);
 const pngFile={name:"source.png",size:rawPNG.length,arrayBuffer:async()=>rawPNG.buffer};
 const pause=()=>new Promise(resolve=>setImmediate(resolve));
-const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
+const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null,view=false)=>{
  const local=stores?.local||new Map(), images=stores?.images||new Map();
  const key="hcu.story-draft.v1:"+(story||"standalone");
  if(saved&&!local.has(key))local.set(key,JSON.stringify({title:"Existing",body:"Existing draft",locale:lang}));
@@ -29,19 +29,29 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  const d=new Map(), get=id=>{if(!d.has(id))d.set(id,new El());return d.get(id);};
  const state={writes:[],clipboard:[],urls:[],clicked:[],decode:[],closed:0, width:20};
  const docHooks={};
- const doc={addEventListener(n,f){(docHooks[n]??=[]).push(f);},dispatchEvent(e){for(const f of docHooks[e.type]||[])f(e);},getElementById:get,documentElement:{lang:"en"},body:{append(){}},createElement(tag){
+ const doc={addEventListener(n,f){(docHooks[n]??=[]).push(f);},dispatchEvent(e){for(const f of docHooks[e.type]||[])f(e);},getElementById:get,documentElement:{lang:"en"},body:{append(){},classList:{add(){}}},createElement(tag){
   if(tag==="a") {const e=new El();e.click=()=>state.clicked.push([e.download,e.href]);return e;}
   if(["li","button","small"].includes(tag))return new El();
   assert.equal(tag,"canvas");
   return{getContext(){return {drawImage(b){assert.equal(b.width,state.width);}}},toBlob(resolve,type){resolve(new Blob([outputPNG],{type}));}};
  }};
- const base={document:doc,location:{search:"?lang="+lang+(story?"&story="+story:"")},hcuStoryReviewCatalog:catalog?{"BRG-0007":{title:"A known story",original_title:"Bilinen hikâye",source_language:"tr",authors:[{name:"Original author",github:"actual-author"}]}}:undefined,URLSearchParams,Option:class{constructor(text,value){this.text=text;this.value=value;}},TextDecoder,TextEncoder,Blob,Event,
+ const base={document:doc,location:{search:"?lang="+lang+(story?"&story="+story:"")+(view?"&view=preview":"")},hcuStoryReviewCatalog:catalog?{"BRG-0007":{title:"A known story",original_title:"Bilinen hikâye",source_language:"tr",authors:[{name:"Original author",github:"actual-author"}]}}:undefined,URLSearchParams,Option:class{constructor(text,value){this.text=text;this.value=value;}},TextDecoder,TextEncoder,Blob,Event,
  setTimeout:()=>1,indexedDB:{open:storageOpen},window:{confirm:()=>state.confirm!==false},localStorage:{getItem:k=>local.get(k)??null,setItem(k,v){local.set(k,v);state.writes.push([k,v]);},removeItem:k=>local.delete(k)},
  navigator:{clipboard:{async writeText(t){state.clipboard.push(t);}}},URL:{createObjectURL(b){state.urls.push(b);return "blob:synthetic-"+state.urls.length;},revokeObjectURL(){}},
  async createImageBitmap(blob){state.decode.push(new Uint8Array(await blob.arrayBuffer()));return{width:state.width,height:12,close(){state.closed++;}}}};
  const ctx=vm.createContext(base);vm.runInContext(languageCatalog,ctx);snippets.forEach(s=>vm.runInContext(s,ctx));vm.runInContext(languagePicker,ctx);return {get,state,doc,ctx,local,images};
 };
 (async()=>{
+ const sample=newEnv();
+ assert.match(sample.get("storyBookPreviewLink").href,/view=preview/);
+ assert.doesNotMatch(sample.get("storyBookPreviewLink").href,/Existing/);
+ const bookOnly=newEnv("tr",false,"BRG-0007",true,{local:sample.local,images:sample.images},true);await pause();
+ assert.equal(bookOnly.get("storyStandalonePreview").hidden,false);
+ assert.equal(bookOnly.get("storyIdea").hidden,true);
+ assert.equal(bookOnly.get("previewBody").textContent,"Existing draft");
+ assert.equal(bookOnly.state.clicked.length,0);
+ console.log("Preview tab reads same draft without download or public text in URL.");
+
  const {get,state,doc,ctx,local,images}=newEnv(); await pause();
  assert.equal(get("storyEdit").hidden,false);assert.equal(get("storySteps").hidden,true);assert.equal(ctx.hcuStoryReviewOrigin.verified,true);assert.equal(ctx.hcuStoryReviewOrigin.authors[0].name,"Original author");
  const fresh=newEnv("tr",false,null); await pause();assert.equal(fresh.get("storyIdea").hidden,false);assert.equal(fresh.get("storyReview").hidden,false);assert.equal(fresh.get("storySteps").hidden,true);
