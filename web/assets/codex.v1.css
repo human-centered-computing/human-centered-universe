@@ -316,3 +316,24 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .entrance-art .gem-core { fill:var(--gem-core); }
 .codex-entry .home-leather-cover .entrance-art .center-gem > .gem-light { fill:var(--gem-light); opacity:.85; }
 .codex-entry .home-leather-cover .entrance-art .gem-shade { fill:var(--gem-shade); opacity:.80; }
+
+/* The opening seal is part of the approved leather artwork, not a separate SVG. */
+.codex-entry .home-leather-cover .home-seal-header .entrance-art { --seal-size:40%; max-width:830px; }
+.codex-entry .home-leather-cover .home-seal-artwork {
+  display:block; width:min(100%,650px); height:auto; margin-inline:auto;
+  mask-image:linear-gradient(to right,transparent,#000 16%,#000 84%,transparent),linear-gradient(to bottom,transparent,#000 4%,#000 91%,transparent);
+  mask-composite:intersect;
+}
+.codex-entry .home-leather-cover .home-seal-header figcaption .seal-dark { justify-self:end; }
+.codex-entry .home-leather-cover .home-seal-header figcaption .seal-light { justify-self:start; }
+.codex-entry .home-leather-cover .home-seal-header figcaption span {
+  font-family:var(--edition-serif,Georgia,serif); font-size:clamp(.66rem,1.24vw,1.05rem);
+}
+.codex-entry .home-leather-cover .entrance-text { padding-block-start:clamp(10px,1.8vw,25px); }
+.codex-entry .home-leather-cover .entrance-text h1 {
+  text-align:center; font-size:clamp(1.9rem,4vw,3.5rem); margin-block:.12em .38em;
+}
+@media(max-width:620px) {
+  .codex-entry .home-leather-cover .home-seal-header .entrance-art { --seal-size:49%; }
+  .codex-entry .home-leather-cover .home-seal-header figcaption :is(.seal-dark,.seal-light) { justify-self:center; }
+}
