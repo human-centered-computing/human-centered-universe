@@ -27,7 +27,7 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  const d=new Map(), get=id=>{if(!d.has(id))d.set(id,new El());return d.get(id);};
  const state={writes:[],clipboard:[],urls:[],clicked:[],decode:[],closed:0, width:20};
  const docHooks={};
- const doc={addEventListener(n,f){docHooks[n]=f;},dispatchEvent(e){docHooks[e.type]?.();},getElementById:get,documentElement:{lang:"en"},body:{append(){}},createElement(tag){
+ const doc={addEventListener(n,f){(docHooks[n]??=[]).push(f);},dispatchEvent(e){for(const f of docHooks[e.type]||[])f(e);},getElementById:get,documentElement:{lang:"en"},body:{append(){}},createElement(tag){
   if(tag==="a") {const e=new El();e.click=()=>state.clicked.push([e.download,e.href]);return e;}
   assert.equal(tag,"canvas");
   return{getContext(){return {drawImage(b){assert.equal(b.width,state.width);}}},toBlob(resolve,type){resolve(new Blob([outputPNG],{type}));}};
@@ -40,8 +40,8 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
 };
 (async()=>{
  const {get,state,ctx,local,images}=newEnv(); await pause();
- assert.equal(get("storyEdit").hidden,false);assert.equal(get("storyStepTwo").getAttribute("aria-current"),"step");assert.equal(ctx.hcuStoryReviewOrigin.verified,true);assert.equal(ctx.hcuStoryReviewOrigin.authors[0].name,"Original author");
- const fresh=newEnv("tr",false,null); await pause();assert.equal(fresh.get("storyIdea").hidden,false);assert.equal(fresh.get("storyReview").hidden,true);
+ assert.equal(get("storyEdit").hidden,false);assert.equal(get("storySteps").hidden,true);assert.equal(ctx.hcuStoryReviewOrigin.verified,true);assert.equal(ctx.hcuStoryReviewOrigin.authors[0].name,"Original author");
+ const fresh=newEnv("tr",false,null); await pause();assert.equal(fresh.get("storyIdea").hidden,false);assert.equal(fresh.get("storyReview").hidden,false);assert.equal(fresh.get("storySteps").hidden,true);
  fresh.get("storyFeeling").value="Wonder";await fresh.get("storyIdeaCopy").go("click");assert.match(fresh.state.clipboard[0],/Wonder/);assert.doesNotMatch(fresh.state.clipboard[0],/Existing draft/);assert.equal(fresh.ctx.hcuStoryReviewOrigin,undefined);
  const unknown=newEnv("tr",false,"HUM-9999");assert.equal(unknown.ctx.hcuStoryReviewOrigin.verified,false);assert.match(unknown.get("storySource").textContent,/doğrulanamadı/);assert.equal(newEnv("tr",false,"../unsafe").ctx.hcuStoryReviewOrigin,undefined);assert.equal(newEnv("tr",false,"BRG-0007",false).ctx.hcuStoryReviewOrigin.verified,false);
  for(const lc of ["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"])assert(newEnv(lc,false,null).get("storyStepOne").textContent.length>4);
@@ -61,7 +61,7 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  await get("intakeExport").go("click");assert.equal(state.clicked.length,0);assert.match(get("intakeExportStatus").textContent,/kapağı açıkla/);
  get("intakeAlt").value="A leaf";await get("intakeAlt").go("input");assert.equal(get("intakePicture").alt,"A leaf");
  get("storyLanguage").value="ku";await get("storyLanguage").go("change");
- await get("storyToReview").go("click");assert.equal(get("storyReview").hidden,false);assert.equal(get("storyReviewHeading").focused,true);assert.equal(get("storyReviewCover").alt,"A leaf");assert.equal(get("storyReviewCover").hidden,false);
+ await get("storyToReview").go("click");assert.equal(get("storyReview").hidden,false);assert.equal(get("storyIdeaHeading").focused,true);assert.equal(get("storyReviewCover").alt,"A leaf");assert.equal(get("storyReviewCover").hidden,false);
  assert.equal(images.size,1); const following=newEnv("tr",false,"BRG-0007",true,{local,images}); await pause();
  assert.equal(following.get("storyReview").hidden,false);assert.equal(following.get("storyReviewCover").alt,"A leaf");assert.equal(following.get("storyLanguage").value,"ku");
  await get("intakeExport").go("click");assert.equal(state.clicked[0][0],"hcu-story-review.zip");
@@ -86,5 +86,5 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null)=>{
  clearTarget.state.confirm=true;await clearTarget.get("storyClear").go("click");assert.equal(clearTarget.get("storyBody").value,"");assert.equal(clearTarget.get("storyIdea").hidden,false);assert.equal(local.has("hcu.story-draft.v1:BRG-0007"),false);assert.equal(images.has("BRG-0007"),false);assert.equal(local.has("hcu.story-review-alt.v1:BRG-0007"),false);assert.equal(local.has("hcu.story-review-ui.v1:BRG-0007"),false);assert(local.has("hcu.story-draft.v1:BRG-0008"));assert(images.has("BRG-0008"));
  assert.match(html,/href="https:\/\/github\.com\/login" target="_blank" rel="noopener noreferrer"/);
  assert.match(html,/href="https:\/\/github\.com\/signup" target="_blank" rel="noopener noreferrer"/);assert.doesNotMatch(snippets[2],/fetch\(|XMLHttpRequest|sendBeacon/);
- console.log("Three-step local writer, all navigation locales, known/unverified origin, no automatic submission, explicit import, safe cover and ZIP passed.");
+ console.log("Single-page local writer, all navigation locales, known/unverified origin, no automatic submission, explicit import, safe cover and ZIP passed.");
 })().catch(e=>{console.error(e);process.exitCode=1});
