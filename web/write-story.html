@@ -14,7 +14,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 .writer-standalone-preview .book-preview h2{font-size:clamp(1.55rem,5vw,2.75rem);line-height:1.2;overflow-wrap:anywhere}
 .writer-standalone-preview .book-shelf{margin-top:0}
 .language-results{list-style:none;padding:0;margin:.4rem 0;max-height:18rem;overflow-y:auto}.language-results li button{display:block;width:100%;text-align:start;min-height:44px}.language-results small{display:block}.language-hint{margin:.3rem 0}
-.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}#storySubmission #handoff{display:none}</style>
+.writer-phase{padding:clamp(.75rem,2.8vw,1.45rem);margin:0;min-inline-size:0}.writer-phase h2{font-family:Georgia,serif;margin-block:.15rem .7rem}.writer-phase-draft{background:linear-gradient(115deg,#15282d5e,transparent 88%)}.writer-phase-ai{background:linear-gradient(115deg,#443b2652,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish{background:linear-gradient(115deg,#29433363,transparent 88%);border-block-start:1px solid #ac98655f}.writer-phase-finish[hidden]{display:none}#storySubmission #handoff{display:none}.writer-paste-note{margin:.8rem 0;padding:.7rem .9rem;background:#eee0b91c;border-inline-start:2px solid #d1ad69;color:#fff0cf}.writer-paste-note[hidden]{display:none}</style>
 <main>
 <header><a id="back"></a><h1 id="heading"></h1><button type="button" id="storyClear" hidden></button><p id="storyPersistence" class="writer-storage" role="status" aria-live="polite"></p></header>
 <section id="storyStandalonePreview" class="writer-standalone-preview" aria-label="Book preview" hidden></section><nav id="storySteps" aria-label="Story steps" hidden><ol class="steps"><li><button type="button" id="storyStepOne" aria-controls="storyIdea"></button></li><li><button type="button" id="storyStepTwo" aria-controls="storyEdit"></button></li><li><button type="button" id="storyStepThree" aria-controls="storyReview"></button></li></ol></nav>
@@ -33,7 +33,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <div id="storyEditBodySlot"><div id="draftStoryField">
 <label id="titleLabel" for="storyTitle"></label><input id="storyTitle" maxlength="160" autocomplete="off">
 
-<div class="voice-row"><label id="bodyLabel" for="storyBody"></label><button type="button" id="dictate" class="voice-control" aria-pressed="false" aria-controls="storyBody" aria-describedby="dictationHint voiceStatus" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg></button></div><textarea id="storyBody" maxlength="100000" aria-describedby="dictationHint"></textarea><small id="dictationHint"></small><p id="voiceStatus" class="voice-status" role="status" aria-live="polite"></p></div></div>
+<aside id="aiPasteHelp" class="writer-paste-note" role="status" hidden></aside><div class="voice-row"><label id="bodyLabel" for="storyBody"></label><button type="button" id="dictate" class="voice-control" aria-pressed="false" aria-controls="storyBody" aria-describedby="dictationHint voiceStatus" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></svg></button></div><textarea id="storyBody" maxlength="100000" aria-describedby="dictationHint aiPasteHelp"></textarea><small id="dictationHint"></small><p id="voiceStatus" class="voice-status" role="status" aria-live="polite"></p></div></div>
 <p id="status" role="status" aria-live="polite"></p>
 </fieldset>
 <fieldset id="reviewIntake" hidden><label id="intakeCoverLabel" for="intakeCover"></label><input id="intakeCover" type="file" accept="image/png,image/jpeg,image/webp" aria-describedby="intakeCoverHelp">
@@ -60,5 +60,5 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <script src="./assets/local-story-dictation.v1.js"></script>
 <script src="./assets/story-review-intake.v1.js?v=writer-direct-paste-10"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
-<script src="./assets/story-review-flow.v1.js?v=writer-live-preview-9"></script>
+<script src="./assets/story-review-flow.v1.js?v=writer-inline-paste-11"></script>
 </html>
