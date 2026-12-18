@@ -145,4 +145,31 @@
   clear.hidden=false;
   nav.hidden=true;
   step(0);
+  const pane=$("storyStandalonePreview"), previewLink=$("storyBookPreviewLink"), action=$("storyBookPreviewAction");
+  const labels={
+    en:["Book preview","Back to writing"],tr:["Kitap önizlemesi","Yazmaya dön"],
+    de:["Buchvorschau","Zurück zum Schreiben"],ar:["معاينة الكتاب","العودة إلى الكتابة"],
+    ku:["Pêşdîtina pirtûkê","Vegere nivîsandinê"],es:["Vista previa del libro","Volver a escribir"],
+    ja:["本のプレビュー","執筆に戻る"],"zh-CN":["书籍预览","返回写作"],fr:["Aperçu du livre","Revenir à l’écriture"],ru:["Предпросмотр книги","Вернуться к написанию"]
+  }[document.documentElement.lang] || ["Book preview","Back to writing"];
+  const writerUrl=new URLSearchParams({lang:document.documentElement.lang});
+  if(safeId)writerUrl.set("story",safeId);
+  const previewUrl=new URLSearchParams(writerUrl);
+  previewUrl.set("view","preview");
+  previewLink.href="./write-story.html?"+previewUrl;
+  previewLink.textContent=labels[0];
+  if(params.get("view")==="preview"){
+    document.body.classList.add("writer-preview-mode");
+    document.title=labels[0];pane.setAttribute("aria-label",labels[0]);
+    const back=$("back");back.href="./write-story.html?"+writerUrl;back.textContent=labels[1];
+    sections.forEach(section=>{section.hidden=true;});
+    ["heading","privacy","storyClear","storyPersistence","bookRulesPanel"].forEach(id=>{$(id).hidden=true;});
+    pane.append($("preview"));pane.hidden=false;
+    syncCover();
+  }else{
+    const showLink=()=>{action.hidden=!$("storyBody").value.trim();};
+    $("storyBody").addEventListener("input",showLink);
+    document.addEventListener("hcu-clear-story-text",showLink);
+    showLink();
+  }
 })();
