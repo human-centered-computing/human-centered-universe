@@ -43,12 +43,17 @@ const newEnv=(lang="tr",saved=true,story="BRG-0007",catalog=true,stores=null,vie
 };
 (async()=>{
  const sample=newEnv();
- assert.match(sample.get("storyBookPreviewLink").href,/view=preview/);
- assert.doesNotMatch(sample.get("storyBookPreviewLink").href,/Existing/);
+ assert.equal(sample.get("storyReviewPreviewSlot").hidden,false);
+ assert.equal(sample.get("previewBody").textContent,"Existing draft");
+ assert.equal(newEnv("tr",false,null).get("storyReviewPreviewSlot").hidden,true);
+ sample.get("storyBody").value="Metin kutusuna yapıştırılan yeni hikâye.";
+ await sample.get("storyBody").go("input");
+ assert.equal(sample.get("previewBody").textContent,sample.get("storyBody").value);
+ assert.equal(sample.state.clicked.length,0);
  const bookOnly=newEnv("tr",false,"BRG-0007",true,{local:sample.local,images:sample.images},true);await pause();
  assert.equal(bookOnly.get("storyStandalonePreview").hidden,false);
  assert.equal(bookOnly.get("storyIdea").hidden,true);
- assert.equal(bookOnly.get("previewBody").textContent,"Existing draft");
+ assert.equal(bookOnly.get("previewBody").textContent,"Metin kutusuna yapıştırılan yeni hikâye.");
  assert.equal(bookOnly.state.clicked.length,0);
  console.log("Preview tab reads same draft without download or public text in URL.");
 
