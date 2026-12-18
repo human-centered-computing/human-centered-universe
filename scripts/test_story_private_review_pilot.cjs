@@ -32,7 +32,7 @@ function editor(config = pilot, origin = writer) {
   const e=editor();
   const [start,consent,confirm,cancel,status]=e.output.children;
   assert(e.inputs.intakeExport.hidden); assert(e.inputs.storySignIn.hidden); assert(e.inputs.storySignUp.hidden);
-  assert(confirm.hidden); assert.equal(start.textContent,"Gönder"); assert.match(status.textContent,/Özel incelemeye/); await confirm.events.click(); assert.equal(e.calls.length,0);
+  assert(confirm.hidden); assert.equal(start.textContent,"Hikâyemi incelemeye gönder"); assert.match(status.textContent,/Özel incelemeye/); await confirm.events.click(); assert.equal(e.calls.length,0);
   start.events.click();
   assert.equal(e.count(),1); const url=new URL(e.calls[0]); assert.equal(url.pathname,"/auth/start");
   assert.deepEqual([...url.searchParams.keys()],["nonce"]);
@@ -41,7 +41,7 @@ function editor(config = pilot, origin = writer) {
     {origin:pilot,source:e.popup,data:{...data,nonce:"other"}}]) e.events.message(event);
   assert(confirm.hidden); assert.equal(e.calls.length,1);
   e.events.message({origin:pilot,source:e.popup,data});
-  assert(!confirm.hidden); assert(start.hidden); assert.equal(confirm.textContent,"Gönder"); assert.match(consent.textContent,/@pilot-user.*özel inceleme/); assert.equal(e.calls.length,1);
+  assert(!confirm.hidden); assert(start.hidden); assert.equal(confirm.textContent,"Hikâyemi incelemeye gönder"); assert.match(consent.textContent,/@pilot-user.*özel inceleme/); assert.equal(e.calls.length,1);
   await confirm.events.click();
   const first=e.calls[1];
   assert.equal(first.url,pilot+"/submissions");
