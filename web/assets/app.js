@@ -539,67 +539,19 @@ const coverCopy={
   pt:["Abra o livro","Sinta a primeira vibração","Folhas do códice"],
   ru:["Открыть книгу","Почувствовать первую вибрацию","Листы кодекса"]
 };
-const homeWritingCopy = {
-  "en": [
-    "This page is yours",
-    "You can write your own story, in your own language. The first line is yours.",
-    "Write your story"
-  ],
-  "tr": [
-    "Bu sayfa senin",
-    "Burada kendi hikâyeni, kendi dilinde yazabilirsin. İlk satır senden.",
-    "Kendi hikâyeni yaz"
-  ],
-  "de": [
-    "Diese Seite gehört dir",
-    "Hier kannst du deine eigene Geschichte in deiner Sprache schreiben. Die erste Zeile gehört dir.",
-    "Schreib deine Geschichte"
-  ],
-  "es": [
-    "Esta página es tuya",
-    "Aquí puedes escribir tu propia historia en tu idioma. La primera línea es tuya.",
-    "Escribe tu historia"
-  ],
-  "fr": [
-    "Cette page est à toi",
-    "Tu peux y écrire ton histoire dans ta propre langue. La première ligne est à toi.",
-    "Écris ton histoire"
-  ],
-  "it": [
-    "Questa pagina è tua",
-    "Qui puoi scrivere la tua storia nella tua lingua. La prima riga spetta a te.",
-    "Scrivi la tua storia"
-  ],
-  "pt": [
-    "Esta página é sua",
-    "Aqui você pode escrever sua própria história, no seu idioma. A primeira linha é sua.",
-    "Escreva sua história"
-  ],
-  "ru": [
-    "Эта страница твоя",
-    "Здесь ты можешь написать свою историю на родном языке. Первая строка за тобой.",
-    "Напиши свою историю"
-  ],
-  "zh-CN": [
-    "这一页属于你",
-    "你可以用自己的语言写下自己的故事。第一行，由你来写。",
-    "写下你的故事"
-  ],
-  "ja": [
-    "このページはあなたのもの",
-    "ここに、あなた自身の言葉で、あなたの物語を書けます。最初の一行は、あなたから。",
-    "あなたの物語を書く"
-  ],
-  "ar": [
-    "هذه الصفحة لك",
-    "يمكنك أن تكتب قصتك هنا بلغتك أنت. السطر الأول لك.",
-    "اكتب قصتك"
-  ],
-  "ku": [
-    "Ev rûpel ya te ye",
-    "Tu dikarî çîroka xwe bi zimanê xwe li vir binivîsî. Rêza yekem ya te ye.",
-    "Çîroka xwe binivîse"
-  ]
+const homeWritingActions = {
+  "en": "Write your story",
+  "tr": "Kendi hikâyeni yaz",
+  "de": "Schreib deine Geschichte",
+  "es": "Escribe tu historia",
+  "fr": "Écris ton histoire",
+  "it": "Scrivi la tua storia",
+  "pt": "Escreva sua história",
+  "ru": "Напиши свою историю",
+  "zh-CN": "写下你的故事",
+  "ja": "あなたの物語を書く",
+  "ar": "اكتب قصتك",
+  "ku": "Çîroka xwe binivîse"
 };
 function renderHome(){
   const [kicker,title,description,,resume,explore,centerHeading,...questions]=entranceCopy[state.locale]||entranceCopy.en;
@@ -614,7 +566,7 @@ function renderHome(){
     [t("settings","Settings"),`?mode=settings&story=${origin}&lang=${lang}`]
   ];
   const centers=["DARK","LIGHT","HUMAN"];
-  const [writingTitle,writingPrompt,writingAction]=homeWritingCopy[state.locale]||homeWritingCopy.en;
+  const writingAction=homeWritingActions[state.locale]||homeWritingActions.en;
   app.innerHTML=`<section class="universe-entrance" aria-labelledby="entrance-title">
     <header class="home-seal-header">
     <figure class="entrance-art"><svg aria-hidden="true" viewBox="0 0 500 500">
@@ -625,11 +577,9 @@ function renderHome(){
       <path class="plate-triangle" d="M160 195h180l-90 146z"/><circle class="plate-dark" cx="160" cy="195" r="8"/><circle class="plate-light" cx="340" cy="195" r="8"/><circle class="plate-human" cx="250" cy="341" r="9"/>
       <path class="plate-wave" d="M207 248h24l7-13 10 28 10-36 8 21h27"/>
     </svg><figcaption>${centers.map(x=>`<span class="seal-${x.toLowerCase()}">${escapeHtml(centerLabel(x))}</span>`).join("")}</figcaption></figure>
-      <section class="home-writing-leaf" aria-labelledby="home-writing-title">
-        <h2 id="home-writing-title">${escapeHtml(writingTitle)}</h2>
-        <p>${escapeHtml(writingPrompt)}</p>
+      <div class="home-writing-link">
         <a href="${entries[1][1]}">${escapeHtml(writingAction)} <span aria-hidden="true">↗</span></a>
-      </section>
+      </div>
     </header>
     <div class="entrance-text"><p class="edition-kicker">${escapeHtml(kicker)}</p><h1 id="entrance-title">${escapeHtml(title)}</h1>
     <div class="entrance-actions home-narration-control" data-home-narration></div>
