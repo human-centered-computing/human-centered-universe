@@ -14,23 +14,24 @@
   if (!fallback || !signIn || typeof globalThis.hcuReadReviewCover !== "function") return;
   const tr = document.documentElement.lang === "tr";
   const msg = {
-    login: tr ? "Hikâyemi incelemeye gönder" : "Send for review",
-    first: tr ? "Özel incelemeye göndermek için önce GitHub hesabınla giriş yaparsın. Giriş yapmak hikâyeni göndermez." : "To send for private review, first sign in with GitHub. Signing in does not send your story.",
-    consent: tr ? "Başlık, hikâye, dil, varsa kapak ve GitHub kimliğin özel inceleme kuyruğuna gönderilir. Yayımlanmaz." : "Your title, story, language, cover (if any) and GitHub identity go to a private review queue. Nothing is published.",
-    confirm: tr ? "Hikâyemi incelemeye gönder" : "Send for review",
+    login: tr ? "Hikâyemi incelemeye gönder" : "Send my story for review",
+    first: tr ? "Herkese açık GitHub incelemesine göndermek için önce hesabınla giriş yap. Giriş yapmak hikâyeni göndermez." : "Sign in with GitHub first to send for public review. Signing in does not send your story.",
+    consent: tr ? "Onaylarsan başlık, hikâye, dil, varsa kapak ve görünen GitHub kimliğin herkese açık human-centered-computing/human-centered-universe deposuna gönderilir. İnceleme dalı, taslak PR açılamasa bile herkese görünür ve kopyalanabilir. Taslak PR da açıktır. Hikâyen kitaba otomatik yayımlanmaz ve ana dalla birleştirilmez." : "If you confirm, your title, story, language, optional cover and the displayed GitHub identity go to the public human-centered-computing/human-centered-universe repository. The review branch can be seen or copied even if the draft pull request fails to open. An opened draft pull request is public too. Nothing is automatically published to the book or merged to main.",
+    confirm: tr ? "Hikâyemi incelemeye gönder" : "Send my story for review",
     cancel: tr ? "Vazgeç" : "Cancel",
     waiting: tr ? "Girişi açılan pencerede tamamla." : "Complete sign-in in the popup.",
     blocked: tr ? "Giriş penceresi açılamadı." : "The sign-in popup could not open.",
     failed: tr ? "Giriş tamamlanamadı. Bu hesap pilotta olmayabilir." : "Sign-in did not complete. This account may not be in the pilot.",
     invalid: tr ? "Başlık, hikâye ve dili kontrol et. Kapak varsa yüklenmiş, en fazla 5 MB ve açıklamalı olmalı." : "Check the title, story and language. A cover must finish loading, be at most 5 MB and have a description.",
-    expired: tr ? "Giriş süresi doldu. Önceki gönderimin sonucunu görmediysen yeniden göndermeden önce inceleme ekibine danış." : "Sign-in expired. If you did not receive a result for an earlier attempt, check with the review team before submitting again.",
+    expired: tr ? "Giriş süresi doldu. Önceki gönderimin sonucunu görmediysen yeniden göndermeden önce GitHub’da inceleme dalını veya taslağı kontrol et." : "Sign-in expired. If you did not receive a result for an earlier attempt, check GitHub for the review branch or draft before submitting again.",
     unknown: tr ? "Gönderim sonucu doğrulanamadı. Aynı gönderimi tekrar kontrol et; yeni bir gönderim başlatma." : "Could not verify the result. Retry this submission; do not start a new one.",
     retry: tr ? "Aynı gönderimi tekrar kontrol et" : "Retry this submission",
-    done: tr ? "İncelemeye alındı. Kayıt numarası:" : "Received for review. Receipt:"
+    done: tr ? "Herkese açık inceleme taslağı oluşturuldu. Kayıt numarası:" : "Public review draft opened. Receipt:",
+    open: tr ? "GitHub inceleme taslağını aç" : "Open the GitHub review draft"
   };
   const btn = label => Object.assign(document.createElement("button"), {type:"button",textContent:label});
   const start = btn(msg.login), confirm = btn(msg.confirm), cancel = btn(msg.cancel);
-  confirm.className = "primary";
+  start.className = confirm.className = "primary";
   const panel = document.createElement("div"), consent = document.createElement("p"), status = document.createElement("p");
   panel.lang = tr ? "tr" : "en"; panel.dir = "ltr";
   status.setAttribute("role","status");
@@ -109,10 +110,10 @@
           for (let i=0;i<bin.length;i+=8192) binary += String.fromCharCode(...bin.subarray(i,i+8192));
           file = {pngBase64:btoa(binary),alt:cover.alt};
         }
-        snapshot = JSON.stringify({title,body,language,...(file ? {cover:file} : {}),consent:true});
+        snapshot = JSON.stringify({title,body,language,...(file ? {cover:file} : {}),publicDisclosureConsent:true});
       }
       uncertain = true;
-      const res = await fetch(new URL("/submissions",api),{method:"POST",
+      const res = await fetch(new URL("/public-pr-submissions",api),{method:"POST",
         headers:{Authorization:"Bearer "+ticket,"Content-Type":"application/json"},body:snapshot,
         credentials:"omit",cache:"no-store",redirect:"error",referrerPolicy:"no-referrer",
         signal:AbortSignal.timeout(15000)});
@@ -122,9 +123,14 @@
       }
       if (![200,201].includes(res.status)) throw new Error("receipt");
       const result = await res.json();
-      if (result?.status !== "in_review" || typeof result.receipt !== "string" ||
-          !/^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/.test(result.receipt)) throw new Error("receipt");
-      reset(msg.done + " " + result.receipt); start.hidden = true;
+      if (result?.status !== "public_draft_review" || typeof result.receipt !== "string" ||
+          !/^[\da-f]{8}(?:-[\da-f]{4}){3}-[\da-f]{12}$/.test(result.receipt) ||
+          typeof result.prUrl !== "string" ||
+          !/^https:\/\/github\.com\/human-centered-computing\/human-centered-universe\/pull\/[1-9][0-9]*$/.test(result.prUrl)) throw new Error("receipt");
+      reset(msg.done + " " + result.receipt + " "); start.hidden = true;
+      const link = document.createElement("a");
+      Object.assign(link,{href:result.prUrl,textContent:msg.open,target:"_blank",rel:"noopener noreferrer"});
+      status.append(link);
     } catch {
       if (uncertain) { cancel.hidden = true; confirm.textContent = msg.retry; set(msg.unknown); }
       else set(msg.invalid);
