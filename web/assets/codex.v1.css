@@ -162,9 +162,18 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-seal-header .entrance-art svg,
 .universe-entrance .home-seal-header .entrance-art svg { max-height:clamp(118px,20vw,186px); }
 .universe-entrance .home-seal-header .entrance-art figcaption { padding:6px 4px 8px; gap:4px 14px; border:0; }
-.home-writing-link { display:flex; justify-content:center; }
-.home-writing-link a { display:inline-flex; min-height:44px; align-items:center; gap:.45em; color:#693823; font-weight:650; text-underline-offset:.24em; }
 .universe-entrance:has(.home-seal-header) .entrance-text { border:0; box-shadow:none; }
 @media(max-width:620px) {
   .universe-entrance .home-seal-header { padding-inline:14px; }
 }
+
+/* Let the original home content use the available page, not a split leaf. */
+.codex-entry .app-shell:has(.home-seal-header) {
+  box-sizing:border-box; max-width:none; width:100%;
+  padding-inline:clamp(14px,3vw,52px);
+}
+.universe-entrance:has(.home-seal-header) .entrance-text {
+  border:0; box-shadow:none; padding-block-start:clamp(16px,2.6vw,36px);
+}
+.universe-entrance .entrance-text h1,
+.universe-entrance .entrance-text .entrance-description { max-width:none; }
