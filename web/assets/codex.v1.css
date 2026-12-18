@@ -368,3 +368,10 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .home-narration-control > .action-button:enabled:active {
   box-shadow:inset 0 1px 4px #61401c;
 }
+
+/* A clean, wordless seal; accessible center names remain in the caption. */
+.codex-entry .home-leather-cover .home-seal-header .entrance-art { padding-block-end:0; }
+.codex-entry .home-leather-cover .home-seal-header .entrance-art figcaption {
+  display:block; position:absolute; inset:auto; inline-size:1px; block-size:1px;
+  padding:0; margin:-1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; border:0;
+}
