@@ -4,8 +4,8 @@
   const panel = $("reviewIntake");
   if (!panel || !(globalThis.TextDecoder && globalThis.TextEncoder && URL.createObjectURL)) return;
   const copy = {
-    en: ["Prepare files for GitHub review","Only you choose what to submit to GitHub. This step neither sends nor publishes anything. Check text and image for private information and make sure you can share them.","Choose story text (.txt or .md)","UTF-8, up to 100,000 characters; choosing a file does not change your draft.","Replace story text with this file","Cancel import","Choose a cover (optional)","PNG, JPEG or WebP, up to 5 MB; the packaged copy is recreated as PNG without the original file metadata. The cover and description are kept only while this page is open.","Describe the cover for readers who cannot see it","Remove cover","Download review files (.zip)","Review the excerpt, then choose whether to replace the current story text. The title and language will stay as they are.","Story text imported. Check your title and story.","Could not read this text file. Choose non-empty UTF-8 .txt or .md within the limit.","Cover ready. Add a short description.","Could not use this cover. Choose a valid PNG, JPEG or WebP no larger than 5 MB or 4096 × 4096 pixels.","Enter a title and the story before downloading.","Describe the cover or remove it before downloading.","Download requested. Review the ZIP before submitting anything to GitHub.","Could not prepare the download. Nothing was sent.","Wait for the selected cover to finish loading."],
-    tr: ["GitHub incelemesi için dosyaları hazırla","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB. Paketteki kopya, özgün dosyanın üst verileri olmadan yeniden PNG olarak oluşturulur. Kapak ve açıklama yalnızca bu sayfa açıkken tutulur.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak kullanılamadı. 5 MB’ı veya 4096 × 4096 pikseli aşmayan geçerli bir PNG, JPEG ya da WebP seç.","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
+    en: ["Prepare files for GitHub review","Only you choose what to submit to GitHub. This step neither sends nor publishes anything. Check text and image for private information and make sure you can share them.","Choose story text (.txt or .md)","UTF-8, up to 100,000 characters; choosing a file does not change your draft.","Replace story text with this file","Cancel import","Choose a cover (optional)","PNG, JPEG or WebP, up to 5 MB; the packaged copy is recreated as PNG without the original file metadata. The cover and description are saved only in this browser when storage is available. You can also paste an image into the cover area.","Describe the cover for readers who cannot see it","Remove cover","Download review files (.zip)","Review the excerpt, then choose whether to replace the current story text. The title and language will stay as they are.","Story text imported. Check your title and story.","Could not read this text file. Choose non-empty UTF-8 .txt or .md within the limit.","Cover ready. Add a short description.","Could not use this cover. Choose a valid PNG, JPEG or WebP no larger than 5 MB or 4096 × 4096 pixels.","Enter a title and the story before downloading.","Describe the cover or remove it before downloading.","Download requested. Review the ZIP before submitting anything to GitHub.","Could not prepare the download. Nothing was sent.","Wait for the selected cover to finish loading."],
+    tr: ["GitHub incelemesi için dosyaları hazırla","GitHub’a ne göstereceğine sen karar verirsin. Buradan hiçbir şey gönderilmez veya yayımlanmaz. Metin ve görseli özel bilgiler açısından kontrol et ve paylaşma hakkın olduğundan emin ol.","Hikâye metni seç (.txt veya .md)","UTF-8, en fazla 100.000 karakter. Dosya seçmek taslağını değiştirmez.","Hikâye metnini bu dosyayla değiştir","İçe aktarmaktan vazgeç","Kapak görseli seç (isteğe bağlı)","PNG, JPEG veya WebP, en fazla 5 MB. Paketteki kopya, özgün dosyanın üst verileri olmadan yeniden PNG olarak oluşturulur. Tarayıcı depolamaya izin verirse kapak ve açıklama yalnız bu tarayıcıda saklanır. Kapak alanına görsel de yapıştırabilirsin.","Kapağı göremeyen okurlar için görseli tarif et","Kapağı kaldır","İnceleme dosyalarını indir (.zip)","Örneği kontrol et, ardından mevcut hikâye metnini değiştirmek isteyip istemediğine karar ver. Başlık ve dil değişmez.","Hikâye metni aktarıldı. Başlığını ve hikâyeni kontrol et.","Metin dosyası okunamadı. Sınırı aşmayan, boş olmayan UTF-8 .txt veya .md dosyası seç.","Kapak hazır. Kısa bir açıklama ekle.","Kapak kullanılamadı. 5 MB’ı veya 4096 × 4096 pikseli aşmayan geçerli bir PNG, JPEG ya da WebP seç.","İndirmeden önce başlık ve hikâye metnini gir.","İndirmeden önce kapağı açıkla veya kaldır.","İndirme başlatıldı. GitHub’a göndermeden önce ZIP dosyasını kontrol et.","Dosya hazırlanamadı. Hiçbir şey gönderilmedi.","Seçtiğin kapağın yüklenmesini bekle."]
   };
   const locale = document.documentElement.lang === "tr" ? "tr" : "en";
   panel.lang = locale;
@@ -17,6 +17,49 @@
   const textInput = $("intakeText"), coverInput = $("intakeCover"), draft = $("storyBody"), alt = $("intakeAlt"), image = $("intakePicture");
   let pending = null, pendingRevision = 0, coverRevision = 0, cover = null, previewUrl = null, coverBusy = false;
   const textLimit = 100000, coverLimit = 5000000, pixelLimit = 4096;
+  const storyKey = new URLSearchParams(location.search).get("story");
+  const scope = /^[A-Z]{3}-\d{4}$/.test(storyKey||"") ? storyKey : "standalone";
+  const altKey = "hcu.story-review-alt.v1:"+scope;
+  const documentLang = document.documentElement.lang;
+  const storageMessage = {
+    en:["Paste a cover image here, or choose a file above.","This cover or its description could not be saved. Keep the page open or download a copy."],
+    tr:["Kapak görselini buraya yapıştır veya yukarıdan dosya seç.","Kapak veya açıklaması kaydedilemedi. Sayfayı açık tut veya bir kopya indir."],
+    de:["Füge hier ein Coverbild ein oder wähle oben eine Datei.","Das Cover oder die Beschreibung konnte nicht gespeichert werden."],
+    ar:["ألصق صورة الغلاف هنا أو اختر ملفًا أعلاه.","تعذر حفظ الغلاف أو وصفه."],
+    ku:["Wêneya bergê li vir bizeliqîne an ji jor pelek hilbijêre.","Berg an ravekirina wê nehat tomarkirin."],
+    es:["Pega aquí la imagen de portada o elige un archivo arriba.","No se pudo guardar la portada o su descripción."],
+    ja:["表紙画像をここに貼り付けるか、上でファイルを選んでください。","表紙または説明を保存できませんでした。"],
+    "zh-CN":["在此粘贴封面图片，或在上方选择文件。","无法保存封面或说明。"],
+    fr:["Colle une image de couverture ici ou choisis un fichier au-dessus.","La couverture ou sa description n’a pas pu être enregistrée."],
+    ru:["Вставь обложку сюда или выбери файл выше.","Не удалось сохранить обложку или её описание."]
+  }[documentLang] || ["Paste a cover image here, or choose a file above.","The cover or its description could not be saved."];
+  $("intakePasteHint").textContent=storageMessage[0];
+  $("intakePasteHint").lang=documentLang;
+  $("intakePasteHint").dir=documentLang==="ar"?"rtl":"ltr";
+  function warnStorage(){ $("intakeStatus").textContent=storageMessage[1]; }
+  let reviewDB;
+  function db(){
+    if(!reviewDB){
+      reviewDB=new Promise((resolve,reject)=>{
+        if(!globalThis.indexedDB) return reject(new Error("storage unavailable"));
+        const o=indexedDB.open("hcu-story-review-v1",1);
+        o.onupgradeneeded=()=>{if(!o.result.objectStoreNames.contains("covers"))o.result.createObjectStore("covers");};
+        o.onsuccess=()=>resolve(o.result);
+        o.onblocked=o.onerror=()=>reject(o.error||new Error("storage unavailable"));
+      });
+    }
+    return reviewDB;
+  }
+  async function coverInStore(mode,value){
+    const connection=await db();
+    return new Promise((resolve,reject)=>{
+      const tx=connection.transaction("covers",mode==="read"?"readonly":"readwrite");
+      const os=tx.objectStore("covers");
+      const req=mode==="read"?os.get(scope):mode==="clear"?os.delete(scope):os.put(value,scope);
+      tx.oncomplete=()=>resolve(req.result);
+      tx.onabort=tx.onerror=()=>reject(tx.error||new Error("storage operation failed"));
+    });
+  }
   const announceCover = () => document.dispatchEvent(new Event("hcu-cover-changed"));
   const removePending = () => {
     pending = null; textInput.value = ""; $("intakeSample").textContent = ""; $("intakePending").hidden = true;
@@ -78,24 +121,70 @@
       return png;
     } finally { bitmap.close(); }
   }
-  coverInput.addEventListener("change", async () => {
-    const file = coverInput.files[0], revision = ++coverRevision;
+  function showCover(blob,description=""){
+    removeCover();
+    cover=blob;previewUrl=URL.createObjectURL(cover);image.src=previewUrl;
+    alt.value=description;image.alt=description;
+    $("intakeCoverReady").hidden=false;announceCover();
+  }
+  async function chooseCover(file) {
+    const revision = ++coverRevision;
     coverBusy = Boolean(file);
-    coverInput.value = "";
     if (!file) return;
     try {
       const next = await sanitizeCover(file);
       if (revision !== coverRevision) return;
-      removeCover();
-      cover = next; previewUrl = URL.createObjectURL(cover); image.src = previewUrl;
-      $("intakeCoverReady").hidden = false; announceCover(); say(14);
+      showCover(next);
+      say(14);
+      try { localStorage.removeItem(altKey);await coverInStore("write",next); }
+      catch { if(revision===coverRevision)warnStorage(); }
     } catch { if (revision === coverRevision) say(15); }
     finally { if (revision === coverRevision) coverBusy = false; }
+  }
+  // Paste is handled only in the edit step and only for a user-initiated clipboard event.
+  $("storyEdit").addEventListener("paste",event=>{
+    const data=event.clipboardData;
+    if($("storyEdit").hidden||!data)return;
+    if(event.target!==$("intakePasteHint") && Array.from(data.types||[]).includes("text/plain"))return;
+    const item=Array.from(data.items||[]).find(item=>item.kind==="file" && item.type.startsWith("image/"));
+    const file=item?.getAsFile();
+    if(!file)return;
+    event.preventDefault();
+    $("reviewIntake").open=true;
+    void chooseCover(file);
   });
-  alt.addEventListener("input", () => { image.alt = alt.value; });
-  $("intakeRemove").addEventListener("click", () => {
-    ++coverRevision; coverBusy = false; coverInput.value = ""; removeCover(); say(); coverInput.focus();
+  coverInput.addEventListener("change", () => {
+    const file=coverInput.files[0];
+    coverInput.value="";
+    if(file)return chooseCover(file);
   });
+  alt.addEventListener("input", () => {
+    image.alt=alt.value;
+    try{if(cover)localStorage.setItem(altKey,alt.value);}
+    catch{warnStorage();}
+  });
+  async function eraseCover(){
+    ++coverRevision;coverBusy=false;coverInput.value="";removeCover();
+    let ok=true;
+    try{localStorage.removeItem(altKey);}catch{ok=false;}
+    try{await coverInStore("clear");}catch{ok=false;}
+    return ok;
+  }
+  $("intakeRemove").addEventListener("click",async () => {
+    say();coverInput.focus();if(!await eraseCover())warnStorage();
+  });
+  globalThis.hcuClearReviewIntake = async () => {
+    ++pendingRevision;removePending();say();say(undefined,true);
+    return eraseCover();
+  };
+  const restoreRevision = coverRevision;
+  void coverInStore("read").then(blob=>{
+    if(!blob || restoreRevision!==coverRevision)return;
+    if(!(blob instanceof Blob)||blob.type!=="image/png"||blob.size>20000000)return;
+    let description="";
+    try{description=(localStorage.getItem(altKey)||"").slice(0,240);}catch{warnStorage();}
+    showCover(blob,description);
+  }).catch(()=>{/* Draft text remains usable without cover storage. */});
   const encoder = new TextEncoder();
   const crcTable = Uint32Array.from({length:256},(_,n)=>{
     for(let i=0;i<8;i++) n=(n>>>1)^((n&1)?0xedb88320:0);
