@@ -73,7 +73,7 @@
   }[uiLocale] || ["Start your story","Develop it with AI (optional)","Add the final version and preview","Paste the final story above and add the cover here."];
   const twoLabels={
     en:["Describe your idea","Add the story and cover","Your story idea","Paste the finished story and add the cover. Preview if you like."],
-    tr:["Fikrini oluştur","Hikâyeni ve kapağını ekle","Hikâye fikrini yaz","Hazır hikâyeyi kutuya yapıştır ve kapağı ekle. İstersen önizle."],
+    tr:["Fikrini oluştur","Hikâyeni ve kapağını ekle","Hikâye fikrini yaz","Hikâyeyi yapıştır, kapağı ekle. Önizleme burada açılır."],
     de:["Entwickle deine Idee","Füge Geschichte und Cover hinzu","Deine Geschichte als Idee","Füge den fertigen Text und das Cover hinzu. Die Vorschau ist freiwillig."],
     ar:["كوّن فكرتك","أضف القصة والغلاف","اكتب فكرة قصتك","الصق النص النهائي وأضف الغلاف. المعاينة اختيارية."],
     ku:["Fikra xwe ava bike","Çîrok û bergê zêde bike","Fikra çîroka xwe binivîse","Nivîsa dawî bizeliqîne û bergê zêde bike. Pêşdîtin vebijarkî ye."],
@@ -189,7 +189,7 @@
   clear.hidden=false;
   nav.hidden=true;
   step(0);
-  const pane=$("storyStandalonePreview"), previewLink=$("storyBookPreviewLink"), action=$("storyBookPreviewAction");
+  const pane=$("storyStandalonePreview"), inline=$("storyReviewPreviewSlot");
   const labels={
     en:["Book preview","Back to writing"],tr:["Kitap önizlemesi","Yazmaya dön"],
     de:["Buchvorschau","Zurück zum Schreiben"],ar:["معاينة الكتاب","العودة إلى الكتابة"],
@@ -198,10 +198,7 @@
   }[document.documentElement.lang] || ["Book preview","Back to writing"];
   const writerUrl=new URLSearchParams({lang:document.documentElement.lang});
   if(safeId)writerUrl.set("story",safeId);
-  const previewUrl=new URLSearchParams(writerUrl);
-  previewUrl.set("view","preview");
-  previewLink.href="./write-story.html?"+previewUrl;
-  previewLink.textContent=labels[0];
+  $("storyInlinePreviewLabel").textContent=labels[0];
   if(params.get("view")==="preview"){
     document.body.classList.add("writer-preview-mode");
     document.title=labels[0];pane.setAttribute("aria-label",labels[0]);
@@ -211,9 +208,9 @@
     pane.append($("preview"));pane.hidden=false;
     syncCover();
   }else{
-    const showLink=()=>{action.hidden=!$("storyBody").value.trim();};
-    $("storyBody").addEventListener("input",showLink);
-    document.addEventListener("hcu-clear-story-text",showLink);
-    showLink();
+    const showInline=()=>{inline.hidden=!$("storyBody").value.trim();};
+    $("storyBody").addEventListener("input",showInline);
+    document.addEventListener("hcu-clear-story-text",showInline);
+    showInline();
   }
 })();
