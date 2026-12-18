@@ -134,7 +134,7 @@
   const handoff=handoffCopy[locale], action=actionCopy[locale];
   $("guide").textContent=action[0];
   $("handoffWarning").textContent=handoff[0];$("rules").textContent=handoff[1];
-  $("privacy").textContent=localRules[locale][0];
+  $("privacy").textContent=locale==="tr"?"Taslak bu tarayıcıda kalır.":localRules[locale][0];
   const contributionRule={
     en:"Your original contribution is yours. You are responsible for the text and images you share and for having permission to share them.",
     tr:"Özgün katkın sana aittir. Paylaştığın metin ve görsellerden ve bunları paylaşma izninden sen sorumlusun.",
