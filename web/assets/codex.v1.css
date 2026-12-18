@@ -389,3 +389,25 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
   mask-image:linear-gradient(to right,transparent,#000 20%,#000 80%,transparent),linear-gradient(to bottom,transparent,#000 4.2%,#000 91%,transparent);
   mask-composite:intersect;
 }
+
+/* Typography and links read as part of the cover, not as separate UI panels. */
+.codex-entry .home-leather-cover { --cover-ink:#f4deae; }
+.codex-entry .home-leather-cover :is(.entrance-description,.entrance-centers p,.codex-reference li p) {
+  color:var(--cover-ink); text-shadow:0 1px 2px #1c0804,0 0 5px #251008;
+}
+.codex-entry .home-leather-cover .entrance-actions > a {
+  color:#f7d797; background:#391a106b; border:1px solid #bd8a56;
+  border-radius:3px 8px 3px 8px;
+  box-shadow:inset 0 0 0 3px #1707044a,inset 0 -2px 3px #200b06;
+  font-family:var(--edition-serif,Georgia,serif);
+  text-shadow:0 1px 2px #210c06; text-decoration:none;
+}
+.codex-entry .home-leather-cover .entrance-actions > a:hover {
+  color:#fff0c7; background:#532916a6; text-decoration:underline;
+  text-underline-offset:.18em; border-color:#e1b276;
+}
+.codex-entry .home-leather-cover .cover-index a {
+  color:var(--cover-ink); background:transparent; border-color:#c8965e73;
+  text-shadow:0 1px 2px #230d05;
+}
+.codex-entry .home-leather-cover .cover-index a:hover { color:#fff0c7; border-color:#f0cd8e; }
