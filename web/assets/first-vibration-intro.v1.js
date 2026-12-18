@@ -125,6 +125,30 @@
     return book.href;
   }
 
+  function activeIntroFullscreen() {
+    return document.fullscreenElement || document.webkitFullscreenElement || null;
+  }
+
+  function exitIntroFullscreen(intro) {
+    if (activeIntroFullscreen() !== intro) return;
+    const leave = document.exitFullscreen || document.webkitExitFullscreen;
+    if (typeof leave !== "function") return;
+    try { void Promise.resolve(leave.call(document)).catch(() => {}); } catch { /* Optional native mode. */ }
+  }
+
+  function requestIntroFullscreen(intro) {
+    if (activeIntroFullscreen()) return;
+    const enter = (document.fullscreenEnabled !== false && intro.requestFullscreen)
+      || (document.webkitFullscreenEnabled !== false && intro.webkitRequestFullscreen);
+    if (typeof enter !== "function") return;
+    try {
+      // Keep this in the Start gesture. Denial leaves the existing viewport layout alone.
+      void Promise.resolve(enter.call(intro)).then(() => {
+        if (intro.classList.contains("is-leaving")) exitIntroFullscreen(intro);
+      }).catch(() => {});
+    } catch { /* Native mode denied or unavailable. */ }
+  }
+
   function closeIntro({ reload = false } = {}) {
     const intro = document.getElementById("first-vibration-intro");
     if (!intro || intro.classList.contains("is-leaving")) return;
@@ -407,6 +431,7 @@
         }
         setup.hidden=true;
         film.hidden=false;
+        requestIntroFullscreen(intro);
         syncAudioButton();
         if(!muteState.muted)startScore();
         muteButton?.focus({preventScroll:true});
@@ -457,6 +482,7 @@
     });
     const onKeyDown = event => {
       if (event.key === "Escape") {
+        if (activeIntroFullscreen() === intro) { exitIntroFullscreen(intro); return; }
         intro.querySelector(".intro-skip")?.click();
         return;
       }
@@ -473,7 +499,7 @@
         first.focus();
       }
     };
-    intro.cleanup = () => { stopScore(); document.removeEventListener("keydown", onKeyDown); };
+    intro.cleanup = () => { stopScore(); exitIntroFullscreen(intro); document.removeEventListener("keydown", onKeyDown); };
     document.addEventListener("keydown", onKeyDown);
   }
 
