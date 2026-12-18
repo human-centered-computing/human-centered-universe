@@ -32,6 +32,7 @@
   const btn = label => Object.assign(document.createElement("button"), {type:"button",textContent:label});
   const start = btn(msg.login), confirm = btn(msg.confirm), cancel = btn(msg.cancel);
   start.className = confirm.className = "primary";
+  $("storyIdeaCopy")?.classList.add("primary");
   const panel = document.createElement("div"), consent = document.createElement("p"), status = document.createElement("p");
   panel.lang = tr ? "tr" : "en"; panel.dir = "ltr";
   status.setAttribute("role","status");
