@@ -66,7 +66,7 @@ assert.deepEqual(shell('?mode=read',{saved:'fr'}),['codex-routing']);
 assert(index.includes('assets/codex.v1.css')&&book.includes('assets/codex.v1.css'));
 assert(css.includes('.codex-entry .mode-nav { display: none }'));
 assert(app.includes('düzenin içinde bir olasılık doğdu'));
-assert(app.includes('Kuantum zamanında hikâyeni okumaya başla.'));
+assert(app.includes('escapeHtml(paragraph)'));
 console.log('Codex surface verified: cover, ten-language deep links, embedded leaves and fallback.');
 const cover=vm.runInNewContext(app.slice(app.indexOf('const entranceCopy='),app.indexOf('const coverCopy='))+'\nentranceCopy');
 assert.equal(Object.keys(cover).length,12);
@@ -74,9 +74,13 @@ for(const [locale, content] of Object.entries(cover)) {
   assert.equal(content.length,10,locale);
   assert(Array.from(content[2]).length>65,locale);
 }
-assert(cover.tr[2].includes('Geçmişi, bugünü ve geleceği tek bir zamanda'));
+assert.equal(cover.tr[1], 'İnsan Merkezli Evren');
+assert.equal(cover.en[1], 'Human-Centered Universe');
+assert.equal(cover.tr[2].split('\n\n').length, 4);
+assert.equal(cover.en[2].split('\n\n').length, 4);
+assert(cover.tr[2].includes('bu bağlar üzerinden ilerlediği anlatı zamanına kuantumsal zaman'));
 assert(cover.tr[0].startsWith('Xirabreşk'));
-assert(cover.tr[2].includes('Xirabreşk’te (Göbeklitepe)'));
+assert(cover.tr[2].includes('herkes kendi dilinde anlatabilsin'));
 
 // Execute the real settings handlers against synthetic state. The reset must leave the
 // embedded leaf, retain the locale, and not carry stale page, iframe or fragment state.
