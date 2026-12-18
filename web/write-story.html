@@ -43,6 +43,7 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 </fieldset><p class="step-actions" hidden><button type="button" id="storyToReview" class="primary"></button></p></section>
 <section id="storyReview" aria-labelledby="storySubmissionLabel" hidden><h2 id="storyReviewHeading" tabindex="-1" hidden></h2>
 
+<div class="step-actions"><button type="button" id="directReviewUnavailable" disabled aria-describedby="directReviewAvailability"></button></div><p id="directReviewAvailability"></p>
 <details id="storySubmission"><summary id="storySubmissionLabel"></summary><div class="step-actions"><a id="storySignIn" class="writer-preview-link" href="https://github.com/login" target="_blank" rel="noopener noreferrer"></a></div><details id="storyGitHubHelp"><summary id="storyGitHubHelpLabel"></summary><p id="storyReviewHelp" hidden></p><p id="storySource"></p><section id="handoff" hidden>
 <p id="handoffWarning"></p><button type="button" id="guide"></button>
 <p id="copyStatus" role="status" aria-live="polite"></p><details id="prepared" hidden><summary id="preparedLabel"></summary><pre id="prompt" tabindex="0"></pre></details>
@@ -63,5 +64,5 @@ body.writer-preview-mode{background:#281b18;color:#f8e4bd}body.writer-preview-mo
 <script src="./assets/local-story-dictation.v1.js"></script>
 <script src="./assets/story-review-intake.v1.js?v=writer-direct-paste-10"></script>
 <script src="./assets/story-review-catalog.v1.js"></script>
-<script src="./assets/story-review-flow.v1.js?v=writer-review-help-15"></script>
+<script src="./assets/story-review-flow.v1.js?v=writer-review-visibility-16"></script>
 </html>

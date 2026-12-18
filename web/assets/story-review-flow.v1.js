@@ -56,6 +56,20 @@
     ru:["Проверка на GitHub","Продолжить на GitHub","Помощь"]
   }[uiLocale]||["GitHub review","Continue on GitHub","Help"];
   ["storySubmissionLabel","storySignIn","storyGitHubHelpLabel"].forEach((id,i)=>{$(id).textContent=reviewLabels[i];});
+  const directUnavailable={
+    en:["Send my story for review","Direct submission is not enabled yet."],
+    tr:["Hikâyemi incelemeye gönder","Doğrudan gönderim henüz açık değil."],
+    de:["Meine Geschichte zur Prüfung senden","Das direkte Einreichen ist noch nicht verfügbar."],
+    ar:["أرسل قصتي للمراجعة","الإرسال المباشر غير متاح بعد."],
+    ku:["Çîroka xwe ji bo vekolînê bişîne","Şandina rasterast hê ne çalak e."],
+    es:["Enviar mi historia a revisión","El envío directo aún no está disponible."],
+    ja:["物語をレビューに送る","直接送信はまだ使えません。"],
+    "zh-CN":["提交我的故事供审核","直接提交尚未启用。"],
+    fr:["Envoyer mon récit pour examen","L’envoi direct n’est pas encore disponible."],
+    ru:["Отправить историю на проверку","Прямая отправка пока недоступна."]
+  }[uiLocale]||["Send my story for review","Direct submission is not enabled yet."];
+  $("directReviewUnavailable").textContent=directUnavailable[0];
+  $("directReviewAvailability").textContent=directUnavailable[1];
   if(uiLocale==="tr")$("storyGitHubPrivacy").textContent="İnceleme için paketi indir. Buradan otomatik gönderim yapılmaz.";
   nav.setAttribute("aria-label",s[19]);
   [0,1,2].forEach(i=>{tabs[i].textContent=(i+1)+". "+s[i];heads[i].textContent=s[i];});
