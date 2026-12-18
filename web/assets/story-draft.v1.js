@@ -2,7 +2,7 @@
   "use strict";
   const labels={
     en:["Write your story", "Back to the book", "Story language", "Title", "Story", "Start writing to save a draft."],
-    tr:["Kendi hikâyeni yaz", "Kitaba dön", "Hikâyenin dili", "Başlık", "Hikâye", "Taslağı kaydetmek için yazmaya başla."],
+    tr:["Kendi hikâyeni yaz", "Kitaba dön", "Hikâyenin dili", "Başlık", "Hikâyeni yaz", "Taslağı kaydetmek için yazmaya başla."],
     de:["Schreib deine Geschichte", "Zurück zum Buch", "Sprache der Geschichte", "Titel", "Geschichte", "Beginne zu schreiben, um den Entwurf zu speichern."],
     ar:["اكتب قصتك", "العودة إلى الكتاب", "لغة القصة", "العنوان", "القصة", "ابدأ الكتابة لحفظ مسودة."],
     ku:["Çîroka xwe binivîse", "Vegere pirtûkê", "Zimanê çîrokê", "Sernav", "Çîrok", "Dest bi nivîsandinê bike da ku pêşnivîs tomar bibe."],
@@ -39,7 +39,7 @@
   };
   const localRules={
     en:["This draft is only in this browser on this device, not in an account, on a server or on GitHub. Downloading saves a separate file. Clearing the draft does not affect your Downloads or clipboard. Nothing is sent automatically.","Write the story yourself. Only share the prepared text if you choose to, and remove personal data first. A human reviews the story before it is published."],
-    tr:["Taslak yalnızca bu cihazdaki tarayıcıda saklanır; hesabına, sunucuya veya GitHub’a kaydedilmez. İndirirsen ayrı bir dosya oluşur. Taslağı silmek indirdiklerini veya panonu silmez. Hiçbir şey otomatik gönderilmez.","Hikâyeni kendin yaz. Hazırlanan metni ancak sen istersen paylaş; önce kişisel bilgileri çıkar. Yayımdan önce hikâyeyi bir insan inceler."],
+    tr:["Taslak yalnızca bu tarayıcıda kalır. Otomatik gönderilmez.","Hikâyeni kendin yaz. Hazırlanan metni ancak sen istersen paylaş; önce kişisel bilgileri çıkar. Yayımdan önce hikâyeyi bir insan inceler."],
     de:["Der Entwurf bleibt nur in diesem Browser auf diesem Gerät, nicht in einem Konto, auf einem Server oder auf GitHub. Beim Herunterladen entsteht eine separate Datei. Löschen betrifft weder Downloads noch Zwischenablage. Nichts wird automatisch gesendet.","Schreibe selbst. Teile den vorbereiteten Text nur, wenn du möchtest, und entferne vorher personenbezogene Daten. Vor der Veröffentlichung prüft ein Mensch die Geschichte."],
     ar:["المسودة في متصفح هذا الجهاز فقط، وليست في حساب أو على خادم أو في GitHub. التنزيل يحفظ ملفًا منفصلًا. مسح المسودة لا يمس التنزيلات أو الحافظة. لا يُرسل شيء تلقائيًا.","اكتب القصة بنفسك. لا تشارك النص المُجهّز إلا باختيارك، واحذف البيانات الشخصية أولًا. يراجع إنسان القصة قبل نشرها."],
     ku:["Pêşnivîs tenê di geroka vê amûrê de ye, ne di hesabê te de, ne li serverê û ne li GitHub. Daxistin pelekî cuda tomar dike. Jêbirin bandorê li pelên daxistî an clipboardê nake. Tiştek bixweber nayê şandin.","Çîrokê bi xwe binivîse. Tenê heke bixwazî nivîsa amadekirî parve bike; berê daneyên kesane derxe. Berî weşandinê mirovek çîrokê vedikole."],
@@ -63,7 +63,7 @@
   };
   const disclosureCopy={
     en:["First, write the title and your story.","Prepared text"],
-    tr:["Önce başlığı ve hikâyeni yaz.","Hazırlanan metin"],
+    tr:["","Hazırlanan metin"],
     de:["Schreib zuerst den Titel und deine Geschichte.","Vorbereiteter Text"],
     ar:["اكتب العنوان وقصتك أولًا.","النص المُجهّز"],
     ku:["Pêşî sernav û çîroka xwe binivîse.","Nivîsa amadekirî"],
