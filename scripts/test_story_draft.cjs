@@ -2,7 +2,7 @@ const assert=require("node:assert/strict");
 const fs=require("node:fs");
 const vm=require("node:vm");
 const source=fs.readFileSync("web/assets/story-draft.v1.js","utf8");
-const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
+const setup=(query,storage=new Map(),fail=false,clipboardFail=false,session)=>{
   const elements=new Map();
   function el(id){
     if(!elements.has(id))elements.set(id,{
@@ -20,6 +20,7 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
     window:{confirm:()=>true},location:{search:query},URLSearchParams,
     Option:function(name,value){this.name=name;this.value=value;},
     navigator:{clipboard:{writeText:async text=>{if(clipboardFail)throw Error("clipboard unavailable");copies.push(text);}}},
+    ...(session?{sessionStorage:{getItem:k=>session.get(k)??null,setItem:(k,v)=>session.set(k,v),removeItem:k=>session.delete(k)}}:{}),
     localStorage:{
       getItem:k=>storage.get(k)??null,
       removeItem:k=>storage.delete(k),
@@ -29,6 +30,13 @@ const setup=(query,storage=new Map(),fail=false,clipboardFail=false)=>{
   return {el,root,copies,storage};
 };
 (async()=>{
+  const blockedLocal=new Map(), sameTab=new Map();
+  const phone=setup("?lang=tr&story=BRG-0007",blockedLocal,true,false,sameTab);
+  phone.el("storyBody").value="Yenilemede kalan metin";
+  phone.el("storyBody").hooks.change();
+  assert.match(phone.el("status").textContent,/bu sekmede/);
+  assert.equal(setup("?lang=tr&story=BRG-0007",blockedLocal,true,false,sameTab).el("storyBody").value,"Yenilemede kalan metin");
+  assert.equal(setup("?lang=tr&story=BRG-0008",blockedLocal,true,false,sameTab).el("storyBody").value,"");
   const locales=["en","tr","de","ar","ku","es","ja","zh-CN","fr","ru"];
   const titles=new Set(), dictationHints=new Set();
   for (const locale of locales){

@@ -89,6 +89,31 @@
   const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
   const legacyKey="hcu.story-draft.v1";
   const key=legacyKey+":"+(contextStory||"standalone");
+  // Keep drafts local. If persistent storage is blocked, preserve this tab's reloads.
+  const writerStorage={
+    read(key){
+      try{const backup=globalThis.sessionStorage?.getItem(key);if(backup!=null)return backup;}catch{}
+      return localStorage.getItem(key);
+    },
+    write(key,value){
+      try{localStorage.setItem(key,value);}
+      catch(error){
+        if(!globalThis.sessionStorage)throw error;
+        sessionStorage.setItem(key,value);
+        return false;
+      }
+      try{globalThis.sessionStorage?.removeItem(key);}catch{}
+      return true;
+    },
+    remove(key){
+      let failed;
+      try{localStorage.removeItem(key);}catch(error){failed=error;}
+      try{globalThis.sessionStorage?.removeItem(key);}catch(error){failed=error;}
+      if(failed)throw failed;
+    }
+  };
+  globalThis.hcuWriterStorage=writerStorage;
+  const tabOnly=locale==="tr"?"Taslak bu sekmede saklandı. Sekmeyi kapatmadan önce metni kopyala.":"Draft saved in this tab only. Copy it before closing the tab.";
   const title=$("storyTitle"), body=$("storyBody"), lang=$("storyLanguage"), status=$("status"), preview=$("preview");
   body.placeholder=({
     en:"Write or paste your story here.",
@@ -192,11 +217,11 @@
   const setStatus=value=>{if(status.textContent!==value)status.textContent=value;};
   let storageOK=true;
   try {
-    let raw=localStorage.getItem(key);
+    let raw=writerStorage.read(key);
     if(!contextStory && raw===null){
       const legacy=localStorage.getItem(legacyKey);
       if(typeof legacy==="string"){
-        raw=legacy; localStorage.setItem(key,legacy); localStorage.removeItem(legacyKey);
+        raw=legacy; if(writerStorage.write(key,legacy))localStorage.removeItem(legacyKey);
       }
     }
     if (raw) {
@@ -220,17 +245,17 @@
     updateView();
     try {
       if(!title.value&&!body.value&&lang.value===locale){
-        localStorage.removeItem(key);
+        writerStorage.remove(key);
         if(!contextStory)localStorage.removeItem(legacyKey);
       }
-      else localStorage.setItem(key,JSON.stringify({title:title.value,body:body.value,locale:lang.value}));
+      else if(!writerStorage.write(key,JSON.stringify({title:title.value,body:body.value,locale:lang.value}))){setStatus(tabOnly);return;}
       setStatus(hasDraft()?action[1]:c[5]);
     } catch {setStatus(action[4]);}
   }
   document.addEventListener("hcu-clear-story-text",()=>{
     title.value="";body.value="";setSourceLanguage(locale);save();
   });
-  [title,body].forEach(el=>el.addEventListener("input",save));
+  [title,body].forEach(el=>{el.addEventListener("input",save);el.addEventListener("change",save);});
   lang.addEventListener("change",()=>{setSourceLanguage(lang.value);save();});
   $("guide").addEventListener("click",async()=>{
     if(!title.value.trim()||!body.value.trim())return;

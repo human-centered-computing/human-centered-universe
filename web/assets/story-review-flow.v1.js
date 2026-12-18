@@ -107,11 +107,13 @@
   const params=new URLSearchParams(location.search), fromStory=params.get("story");
   const safeId=typeof fromStory==="string" && /^[A-Z]{3}-\d{4}$/.test(fromStory) ? fromStory : null;
   const scope=safeId||"standalone", extraKey="hcu.story-review-ui.v1:"+scope, textKey="hcu.story-draft.v1:"+scope;
+  const writerStorage=globalThis.hcuWriterStorage;
   let stored={};
-  try{stored=JSON.parse(localStorage.getItem(extraKey)||"{}")||{};}catch{/* Optional UI stays usable. */}
+  try{stored=JSON.parse(writerStorage.read(extraKey)||"{}")||{};}catch{/* Optional UI stays usable. */}
   let active=0;
   const saveExtras=()=>{
-    try{localStorage.setItem(extraKey,JSON.stringify({step:active,feeling:$("storyFeeling").value,seed:$("storySeed").value}));}
+    try{const persistent=writerStorage.write(extraKey,JSON.stringify({step:active,feeling:$("storyFeeling").value,seed:$("storySeed").value}));
+      persistence.textContent=persistent?"":(uiLocale==="tr"?"Fikrin bu sekmede saklandı. Sekmeyi kapatmadan önce metni kopyala.":"Idea saved in this tab only. Copy it before closing the tab.");}
     catch{persistence.textContent=maintain[6];}
   };
   const catalog=globalThis.hcuStoryReviewCatalog;
@@ -174,7 +176,7 @@
   }
   const seed=$("storySeed");
   if(typeof stored.seed==="string")seed.value=stored.seed.slice(0,100000);
-  seed.addEventListener("input",()=>{clearIdea();saveExtras();});
+  for(const event of ["input","change"])seed.addEventListener(event,()=>{clearIdea();saveExtras();});
   ideaFields.forEach(el=>el.addEventListener("input",()=>{clearIdea();saveExtras();}));
   $("storyLanguage").addEventListener("change",clearIdea);
   $("storyBody").addEventListener("input",clearIdea);
@@ -206,8 +208,8 @@
       seed.value="";pasteHelp.hidden=true;pasteHelp.textContent="";
       clearIdea();
       try{
-        localStorage.removeItem(extraKey);
-        if(localStorage.getItem(textKey)!==null)ok=false;
+        writerStorage.remove(extraKey);
+        if(writerStorage.read(textKey)!==null)ok=false;
         if(scope==="standalone" && localStorage.getItem("hcu.story-draft.v1")!==null)ok=false;
       }catch{ok=false;}
       step(0);
