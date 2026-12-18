@@ -82,7 +82,10 @@
   const requested=params.get("lang");
   const supported=value=>Object.hasOwn(labels,value);
   const locale=supported(requested)?requested:"en";
-  const c=labels[locale], key="hcu.story-draft.v1";
+  const c=labels[locale];
+  const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
+  const legacyKey="hcu.story-draft.v1";
+  const key=legacyKey+":"+(contextStory||"standalone");
   const title=$("storyTitle"), body=$("storyBody"), lang=$("storyLanguage"), status=$("status"), preview=$("preview");
   document.documentElement.lang=locale;
   document.documentElement.dir=locale==="ar"?"rtl":"ltr";
@@ -91,7 +94,6 @@
   [$("writerGuidance").textContent,$("preparedLabel").textContent]=disclosureCopy[locale];
   const ids=["heading","back","languageLabel","titleLabel","bodyLabel"];
   ids.forEach((id,index)=>{if(id)$(id).textContent=c[index]});
-  const contextStory=/^[A-Z]{3}-\d{4}$/.test(params.get("story")||"")?params.get("story"):null;
   $("back").href="./first-vibration-book.html?"+new URLSearchParams({lang:locale,leaf:"story",context:contextStory||"BRG-0002"});
   const handoff=handoffCopy[locale], action=actionCopy[locale];
   $("guide").textContent=action[0];
@@ -140,7 +142,13 @@
   const setStatus=value=>{if(status.textContent!==value)status.textContent=value;};
   let storageOK=true;
   try {
-    const raw=localStorage.getItem(key);
+    let raw=localStorage.getItem(key);
+    if(!contextStory && raw===null){
+      const legacy=localStorage.getItem(legacyKey);
+      if(typeof legacy==="string"){
+        raw=legacy; localStorage.setItem(key,legacy); localStorage.removeItem(legacyKey);
+      }
+    }
     if (raw) {
       const draft=JSON.parse(raw);
       if (typeof draft?.title==="string")title.value=draft.title.slice(0,160);
@@ -161,11 +169,17 @@
   function save(){
     updateView();
     try {
-      if(!title.value&&!body.value&&lang.value===locale)localStorage.removeItem(key);
+      if(!title.value&&!body.value&&lang.value===locale){
+        localStorage.removeItem(key);
+        if(!contextStory)localStorage.removeItem(legacyKey);
+      }
       else localStorage.setItem(key,JSON.stringify({title:title.value,body:body.value,locale:lang.value}));
       setStatus(hasDraft()?action[1]:c[5]);
     } catch {setStatus(action[4]);}
   }
+  document.addEventListener("hcu-clear-story-text",()=>{
+    title.value="";body.value="";lang.value=locale;save();
+  });
   [title,body].forEach(el=>el.addEventListener("input",save));
   lang.addEventListener("change",save);
   $("guide").addEventListener("click",async()=>{
