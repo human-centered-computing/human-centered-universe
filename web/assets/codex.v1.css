@@ -257,3 +257,40 @@ body.intro-open > :is(.topbar,.mode-nav,.app-shell,footer) { visibility: hidden 
 .codex-entry .home-leather-cover .entrance-description {
   text-shadow:0 1px 2px #190803,0 0 6px #190803;
 }
+
+/* Shallow blind tooling: the archive-leather surface shows through the original seal. */
+.codex-entry .home-leather-cover .home-seal-header .entrance-art {
+  --seal-size:clamp(145px,47%,355px);
+  position:relative; display:block; max-width:850px;
+  padding:0 0 1.45rem;
+}
+.codex-entry .home-leather-cover .home-seal-header .entrance-art svg {
+  width:var(--seal-size); height:auto; max-height:none; margin-inline:auto;
+}
+.codex-entry .home-leather-cover .entrance-art svg > circle[fill="url(#pulse)"] { display:none; }
+.codex-entry .home-leather-cover .entrance-art :is(.plate-grid,.plate-triangle,.plate-wave) {
+  fill:none; stroke:#b17a52; stroke-width:1.5; opacity:.82;
+  filter:drop-shadow(0 -.65px .2px #1a0807b0);
+}
+.codex-entry .home-leather-cover .entrance-art .plate-pillars {
+  fill:#6b372997; stroke:#b98055; stroke-width:1.25; opacity:.8;
+}
+.codex-entry .home-leather-cover .entrance-art .plate-dark { fill:#814b3dbf; }
+.codex-entry .home-leather-cover .entrance-art .plate-light { fill:#b78557aa; }
+.codex-entry .home-leather-cover .entrance-art .plate-human { fill:#a2674baa; }
+.codex-entry .home-leather-cover .entrance-art .plate-scratch {
+  fill:none; stroke:#d6a57b; stroke-width:.95; stroke-linecap:round; opacity:.38;
+}
+.codex-entry .home-leather-cover .home-seal-header .entrance-art figcaption {
+  position:absolute; inset:0; padding:0; pointer-events:none;
+  display:grid; grid-template-columns:minmax(0,1fr) var(--seal-size) minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr) minmax(1.45rem,auto);
+  gap:0; align-items:center; direction:ltr; text-align:center;
+}
+.codex-entry .home-leather-cover .home-seal-header .entrance-art figcaption span {
+  color:#dfb585; text-shadow:0 1px 1px #280e09; font-weight:500;
+  padding-inline:4px; font-size:clamp(.64rem,1.15vw,.94rem); line-height:1.24;
+}
+.codex-entry .home-leather-cover .home-seal-header figcaption .seal-dark { grid-column:1; grid-row:1; }
+.codex-entry .home-leather-cover .home-seal-header figcaption .seal-light { grid-column:3; grid-row:1; }
+.codex-entry .home-leather-cover .home-seal-header figcaption .seal-human { grid-column:2; grid-row:2; }
