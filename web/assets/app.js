@@ -561,7 +561,7 @@ function renderHome(){
     <div class="entrance-summary">${description.split("\n\n").map(paragraph=>`<p class="entrance-description">${escapeHtml(paragraph)}</p>`).join("")}</div>
     <div class="entrance-actions"><a class="cover-read" href="${bookHref}">${escapeHtml(openBook)} <span aria-hidden="true">↗</span></a>
     <a class="entry-button" href="?mode=read&story=${origin}&lang=${lang}&intro=1">${escapeHtml(experience)} <span aria-hidden="true">→</span></a>
-    ${last?`<a href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
+    ${last?`<a class="cover-resume" href="?mode=read&story=${encodeURIComponent(last.id)}&lang=${lang}">${escapeHtml(resume)}</a>`:""}</div></div>
     <div class="codex-reference"><section class="cover-index" aria-labelledby="cover-index-title">
       <h2 id="cover-index-title">${escapeHtml(contents)}</h2>
       <ol>${entries.map(([label,href],i)=>`<li><a href="${href}"><span aria-hidden="true">${["Ⅰ","Ⅱ","Ⅲ"][i]}</span>${escapeHtml(label)} <b aria-hidden="true">↗</b></a></li>`).join("")}</ol>
