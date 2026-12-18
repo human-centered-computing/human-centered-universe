@@ -123,7 +123,7 @@ export async function privateFileQueue(path, limit = 200) {
 }
 
 export function createPilot({ origin = WRITER_ORIGIN, redirect, clientId, clientSecret, pilotIds,
-  languages, enqueue, fetchFn = globalThis.fetch, now = Date.now } = {}) {
+  languages, enqueue, enqueuePublic, fetchFn = globalThis.fetch, now = Date.now } = {}) {
   if (origin !== WRITER_ORIGIN || !clientId || !clientSecret || typeof enqueue !== 'function' ||
       !pilotIds?.size || !languages?.size) throw new Error('Incomplete opt-in pilot configuration');
   const redirectUrl = new URL(redirect);
@@ -183,7 +183,8 @@ export function createPilot({ origin = WRITER_ORIGIN, redirect, clientId, client
           return popup(res,auth.nonce,{ticket,login:identity.login});
         } catch { return popup(res,auth.nonce,{error:'github_login_failed'}); }
       }
-      if (url.pathname === '/submissions') {
+      const isPublic = url.pathname === '/public-pr-submissions' && typeof enqueuePublic === 'function';
+      if (isPublic || url.pathname === '/submissions') {
         if (req.headers.origin !== origin) throw fail(403,'invalid_origin');
         responseCors = cors;
         if (req.method === 'OPTIONS') {
@@ -195,23 +196,35 @@ export function createPilot({ origin = WRITER_ORIGIN, redirect, clientId, client
         const t = req.headers.authorization?.match(/^Bearer ([A-Za-z0-9_-]{32,64})$/)?.[1];
         const session = t && tickets.get(digest(t));
         if (!session || session.end <= now()) throw fail(401,'expired_ticket');
-        if (session.receipt) return json(res,200,{receipt:session.receipt,status:'in_review'},cors);
+        const mode = isPublic ? 'public_draft_review' : 'in_review';
+        if (session.destination && session.destination !== mode) throw fail(409,'submission_destination_changed');
+        if (session.receipt) return json(res,200,{receipt:session.receipt,status:mode,
+          ...(session.prUrl ? {prUrl:session.prUrl} : {})},cors);
         if (session.busy) throw fail(409,'submission_in_progress');
         session.busy = true;
         try {
-          const item = validateSubmission(await readJson(req),languages);
+          const input = await readJson(req);
+          let item;
+          if (isPublic) {
+            if (!input || input.publicDisclosureConsent !== true || Object.hasOwn(input,'consent')) throw invalid();
+            const { publicDisclosureConsent, ...publicFields } = input;
+            item = validateSubmission({...publicFields,consent:true},languages);
+          } else item = validateSubmission(input,languages);
           if (session.end <= now()) throw fail(401,'expired_ticket');
           // The same valid ticket reuses an immutable record if the queue response is lost.
+          session.destination = mode;
           const receipt = session.pendingReceipt ||= randomUUID();
           const itemFingerprint = digest(JSON.stringify(item));
           if (session.pendingFingerprint && session.pendingFingerprint !== itemFingerprint)
             throw fail(409,'submission_payload_changed');
           session.pendingFingerprint = itemFingerprint;
           session.pendingTimestamp ||= new Date(now()).toISOString();
-          await enqueue({receipt,status:'in_review',submittedAt:session.pendingTimestamp,
-            author:{githubId:session.identity.id,githubLogin:session.identity.login},...item});
+          const record = {receipt,status:mode,submittedAt:session.pendingTimestamp,
+            author:{githubId:session.identity.id,githubLogin:session.identity.login},...item};
+          if (isPublic) session.prUrl = await enqueuePublic(record);
+          else await enqueue(record);
           session.receipt = receipt;
-          return json(res,201,{receipt,status:'in_review'},cors);
+          return json(res,201,{receipt,status:mode,...(session.prUrl ? {prUrl:session.prUrl} : {})},cors);
         } finally { session.busy = false; }
       }
       throw fail(404,'not_found');
@@ -239,11 +252,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       owner:process.env.HCU_INTAKE_OWNER,repo:process.env.HCU_INTAKE_REPOSITORY,
       branch:process.env.HCU_INTAKE_BRANCH,key:process.env.HCU_INTAKE_APP_PEM});
   } else throw new Error('Unknown HCU_QUEUE_BACKEND');
+  let enqueuePublic;
+  if (process.env.HCU_PUBLIC_DRAFT_PR === 'enabled') {
+    const {githubPublicDraftQueue} = await import('./github-public-draft-queue.mjs');
+    enqueuePublic = githubPublicDraftQueue({appId:process.env.HCU_PUBLIC_APP_ID,
+      installationId:process.env.HCU_PUBLIC_INSTALLATION_ID,repoId:process.env.HCU_PUBLIC_REPOSITORY_ID,
+      key:process.env.HCU_PUBLIC_APP_PEM});
+  }
   await import('../../web/assets/story-source-languages.v1.js');
   const languages = new Set(Object.keys(globalThis.HCUStorySourceLanguages || {}));
   const ids = (process.env.HCU_PILOT_GITHUB_IDS||'').split(',').map(s=>Number(s.trim())).filter(n=>Number.isSafeInteger(n)&&n>0);
   const server = createPilot({redirect:process.env.HCU_GITHUB_REDIRECT,clientId:process.env.HCU_GITHUB_CLIENT_ID,
     clientSecret:process.env.HCU_GITHUB_CLIENT_SECRET,pilotIds:new Set(ids),languages,
-    enqueue});
+    enqueue,enqueuePublic});
   server.listen(Number(process.env.PORT||8737),'127.0.0.1');
 }
