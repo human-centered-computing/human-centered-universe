@@ -13,17 +13,18 @@
   const strings = copy[locale];
   const labelIds = ["intakeHeading","intakeInfo","intakeTextLabel","intakeTextHelp","intakeUse","intakeCancel","intakeCoverLabel","intakeCoverHelp","intakeAltLabel","intakeRemove","intakeExport"];
   labelIds.forEach((id,index) => { $(id).textContent = strings[index]; });
-  const say = index => { $("intakeStatus").textContent = strings[index] || ""; };
+  const say = (index,exportStage=false) => { $(exportStage?"intakeExportStatus":"intakeStatus").textContent = strings[index] || ""; };
   const textInput = $("intakeText"), coverInput = $("intakeCover"), draft = $("storyBody"), alt = $("intakeAlt"), image = $("intakePicture");
   let pending = null, pendingRevision = 0, coverRevision = 0, cover = null, previewUrl = null, coverBusy = false;
   const textLimit = 100000, coverLimit = 5000000, pixelLimit = 4096;
+  const announceCover = () => document.dispatchEvent(new Event("hcu-cover-changed"));
   const removePending = () => {
     pending = null; textInput.value = ""; $("intakeSample").textContent = ""; $("intakePending").hidden = true;
   };
   function removeCover() {
     cover = null;
     if (previewUrl) URL.revokeObjectURL(previewUrl);
-    previewUrl = null; image.removeAttribute("src"); image.alt = ""; alt.value = ""; $("intakeCoverReady").hidden = true;
+    previewUrl = null; image.removeAttribute("src"); image.alt = ""; alt.value = ""; $("intakeCoverReady").hidden = true; announceCover();
   }
   function normalizeText(buffer) {
     const s = new TextDecoder("utf-8",{fatal:true,ignoreBOM:true}).decode(buffer).replace(/^\uFEFF/,"").replace(/\r\n?/g,"\n");
@@ -87,7 +88,7 @@
       if (revision !== coverRevision) return;
       removeCover();
       cover = next; previewUrl = URL.createObjectURL(cover); image.src = previewUrl;
-      $("intakeCoverReady").hidden = false; say(14);
+      $("intakeCoverReady").hidden = false; announceCover(); say(14);
     } catch { if (revision === coverRevision) say(15); }
     finally { if (revision === coverRevision) coverBusy = false; }
   });
@@ -127,18 +128,19 @@
   }
   $("intakeExport").addEventListener("click", async () => {
     const title=$("storyTitle").value, text=draft.value, language=$("storyLanguage").value, description=alt.value.trim();
-    if (!title.trim() || !text.trim()) return say(16);
-    if (coverBusy) return say(20);
+    if (!title.trim() || !text.trim()) return say(16,true);
+    if (coverBusy) return say(20,true);
     const selected=cover;
-    if (selected && !description) return say(17);
+    if (selected && !description) return say(17,true);
     try {
-      const data={format:"hcu-local-review-v1",status:"not_submitted",title,source_language:language,story:"story.txt",cover:selected?{file:"cover.png",alt:description}:null};
+      const origin=globalThis.hcuStoryReviewOrigin;
+      const data={...(origin?{prior_story_reference:origin}:{}),format:"hcu-local-review-v1",status:"not_submitted",title,source_language:language,story:"story.txt",cover:selected?{file:"cover.png",alt:description}:null};
       const files=[["story.txt",encoder.encode(text)],["review.json",encoder.encode(JSON.stringify(data,null,2)+"\n")]];
       if (selected) files.push(["cover.png",new Uint8Array(await selected.arrayBuffer())]);
       const url=URL.createObjectURL(makeZip(files)), link=document.createElement("a");
       link.href=url; link.download="hcu-story-review.zip"; document.body.append(link); link.click(); link.remove();
-      setTimeout(()=>URL.revokeObjectURL(url),60000); say(18);
-    } catch { say(19); }
+      setTimeout(()=>URL.revokeObjectURL(url),60000); say(18,true);
+    } catch { say(19,true); }
   });
   panel.hidden = false;
 })();
