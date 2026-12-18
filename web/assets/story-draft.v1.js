@@ -134,7 +134,20 @@
   const handoff=handoffCopy[locale], action=actionCopy[locale];
   $("guide").textContent=action[0];
   $("handoffWarning").textContent=handoff[0];$("rules").textContent=handoff[1];
-  $("privacy").textContent=localRules[locale][0];$("inlineRules").textContent=localRules[locale][1];
+  $("privacy").textContent=localRules[locale][0];
+  const contributionRule={
+    en:"Your original contribution is yours. You are responsible for the text and images you share and for having permission to share them.",
+    tr:"Özgün katkın sana aittir. Paylaştığın metin ve görsellerden ve bunları paylaşma izninden sen sorumlusun.",
+    de:"Dein eigener Beitrag gehört dir. Du bist für die geteilten Texte und Bilder verantwortlich und musst sie teilen dürfen.",
+    ar:"مساهمتك الأصلية لك. أنت مسؤول عن النصوص والصور التي تشاركها وعن امتلاك الإذن بمشاركتها.",
+    ku:"Beşdariya te ya resen ya te ye. Tu ji nivîs û wêneyên ku parve dikî û ji destûra parvekirina wan berpirsiyar î.",
+    es:"Tu aportación original es tuya. Eres responsable de los textos e imágenes que compartas y de contar con permiso para hacerlo.",
+    ja:"あなた自身の創作部分はあなたのものです。共有する文章や画像の内容と、共有に必要な許可については、あなたが責任を負います。",
+    "zh-CN":"你的原创贡献归你所有。你对分享的文字和图片负责，并须确认你有权分享。",
+    fr:"Ta contribution originale t’appartient. Tu es responsable des textes et images que tu partages et tu dois avoir l’autorisation de les partager.",
+    ru:"Твой оригинальный вклад принадлежит тебе. Ты отвечаешь за тексты и изображения, которыми делишься, и за наличие разрешения на их публикацию."
+  };
+  $("inlineRules").textContent=contributionRule[locale]+" "+localRules[locale][1];
   const guideUrls=paths.map(path=>guideBase+path+"/README.md");
   const firstQuestion={
     en:"Would you like to keep your story exactly as written, or would you like us to deepen, extend or rewrite it together?",
