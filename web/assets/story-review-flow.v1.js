@@ -115,7 +115,7 @@
     link.textContent=origin.title+" ("+origin.id+")";
     prior.append(link, " · "+(origin.authors.length?origin.authors.map(a=>a.name+(a.github?" (@"+a.github+")":"")).join(", "):s[17]));
   }
-  prior.append(" "+s[18]);
+  if(uiLocale!=="tr")prior.append(" "+s[18]);
   const reviewCover=$("storyReviewCover"), cover=$("intakePicture");
   function syncCover(){
     const src=cover.getAttribute("src");
