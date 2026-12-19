@@ -1,0 +1,73 @@
+{
+  "story": "COM-0006",
+  "author": "Murat DELEN",
+  "state": "inactive_editorial_draft",
+  "turkish_source": {
+    "pr": 127,
+    "commit": "45dacfbf149bf7ab29e06af4053321da1eed355d",
+    "blob": "7035500d62008506fa91b5fd1acf6a8d2a4a31a4"
+  },
+  "method": "Revised complete historical locale manuscripts against the exact Turkish reader draft, including the 19 changed blocks and locale-specific structural alignment. Checked exact readback and 44-section, 563-block structure; no human editorial review claimed.",
+  "files": {
+    "tr": {
+      "git_blob": "7035500d62008506fa91b5fd1acf6a8d2a4a31a4",
+      "prior_locale_base_blob": null,
+      "status": "exact_turkish_reader_draft",
+      "human_reviewed": false
+    },
+    "en": {
+      "git_blob": "c6310d89c02b353f396719c4c25795254485ddcd",
+      "prior_locale_base_blob": "214061f2d274cdd13c8bafd2439a83a84745d6dd",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "de": {
+      "git_blob": "65f32b7638f114894d1a337d2df898aa7f2d20d5",
+      "prior_locale_base_blob": "3ec47ecb40a41ce89d2b400510a73873efb17e9e",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "fr": {
+      "git_blob": "7ade016a7901d74abd15511f9f6cc9d74d6e2d1f",
+      "prior_locale_base_blob": "6618469dd15daf61ffcaa5e1867d470f5d7571ce",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "es": {
+      "git_blob": "6ad3c5bfa45ee8183d82a63ac4d0393eee9d3f01",
+      "prior_locale_base_blob": "48b21a9a6f3eefb6bd17e12cfdedf9d911f0177c",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "ru": {
+      "git_blob": "a1cd7f24235f28658b164abde4ed39e6407b8b57",
+      "prior_locale_base_blob": "66c51dc82f57fda59537cbc0c0d01827445cbd6b",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "ja": {
+      "git_blob": "e7c852f614e4c431ff31ade4ebd46a3ab16efab9",
+      "prior_locale_base_blob": "430a87aef28dc1516997a019f0bc97f217b9f495",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "git_blob": "01e2fdfda325b51d375ee6ddb8f0e6a4ee68415a",
+      "prior_locale_base_blob": "6a907f7d96c22ffdee6b3347db53d4b6909b7c2e",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "ar": {
+      "git_blob": "f6e4101805146bfdae67fb862c56cc4beaaa9910",
+      "prior_locale_base_blob": "56f9861b40df1794ac37e699b365155ccf4d7c0e",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    },
+    "ku": {
+      "git_blob": "f5ce2831e85089928610a14ac12db20e7517832e",
+      "prior_locale_base_blob": "c00575ce5e1f9eb15310128995adeddbe8c167dc",
+      "status": "ai_assisted_revision_draft",
+      "human_reviewed": false
+    }
+  }
+}
