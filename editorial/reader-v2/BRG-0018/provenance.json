@@ -1,0 +1,58 @@
+{
+  "story_id": "BRG-0018",
+  "edition_variant": "reader-v2",
+  "status": "unreviewed_translation_drafts",
+  "scope": "Inactive editorial manuscripts only. No publication, audio, canonical story data or live links changed.",
+  "original_story_credit": "Murat DELEN",
+  "human_reviewed": false,
+  "translation_human_reviewed": false,
+  "method": "AI-assisted literary translation drafts, aligned directly to the unchanged archived Turkish reader-protagonist edition.",
+  "translation_source": {
+    "commit": "b782127de6746c21dcfadd82a9951d079c539c9a",
+    "path": "editorial/reader-v2/BRG-0018/tr.md",
+    "git_blob": "26b7c3f487764696cda0e6201947843186b95745"
+  },
+  "translation_blobs": {
+    "en": "463d489a46329593c743aef585e826ef20af7128",
+    "de": "4b665ddacbbb0df1e830a2dca252b81127d756fb",
+    "fr": "1c5aa5f27937b071ea689b15e407e009a74e7e9c",
+    "es": "992ffc4ceb6f18f599d69bead1d83c1db5f1caaf",
+    "ru": "6735a5003b86a51cc69321ee32dd12830afed5bd",
+    "ar": "d8e74b6d2ebd8866d2993ad3cd67f1827aad2967",
+    "ja": "2139a78d0ae4cab630ebfba906886b738174058b",
+    "zh-CN": "d63aa1acf2c864aa4b484f6ffb33286380d27d79",
+    "ku": "e0ea234e48210db8a4a4d639992fb3ff3db1b7d1"
+  },
+  "coverage": {
+    "locales": [
+      "ar",
+      "de",
+      "en",
+      "es",
+      "fr",
+      "ja",
+      "ku",
+      "ru",
+      "tr",
+      "zh-CN"
+    ],
+    "markdown_blocks": 53,
+    "observer_score_options": [
+      [
+        5,
+        10,
+        2
+      ],
+      [
+        10,
+        7,
+        4
+      ],
+      [
+        6,
+        3,
+        10
+      ]
+    ]
+  }
+}
