@@ -273,5 +273,123 @@
         "COM-0001": "Sonhos diferentes permanecem distintos enquanto suas relações começam a formar um campo mais amplo de significado humano compartilhado."
       }
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0004",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "47b42978a056dd3f042344cd7ebb25289705f967",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "5de0a67918d6eb9f2c37ba5fb17e73120be2b6ba",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "d8f582a95901b70722da2a90e716c920b0002379",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "53f50e6f8f773c05c8f3c718f19bc2ecd1a1fcbd",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "415c7b533223e9129a73153d7edffd4b900fe71f",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "8bc925218153c9b4df4668066d2eb8e739443042",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "1fea065818a1fb7384f90c1d4f4f7eee27fff697",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "216ac5730dc4e4103c1ce94635e37569803e13e4",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "d955b7cc93b08469992af7cf34e9e66f251f3dae",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "0bdae6993fb1170ba971d27c0a0114896b49bfd7",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "5bc2906abe06ed8e9f8d806ae02275277d93bde5",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "72bbc40c9957cdc92d0185775c1712969effe49c",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

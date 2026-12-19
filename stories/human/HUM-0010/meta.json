@@ -262,5 +262,45 @@
     "date": "2026-11-16",
     "editorial_direction": "Murat Delen",
     "change": "Publish the first-person story developed in conversation, with human benefit, AI-assisted oversight, shared blind spots, mortality and fictional quantum thought links."
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0010",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-concept",
+            "narrative-direction"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "story_metadata",
+        "path": "stories/human/HUM-0010/meta.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "ddb17fa6f7a3c8f796e4ec3f5bab72e62b52da0b",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "4eca8e54d7a944091b58f3d4db1b802d3a08c70b",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr"
+      }
+    }
   }
 }

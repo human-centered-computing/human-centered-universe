@@ -204,5 +204,123 @@
     "type": "fictionalized real-world prototype",
     "note": "The real-world documents define a Harran University coordination model and a scientific, technical and administrative Ministry Model proposal. They do not establish a ministry or grant central-government authority. The story presents Harran University as a local prototype and uses the historic Harran School as a symbolic knowledge-history reference rather than claiming institutional continuity."
   },
-  "translation_working_source_language": "tr"
+  "translation_working_source_language": "tr",
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0019",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "0aff341f823fef98aebb37447b370a2b30e7af68",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "f30f725bd5f97e9f9ea9784cb2c7119805f03ac5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "0deb4fc48c29fd28c48a1a840f80143090bdc02d",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "e034cb5cfad71aeb17b1fa0b2e4581a3342c0c71",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "68f56d4576a44052561593be75fbbb7ab2302a38",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "bbb3c73347f1cc7c4a34a9adca1d92aaa97c6adf",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "f316c49dc35fcc133ceded1fff041c3371edc4aa",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "c2afff4045e7e98f2c540389b13bdbc09555fac5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "3eaf9d159fa3235c768a1e76bce41a8025b92955",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "5921daf253014335685ef131aa76883c409c7f90",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "7320565a4486a09548cad642b3c95e548ee4b62e",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "3e6e6caa20c6edb11551cc8e0631d477222557e8",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
+  }
 }

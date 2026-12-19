@@ -74,5 +74,53 @@
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "WRK-0011",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "a9534c133547ede70c0116ebed52870ed0c0db45",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "c988858e1bba7696e68eebf04b0f14fcf611d84f",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "bb972a36bc954b9369294492ebc8b01ad4cacbde",
+        "edition_status": "community"
+      }
+    }
   }
 }

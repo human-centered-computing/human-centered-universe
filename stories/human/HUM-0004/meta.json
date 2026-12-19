@@ -250,5 +250,123 @@
       "title": "O sexto sentido: O ser humano decide",
       "summary": "Na escuridão de Miraza–Xerawreşk, os cinco sentidos de Maran não bastam para encontrar uma criança presa entre pedras. Nûr combina dados térmicos, respiratórios e de vibração do solo, expõe confiança e incerteza e oferece opções sem escolher um valor no lugar de Maran. A IA torna-se um sexto sentido explicável; propósito, decisão e responsabilidade final permanecem humanos."
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0004",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "731f8f8dd39c3c1f00393262ee5376eb2b8806a5",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "0062de78a6d24ecd366bf20143395eb7aec997b6",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "107b89cceafa09475add2353545c427db6957d01",
+        "edition_status": "canonical"
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "08a28a3e7ea79dcdfe587da19ae9e5161539c25c",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "a33de444747100b8383b51f06323968998b96f62",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "it": {
+        "kind": "translated_edition",
+        "git_blob": "0447df134d81f499ac909db2fd6a70c835207258",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "7692b14b8c602ef31556fef37102a9adf4b800a7",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "6d33cb41dd28ba429ee7118f6668f01601c42c22",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "pt": {
+        "kind": "translated_edition",
+        "git_blob": "df238aa213f8bcb3fc5802ba530db49e648fc058",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "f2bd7711908fbb2986824cccae88d73e3c443199",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "740483a5f9e7041edf7c1584d73bb22326ffd40b",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "f02b3f57a0f9cae08dba07c72f2c21b02a34b483",
+        "edition_status": "machine_draft",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

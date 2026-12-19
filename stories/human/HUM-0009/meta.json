@@ -349,5 +349,54 @@
     "date": "2026-10-19",
     "editorial_direction": "Murat Delen",
     "change": "Remove the calendar year and centre the first-person story on ego, purification and success across distinct faith-inspired encounters. Keep the speculative contribution network as the practical test. Calendar dates remain only in editorial history, not narrative or reader summaries."
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0009",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-concept",
+            "narrative-direction"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "story_metadata",
+        "path": "stories/human/HUM-0009/meta.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "e87f931603195381c01a9eaad7871ddf57b5da16",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "b3ad86dd38240213befffe5ce44582286d0e8d1c",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "f1712e25edd8c25ca6420d58146bf74991dd4cd0",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr"
+      }
+    }
   }
 }

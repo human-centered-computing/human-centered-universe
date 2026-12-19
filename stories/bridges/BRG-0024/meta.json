@@ -78,5 +78,52 @@
     "de": {
       "title": "Das Treffen"
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "BRG-0024",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "411dd4c932800796f638e48daad3942444992fa7",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "en",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "51037ed066a6e7ddadf140e9c5962ab30a2252ae",
+        "edition_status": "canonical"
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "b2d4a5ae6903c510e82a6fcaa94a4adc0a6d4d1f",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      }
+    }
   }
 }

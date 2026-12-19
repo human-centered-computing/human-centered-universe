@@ -235,5 +235,116 @@
       "zh-CN": "9cea46d7b433ac96664144fb1821f10ee4dea15251af51eaa7b69487a0032437",
       "ru": "fe9ad5bce5441069b30fa15ee1078f42053b8c97dae7e59ba480b9f8f7b4331c"
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "WRK-0001",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "tr",
+    "editions": {
+      "ar": {
+        "kind": "translated_edition",
+        "git_blob": "ea58468c45848b6e2ea2fd13103c2f484d1cebca",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "26d10a5ef27899d873d0b93573c808571b0ecb70",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "translated_edition",
+        "git_blob": "32c7c55e5c2221765869d6f8f105db1d1b0a2e33",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "es": {
+        "kind": "translated_edition",
+        "git_blob": "db8df55d8a42619c871a0db3836112916806a4ed",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "fr": {
+        "kind": "translated_edition",
+        "git_blob": "3c1c4c75852f643bc3cab01f966f81c371d3b5e9",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ja": {
+        "kind": "translated_edition",
+        "git_blob": "6ff2f0cc76e9dcfad13321f655033801e465eca9",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ku": {
+        "kind": "translated_edition",
+        "git_blob": "a7e31417420409419bcb2047314475acc49bf6fb",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "ru": {
+        "kind": "translated_edition",
+        "git_blob": "97e051ee2cf6228c7dfdecd762ca4023b180ec22",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "tr": {
+        "kind": "declared_source",
+        "git_blob": "ca49531cc469d22791d372cc83376e74d06a2bde",
+        "edition_status": "community"
+      },
+      "zh-CN": {
+        "kind": "translated_edition",
+        "git_blob": "311b2aceaf6a8b982c6c1cbe52db0582a02b3e2d",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "tr",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      }
+    }
   }
 }

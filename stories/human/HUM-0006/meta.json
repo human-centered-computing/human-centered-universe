@@ -206,5 +206,52 @@
         "tr": "Yeraltındaki Miraza–Xerawreşk laboratuvarı ve bütünleşik öngörü altyapısı kurgu evrenine aittir."
       }
     }
+  },
+  "contribution": {
+    "schema": 1,
+    "story_id": "HUM-0006",
+    "creator": {
+      "state": "preserved_repository_credit",
+      "people": [
+        {
+          "name": "Murat DELEN",
+          "github": "muratdelen",
+          "roles": [
+            "original-author",
+            "story-author"
+          ]
+        }
+      ],
+      "provenance": {
+        "kind": "repository_registry",
+        "path": "stories/authorship.json",
+        "revision": "d00fadb0214ad9483643be65ccbee8b489bfe46b"
+      }
+    },
+    "declared_source_locale": "en",
+    "editions": {
+      "de": {
+        "kind": "translated_edition",
+        "git_blob": "2b41b120d6bc68c7434bd6d96ae1c0b2ae013888",
+        "edition_status": "machine_draft",
+        "recorded_source_locale": "en",
+        "translation_approval": {
+          "state": "not_recorded"
+        }
+      },
+      "en": {
+        "kind": "declared_source",
+        "git_blob": "2d0992de9aa2b46ee1fa378f4e40c5cc931650b4",
+        "edition_status": "canonical"
+      },
+      "tr": {
+        "kind": "translated_edition",
+        "git_blob": "d748dbc04ccbeb0042142f2bbccd98c38d246227",
+        "edition_status": "reviewed",
+        "translation_approval": {
+          "state": "legacy_review_recorded_not_bound"
+        }
+      }
+    }
   }
 }
