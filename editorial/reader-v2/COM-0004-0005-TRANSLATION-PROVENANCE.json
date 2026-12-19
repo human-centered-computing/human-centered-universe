@@ -1,0 +1,129 @@
+{
+  "source_locale": "tr",
+  "source_commit": "f5775e9652411f57ae68238f204939760812454f",
+  "review_status": "draft_pending_human_review",
+  "publication": "inactive_editorial_files_only",
+  "validation": "Paragraph blocks preserved; source and all translation blobs read back from the same tree.",
+  "texts": [
+    {
+      "id": "COM-0004",
+      "locale": "tr",
+      "blob_sha": "af4ad66ce0ca926c035259673ecf96b745bdbd8b",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "en",
+      "blob_sha": "501ea66ccd294f6ce6d18e5ac6861303cf0ee22b",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "de",
+      "blob_sha": "ed3169b4f638f2e8c97b7b84c62dc0e100bbf55d",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "ar",
+      "blob_sha": "7fd21c32578063912554d815fc6e40d6817b4b6c",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "ku",
+      "blob_sha": "6397b77c5fe444c8f8c85e65c6abf4cc6deb6d51",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "es",
+      "blob_sha": "b9718743f7e4c7d014a16036ccb7e92046450f24",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "ja",
+      "blob_sha": "40b4ffd92b6a10c7ecbf9593b0c9a68eff9aef90",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "zh-CN",
+      "blob_sha": "b2eed77771b30d810267998488985de765482a9d",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "fr",
+      "blob_sha": "0fd55653d707d0f2cf13301933d309b7711641b4",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0004",
+      "locale": "ru",
+      "blob_sha": "766ca7239938e31bea455e435422d759ad88c260",
+      "blocks": 22
+    },
+    {
+      "id": "COM-0005",
+      "locale": "tr",
+      "blob_sha": "c81cff9493c3308a1408a8a198a484da56595951",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "en",
+      "blob_sha": "64e786e985450963c2ab02d565247a0b653c07e4",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "de",
+      "blob_sha": "7582fac1d33e2b53eb1fd06db830c3d10762218e",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "ar",
+      "blob_sha": "9debc1282df64ae944dcebf4b52f70dfce4e0738",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "ku",
+      "blob_sha": "3248062482b2cd7282cf78ac696cb82efef74118",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "es",
+      "blob_sha": "e63bb95b9ff2c5a527a2351f67d4ac4fdaab64de",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "ja",
+      "blob_sha": "2774fcdcbc7ec000bd4f326a64c3ce668ca0e797",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "zh-CN",
+      "blob_sha": "3cb53c1bb8bed289fe9f1688e55c914b05ccea67",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "fr",
+      "blob_sha": "1fefeae0d8d5e90f6ca67ef158e2590d458ad7f9",
+      "blocks": 25
+    },
+    {
+      "id": "COM-0005",
+      "locale": "ru",
+      "blob_sha": "35cd55cf6700416998421de50c16740c5a04cde5",
+      "blocks": 25
+    }
+  ]
+}
