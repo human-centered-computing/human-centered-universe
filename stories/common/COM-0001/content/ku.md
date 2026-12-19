@@ -832,9 +832,9 @@ Dîwar tune bû.
 
 Dergeh tune bû.
 
-Text tune bû.
+Textê padîşahiyê tune bû.
 
-“Mal ne cihê ku herkes heman e.”
+“Mal ne cihê ku hemû kes wek hev in.”
 
 Ayo:
 
@@ -900,7 +900,7 @@ Ronahî:
 
 Maran:
 
-“Biryara dawî jî di her rewşê de tenê mirovek nade.”
+“Mirov li navendê danîn nayê wê wateyê ku desthilata biryardanê bidin tenê kesekî. Pergal dikare vebijarkekê nîşan bide, heta li sînorê ewlehiyê ku me berê destnîşan kiriye bisekine. Lê divê eşkere be kî dê sedemên encamê rave bike û kî dikare îtîraz bike.”
 
 Ronahî:
 

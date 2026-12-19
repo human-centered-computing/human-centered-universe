@@ -900,7 +900,7 @@ Licht:
 
 Maran:
 
-„Auch der Mensch trifft nicht in jeder Situation allein die letzte Entscheidung.“
+„Den Menschen ins Zentrum zu stellen heißt nicht, einer einzigen Person das Urteil zu überlassen. Das System kann eine Option aufzeigen oder an einer zuvor von uns festgelegten Sicherheitsgrenze anhalten. Wer aber das Ergebnis begründen muss und wer es anfechten darf, darf nicht unklar bleiben.“
 
 Licht:
 

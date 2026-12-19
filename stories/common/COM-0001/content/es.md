@@ -900,7 +900,7 @@ Luz:
 
 Maran:
 
-«El ser humano tampoco decide siempre solo la última palabra.»
+«Poner a las personas en el centro no significa dejar el juicio en manos de una sola persona. El sistema puede mostrar una opción e incluso detenerse en un límite de seguridad que hayamos fijado de antemano. Pero no puede quedar sin aclarar quién justificará el resultado y quién podrá impugnarlo.»
 
 Luz:
 
