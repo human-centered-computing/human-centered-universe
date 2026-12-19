@@ -972,7 +972,7 @@ Eine Hand packte sein Handgelenk.
 
 Ayo.
 
-Ayos andere Hand hielt sich an einem Felsen fest.
+Ayos andere Hand war an einem Felsen verankert.
 
 Rojin hielt Ayo.
 
