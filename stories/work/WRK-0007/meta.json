@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Duvar",
-      "summary": "Duvarın nerede başladığını ilk başta anlamamıştım.",
+      "summary": "Dosya öte yana geçebiliyor; kimin konuştuğunu ve ne söylendiğini duvardan öğrenemiyorsun.",
       "link_notes": {},
       "subtitle": "Kurum içindeki görünmez sınırlar, insanların birbirine ve çözüme ulaşmasını engeller."
     },
     "en": {
-      "title": "Wall",
-      "summary": "A standalone memory of work, institutional power, and wall.",
+      "title": "The Wall",
+      "summary": "The file can cross; the wall still doesn’t tell you who spoke or what was said.",
       "subtitle": "Invisible boundaries within an institution keep people from one another and from solutions."
     },
     "de": {
-      "title": "Wand"
+      "title": "Die Wand"
+    },
+    "ar": {
+      "title": "الجدار"
+    },
+    "ku": {
+      "title": "Dîwar"
+    },
+    "es": {
+      "title": "El muro"
+    },
+    "fr": {
+      "title": "Le Mur"
+    },
+    "ja": {
+      "title": "壁"
+    },
+    "zh-CN": {
+      "title": "墙"
+    },
+    "ru": {
+      "title": "Стена"
     }
   },
   "hero_image": {
@@ -73,6 +129,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "118cdf9708e6d309965c6f666cf32e560028b1e5",
+      "en": "f814813df7e68a21f0b6bb5a260a689d6f48e42d",
+      "de": "f46bf399d04fe486da13193c5cb9591084c9e9a3"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "5126244cf99a8fef4376e77439f3f05a4b3b4f5b",
+    "draft_turkish_sha256": "f2647c10c349799745bf40b067afc39116dc959df878fb8d42e6212c247d6fe3",
+    "draft_content_sha256": {
+      "tr": "f2647c10c349799745bf40b067afc39116dc959df878fb8d42e6212c247d6fe3",
+      "en": "5c67be695a6ce1a12d7d0eebcb419ae441c5d836d1d48937b3810d2535f9d785",
+      "de": "593947cc458096c64439635c8c9855d577e85926c2d16fd1b8cc992a44888dad",
+      "ar": "c406fbed9c9fbb67d2a6e7436b326b9c7d1c98c5690390c2c8159f75cb90d962",
+      "ku": "dc18d27131f5acbeffbd11e18ff1afd7fa9822f284bcbb5434b746a4b90c9315",
+      "es": "4b6355e291ebfc9d2d4f51c1176bdf26f1ef23cf912dc054f8bf8fd63f65cea7",
+      "fr": "7132b2c8ab88d1217278dda7a20980fa213f0f6c466e56a019b5c9e44f19b31a",
+      "ja": "6c3f48d0f2466c331069a1027e1d84ff1c3a8125a5f90e865b763de44bdab14c",
+      "zh-CN": "f5060994e4bad4c9e2c88731b57578198f1ab231446e858bd833514a6eb92948",
+      "ru": "026823d16b37d3435b055f99be75079bfcbef039db128cd0cd903fd423acddfc"
     }
   }
 }

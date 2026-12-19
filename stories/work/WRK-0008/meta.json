@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Fikir",
-      "summary": "Masamda duran başvuruda bütün işlem tarihleri yerindeydi; yalnız başvuranın hayatında neyin değiştiğini gösteren satır yoktu. Kimse istemediği hâlde bir izleme tablosu çizmeye başladım. Çizgilerin hangi elde…",
+      "summary": "Dosya bitmiş görünüyor. Üçüncü sütunda insan için ne değiştiğini arıyorsun.",
       "link_notes": {
         "WRK-0029": "Fikrin ve katkının izi"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Idea",
-      "summary": "A standalone memory of work, institutional power, and idea.",
+      "summary": "The file says it’s finished. In the third column you look for what changed for the person.",
       "subtitle": "Taking a worker’s idea also takes away their labor and a part of who they are."
     },
     "de": {
-      "title": "Idee"
+      "title": "Die Idee"
+    },
+    "ar": {
+      "title": "فكرة"
+    },
+    "ku": {
+      "title": "Fikr"
+    },
+    "es": {
+      "title": "La idea"
+    },
+    "fr": {
+      "title": "L’Idée"
+    },
+    "ja": {
+      "title": "アイデア"
+    },
+    "zh-CN": {
+      "title": "想法"
+    },
+    "ru": {
+      "title": "Идея"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "61f94be0e9628a34e08ae9a752176443001a1ca1",
+      "en": "5077d243f4ffa15a22bf870f3208ba8cfdd99378",
+      "de": "b98fe687091cd967ed0bbfa142c86c9f4743ea94"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "139e14c928722b3c77c8c98b36999ad82649b580",
+    "draft_turkish_sha256": "2206f29a101a9eb06a6a5399665e4924cc606a62f918f8f2cb5ae57bc750ff94",
+    "draft_content_sha256": {
+      "tr": "2206f29a101a9eb06a6a5399665e4924cc606a62f918f8f2cb5ae57bc750ff94",
+      "en": "f7a9de0950a76e9b1a8b44f32e8f24c3812651f12047f43ae8f638bc3d8bc7fa",
+      "de": "cacc47a6088d3d6e3d79401303bd02d16637cc6d1f29d9e820d7bb8bffb67cfb",
+      "ar": "5d05f0e4e17f600f7e4e009490681277b3d4b3635c6d167c6168030e09bc87dc",
+      "ku": "2414480e7d197f0488669e9575b5f4afcd04fd65eb4fc1f9d1e8bfc8b07a1ad6",
+      "es": "6835ff932d08667cb324af89cb5b2ba40c5444b5b7c99e83683ffae2f12b5d3c",
+      "fr": "5b61c15cf2fd5149083b3018987029e6f69b77674e1eb3a7375de0c5d936c202",
+      "ja": "e1cd5e503e06662b823008524c97461e041049ade8c8b553e03cf14f57b9741e",
+      "zh-CN": "86575457f8a4e2fc2e0aa1240f055aa0850486ad9c5450716e304af2922e3a29",
+      "ru": "b67daa13e00cf7f49ca6bfd53ceb8dc4214978ecbaa4a9fe9476089aab1171ee"
     }
   }
 }
