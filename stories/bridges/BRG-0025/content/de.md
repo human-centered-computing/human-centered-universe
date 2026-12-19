@@ -1,27 +1,15 @@
 # Der Urlaub
 
-Die Leute sprachen über Urlaub, als wäre es eine kleine Freiheit.
+Wenn Urlaubstage zur Sprache kamen, senkten die Leute im Raum ihre Stimmen, als sprächen sie von einer Freiheit, die man für ein paar Tage auslieh. Während du fort warst, würde das Haus bleiben, wo es war. Nicht einmal Staub würde sich auf deinem Tisch absetzen.
 
-Ein paar Tage entfernt. Eine Erlaubnis. Ein Raum, in dem das Haus ohne Sie weiterbestehen würde.
+Als ich zum ersten Mal Urlaub beantragte, begann ich mit einer Entschuldigung. Beim zweiten Mal schrieb ich meinen Grund auf, bevor jemand danach fragte. Beim dritten Mal füllte ich bloß das Formular aus.
 
-Als ich zum ersten Mal um Urlaub bat, hatte ich ein schlechtes Gewissen.
+Da kannte ich die Regel schon. Wenn man einen Tag nicht kam, musste man darunter einen Grund schreiben. Warum man jeden Tag kam, wollte niemand wissen.
 
-Beim zweiten Mal bereitete ich eine Erklärung vor.
+Jemand hatte so viele ungenutzte Tage, dass es hieß, er könne monatelang verschwinden, wenn er wollte. Eines Abends traten wir zur selben Zeit auf den Flur, und einen Augenblick lang dachte ich, er würde wirklich aufbrechen. Er zog seinen Mantel an. Am nächsten Morgen saß er an seinem üblichen Tisch.
 
-Beim dritten Mal habe ich einfach das Formular ausgefüllt.
+»Warum gehst du nicht?«, fragte ich. Seine Hand blieb auf dem Griff der Schublade. Er sah mich an, als hätte er die Frage noch nie gehört. »Wohin sollte ich gehen?«
 
-Bis dahin hatte ich gelernt, dass Abwesenheit gerechtfertigt werden musste, auch wenn die Anwesenheit nie in Frage gestellt wurde.
+Im Kopf habe ich diese Frage oft anders zu Ende geführt. Mir fielen ein Ortsname ein, eine Straße, ein Wecker am Morgen, der für keine Arbeit klingelte. Nichts davon sagte ich ihm.
 
-Eine Person hatte so viele ungenutzte Tage angesammelt, dass alle scherzten, er könne monatelang verschwinden.
-
-Das hat er nie getan.
-
-"Warum?" Ich fragte.
-
-Er sah überrascht aus.
-
-„Wohin soll ich gehen?“
-
-Die Frage blieb mir im Gedächtnis.
-
-Die vielleicht tiefste Form der Gefangenschaft besteht nicht darin, dass man sie nicht verlassen kann, sondern dass man vergisst, wohin man gehen würde, wenn man könnte.
+Auf meinem nächsten Urlaubsformular schrieb ich die Daten ein und blickte etwas länger auf die leere Zeile. Eine Tür zu haben, durch die man gehen konnte, war das eine. Sich irgendwo dahinter vorstellen zu können, war etwas anderes.
