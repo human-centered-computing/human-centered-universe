@@ -1,0 +1,27 @@
+# Taş Ağ: Taşların Cevap Verdiği Yer
+
+Küreği almak için uzanan arkadaşına, “Bir uçuş daha,” diyorsun. Kazdığınız boşluğa giriş bulamadınız; daha fazla toprağı açmadan önce yüzeye bir kez daha bakmayı öneriyorsun, Maran. Gündüz çekimlerinde, güneş yükselince taşların arasındaki zayıf çizgiler kayboluyordu. Bu kez doğrudan açmaya çalıştığınız yere değil, gözden kaçtığını düşündüğünüz çizgilere döneceksiniz.
+
+Gün batımından sonra kumandayı eline alıyorsun. Rota aynı, irtifa üç ayrı düzeyde. Kamera bir aşağıyı, bir eğik yüzeyi görüyor. Her karede GPS, irtifa, yön, saat ve kamera ayarı var. Üçüncü geçişte görüntü daha güzel görünüyor; sen en güzelini değil, aynı taş sırasının ayrı uçuşlarda ne gösterdiğini arıyorsun.
+
+Ham kaydı olduğu gibi saklayıp yalnız kopyayı **Tapetum Sentinel**’a veriyorsun. Projenin kaynak adresi ekranda: https://github.com/human-centered-computing/tapetum-sentinel. Hikâyenin saha düzeninde düşük ışıklı kareler Retinex Tapetum’la işleniyor, görev modeli ve kareler arası izleme çalışıyor; GPS, irtifa, zaman ve görev verisi kanıt indeksine bağlanıyor. Yerel soru-cevap yalnız erişebildiği kayıtlardan konuşabiliyor. Elena, kopyanın üstüne bir etiket daha koyduruyor: “İyileştirilmiş görüntü ham görüntünün yerine geçmez.” Yalnız işleme sonrası beliren ayrıntı, kazıda doğrulanmış bulunmuş sayılmayacak.
+
+İlk sorunu kendin yazıyorsun: Düşük ışıkta kaçırılabilecek bir çizgi farklı uçuşlarda aynı yerde yeniden görünüyor mu? Sistem **yedi bölgede** alçak kontrastlı düz ve kıvrımlı sınırlar işaretliyor. Bağımsız geçişlerde aynı koordinat kümelerine dönmeleri bir bulgu; bunların daha kalıcı bir yapıyla ilişkili olması olasılık. Oda, duvar ve insan yapımı bir yapı henüz kanıtlanmadı. Elena belirsizlik düzeyini sesli okuyor.
+
+İkinci soruyu ayrı yazıyorsun: “Rastgele olabilir mi?” Erozyon, taş yoğunluğu, eski kazı izleri ve görüntü koşulları masadan kalkmıyor. Farklı açı ve zamanlardaki tekrar, yalnız görüntüden gelen kimi açıklamaları zayıflatıyor. Bu kez kopyayı büyütmek yerine ekiple jeofizik taramayı karşılaştırmayı seçiyorsun. Sonda fiziksel giriş varmış gibi bir kazı yeri işaretlemiyorsun.
+
+Jeofizik veride ve erişilen yerlerin üç boyutlu taramasında duvar dizileri, küçük odalar, dar koridorlar ve bir yere çıkmayan geçitler görüyorsunuz. Yaşam alanı, depo, tören odası ve savunma geçidi ayrı ihtimaller olarak duruyor. Bir çalışan “yeraltı şehirleri” diyor. Elena “Bir yapıya şehir demek için duvar yetmez,” diye karşılık veriyor. Yeni kayıtları dizine ekleyip üçüncü soruyu daraltıyorsun: Yedi bölgenin tamamında sürekli yaşama işaret eden tutarlı, yoğun iz var mı? Yer yer insan kullanımıyla uyumlu iz var; ama ortak ocak, kap, yatak, atık çukuru ve yerleşim düzeni o hükmü zorunlu kılmıyor. Modelde “şehir” başlığını sonuç değil, araştırma seçeneği olarak saklıyorsun.
+
+Priya, bir çizimin duvar yüksekliğini ve karşı duvarla açısını sakladığını gösteriyor. Görülebilen yüzeyleri milimetrik tarıyor, ön ve arka yüzleri, çatlağı, kapalı boşluğu, muhtemel sonraki örgüyü ayrı katmana alıyorsunuz. Kawa, bilgisayarda SEKTÖR-4 dediğiniz yerin yanına kurumuş pınarın adını da yazdırıyor. “Haritayı sadeleştirirken hafızayı silmeyin.” Yerel adı “gürültü” diye kaldırmıyorsun; koordinatın yerine de koymuyorsun.
+
+Her odayı ve kesişmeyi düğüm, geçişi bağlantı, yalnız belli yoldan ulaşılan dar boğazı kapı olarak işaretliyorsun. Sonra **yedi ayrı yerleşim varsaymadan** tekrar eden bağlantı düzenini soruyorsun. Bir bölgedeki kör geçit sayıları başka bölgelerdeki açık geçitlerle uyuşuyor; düğüm örüntüleri birbirini tamamlıyor. Yedi eksik grafiği tek topolojinin alt ağları olarak okumak açıklanamayan kısmı azaltabilir. Matematik, aynı çağda ve aynı amaçla yapıldıklarını söylemiyor.
+
+Kenji “Bir de bilgisayar olup olmadığını sor,” diyor. Yazıyorsun. Elektronik bileşen, iletken ağ, anahtarlama, hesaplama kaydı veya taşın fiziksel olarak bilgi işlediğine kanıt yok. Modern ağ topolojisine benzemek aynı işlevi görmek değil. Kenji ekrana biraz daha yaklaşıyor. “İşte şimdi konuşabiliriz.”
+
+Kawa “Merkez nerede?” dediğinde önce ona boş görünen orta yeri işaret edecek oluyorsun. Ama hesapta başlangıcı, rotayı ve ölçütü değiştirince kritik geçitler de değişiyor. Bir işaret eklemek geriye kalan sapmaları azaltıyor; koordinatı verilmiş bir oda göstermiyor. Kawa’ya tek bir nokta uzatmak yerine sonuç satırını gösteriyorsun: **EKSİK DÜĞÜM / FİZİKSEL OLARAK BULUNMADI.** Model düğümsüz de çalışıyor, ama parçaların birbirini tamamlama gücü azalıyor.
+
+Aroha ayrı odalara konmuş organların ayrı canlı sanılabileceğini söyleyince aklına dolanıklık geliyor. Kenji’nin isteğiyle soruyu kayda geçiriyorsun. Ölçülmüş kuantum durum korelasyonu yok; fiziksel dolanıklık gösterilmedi. Uzak parçaların birlikte daha iyi anlaşılması yalnızca bir anlatı benzetmesi olabilir. Elena bu ayrımı kenara alıyor: “Benzetme kapıdır; kanıt değil.”
+
+Son olarak “En güçlü bulgu nedir?” diye soruyorsun. Tek taş, oda veya kare değil. Birbirinden bağımsız dört katman aynı ilişkiyi ayrı biçimde işaret ediyor: drone’daki tekrar, jeofizik geçiş, üç boyutlu yüzey ve grafikte tamamlanan düğümler. Hiçbiri, bir araya geldiklerinde bile, amacı, yapanları veya inancı söylemiyor.
+
+Kawa yedi alt ağın arasındaki boşluğa bakıyor. “Şimdi masalın neden yol dediğini anlıyor musunuz?” diyor. Ekranda imleç yanıyor: *Bu ağ neyi birbirine bağlıyor?* Soruyu yazacak oluyorsun. Yazmak yerine bilgisayarı biraz kendine çekip Kawa’nın sözünü bitirmesini bekliyorsun. O soru artık yalnız taşlara sorulacak bir soru değil.
