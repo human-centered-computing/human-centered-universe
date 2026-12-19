@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "İmza",
-      "summary": "Kimi insanlar imzalarını uzun atardı. Kimi yalnızca iki harf kullanırdı. Bazıları her seferinde başka türlü yazardı.",
+      "summary": "Aynı imza çizgisi, farklı anlamlara geliyor. Bu kez kalemi alan kişiye belgeyi çeviriyor, onun yerine karar vermiyorsun.",
       "link_notes": {
         "WRK-0017": "İmza ile görünmeyen emek"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Signature",
-      "summary": "A standalone memory of work, institutional power, and signature.",
+      "summary": "The same signature line carries different meanings. This time you turn the document so the next person can read it without deciding for them.",
       "subtitle": "Giving a worker responsibility while keeping authority with the manager creates injustice."
     },
     "de": {
       "title": "Unterschrift"
+    },
+    "ar": {
+      "title": "التوقيع"
+    },
+    "ku": {
+      "title": "Îmze"
+    },
+    "es": {
+      "title": "Firma"
+    },
+    "fr": {
+      "title": "Signature"
+    },
+    "ja": {
+      "title": "署名"
+    },
+    "zh-CN": {
+      "title": "签名"
+    },
+    "ru": {
+      "title": "Подпись"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "216503f6e2d3523e7f1f88791978ca3de739963d",
+      "en": "9b4fbb8029a497ad5ff752e9e209cdbde393b293",
+      "de": "4ab357756e08dca4a5964f9384f063c4f399f7dc"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "d82e67757d39fb43304863dce4868b132f93d892",
+    "draft_turkish_sha256": "29a08a1f9d248bcbee87a112777dbc48a6a3b3cb64b0717bfb67f9c8848260d8",
+    "draft_content_sha256": {
+      "tr": "29a08a1f9d248bcbee87a112777dbc48a6a3b3cb64b0717bfb67f9c8848260d8",
+      "en": "9cb6797a6866eaeac803126331b5533370b302b83ff5c5d7e6455e3fcb71a1ef",
+      "de": "33cefa0a09970fce07fbe0c992433b2052c46770826fcdf9376c031da6441115",
+      "ar": "9156db3c2697646b73ca17e367864e0b2cd2a8cb3542bdbba8a4ecfd12a1da9d",
+      "ku": "4f10a3e11dba6af271712ec448ff133b65ff0fffa9423fa4feb601e675ee6835",
+      "es": "653958f10d4bb34249ba197e5519721326b31fd48b7eb51f35dbba36eb89d50a",
+      "fr": "ade4ab38e2b15db75f970cfb9f9a7fb10c8fa3850516128847c9e3453f63baab",
+      "ja": "76bfb3f7b6d998cf51a0a7d0396fdf0da16e302f49915f37c8f83f37fb125c3f",
+      "zh-CN": "eee063393f5d293855a2a34804c8787e69f6425eeeca91b5c17dff193275b466",
+      "ru": "ddbc6413839122d6b186878c5d4afdb21867e17e4d96889f5138083abd084af5"
     }
   }
 }
