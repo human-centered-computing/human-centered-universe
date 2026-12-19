@@ -1,0 +1,105 @@
+{
+  "story": "BRG-0002",
+  "original_author": "Murat DELEN",
+  "edition_status": "inactive_editorial_draft_not_published",
+  "source": {
+    "language": "tr",
+    "commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+    "canonical_path": "stories/bridges/BRG-0002/content/tr.md",
+    "git_blob_sha1": "906fe1bcbdcbe17fb86ae0153622b8a2c66833ed"
+  },
+  "alignment": {
+    "direct_to_approved_turkish": true,
+    "approved_new_scene_blocks_zero_based": [
+      8,
+      9,
+      13,
+      14,
+      56,
+      57
+    ],
+    "closing_artificial_intelligence_block_zero_based": 82,
+    "historical_baseline_turkish_commit": "8b313e8",
+    "method": "Paragraph-by-paragraph revision of the long historical translations against the approved Turkish source; six new paragraphs in three scenes and the final wording translated into each locale. No short reader adaptation reused. Historical review does not transfer to revised translations."
+  },
+  "files": {
+    "tr": {
+      "git_blob_sha1": "906fe1bcbdcbe17fb86ae0153622b8a2c66833ed",
+      "sha256": "ff741c53361c522630f00c365602545c0548c1b5083c2d465f0260325986a83a",
+      "markdown_blocks": 85,
+      "status": "exact_canonical_turkish_copy"
+    },
+    "en": {
+      "git_blob_sha1": "82634efcf781a35a70336f08d860324090ff6069",
+      "sha256": "5743b68d67d68086ce0e26aa652abf2306898297068622b93a5c95185aa722cd",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "fb8285d1fb0f097afa86c14b8dddf7f1228b7936"
+    },
+    "de": {
+      "git_blob_sha1": "780655e3cfa4eababb76eaa5edd37fcd51597c36",
+      "sha256": "55d1b1d62e24eec6ca94cb3a665c61ff14b8425f605e561c473751b516f6eb81",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "b8a7ea82c6f435dbe781847ace940ddacd4e99df"
+    },
+    "es": {
+      "git_blob_sha1": "d8405e3661d2481d8a0c4905fdc0932467807879",
+      "sha256": "9a07d6f91cbcc4f7428c7bd8f0a877495f1e7511d901d31be84a2871ecd3a413",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "c007b73383474236c3e53db20758ee4d3ac07650"
+    },
+    "fr": {
+      "git_blob_sha1": "d80ed6063e4a5b3a9d63fb889b603d2b430e0640",
+      "sha256": "480f0b823472154d1b55b9385335d5de0060890415351371cfa5366ae609ec94",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "8b0c80cabde2a9bb363dce5ebf6ad559a08f2809"
+    },
+    "ru": {
+      "git_blob_sha1": "0749b069304abfdc43d6f309ba341fdef4a1d78a",
+      "sha256": "da504736899737f52c6b1777980be140a65e956b680039e55b6195ed5aff7573",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "055d003145dae418b1323b60df13cf35efe7e888"
+    },
+    "ja": {
+      "git_blob_sha1": "c28d999c16d2980aaa4fc9f6298d6b6542480532",
+      "sha256": "dd1b681bf55b179ce562212a62ac76bfc7524790d103b0c05be26f54e273aa91",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "e4eadcdf4df583ca956e453157b76a400358f28e"
+    },
+    "zh-CN": {
+      "git_blob_sha1": "7901ceabbf3152a5d1831940902b27fae1b9d8f1",
+      "sha256": "3cc07c6f5f51ed3a38f2fd21f1006b7af675ba1a6f0d4934a301950d2b962f36",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "ff682afdd783473efba732d448528c4ea937a806"
+    },
+    "ar": {
+      "git_blob_sha1": "116bab8f664654d25d15d5d3e468b781433ac9b7",
+      "sha256": "838cd38d5ccf2c3e523b0fcd3db6eaf93d318e8fa7aeddd73615bbc48c63ade9",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "bb21df9d8a56e9c75afb44f92c96823ab09d9a20"
+    },
+    "ku": {
+      "git_blob_sha1": "b647d21983004d8e337e08f069c87706890b28e8",
+      "sha256": "7f67f8fb92448a48380865c404d803ff8c26136719cc04048abebd98fc0736ee",
+      "markdown_blocks": 85,
+      "status": "ai_assisted_translation_draft",
+      "human_reviewed": false,
+      "historical_translation_base_git_blob_sha1": "f9fd40e31cafbcae5070d94f2f314cbacc5a91d9"
+    }
+  }
+}
