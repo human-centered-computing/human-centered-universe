@@ -42,6 +42,41 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [
@@ -54,7 +89,7 @@
   "localized": {
     "tr": {
       "title": "Beden",
-      "summary": "Günlük iş listesi eksiksizdi. Yan masadaki çalışanın ne kadar süredir sırtını tutarak oturduğu listede yoktu. Masama geçerken bunu görmüş olmam, kendi ağrımı da birden görünür kıldı.",
+      "summary": "Ekran tamamlanan işleri gösterir. Boynundaki tutulmanın ve eve gitmek için izin bekleyenin kaydı aynı yerde bulunmaz.",
       "link_notes": {
         "WRK-0025": "Bedenin ve sesin çekilmesi"
       },
@@ -62,11 +97,32 @@
     },
     "en": {
       "title": "Body",
-      "summary": "A standalone memory of work, institutional power, and body.",
+      "summary": "The screen records work done, but not the stiffness in your neck or the person waiting for permission to go home.",
       "subtitle": "A worker’s body is not an endless resource for productivity."
     },
     "de": {
       "title": "Körper"
+    },
+    "ar": {
+      "title": "الجسد"
+    },
+    "ku": {
+      "title": "Laş"
+    },
+    "es": {
+      "title": "El cuerpo"
+    },
+    "fr": {
+      "title": "Le Corps"
+    },
+    "ja": {
+      "title": "身体"
+    },
+    "zh-CN": {
+      "title": "身体"
+    },
+    "ru": {
+      "title": "Тело"
     }
   },
   "hero_image": {
@@ -81,6 +137,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "492d899bff4c49777cc8afe29c9093963479ed43",
+      "en": "b25a9a2e4642771ca6e749869c36d2c57ce4c964",
+      "de": "b384b9bc709c2cde7c921961ec927262e15d9332"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "74e8d6cb82d5f5f1972c5480bd896e2c44926647",
+    "draft_turkish_sha256": "797cd91da22c54ccaea8e1561834fd60d9af9b9e6ae2fcb2125b1ef88af277cc",
+    "draft_content_sha256": {
+      "tr": "797cd91da22c54ccaea8e1561834fd60d9af9b9e6ae2fcb2125b1ef88af277cc",
+      "en": "31fddbdcdba450065cd8c19bcb6783aa4b0a53fdfaece19ca043d461e7abf0b2",
+      "de": "43cf2f0810ebf6adbaca31b1de7ca80c90a254e8490f60576d9b20f59a057e8e",
+      "ar": "d5180450b8f5ad00d24b8bdf0e8429c27a629283d430072a2534c57049fc2bba",
+      "ku": "ba91b8cda4014bc7dfc32003e4daf549992da3b8728109d0c191c642e875fd1e",
+      "es": "9f280e8a8b368708fa4bf6d317695b1638303a33aedd0208b63dd7caf52c8cf8",
+      "fr": "695fee465962ce4ea82c003db8806b80017afff9a2606eaf43322855ba1732f1",
+      "ja": "cd53e0883521b594371b8c0aae4c7aa6140de53fa3398c6a8a5d0ba52b052198",
+      "zh-CN": "79ce1406f44d0bbd57dcf9300f373d53588732970eaac3db77d826541ca3b6a5",
+      "ru": "66499da1e6a8ca9d22c8f9f419db47fe4058c5b62b5655ec20c9f6af1334afe2"
     }
   }
 }
