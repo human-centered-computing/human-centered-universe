@@ -606,7 +606,7 @@ Das Licht versuchte, eine Antwort zu erzeugen.
 
 Die Frau sah auf den Bildschirm.
 
-„Du bist still.“
+„Sei du still.“
 
 Das Licht schwieg.
 
@@ -1054,7 +1054,7 @@ Stellen Sie drei Fragen:
 
 Fragen Sie sich dann:
 
-**Welche Sache in meinem Leben möchte ich nicht vorher wissen oder für mich auswählen lassen?**
+**Was in meinem Leben soll niemand vorhersagen oder an meiner Stelle auswählen?**
 
 Denn menschenzentrierte Sicherheit bedeutet nicht, den Menschen von jedem Risiko zu befreien.
 

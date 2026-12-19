@@ -586,7 +586,7 @@ La mujer rio levemente.
 
 «Lo trae antes de que yo misma me dé cuenta de que lo necesito.»
 
-Un vaso de agua apareció en la mesa a su lado.
+Dejaron un vaso de agua sobre la mesa a su lado.
 
 Sin mirarlo, la mujer dijo:
 
@@ -1054,7 +1054,7 @@ Haga estas tres preguntas:
 
 Después pregúntese:
 
-**¿Qué cosa de mi vida no quiero conocer de antemano ni que sea elegida en mi nombre?**
+**¿Qué parte de mi vida no quiero que se prediga de antemano ni que nadie elija por mí?**
 
 Porque la seguridad centrada en el ser humano no consiste en eliminar todo riesgo de la vida.
 
