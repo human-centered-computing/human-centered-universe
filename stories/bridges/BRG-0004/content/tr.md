@@ -1,785 +1,127 @@
 # 04:17 — Karanlığın İçinden Gelen Çağrı
 
-Xerabreşkê’de gece erken iniyordu.
+Xerabreşkê’de elektrik, Kawa sofrayı toplarken kesildi. Kenji telefonunu kaldırdı. Kawa onun bileğine dokundu.
 
-Göbekli Tepe’ye yakın bu küçük köy, gündüzleri açık ve çıplak bir coğrafyanın ortasında duruyor; geceleri ise sanki dünyadan biraz uzaklaşıyordu.
+“Biraz böyle kalsın.”
 
-Karanlık burada şehrin karanlığına benzemiyordu.
+Elin cebindeki telefona gitti. Saate bakmak için henüz erkendi. Yine de elini çekmen bir an sürdü.
 
-Sokak lambalarının arasına sıkışmış bir gölge değildi.
+Göbekli Tepe’ye yakın bu küçük köyde gündüzler çıplaktı; bir taşın gölgesi öteki taşa kadar görülebiliyordu. Geceyse ufuk, yollar ve evler silinince köyün dünyadan biraz uzaklaştığına inanabilirdin. Sofrada yan yana oturduğun altı kişiyi artık yalnız seslerinden ayırt ediyordun. Elena toprağın altında kalmış geçmişi, Amara beyni, Kenji sesi ve titreşimleri araştırıyordu. Lucía, insanın yaşadıklarını anlatırken neyi değiştirdiğini; Priya, teknolojiye nerede söz hakkı verdiğimizi soruyordu. Aroha’nın soruları aynı masaya hiç oturamamış insanlarla ilgiliydi: Öncekilerle sonrakiler birbirine ne bırakıyordu? Ayrı ülkelerden gelmiştiniz. Kawa hepinize ailesinden kalma taş evde yer açmıştı. Senin buraya ne için geldiğin sorulduğunda, söyleyeceğin ilk şeyin bir rüya olması hoşuna gitmemişti.
 
-Ufuk çizgisini, taşları, evleri ve insanları yavaşça içine alan büyük bir boşluktu.
+Haftalardır aynı rüyayı görüyordun. Ne ışık ne insan ne ses. Karanlıkta, yerini bulamadığın üç titreşim. Sonra hiçbir şey. İlk seferinde gözünü açıp saate baktın: **04:17**. İkincisinde tesadüf dedin. Üçüncüsünde telefonu yatağından uzağa bıraktın, yine kalkıp baktın. Dördüncü gece yerinden kıpırdamadın. Sabah telefonunu açtığında ekranda durmuş bir sayaç vardı: **04:17**. Kimseye anlatmadın. Gündüz, kime nasıl söyleyeceğini düşününce sayı tuhaflığını yitiriyordu. Gece geri alıyordu.
 
-Elena, Amara, Kenji, Lucía, Priya, Aroha ve Maran köye farklı ülkelerden ve farklı nedenlerle gelmişti.
+Avluya çıktın. Uzakta bir köpek havladı, ardından o da sustu. Gökyüzü açıktı ama ay görünmüyordu. Göbekli Tepe’nin hangi yönde kaldığını bir an çıkaramadın. Gündüz olsa birine sorardın. Şimdi olduğun yerde durmak yetti. Ayak tabanının altında sanki bir ip gerilip bırakıldı. Kımıldamadın. Bir daha olmadı.
 
-Kawa onları ailesinden kalma taş evde misafir ediyordu.
+“Sen de mi hissettin?” dedi arkandan Amara.
 
-Yedisi de dünyayı farklı biçimde okuyordu.
-
-Elena toprağın altında kalan geçmişi araştırıyordu.
-
-Amara insan beynini.
-
-Kenji titreşimleri ve sesi.
-
-Lucía insanların yaşadıklarını nasıl hikâyeye dönüştürdüğünü.
-
-Priya insanla teknoloji arasındaki görünmez sınırları.
-
-Aroha insanın yalnız kendisiyle değil, geçmiş ve gelecek kuşaklarla kurduğu ilişkileri.
-
-Maran ise bütün bunların arasında ne aradığını henüz bilmiyordu.
-
-Belki de onu diğerlerinden ayıran buydu.
-
-Diğerlerinin soruları vardı.
-
-Maran’ın yalnızca rüyaları.
-
-Son haftalarda aynı rüyayı görüyordu.
-
-Rüyasında ışık yoktu.
-
-İnsan yoktu.
-
-Ses yoktu.
-
-Yalnızca karanlığın içinde, görünmeyen bir merkezden gelen bir titreşim vardı.
-
-Titreşim üç kez tekrar ediyordu.
-
-Sonra hiçbir şey olmuyordu.
-
-Maran her seferinde uyandığında saate bakıyordu.
-
-**04:17**
-
-İlk gün önemsemedi.
-
-İkinci kez tesadüf dedi.
-
-Üçüncü kez telefonu yatağından uzaklaştırdı.
-
-Ama yine uyandı.
-
-**04:17**
-
-Dördüncü gece saate bakmamaya karar verdi.
-
-Sabah telefonunu açtığında ekranında durmuş bir sayaç gördü.
-
-**04:17**
-
-Bunu kimseye anlatmamıştı.
-
-Xerabreşkê’ye geldikleri ilk akşam Kawa sofrayı kaldırdıktan sonra elektrik kesildi.
-
-Ev karanlığa gömüldü.
-
-Kenji telefonunun ışığını açmak istedi.
-
-Kawa eliyle engelledi.
-
-“Biraz böyle kalsın,” dedi.
-
-Kimse nedenini sormadı.
-
-Gecenin sessizliği giderek büyüdü.
-
-Uzakta bir köpek havladı.
-
-Sonra o da sustu.
-
-Gökyüzü bulutsuzdu ama ay görünmüyordu.
-
-Maran avluya çıktı.
-
-Göbekli Tepe’nin bulunduğu yön karanlığın içinde seçilemiyordu.
-
-İlk kez bundan rahatsız olmadığını fark etti.
-
-Karanlık ona bir şey göstermiyordu.
-
-Tam tersine, gördüğü her şeyi elinden alıyordu.
-
-Ve belki de bu yüzden başka bir şeyi fark etmeye başlıyordu.
-
-Ayağının altında çok hafif bir titreşim hissetti.
-
-Durdu.
-
-Titreşim kesildi.
-
-Arkasından Amara çıktı.
-
-“Sen de mi hissettin?”
-
-Maran cevap vermedi.
-
-Çünkü o anda evin içinden Kenji’nin sesi geldi.
-
-“Buraya gelin.”
-
-Kayıt cihazını masaya koymuştu.
-
-Ekranda neredeyse düz olan bir çizginin üzerinde üç küçük yükselti görünüyordu.
-
-Üç darbe.
-
-Aralarında neredeyse eşit mesafe vardı.
-
-Kenji kaşlarını çattı.
-
-“Kaynağını bulamıyorum.”
-
-“Nasıl yani?” dedi Elena.
-
-“Cihaz bir titreşim kaydetti. Ama yön bilgisi yok. Sanki bir yerden gelmemiş.”
-
-Aroha gülümsedi.
-
-“Belki de her şeyin bir yönü olmak zorunda değildir.”
-
-Elena hemen karşı çıktı.
+Cevap verecekken Kenji içeriden seslendi. Masanın üzerindeki kayıt cihazında düz bir çizgiye yakın aralıklarla üç küçük tepe binmişti. Kenji kaynağı saptayamadığını söyledi. Elena ekrana eğildi.
 
 “Ölçülen bir titreşimin fiziksel bir açıklaması vardır.”
 
-“Olabilir,” dedi Aroha.
+“Olabilir,” dedi Aroha. “Yalnız henüz bilmiyoruz.”
 
-“Ben yalnızca henüz onu bilmediğimizi söylüyorum.”
+Amara hâlâ kapıda duruyordu. Ekrana bakıp “Ben de” demek kolaydı. Sen başını avluya çevirdin. “Dışarıda bir şey hissettim,” dedin. “Bunun aynısı mı, bilmiyorum.” Kenji ekrana yeniden baktı. Üç tepenin yanına o gece bir ad yazılmadı.
 
-O gece herkes odasına çekildi.
-
-Maran uzun süre uyuyamadı.
-
-Bir ara karanlığın içinden çok derin bir uğultu geldiğini düşündü.
-
-Sonra uyudu.
+Herkes odasına çekildi. Uzun süre sedirin kenarında oturdun. Duvarın gerisinden geldiğini sandığın bir uğultuyu dinlerken bir ara elinin hâlâ cebinde olduğunu fark ettin. Telefonu çıkarmadan uyudun.
 
 ---
 
-Rüyasında ayakta duruyordu.
+Rüyada ayaktaydın ama yere basmıyordun. Aşağısı ve yukarısı yoktu. Elini kaldırdın. Elin orada mıydı, onu bile bilmiyordun. Uzakta bir şey kıpırdadı; ışığa, çizgiye, gövdeye benzemiyordu. Sanki bir karanlık ötekinden ayrılmıştı. Merkez ne yaklaştı ne büyüdü.
 
-Ama üzerinde durduğu bir zemin yoktu.
-
-Aşağı yoktu.
-
-Yukarı yoktu.
-
-Uzaklık yoktu.
-
-Sadece karanlık vardı.
-
-Elini kaldırdı.
-
-Elini göremedi.
-
-Kendi bedenini bile hissedemiyordu.
-
-Sonra karanlığın çok uzak bir noktasında bir şey hareket etti.
-
-Işık değildi.
-
-Bir biçim de değildi.
-
-Karanlığın başka bir karanlıktan ayrılması gibiydi.
-
-Bir merkez.
-
-Merkez büyümedi.
-
-Yaklaşmadı.
-
-Ama Maran onun orada olduğunu biliyordu.
-
-İlk titreşim geldi.
-
-Bütün boşluk sarsıldı.
-
-İkinci titreşim geldi.
-
-Maran kalbinin nerede olduğunu hatırladı.
-
-Üçüncü titreşim geldi.
-
-Ve karanlığın içinden tek bir düşünce geçti:
+İlk titreşimde boşluk sarsıldı. İkincisinde kalbinin yerini hatırladın. Üçüncüsünde bir düşünce geçti:
 
 **Başka ne mümkün?**
 
-Maran cevap vermek istedi.
-
-Sesi çıkmadı.
-
-Merkez yeniden titreşti.
-
-Bu kez soru değişti.
+Ağzını açtın. Sesin yoktu.
 
 **Bildiklerinin hepsi ortadan kalkarsa kim olursun?**
 
-Karanlık bir anda yarıldı.
+Karanlık açıldı. Bir şehrin ortasındaydın. Bir yerlerde tabaklar devrildi; duvarlar yarıldı; uykudan fırlayan insanların sesine taşın ve camın sesi karıştı. Bir pencereyi seçtiğini sandın, sonra onu da kaybettin. Bir saat kaldı. Tarih yoktu, başka sayı yoktu: **04:17**. Ardından o da karardı.
 
-Maran kendisini bir şehrin içinde gördü.
-
-Binalar hareket ediyordu.
-
-Duvarlar çatlıyor, eşyalar devriliyor, insanlar uykularından fırlıyordu.
-
-Toprak büyük bir güçle dalgalandı.
-
-Sonra sesler birbirine karıştı.
-
-Taş.
-
-Beton.
-
-Cam.
-
-Bağırışlar.
-
-Sessizlik.
-
-Bir saat gördü.
-
-Başka hiçbir tarih yoktu.
-
-Başka hiçbir sayı yoktu.
-
-Yalnızca:
-
-**04:17**
-
-O anda dünya karardı.
-
-Fakat rüya bitmedi.
-
-Yıkıntıların altından bir ışık yükselmedi.
-
-Gökyüzünden bir cevap inmedi.
-
-Kimse insanlara ne yapmaları gerektiğini söylemedi.
-
-Bunun yerine, sarsıntının bıraktığı görünmez bir dalga karanlığın içinden yayıldı.
-
-Maran onun ses olmadığını anladı.
-
-Işık da değildi.
-
-Madde gibi davranmıyordu.
-
-Düşünce de değildi.
-
-Sanki yaşanmış büyük bir kırılmanın geride bıraktığı bir **olasılık izi**ydi.
-
-Dalga genişledi.
-
-Şehirleri geçti.
-
-Dağları geçti.
-
-Denizleri geçti.
-
-Sonra zamanın içinden geçti.
-
-Maran bunu nasıl bildiğini bilmiyordu.
-
-Ama rüyanın içinde kesin olarak hissetti:
-
-Bu çağrı yalnız o gece için bırakılmamıştı.
-
-Henüz doğmamış insanlara bile ulaşabilirdi.
+Yıkıntıların içinden bir ışık yükselmedi. Kimse gelip ne yapmanız gerektiğini söylemedi. Sarsıntının bıraktığı bir dalga ise şehirden uzağa gidiyordu. Ne ses ne ışık gibiydi. Bir düşünce de değildi. Kırılmanın ardından açık kalmış bir **olasılık izi** gibi geldi sana. Şehirleri, dağları, denizleri geçerken onu görmedin; geçtiğini bildiğine şaştın. Rüyada zamanın içinden de geçebilir gibi görünüyordu. Belki henüz doğmamış birine kadar. Uyandığında o “belki”yi çıkarırsan rüyayı değiştirmiş olacaktın.
 
 ---
 
-Elena başka bir rüya görüyordu.
-
-Kazdığı bütün katmanlar ortadan kalkmıştı.
-
-Ne geçmiş vardı ne tarih.
-
-Önünde yalnızca kazılmamış karanlık bir alan bulunuyordu.
-
-Yıllarca geçmişi anlamaya çalışmıştı.
-
-Rüya ona ilk kez başka bir soru soruyordu:
-
-**Henüz gerçekleşmemiş olan nasıl kazılır?**
+Sen şehri görürken Elena’nın önünde kazdığı bütün katmanlar silindi. Geçmişin yerinde henüz kimsenin dokunmadığı karanlık bir yüzey duruyordu. Elinde kazı aletiyle bekledi. **Henüz gerçekleşmemiş olan nasıl kazılır?**
 
 ---
 
-Amara kendi beynini dışarıdan görüyordu.
-
-Milyarlarca sinir hücresi yanıp sönüyordu.
-
-Sonra bütün ışıklar söndü.
-
-Karanlığın içinde tek bir bağlantı kaldı.
-
-O bağlantının diğer ucunda başka bir insan vardı.
-
-Amara onu tanımıyordu.
-
-Ama onun korkusunu kendi korkusu gibi hissediyordu.
-
-Rüya ona sordu:
-
-**Bilinç yalnızca kafatasının içinde olmak zorunda mı?**
+Amara beynine dışarıdan bakıyordu. Hücrelerin ışıkları birer birer söndü. Son bir bağın öteki ucunda tanımadığı biri vardı. O kişinin korkusu öyle yakındı ki hangisinin korktuğunu ayıramadı. **Bilinç yalnızca kafatasının içinde olmak zorunda mı?**
 
 ---
 
-Kenji bütün dünyanın sessizliğini dinliyordu.
-
-Hiçbir frekans yoktu.
-
-Sonra üç darbe duydu.
-
-Bir.
-
-İki.
-
-Üç.
-
-Cihazına baktı.
-
-Ekranda sayı yerine bir saat vardı.
-
-**04:17**
-
-İlk defa ölçemediği bir şeyi susturmak yerine dinlemeye karar verdi.
+Kenji’nin rüyasında hiçbir frekans yoktu. Üç darbe duyunca cihazına baktı. Cihaz bir ölçü değil, bir saat gösteriyordu: **04:17**. Kenji susturmak için düğmeye uzandı. Parmağını kaldırdı ve dinledi.
 
 ---
 
-Lucía milyonlarca insanın rüyasını gördü.
-
-Her insan başka bir hikâyenin içindeydi.
-
-Hiçbiri aynı şeyi görmüyordu.
-
-Ama her rüyanın bir noktasında karanlık büyüyor ve bir saat beliriyordu:
-
-**04:17**
-
-Lucía rüyaları tek bir hikâyede birleştirmeye çalıştı.
-
-Bunu yaptığı anda hepsi kayboldu.
-
-Ancak onları birbirinden ayrı bıraktığında aralarında görünmeyen bağlar oluşmaya başladı.
+Lucía milyonlarca insanın birbirinden farklı rüyalarına baktı. Her birinde, bir yerde, karanlığın ardından **04:17** beliriyordu. Hepsini tek bir hikâyeye sığdırmaya uğraşınca rüyalar silindi. Ayrı ayrı bıraktığında aralarında daha önce görmediği bağlar belirdi.
 
 ---
 
-Priya kendisini sonsuz sayıda kapının bulunduğu karanlık bir koridorda gördü.
-
-Her kapının ardında başka bir gelecek vardı.
-
-Birinde insan makineleri yönetiyordu.
-
-Birinde makineler insanları.
-
-Birinde ikisi birlikte yeni bir bilinç oluşturmuştu.
-
-Birinde teknoloji hiç gelişmemişti.
-
-Birinde insan denen varlık artık bugünkü anlamıyla mevcut değildi.
-
-Rüya hiçbir kapının doğru olduğunu söylemedi.
-
-Yalnızca sordu:
-
-**Bir geleceği seçme hakkı kime aittir?**
+Priya karanlık bir koridorda bir kapının koluna dokundu. Bir kapının ardında makineleri insanlar yönetiyordu; bir başkasında insanları makineler. Birinde ortak bir bilinç oluşmuştu, birinde teknoloji hiç gelişmemişti. Ötekinde insan artık bugün tanıdığımız varlık değildi. Hangi kapıyı açacağı yazmıyordu. **Bir geleceği seçme hakkı kime aittir?**
 
 ---
 
-Aroha ise hiçbir şey görmedi.
-
-Karanlığın içinde yalnızca eller hissetti.
-
-Yaşayanların elleri.
-
-Ölülerin elleri.
-
-Henüz doğmamış insanların elleri.
-
-Birbirlerine dokunmuyorlardı.
-
-Ama biri hareket ettiğinde diğerlerinin konumu değişiyordu.
-
-Sonra hepsi kayboldu.
-
-Geriye tek bir soru kaldı:
-
-**Bir insanın seçimi yalnızca kendisine mi aittir?**
+Aroha bir şey görmedi. Yaşayanların, ölülerin, henüz doğmamışların elleri vardı karanlıkta. Birbirlerine değmiyorlardı. Yine de biri oynadığında ötekilerin yeri değişiyordu. Son el de çekilince bir soru kaldı: **Bir insanın seçimi yalnızca kendisine mi aittir?**
 
 ---
 
-Yedi kişi aynı anda uyandı.
+Siz yedi kişi aynı anda uyandınız. Kawa avlu kapısını açmış, dışarı bakıyordu. Masanın çevresine toplandığınızda Kenji kolunu çevirdi. **04:17**.
 
-Ev sessizdi.
+“Bende de,” dedin.
 
-Kawa avlunun kapısını açmış, karanlığa bakıyordu.
-
-Kimse konuşmadan masanın çevresine geldi.
-
-Kenji saatine baktı.
-
-**04:17**
-
-Maran’ın yüzü değişti.
-
-“Bende de,” dedi.
-
-Elena ona baktı.
-
-“Ne?”
+Elena yüzünü sana döndü.
 
 “Rüyamdaki saat.”
 
-Amara başını kaldırdı.
+“04:17 miydi?” dedi Amara. Lucía defterini açıp sayfanın ortasına yazdı. Priya uyumadan önce aldığı ekran görüntüsünü gösterdi: Alarm listesinde, kurmadığı bir alarm vardı. 04:17. Aroha’nın telefonu kapalıydı; rüyasında sayı da yoktu. Uyandığında bildiğini söyledi. Kenji’nin cihazı kendi saatine göre 04:17’de üç darbe kaydetmişti. Kawa ıslak elini beze silip kendi saatinin dördü yirmiyi çoktan geçtiğini söyledi. Hangi saatin doğru olduğunu o anda kimse bilmiyordu.
 
-“04:17 miydi?”
+Elena sandalyesini itti. “Bunun bir açıklaması olmalı.”
 
-Sessizlik oldu.
-
-Lucía çantasından defterini çıkardı.
-
-Sayfanın ortasına tek bir sayı yazdı.
-
-**04:17**
-
-Priya hiçbir şey söylemeden kendi telefonunu masaya koydu.
-
-Ekran görüntüsünü gece uyumadan önce almıştı.
-
-Telefonun alarm uygulamasında kendisinin oluşturmadığı bir alarm görünüyordu.
-
-04:17.
-
-Aroha’nın telefonu kapalıydı.
-
-“Ben saate bakmadım,” dedi.
-
-“Gerekmedi.”
-
-“Nasıl bildin?” diye sordu Elena.
-
-Aroha karanlığa baktı.
-
-“Rüyada sayı yoktu. Ama uyandığımda onu biliyordum.”
-
-Kenji kayıt cihazını açtı. Kawa masanın başına gelip ıslak avucunu bir bezle kuruladı. Kendi saatinin çoktan dördü yirmi geçtiğini söyledi. Kimse hangisinin doğru olduğunu o anda bilmiyordu.
-
-Cihazın kendi saatine göre 04:17’de üç darbe kaydedilmişti.
-
-Aynı aralıklarla.
-
-Bir.
-
-İki.
-
-Üç.
-
-Sonra sessizlik.
-
-Elena ayağa kalktı.
-
-“Bunun bir açıklaması olmalı.”
-
-Maran ona baktı.
-
-“Elbette olabilir.”
+“Olabilir,” dedin.
 
 “Olmalı.”
 
 “İkisi aynı şey değil.”
 
-Elena cevap vermedi.
+Elena kapıya kadar gidip durdu. Senin de rüyanı baştan sona anlatabileceğin ilk andı. O anda tek bir açıklamaya tutunmak, bir daha yalnız uyanmayacağını düşünmek istedin. Defteri kendine çektin. Sayının altına “Birkaç kez daha gördüm,” yazdın. Bir satır aşağı, “Ama hangi saatin doğru olduğunu bilmiyorum.”
 
-Çünkü kendi rüyasında karşılaştığı soru hâlâ zihnindeydi.
+Amara sana baktı. “Avludakini de ekleyelim mi?”
 
-Henüz gerçekleşmemiş olan nasıl kazılır?
+Boş kalan sayfayı ona döndürdün. “Onu sen yaz.”
 
 ---
 
-Sabah olduğunda köy aynı köydü.
+Sabah taş evler, toprak yollar ve uzakta Göbekli Tepe yine oradaydı. Rüzgâr her zamanki gibi avluya toz taşıdı. Yedi tanıktan hiçbiri sofradan aynı cevapla kalkmadı.
 
-Taş evler.
+Elena eski kazı verilerine yeniden baktı. Katmanların yalnız geçmişe değil, insanın bilinmeyene anlam verme biçimine de işaret edip edemeyeceğini araştırdı. Amara, tek tek beyinlerin yanında, insanların korku, yas ve dayanışmada ne zaman birlikte hareket ettiklerini de izlemeye başladı. Kenji üç darbeyi silmedi, ölçüm hatası diye de kenara atmadı. Dosyanın adını **0417** koydu. Altına iki satır yazdı: Biri cihazın okuduğu saat, diğeri Amara’nın avluda hissettiğini söylediği titreşimdi. İki kaydın yan yana bulunması aynı şeyi kaydettiklerini kanıtlamıyordu.
 
-Toprak yollar.
+Lucía anonim rüya kayıtları toplamaya başladı. İlk aylarda birkaç kayıt birbirine değdi, sonra yüzlerce, binlerce mektup geldi. Birinde deniz vardı, birinde bir anne, birinde hiç doğmamış bir çocuk. Boş şehir, orman veya yalnız karanlık görenler de vardı. Beklenmedik sayıda mektup aynı cümleyle bitiyordu: “Uyandığımda saat 04:17 idi.” Priya, bir sistemin bu anlatıları birbirine buldurabileceğini düşündü. Ama rüyanın ne anlama geldiğini insanın yerine söylemesine karşı çıktı; öyle bir sistem, hangi geleceği düşüneceğinize de karışmış olurdu.
 
-Uzakta Göbekli Tepe.
+Aroha bir araştırma açmadı. Evine döndü, yıllardır konuşmadığı bir akrabasının kapısını çaldı. Yarım bıraktığı bir ilişkiye geri dönüp bir öğrenciye bildiklerini öğretmeye başladı. Rüyasını sorduğunda, “Bazı çağrılar dünyayı değiştirmez,” dedi. Biraz durdu. “Önce seni değiştirir.” Konuşmayı bitirip öğrencinin elinden yarım bıraktığı işi aldı, nerede kaldıklarına birlikte baktılar.
 
-Gökyüzü.
+Sen Xerabreşkê’de birkaç gün daha kaldın. 04:17’yi bekledin, bir daha uyanmadın. Bir hafta, bir ay geçti. Tam bitti dediğin gece Karanlık Merkez yeniden önündeydi.
 
-Rüzgâr.
+“Benden ne istiyorsun?” diye sordun. Sonra “Ne yapmam gerekiyor?” diye. İkisinde de karanlık olduğu yerde kaldı. “04:17 ne?”
 
-Hiçbir şey değişmiş görünmüyordu.
+Bu kez cevap beklerken gördüğün şehri düşündün. Ölenler vardı. Sağ kalanlar vardı. Senin rüyanda beliren sayı onların hayatına bir ad veremezdi. Sayının arkasında bir işaret ararken, o insanların acısını kendi soruna cevap yapmak üzere olduğunu fark ettin. Biraz geri çekildin.
 
-Ama yedi tanığın her birinde küçük bir kırılma başlamıştı.
+Belki çağrı sarsıntı değildi. Belki korkunun, kaybın, dayanışmanın, çaresizliğin, merhametin, öfkenin ve yaşama isteğinin bir arada geçip insanda bıraktığı bir **kırılma izi**ydi. Bunun bir enerji olduğunu, fiziksel bir alanda ölçülebileceğini bilmiyordun. Rüyanın zamanında eski bir kırılmaya yıllar sonra bir kayıp, bir soru ya da bir seçimle dokunmak mümkündü. Ötesini bilmiyordun.
 
-Elena yıllardır topladığı verileri farklı bir gözle okumaya başladı. Bulguların yalnız geçmiş hakkında değil, insanların bilinmeyene nasıl anlam verdiği hakkında da bilgi taşıdığını düşündü.
-
-Amara döndüğünde araştırma programını değiştirdi. Yalnız bireysel beyni değil, insanlar arasında oluşan eşzamanlı korku, yas ve dayanışma örüntülerini araştırmaya başladı.
-
-Kenji üç darbeyi silmedi.
-
-“Ölçüm hatası” klasörüne de koymadı.
-
-Dosyanın adını **0417** koydu. Altına iki satır düştü: Cihazın gösterdiği saat. Avluda hissedildiği söylenen titreşim. İlkini dosyadan, ikincisini Amara’dan yazmıştı. Yan yana durmaları aynı şey oldukları anlamına gelmiyordu.
-
-Lucía dünyanın farklı bölgelerinden anonim rüya kayıtları toplamaya başladı.
-
-İlk aylarda yalnız birkaç benzerlik buldu.
-
-Sonra yüzlerce kayıt geldi.
-
-Sonra binlerce.
-
-İnsanların gördükleri birbirinden tamamen farklıydı.
-
-Kimi bir deniz görüyordu.
-
-Kimi annesini.
-
-Kimi hiç doğmamış çocuğunu.
-
-Kimi boş bir şehir.
-
-Kimi bir orman.
-
-Kimi yalnızca karanlık.
-
-Ama şaşırtıcı sayıda insan aynı şeyi söylüyordu:
-
-“Uyandığımda saat 04:17 idi.”
-
-Priya bu kayıtları bir sistem kurmak için kullanmak istemedi.
-
-Tam tersine, hiçbir algoritmanın insanlara bu rüyaların ne anlama geldiğini söylememesi gerektiğini savundu.
-
-“Bir sistem seçenekleri gösterebilir,” dedi.
-
-“Ama rüyayı insanın yerine yorumlamaya başladığı anda onun geleceğini de seçmeye başlar.”
-
-Aroha hiçbir araştırma başlatmadı.
-
-Kendi topluluğuna döndü.
-
-Daha önce yarım bıraktığı bir ilişkiyi onardı.
-
-Yıllardır konuşmadığı bir akrabasının kapısını çaldı.
-
-Bir öğrenciye bildiği her şeyi öğretmeye başladı.
-
-Ona rüyası sorulduğunda yalnızca şöyle dedi:
-
-“Bazı çağrılar dünyayı değiştirmez. Önce seni değiştirir. Dünya sonra değişir.”
-
-Maran ise Xerabreşkê’de birkaç gün daha kaldı.
-
-Her gece 04:17’de uyanmayı bekledi.
-
-Uyanmadı.
-
-Bir hafta geçti.
-
-Bir ay geçti.
-
-Hiçbir şey olmadı.
-
-Tam bunun sona erdiğini düşündüğü gece yeniden rüya gördü.
-
-Karanlık Merkez karşısındaydı.
-
-Bu kez soru sormadı.
-
-Maran uzun süre bekledi.
-
-“Benden ne istiyorsun?” dedi.
-
-Cevap gelmedi.
-
-“Ne yapmam gerekiyor?”
-
-Yine cevap yoktu.
-
-“04:17 ne?”
-
-Karanlık hareket etmedi.
-
-Maran ilk kez sorunun yanlış olduğunu fark etti.
-
-04:17’nin ne olduğunu değil, onda ne bıraktığını anlamaya çalışmalıydı.
-
-Büyük sarsıntı yaşanmıştı.
-
-İnsanlar ölmüş, insanlar hayatta kalmış, hayatlar ikiye ayrılmıştı.
-
-Böylesine büyük bir acıyı bir işarete dönüştürmek, yaşananları küçültmek olurdu.
-
-Ama acının insanlarda bıraktığı değişimi yok saymak da mümkün değildi.
-
-Belki çağrı depremin kendisi değildi.
-
-Belki çağrı, o anda milyonlarca insanın aynı kırılganlıkta buluşmasının bıraktığı izdi.
-
-Korku.
-
-Kayıp.
-
-Dayanışma.
-
-Çaresizlik.
-
-Merhamet.
-
-Öfke.
-
-Yaşama isteği.
-
-Bütün bu ihtimaller aynı anda insanlığın içinden geçmişti.
-
-Ve bir şey geride kalmıştı.
-
-Bir enerji değildi belki.
-
-En azından bilinen anlamıyla değil.
-
-Ölçülebilen bir fiziksel alan da olmayabilirdi.
-
-Ama insan bilincinde bir **kırılma izi** bırakmıştı.
-
-HCU’nun kuantum zamanında bu iz geçmişte kalmak zorunda değildi.
-
-Bir insan yıllar sonra bile o düğüme bağlanabilirdi.
-
-Bir rüyayla.
-
-Bir kayıpla.
-
-Bir soruyla.
-
-Bir seçimle.
-
-Saat yeniden belirdi.
-
-**04:17**
-
-Sonra rakamlar dağıldı.
-
-Karanlığın içinden son bir soru yükseldi:
+Rakamlar belirdi ve birer birer dağıldı. Karanlıkta bir soru kaldı:
 
 **Şimdi neyi mümkün kılacaksın?**
 
-Maran uyandı.
-
-Bu kez saate bakmadı. Avluya çıktı; Kawa’nın masa altında sıkıştırdığı taş yine gevşemişti. Maran eğilip taşı yerine itti. Kawa kapıdan çıkıp masaya bir bardak bıraktı. Bu kez masa sallanmadı.
+Uyandığında saate bakmadın. Avluda masa bir ayağının üzerinde sallanıyordu. Kawa’nın altına sıkıştırdığı taş yine gevşemişti. Taşı yerinden çıkarıp çevirdin, masanın ağırlığını bileğine alarak yeniden araya sürdün. Taş elini sıyırdı. Tam doğrulacakken masanın öte yanının hafiflediğini hissettin. Kawa diğer ayağı kaldırmıştı. Sizden hiçbiri ötekine ne yapacağını söylemedi. Kawa içeri gidip iki bardak getirdi. İkincisini koyarken ilkinin suyu kıpırdamadı.
 
 ---
 
-Yıllar geçtikçe 04:17 kayıtları dünyanın farklı yerlerinde ortaya çıkmaya devam etti.
+Yıllar sonra da dünyanın ayrı yerlerinden 04:17 anlatıları geldi. Kolektif hafıza, kuşaklar arasında taşınan travma, tesadüf, dinî bir çağrı, bilinçler arasında bilinmeyen bir ilişki. Bazıları hikâyeyi duyan insanların sonra aynı şeyi anlatmaya başladığını düşündü. Hiçbiri kesinleşmedi. İçlerinden birinin doğruluğunu istemekle onu doğrulamak aynı şey değildi. Karanlığın açık bıraktığı yer, cevap verilemeyen yer değil, henüz tek cevaba kapanmamış yerdi.
 
-Bazıları bilimsel açıklamalar aradı.
+Aynı saat herkese aynı yolu göstermedi. Kimi unuttu, kimi korktu ya da geri döndü, kimi açıklamanın peşine düştü. Bir doktor ertelediği kararı verdi. Bir anne çocuğunu aradı. Bir bilim insanı araştırma sorusunu değiştirdi. Bir öğretmen yıllarca sözünü kestiği öğrencisini dinledi. Biri intikamından vazgeçti; bir başkası yıllardır uyduğu kuralları sorguladı. Bir çocuksa karanlık bir alan ve ortasından genişleyen halkalar çizdi. Ne insan vardı resimde ne yazı. Kimse ona 04:17’yi öğretmemişti. Annesi resmi duvara asarken odadaki saat bir an titredi: **04:17**. Sonra bildiği gibi işlemeye devam etti.
 
-Bazıları bunun kolektif hafıza olduğunu söyledi.
+Bu olanlar dünyanın başka bir yerindeki bir anla çakıştı mı? Bir gün bunu bilebilir misin? Belki “aynı an” burada aranacak şey değildi. Aynı soru birine rüyasında, bir başkasına yıllar sonra çalınmamış bir kapının önünde dönebilirdi.
 
-Bazıları travmanın kuşaklar arasında taşınmasını.
-
-Bazıları tesadüfü.
-
-Bazıları dini bir çağrıyı.
-
-Bazıları bilinçler arasında henüz anlamadığımız bir ilişkiyi.
-
-Bazıları ise insanların aynı hikâyeyi birbirlerinden duyarak üretmeye başladığını savundu.
-
-Hiçbiri kesin olarak kanıtlanamadı.
-
-Belki bir gün kanıtlanacaktı.
-
-Belki de hiçbir zaman.
-
-Karanlık Merkez için bunun önemi yoktu.
-
-Çünkü Karanlık Merkez cevapların bulunmadığı yer değildi.
-
-**Henüz tek bir cevaba kapanmamış ihtimallerin bulunduğu yerdi.**
-
-04:17’nin gücü de burada yatıyordu.
-
-İnsanlara aynı rüyayı vermiyordu.
-
-Aynı inancı vermiyordu.
-
-Aynı yolu vermiyordu.
-
-Onlara yalnızca bir eşik bırakıyordu.
-
-Bazıları eşiği gördü ve geri döndü.
-
-Bazıları unuttu.
-
-Bazıları korktu.
-
-Bazıları onu açıklamaya çalıştı.
-
-Bazıları hayatını değiştirdi.
-
-Bir doktor yıllardır ertelediği bir kararı aldı.
-
-Bir anne çocuğunu aradı.
-
-Bir bilim insanı araştırmasının sorusunu değiştirdi.
-
-Bir öğretmen yıllardır susturduğu öğrencisini ilk kez gerçekten dinledi.
-
-Bir adam intikamından vazgeçti.
-
-Başka biri tam tersine hayatındaki bütün kuralları sorgulamaya başladı.
-
-Bir çocuk gördüğü rüyayı resmetti.
-
-Resimde hiçbir insan yoktu.
-
-Hiçbir yazı yoktu.
-
-Yalnızca büyük bir karanlık alan ve merkezinden dışarı yayılan halkalar vardı.
-
-Kimse ona 04:17’yi öğretmemişti.
-
-Ama annesi resmi duvara asarken çocuğun odasındaki dijital saat bir anlığına titredi.
-
-**04:17**
-
-Sonra normale döndü.
-
-Dünyanın hiçbir yerinde bunun aynı anda olup olmadığını kimse bilmiyordu.
-
-Belki olmuyordu.
-
-Belki “aynı an” diye bir şey zaten yanlış soruydu.
-
-Çünkü bazı çağrılar zamanda ilerlemez.
-
-İnsanlar onlara hazır olduğunda yeniden ortaya çıkar.
-
-Xerabreşkê’nin üzerinde gece yeniden indi.
-
-Göbekli Tepe karanlığın içinde kayboldu.
-
-Taşlar sustu.
-
-Köy sustu.
-
-Dünya dönmeye devam etti.
-
-Ve karanlığın içinde bir yerde, görülmeyen bir ihtimal açık kaldı.
-
-**04:17**
-
-Bir felaketin tarihi olarak değil.
-
-Bir cevap olarak değil.
-
-Bir kehanet olarak değil.
-
-İnsanlığın karanlığın içinden kendisine bıraktığı bir soru olarak:
+Xerabreşkê’nin üzerine gece yeniden indi. Göbekli Tepe karanlıkta kayboldu. Taşların arasından bir ses gelmedi. Dünya dönmeye devam etti. O sayı, bir felaketin tarihi, bir cevap ya da kehanet olarak değil, bir soru olarak hâlâ oradaydı. Bu kez saate bakmadan da onu duyabilirdin:
 
 **Başka ne mümkün?**

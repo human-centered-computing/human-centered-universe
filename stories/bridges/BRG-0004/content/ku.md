@@ -1,785 +1,127 @@
-# 04:17 — Banga ku Ji Nav Tarîtiyê Hat
+# 04:17 — Bang ji nav tariyê
 
-Li Xerabreşkê şev zû dadiket.
+Li Xerabreşkê, dema Kawa sifre kom dikir elektrîk qut bû. Kenji telefona xwe rakir. Kawa destê xwe da zendê wî.
 
-Ev gundê biçûk ê nêzî Göbekli Tepe rojê di nav cografyayeke vekirî û tazî de rawestiyabû; şevê jî wek ku hinekî ji cîhanê dûr diket.
+«Bila hinekî wisa bimîne.»
 
-Tarîtiya li vir ne wek tarîtiya bajaran bû.
+Destê te çû ser telefona di berîka te de. Hê zû bû ku tu li saetê binêrî. Lê dîsa kêliyek derbas bû heta ku te destê xwe kişand.
 
-Ne siyek bû ku di nav çirayên kolanan de hatiye girtin.
+Li vî gundê biçûk ê nêzî Göbekli Tepe, roj bê perde bû; sîya kevirekî heta kevirê din dihat dîtin. Lê bi şev, dema asoyê, rê û mal winda dibûn, te dikarî bawer bikî ku gund hinekî ji cîhanê dûr ketiye. Êdî te şeş kesên ku li sifrê li kêleka te rûniştibûn tenê bi dengê wan ji hev nas dikirin. Elena rabirdûya di bin erdê de dikola, Amara mejî lêkolîn dikir, Kenji deng û lerizînan. Lucía dipirsî mirovek dema tiştê ku jiyaye vedibêje, çi tê de diguherîne; Priya dipirsî ka em li ku mafê axaftinê didin teknolojiyê. Pirsên Aroha li ser mirovên ku tu car li heman sifrê rûneniştibûn bûn: Yên berê çi ji yên paşê re dihêlin? Hûn ji welatên cuda hatibûn. Kawa di mala kevirî ya ku ji malbata wî mabû de ji we hemûyan re cih vekiribû. Dema ji te pirsîn çima tu hatî vir, li te xweş nehat ku tiştê yekem ê ku tu bibêjî xewnek be.
 
-Valahiyeke mezin bû ku xeta asoyê, kevir, mal û mirov hêdî hêdî di nav xwe de dixwar.
+Bi hefteyan te heman xewn didît. Ne ronahî, ne mirov, ne deng. Di tariyê de sê lerizîn, lê te nikarî cihê wan bibînî. Paşê tiştek tune. Cara yekem te çav vekirin û li saetê nêrî: **04:17**. Cara duyem te got tesaduf e. Cara sêyem te telefon ji nivîna xwe dûr danî, lê dîsa rabûyî û lê nêrî. Şeva çarem tu ji cihê xwe neliviyayî. Sibehê dema te telefon vekir, li ekranê demjimêrek li ser **04:17** rawestiyabû. Te ji kesî re negot. Bi roj, dema te difikirî tu dê çawa û ji kê re bibêjî, xerîbiya hejmarê winda dibû. Bi şev vedigeriya.
 
-Elena, Amara, Kenji, Lucía, Priya, Aroha û Maran ji welatên cuda û bi sedemên cuda hatibûn gund.
+Tu derketî hewşê. Ji dûr ve kûçikekî ewtand, paşê ew jî bêdeng bû. Ezman vekirî bû lê heyv xuya nedibû. Kêliyekê te nizanibû Göbekli Tepe li kîjan alî ye. Bi roj bûya, te ji kesekî dipirsî. Niha bes bû ku tu li cihê xwe bisekinî. Mîna ku di bin zikê lingê te de benek hatibû kişandin û berdan. Tu neliviyayî. Careke din pêk nehat.
 
-Kawa wan li mala kevirî ya ku ji malbata wî mabû mêvan dikir.
+Amara ji pişt te got: «Te jî hîs kir?»
 
-Her heft jî cîhanê bi awayekî cuda dixwendin.
+Te dixwest bersiv bidî ku Kenji ji hundir gazî kir. Li ser amûra tomarkirinê ya li ser masê, sê lûtkeyên biçûk li ser xêzeke hema rast, nêzî hev bilind bûbûn. Kenji got nikarîbû çavkaniyê diyar bike. Elena xwe ber bi ekranê ve xwar kir.
 
-Elena borîya di bin axê de mabû lêkolîn dikir.
+«Lerizîneke ku tê pîvandin ravekirineke fîzîkî heye.»
 
-Amara mêjiyê mirovan.
+Aroha got: «Dibe. Lê em hê nizanin.»
 
-Kenji lerizîn û deng.
+Amara hê li ber derî bû. Hêsan bû ku tu li ekranê binêrî û bibêjî «Min jî». Te berê xwe da hewşê. «Min li derve tiştek hîs kir,» te got. «Ez nizanîm heman tişt e yan na.» Kenji dîsa li ekranê nêrî. Wê şevê li rex sê lûtkeyan navê tiştekî nenivîsîn.
 
-Lucía awayê ku mirov tiştên ku jiyan dikin vediguherînin çîrokê.
-
-Priya sînorên nedîtbar ên navbera mirov û teknolojiyê.
-
-Aroha têkiliyên ku mirov ne tenê bi xwe re, lê bi nifşên borî û dahatû re ava dike.
-
-Maran jî hîn nizanibû di nav hemû van de li pey çi ye.
-
-Dibe ku ev bû tiştê ku wî ji yên din cuda dikir.
-
-Yên din pirs hebûn.
-
-Maran tenê xewn hebûn.
-
-Di hefteyên dawî de heman xewn didît.
-
-Di xewnê de ronahî tune bû.
-
-Mirov tune bû.
-
-Deng tune bû.
-
-Tenê lerizînek hebû ku ji navendeke nedîtbar di nav tarîtiyê de dihate.
-
-Lerizîn sê caran dubare dibû.
-
-Paşê tiştek nedibû.
-
-Maran her cara ku şiyar dibû li saetê dinihêrî.
-
-**04:17**
-
-Roja yekem bala xwe nedayê.
-
-Cara duyem got tesaduf e.
-
-Cara sêyem telefon ji nivînê dûr kir.
-
-Lê dîsa şiyar bû.
-
-**04:17**
-
-Şeva çarem biryar da li saetê nenêre.
-
-Sibê dema telefon vekir, li ekranê jimêrvanek rawestiyayî dît.
-
-**04:17**
-
-Vê yekê ji kesî re negotibû.
-
-Şeva yekem a ku gihîştin Xerabreşkê, piştî ku Kawa sifrê rakir elektrîk qut bû.
-
-Mal ket tarîtiyê.
-
-Kenji xwest ronahiya telefonê veke.
-
-Kawa bi destê xwe asteng kir.
-
-“Bila hinekî wisa bimîne,” got.
-
-Kesek ne pirsî çima.
-
-Bêdengiya şevê her ku diçû mezintir dibû.
-
-Ji dûr kûçikek qîriya.
-
-Paşê ew jî bêdeng bû.
-
-Ezman bêewr bû lê heyv xuya nebû.
-
-Maran derket hewşê.
-
-Alîyê ku Göbekli Tepe lê bû di tarîtiyê de nehat dîtin.
-
-Cara yekem fêm kir ku ev wî aciz nake.
-
-Tarîtî tiştek nîşanî wî nedida.
-
-Berevajî, her tiştê ku didît ji wî distand.
-
-Û dibe ku ji ber vê dest pê dikir tiştek din bibîne.
-
-Di bin pêyên xwe de lerizîneke pir sivik hîs kir.
-
-Rawestiya.
-
-Lerizîn qut bû.
-
-Amara ji paş wî derket.
-
-“Te jî hîs kir?”
-
-Maran bersiv neda.
-
-Ji ber ku wê gavê dengê Kenji ji hundirê malê hat.
-
-“Werin vir.”
-
-Amûra tomarkirinê li ser maseyê danîbû.
-
-Li ekranê li ser xetek ku nêzîkî rast bû sê bilindahiyên biçûk xuya bûn.
-
-Sê lêdan.
-
-Navbera wan nêzîkî hev bû.
-
-Kenji birûyên xwe teng kir.
-
-“Ez nikarim çavkaniya wê bibînim.”
-
-Elena got: “Çi wate?”
-
-“Amûr lerizînek tomar kir. Lê agahiya alî tune. Wek ku ji tu cihî nehatibe.”
-
-Aroha keniya.
-
-“Dibe ku ne pêdivî be her tişt alîyek hebe.”
-
-Elena zû îtiraz kir.
-
-“Lerizîna ku hatiye pîvan ravekirineke fizîkî heye.”
-
-Aroha got: “Dibe.”
-
-“Ez tenê dibêjim em hîn nizanin.”
-
-Wê şevê her kes çû odeya xwe.
-
-Maran demeke dirêj nekarî razê.
-
-Demekê fikirî ji nav tarîtiyê dengê hundirîn ê pir kûr tê.
-
-Paşê razî.
+Her kes çû odeya xwe. Tu demeke dirêj li devê textê rûniştî. Dema te guh dida dengekî kêm ê ku te digot ji pişt dîwar tê, te dît ku destê te hê di berîka te de ye. Bêyî ku telefonê derxî, tu ketî xew.
 
 ---
 
-Di xewnê de rawestiyabû.
+Di xewnê de tu li ser piya bûyî, lê lingê te li erdê nediket. Ne jêr hebû ne jor. Te destê xwe rakir. Te heta nizanibû gelo destê te li wir e. Ji dûr ve tiştek liviya; ne dişibiya ronahiyê, ne xêzekê, ne laşekî. Mîna ku tariyek ji tariyeke din veqetiyabû. Navend ne nêzîk bû ne mezin bû.
 
-Lê erdek ku li ser raweste tune bû.
+Di lerizîna yekem de valahî hejîya. Di ya duyem de cihê dilê te hat bîra te. Di ya sêyem de ramanek derbas bû:
 
-Jêr tune bû.
+**Tiştekî din çi gengaz e?**
 
-Jor tune bû.
+Te devê xwe vekir. Dengê te tune bû.
 
-Dûrahî tune bû.
+**Heke hemû tiştên ku tu dizanî winda bibin, tu dê kî bî?**
 
-Tenê tarîtî hebû.
+Tarî vebû. Tu li nîva bajarekî bûyî. Li cihekî tabaq wergeriyan, dîwar şikestin, dengê kevir û camê tev li dengê mirovên ku ji xewê rabûn bû. Te texmîn kir ku pencereyek dît, paşê ew jî winda bû. Saetek ma. Ne dîrok hebû, ne hejmareke din: **04:17**. Paşê ew jî tarî bû.
 
-Destê xwe bilind kir.
-
-Destê xwe nedît.
-
-Heta laşê xwe jî hîs nedikir.
-
-Paşê li xalek pir dûr a tarîtiyê tiştek hereket kir.
-
-Ronahî nebû.
-
-Şikl jî nebû.
-
-Wek ku tarîtiyek ji tarîtiyeke din cuda dibû.
-
-Navendek.
-
-Navend mezin nebû.
-
-Nêzîk nehat.
-
-Lê Maran dizanî li wir e.
-
-Lerizîna yekem hat.
-
-Hemû valahî lerizî.
-
-Lerizîna duyem hat.
-
-Maran hate bîra xwe dilê wî li ku ye.
-
-Lerizîna sêyem hat.
-
-Û ramanek tenê di nav tarîtiyê re derbas bû:
-
-**Çi din dikare mumkin be?**
-
-Maran xwest bersiv bide.
-
-Deng derneket.
-
-Navend dîsa lerizî.
-
-Vê carê pirs guherî.
-
-**Heke hemû tiştên ku dizanî winda bibin, tu kî yî?**
-
-Tarîtî ji nişka ve şikest.
-
-Maran xwe di bajarekî de dît.
-
-Avahî dihejiyan.
-
-Dîwar şikestin, tişt ketin, mirov ji xew rabûn.
-
-Ax bi hêzeke mezin pêl da.
-
-Paşê deng bi hev tevlihev bûn.
-
-Kevir.
-
-Beton.
-
-Şûşe.
-
-Qîrîn.
-
-Bêdengî.
-
-Saetek dît.
-
-Dîrokeke din tune bû.
-
-Jimareke din tune bû.
-
-Tenê:
-
-**04:17**
-
-Wê gavê cîhan tarî bû.
-
-Lê xewn neqediya.
-
-Ji bin xirabeyê ronahî derneket.
-
-Ji ezmanê bersiv nehat.
-
-Kesî ji mirovan re negot divê çi bikin.
-
-Li şûna wê, pêlek nedîtbar ku lerizîn hiştibû di nav tarîtiyê de belav bû.
-
-Maran fêm kir ew deng nîne.
-
-Ronahî jî nîne.
-
-Wek madde tevnagere.
-
-Raman jî nîne.
-
-Wek **şopa ihtîmalê** bû ku şikestinek mezin a jiyankirî li paş xwe hiştibû.
-
-Pêl fireh bû.
-
-Bajar derbas kir.
-
-Çiya derbas kir.
-
-Derya derbas kir.
-
-Paşê dem derbas kir.
-
-Maran nizanibû çawa vê dizane.
-
-Lê di xewnê de bi temamî hîs kir:
-
-Ev bang tenê ji bo wê şevê nehatibû hiştin.
-
-Dikaribû bigihîje heta mirovên ku hîn nehatine dinyayê.
+Ji nav hilweşandinê ronahiyek bilind nebû. Kes nehat ji we re bibêje divê hûn çi bikin. Lê pêlek ku hejandinê hiştibû ji bajêr dûr diçû. Ne mîna deng bû ne mîna ronahiyê. Ramanek jî nebû. Ji te re mîna **şopa gengaziyekê** bû ku piştî şikestinê vekirî mabû. Dema ji bajaran, çiyayan û deryayan derbas dibû, te nedît; tu şaş bûyî ku te zanibû derbas bû. Di xewnê de xuya dikir ku dikare ji demê jî derbas bibe. Belkî bigihîje kesê ku hê nehatiye dinyayê. Heke dema tu şiyar bibî wê «belkî» ji vegotinê derxî, te xewn guhartibû.
 
 ---
 
-Elena xewnek din didît.
-
-Hemû qatên ku kolabû winda bûbûn.
-
-Ne borî hebû ne dîrok.
-
-Li ber wê tenê qadeke tarî ya nekolayî hebû.
-
-Salan hewl dabû boriyê fêm bike.
-
-Xewn cara yekem pirsek din ji wê kir:
-
-**Tiştê ku hîn nebûye çawa tê kolandin?**
+Dema te bajar didît, hemû tebeqeyên ku Elena kolabûn li pêş çavê wê winda bûn. Li cihê rabirdûyê rûbereke tarî mabû ku hê destê kesî lê neketibû. Ew bi amûra kolandinê di dest de li bendê ma. **Tiştê ku hê pêk nehatiye çawa tê kolandin?**
 
 ---
 
-Amara mêjiyê xwe ji derve didît.
-
-Bi milyaran hucreyên asabî diçirisîn û vemirîn.
-
-Paşê hemû ronahî vemirîn.
-
-Di tarîtiyê de tenê yek girêdan ma.
-
-Li aliyê din mirovek din bû.
-
-Amara wî nenas bû.
-
-Lê tirsa wî wek tirsa xwe hîs dikir.
-
-Xewn ji wê pirsî:
-
-**Ma hiş mecbûr e tenê di hundirê qafê serî de be?**
+Amara ji derve li mejiyê xwe dinêrî. Ronahiyên şaneyan yek bi yek vemirîn. Li aliyê din ê girêdana dawî kesek hebû ku nedinasî. Tirsa wî kesî ewqas nêzî bû ku wê nikarî fam bikira kî ditirse. **Hewce ye hiş tenê di nav qafika serî de be?**
 
 ---
 
-Kenji bêdengiya hemû cîhanê guhdarî dikir.
-
-Tu frekans tune bû.
-
-Paşê sê lêdan bihîst.
-
-Yek.
-
-Du.
-
-Sê.
-
-Li amûra xwe nihêrî.
-
-Li ekranê li şûna jimarê saetek hebû.
-
-**04:17**
-
-Cara yekem biryar da li şûna bêdengkirina tiştê ku nikare bipîve, guhdarî bike.
+Di xewna Kenji de tu frekans tune bû. Dema wî sê lêdan bihîstin li amûra xwe nêrî. Amûrê ne pîvan, saetek nîşan dida: **04:17**. Kenji destê xwe ber bi bişkokê ve bir ku dengê wê qut bike. Tiliya xwe rakir û guhdarî kir.
 
 ---
 
-Lucía xewnên bi milyonan mirovan dît.
-
-Her mirov di çîrokeke din de bû.
-
-Tu kes heman tişt nedidît.
-
-Lê di xalekê her xewnê de tarîtî mezin dibû û saetek xuya dibû:
-
-**04:17**
-
-Lucía xwest xewnan di yek çîrokê de bike yek.
-
-Dema wisa kir hemû winda bûn.
-
-Tenê dema wan ji hev cuda hişt, girêdanên nedîtbar di navbera wan de çêbûn.
+Lucía li xewnên bi milyonan mirovên ku ji hev cuda bûn nêrî. Di her yekê de, li cihekî, piştî tariyê **04:17** xuya dibû. Dema wê hewl da ku hemûyan têxe çîrokekê, xewn winda bûn. Dema wê her yek ji hev cuda hişt, girêdanên ku wê berê nedîtibûn di navbera wan de xuya bûn.
 
 ---
 
-Priya xwe di korîdoreke tarî de dît ku bêhejmar derî hebûn.
-
-Li paş her derî dahatûyek din hebû.
-
-Di yekê de mirov maşînan rêve dibirin.
-
-Di yekê de maşîn mirovan.
-
-Di yekê de her du bi hev re hişeke nû afirandibûn.
-
-Di yekê de teknolojî qet pêş neketibû.
-
-Di yekê de hebûna ku jê re mirov tê gotin êdî bi wateya îro tune bû.
-
-Xewn negot kîjan derî rast e.
-
-Tenê pirsî:
-
-**Mafê hilbijartina dahatûyekê yê kê ye?**
+Priya di korîdoreke tarî de destê xwe da destika deriyekî. Li pişt deriyekî mirovan makîneyan birêve dibirin; li pişt yekî din makîneyan mirov birêve dibirin. Li yekî hişekî hevpar çêbûbû, li yekî teknolojî qet pêş neketibû. Li aliyê din mirov êdî ne ew heyîna ku em îro nas dikin bû. Nenivîsîbû ew ê kîjan derî veke. **Mafê hilbijartina paşerojekê yê kê ye?**
 
 ---
 
-Aroha jî tiştek nedît.
-
-Di tarîtiyê de tenê dest hîs kir.
-
-Destên zindiyan.
-
-Destên miriyan.
-
-Destên mirovan ku hîn nehatine dinyayê.
-
-Dest bi hev neketin.
-
-Lê dema yek hereket dikir cihê yên din diguherî.
-
-Paşê hemû winda bûn.
-
-Tenê yek pirs ma:
-
-**Hilbijartina mirovekî tenê ya wî ye?**
+Aroha tiştek nedît. Destên zindiyan, miriyan û yên ku hê nehatibûn dinyayê di tariyê de bûn. Dest bi hev nediketin. Lê gava yek diliviya cihê yên din diguherî. Dema destê dawî jî xwe kişand, pirsek ma: **Hilbijartina mirovekî tenê ya wî ye?**
 
 ---
 
-Her heft kes di heman demê de şiyar bûn.
+Hûn her heft kes di heman demê de şiyar bûn. Kawa deriyê hewşê vekiribû û li derve dinêrî. Dema hûn li dora masê kom bûn, Kenji zendê xwe zivirand. **04:17**.
 
-Mal bêdeng bû.
+Te got: «Li cem min jî.»
 
-Kawa deriyê hewşê vekiribû û li tarîtiyê dinihêrî.
+Elena rûyê xwe da te.
 
-Bê axaftin hemû li dora maseyê civiyan.
+«Saeta di xewna min de.»
 
-Kenji li saeta xwe nihêrî.
+Amara got: «04:17 bû?» Lucía deftera xwe vekir û li nîva rûpelê nivîsî. Priya wêneya ekranê ya berî xewê nîşan da: di lîsteya alarman de alarmek hebû ku wê saz nekiribû. 04:17. Telefona Aroha girtî bû, di xewna wê de hejmar jî tune bû. Wê got gava şiyar bû dizanibû. Amûra Kenji li gorî saeta xwe di 04:17 de sê lêdan tomar kiribûn. Kawa destê xwe yê şil bi paçikê zuwa kir û got saeta wî demek bû ku ji çar û bîst derbas bûbû. Wê kêliyê kesî nizanibû kîjan saet rast e.
 
-**04:17**
+Elena kursiya xwe da paş. «Divê ravekirinek ji bo vê hebe.»
 
-Rûyê Maran guherî.
+Te got: «Dibe ku hebe.»
 
-“Li min jî,” got.
+«Divê hebe.»
 
-Elena li wî nihêrî.
+«Ev du ne heman tişt in.»
 
-“Çi?”
+Elena heta derî çû û li wir rawestiya. Ev cara yekem bû ku te dikarî xewna xwe ji destpêkê heta dawiyê vebêjî. Wê kêliyê te dixwest bi ravekirineke tenê bigirî, bawer bikî ku êdî careke din bi tenê şiyar nabî. Te defter kişand cem xwe. Li bin hejmarê te nivîsî: «Min berê jî çend caran dîtiye.» Rêzek li jêr: «Lê ez nizanîm kîjan saet rast e.»
 
-“Saeta di xewna min de.”
+Amara li te nêrî. «Ya di hewşê de jî em lê zêde bikin?»
 
-Amara serê xwe bilind kir.
-
-“04:17 bû?”
-
-Bêdengî bû.
-
-Lucía deftera xwe ji çenteyê derxist.
-
-Di navenda rûpelê de tenê jimarek nivîsî.
-
-**04:17**
-
-Priya bê ku tiştek bêje telefona xwe li ser maseyê danî.
-
-Berî xewê screenshot girtibû.
-
-Di sepanê alarmê de alarmek ku wê çênekiribû xuya bû.
-
-04:17.
-
-Telefona Aroha girtî bû.
-
-“Min li saetê nenihêrî,” got.
-
-“Pêdivî nebû.”
-
-Elena pirsî: “Te çawa zanî?”
-
-Aroha li tarîtiyê nihêrî.
-
-“Di xewnê de jimar tune bû. Lê dema şiyar bûm min dizanî.”
-
-Kenji amûra tomarkirinê vekir. Kawa hat ser masê û bi perçeyekî qumaşî kefa destê xwe ya şil zuwa kir. Got ku li gorî saeta wî ji mêj ve ji çaran û bîst deqeyan derbas bûye. Wê gavê kesî nedizanî ka kîjan saet rast e.
-
-Li gorî saeta amûrê bi xwe, di saet 04:17 de sê lêdan hatibûn tomarkirin.
-
-Bi navberên heman.
-
-Yek.
-
-Du.
-
-Sê.
-
-Paşê bêdengî.
-
-Elena rabû.
-
-“Divê ravekirinek hebe.”
-
-Maran li wê nihêrî.
-
-“Elbet dikare hebe.”
-
-“Divê hebe.”
-
-“Her du ne heman tişt in.”
-
-Elena bersiv neda.
-
-Ji ber ku pirsa di xewna xwe de dîtibû hîn di mêjiyê wê de bû.
-
-Tiştê ku hîn nebûye çawa tê kolandin?
+Te rûpela ku vala mabû ber bi wê ve zivirand. «Wê tu binivîse.»
 
 ---
 
-Dema sibeh hat, gund heman gund bû.
+Sibehê malên kevirî, rêyên axê û ji dûr ve Göbekli Tepe dîsa li cihê xwe bûn. Bayê wek her dem toz anî hewşê. Ji heft şahidan tu yek bi heman bersivê ji sifrê ranebû.
 
-Malên kevirî.
+Elena dîsa li daneyên kolandinên berê nêrî. Wê lêkolîn kir ka gelo tebeqe dikarin ne tenê rabirdûyê, lê awayê ku mirov wateyê dide tiştê nenas jî nîşan bidin. Amara li rex mêjiyên yek bi yek dest bi temaşekirina wan deman kir ku mirov di nav tirs, şîn û piştevaniyê de bi hev re tevdigerin. Kenji sê lêdan jê nebirin, wek çewtiya pîvanê jî danîn aliyekî. Navê dosyeyê kir **0417**. Li bin wê du rêz nivîsî: yek saeta ku amûrê xwendibû, ya din lerizîna ku Amara gotibû di hewşê de hîs kiriye. Ku her du tomar li rex hev bûn îspat nedikir ku heman tişt tomar kiribûn.
 
-Rêyên axî.
+Lucía dest bi komkirina vegotinên xewnên bênav kir. Di mehên yekem de çend tomar li hev hatin, paşê bi sedan, bi hezaran name hatin. Di yekê de deryayek, di yekê de dayikek, di yekê de zarokekî ku tu car nehatibû dinyayê hebû. Hin kesan bajarekî vala, daristanek yan tenê tarîtî dîtibûn. Hejmareke ku nedihat hêvîkirin ji nameyan bi heman hevokê diqediyan: «Gava ez şiyar bûm, saet 04:17 bû.» Priya fikirî ku pergalek dikare van vegotinan bigihîne hev. Lê wê li dijî vê yekê derket ku pergal li şûna mirovan bibêje xewn tê çi wateyê; pergaleke wisa dê destê xwe bixe nav wê yekê jî ku hûn li kîjan paşerojê difikirin.
 
-Göbekli Tepe li dûr.
+Aroha lêkolînek venekir. Vegeriya mala xwe, deriyê xizmekî ku bi salan pê re neaxivîbû lê xist. Vegeriya têkiliyeke ku nîvco hiştibû û dest pê kir tiştê ku dizanibû hînî xwendekarekî bike. Dema te qala xewna wê kir, got: «Hin bang cîhanê naguherînin.» Kêliyek rawestiya. «Pêşî te diguherînin.» Axaftina xwe qedand, karê nîvco ji destê xwendekar girt û bi hev re nêrîn li ku mabûn.
 
-Ezman.
+Tu li Xerabreşkê çend rojên din mayî. Te li benda 04:17 ma, careke din şiyar nebûyî. Heftek, mehek derbas bû. Şeva ku te got êdî qediya, Navenda Tarî ji nû ve li pêşiya te bû.
 
-Ba.
+Te pirsî: «Tu ji min çi dixwazî?» Paşê: «Divê ez çi bikim?» Di her duyan de tarî li cihê xwe ma. «04:17 çi ye?»
 
-Tiştek guherandî xuya nebû.
+Vê carê dema te li benda bersivê ma, te li bajara ku dîtibû fikirî. Yên mirî hebûn. Yên sax mane hebûn. Hejmara ku di xewna te de xuya bûbû nikarî navekî bide jiyana wan. Dema tu li pişt hejmarê li nîşanekê digeriyayî, te fam kir tu li ber wê yî ku êşa wan mirovan bikî bersiva pirsa xwe. Tu hinekî paş ve çûyî.
 
-Lê di her yek ji heft şahidan de şikestinek biçûk dest pê kiribû.
+Belkî bang hejandin nebû. Belkî **şopa şikestinekê** bû ku tirs, windakirin, piştevaniyê, bêdermanî, dilovanî, hêrs û xwesteka jiyînê bi hev re di mirov re derbas bûne û hiştine. Te nizanibû gelo ev enerjiyek e, yan dikare di qadeke fîzîkî de were pîvandin. Di dema xewnê de mirov dikarî bi windakirin, pirsek yan hilbijartinekê piştî salan destê xwe bide şikestineke kevn. Tu ji wê zêdetir nizanibûyî.
 
-Elena dane yên ku salan berhev kiribû bi çavek din xwend. Fikirî dîtin ne tenê li ser boriyê agahî didin, lê li ser ku mirov çawa wate dide tiştê nenas jî.
+Hejmar xuya bûn û yek bi yek belav bûn. Di tariyê de pirsek ma:
 
-Amara dema vegeriya bernameya lêkolînê guherand. Êdî tenê mêjiyê takekesî lêkolîn nekir; dest pê kir şablonên hemdem ên tirs, şîn û hevgirtinê di navbera mirovan de jî lêkolîn bike.
+**Niha tu ê çi gengaz bikî?**
 
-Kenji tomarên sê lêdanan jê nebirin.
-
-Wan neavêt peldanka “xeletiya pîvanê” jî.
-
-Wî navê dosyeyê kir **0417**. Li binê wê du rêz nivîsîn. Dema ku amûrê nîşan dabû. Lerza ku digotin di hewşê de hîs kiribûn. Ya pêşîn ji dosyeyê, ya duyemîn ji gotinên Amara nivîsandibû. Tenê ji ber ku her du li kêleka hev bûn, nedihat wê wateyê ku ew heman tişt bûn.
-
-Lucía dest pê kir ji herêmên cuda yên cîhanê tomarên xewnên anonîm berhev bike.
-
-Di mehên pêşîn de tenê çend mînakî dît.
-
-Paşê bi sedan tomar hatin.
-
-Paşê bi hezaran.
-
-Tiştê mirov didîtin bi tevahî ji hev cuda bû.
-
-Hin kes derya didît.
-
-Hin diya xwe.
-
-Hin zarokê xwe yê hîn nehatî dinyayê.
-
-Hin bajarek vala.
-
-Hin daristanek.
-
-Hin tenê tarîtî.
-
-Lê hejmareke ecêb a mirovan heman tişt digot:
-
-“Dema şiyar bûm saet 04:17 bû.”
-
-Priya nexwest van tomaran ji bo avakirina pergala bikar bîne.
-
-Berevajî, parast ku tu algorîtma maf nake ji mirovan re bêje xewn çi wate dikin.
-
-“Pergal dikare vebijarkan nîşan bide,” got.
-
-“Lê dema dest pê dike li şûna mirovan xewn şîrove bike, dest pê dike dahatûya wî jî hilbijêre.”
-
-Aroha tu lêkolîn dest pê nekir.
-
-Vegeriya civaka xwe.
-
-Têkiliyek ku berê nîvco hiştibû sererast kir.
-
-Deriyê xizmekî ku salan pê re neaxivîbû lêxist.
-
-Dest pê kir ji xwendekarek re her tiştê ku dizanî hîn bike.
-
-Dema ji wê li ser xewnê hate pirsîn tenê got:
-
-“Hin bang cîhanê naguherînin. Pêşî te diguherînin. Cîhan paşê diguhere.”
-
-Maran çend rojên din li Xerabreşkê ma.
-
-Her şev li benda şiyar bûna 04:17 ma.
-
-Şiyar nebû.
-
-Hefteyek derbas bû.
-
-Mehek derbas bû.
-
-Tiştek nebû.
-
-Şeva ku fikirî qediya, dîsa xewn dît.
-
-Navenda Tarîtiyê li ber wî bû.
-
-Vê carê pirs nekir.
-
-Maran demeke dirêj li bendê ma.
-
-“Tu ji min çi dixwazî?” got.
-
-Bersiv nehat.
-
-“Divê ez çi bikim?”
-
-Dîsa bersiv tune.
-
-“04:17 çi ye?”
-
-Tarîtî hereket nekir.
-
-Maran cara yekem fêm kir pirs şaş e.
-
-Diviya ne 04:17 çi ye, lê di wî de çi hiştiye fêm bike.
-
-Lerizîna mezin çêbûbû.
-
-Mirov miribûn, mirov sax mabûn, jiyan bûbûn du beş.
-
-Êşa wisa mezin veguherandin nîşanekê, tiştê ku hatibû jiyîn biçûk dikir.
-
-Lê guherîna ku êş di mirovan de hiştibû jî ne mimkun bû paşguh bikin.
-
-Dibe ku bang erdhej bi xwe nebû.
-
-Dibe ku bang şopa wê gavê bû ku bi milyonan mirov di heman şikestbarîyê de hatibûn cem hev.
-
-Tirs.
-
-Windabûn.
-
-Hevgirtin.
-
-Bêçaretî.
-
-Dilovanî.
-
-Hêrs.
-
-Xwestina jiyanê.
-
-Hemû van ihtîmalan di heman demê de ji nav mirovahiyê derbas bûbûn.
-
-Û tiştek mabû.
-
-Dibe ku enerji nebû.
-
-Herî kêm ne bi wateya ku em dizanin.
-
-Dibe ku qada fizîkî ya ku dikare were pîvan jî nebû.
-
-Lê di hişê mirovan de **şopa şikestinê** hiştibû.
-
-Di dema quantumê ya HCU de ne şert bû ev şop di boriyê de bimîne.
-
-Mirovek dikaribû piştî salan jî bi wê girêkê re girê bide.
-
-Bi xewnekê.
-
-Bi windabûnekê.
-
-Bi pirsekê.
-
-Bi hilbijartinekê.
-
-Saet dîsa xuya bû.
-
-**04:17**
-
-Paşê jimar belav bûn.
-
-Ji nav tarîtiyê pirsek dawî bilind bû:
-
-**Niha tu dê çi mumkin bikî?**
-
-Maran şiyar bû.
-
-Vê carê li saetê nenihêrî. Derket hewşê. Kevirê ku Kawa di bin masê de asê kiribû dîsa sist bûbû. Maran xwar bû û kevir dîsa ber bi cihê wî ve dehf da. Kawa ji derî derket û qedehek danî ser masê. Vê carê mase neleqiya.
+Dema tu şiyar bûyî, te li saetê nenêrî. Li hewşê mase li ser lingekî xwe dileriziya. Kevirê ku Kawa di bin wê de zeliqandibû dîsa sist bûbû. Te kevir ji cihê xwe derxist, zivirand û gava te giraniya masê li ser zendê xwe girt dîsa xiste navbera wan. Kevir destê te xêz kir. Tam ku tu li ber rastbûnê bûyî hîs kir aliyê din ê masê sivik bû. Kawa lingê din rakiribû. Tu yek ji we ji yê din re negot çi bike. Kawa çû hundir û du qedeh anîn. Dema wî ya duyem danî, ava di ya yekem de neliviya.
 
 ---
 
-Bi salan re tomarên 04:17 li cihên cuda yên cîhanê berdewam kirin derkevin.
+Piştî salan jî ji cihên cuda yên cîhanê vegotinên 04:17 hatin. Bîranîna hevpar, birîneke ku ji nifşekê derbasî nifşekê dibe, tesaduf, bangeke olî, têkiliyeke nenas di navbera hişan de. Hin kesan fikirîn mirovên ku çîrok bihîstibûn, pişt re dest bi vegotina heman tiştî kiribûn. Tu yek piştrast nebû. Xwestina ku yek ji wan rast be û piştrastkirina wê ne heman tişt in. Cihê ku tariyê vekirî hiştibû ne cihê ku nikarî bersivek jê re bê dayîn bû, lê cihê ku hê li ser bersiveke tenê negirtibû bû.
 
-Hin kes li ravekirinên zanistî geriyan.
+Heman saetê heman rê nîşanî her kesî neda. Yekî ji bîr kir, yekî tirsî yan vegeriya, yek bi pey ravekirinê ket. Bijîşkekî biryara ku paş xistibû da. Dayikekê li zarokê xwe geriya. Zanyarekî pirsa lêkolîna xwe guhart. Mamosteyekî guh da xwendekarê ku bi salan gotina wî qut dikir. Kesekî dev ji tola xwe berda; kesekî din dest bi pirskirina qaîdeyên ku bi salan bi wan ve girêdayî bû kir. Zarokekî qadeke tarî û xelekên ku ji navenda wê fireh dibûn xêz kirin. Di wêneyê de ne mirov hebû, ne nivîs. Kesî 04:17 hînî wî nekiribû. Dema diya wî wêne li dîwar daliqand, saeta di odeyê de kêliyek lerizî: **04:17**. Paşê wek berê bi xebata xwe dewam kir.
 
-Hin got bîra kolektîf e.
+Gelo tiştên ku pêk hatin bi kêliyeke li cihekî din ê cîhanê re hevdem bûn? Gelo rojekê tu dikarî vê bizanî? Belkî «heman kêlî» ne tiştê ku li vir divê lê were gerîn bû. Heman pirs dikarî ji yekî re di xewnê de, ji yekî din re piştî salan li ber deriyekî ku lê neketibûn vegere.
 
-Hin got trawmaya ku di navbera nifşan de tê veguhastin.
+Şev dîsa daket ser Xerabreşkê. Göbekli Tepe di tariyê de winda bû. Ji nav keviran dengek nehat. Cîhan li zivirîna xwe domand. Ew hejmar hê li wir bû; ne wek dîroka felaketekê, ne bersiv, ne jî pêşbînî, lê wek pirs. Vê carê te dikarî bêyî ku li saetê binêrî jî bibihîzî:
 
-Hin got tesaduf e.
-
-Hin got bangeke olî ye.
-
-Hin got têkiliyek di navbera hişan de ye ku em hîn fêm nakin.
-
-Hin jî parastin ku mirov bi bihîstina heman çîrokê ji hev dest pê kirin heman çîrokê biafirînin.
-
-Tu yek bi qetî nehat pejirandin.
-
-Dibe ku rojekê were pejirandin.
-
-Dibe ku qet.
-
-Ji bo Navenda Tarîtiyê girîng nebû.
-
-Ji ber ku Navenda Tarîtiyê ne cihê ku bersiv tune ne.
-
-**Cihê ihtîmalên ku hîn di yek bersivê de nehatiye girtin e.**
-
-Hêza 04:17 jî li vir bû.
-
-Heman xewn neda mirovan.
-
-Heman bawerî neda.
-
-Heman rê neda.
-
-Tenê astengek hişt.
-
-Hin kes asteng dît û vegeriya.
-
-Hin jibîr kir.
-
-Hin tirsiyan.
-
-Hin hewl dan rave bikin.
-
-Hin jiyana xwe guherandin.
-
-Bijîjkek biryarek ku salan paşdixist da.
-
-Dayikek zarokê xwe telefon kir.
-
-Zanistek pirsa lêkolîna xwe guherand.
-
-Mamosteyek cara yekem bi rastî xwendekarek ku salan bêdeng dikir guhdarî kir.
-
-Mêrek ji tolhildanê vegeriya.
-
-Yekî din berevajî dest pê kir hemû qanûnên jiyana xwe bipirse.
-
-Zarokek xewna xwe wêne kir.
-
-Di wêneyê de tu mirov tune bû.
-
-Tu nivîs tune bû.
-
-Tenê qadeke mezin a tarî û halkên ku ji navendê ber bi derve belav dibûn hebûn.
-
-Kesî 04:17 hînî wî nekiribû.
-
-Lê dema diya wî wêne li dîwarê daliqand, saeta dîjîtal a odeya zarokê ji bo kêliyekê lerizî.
-
-**04:17**
-
-Paşê vegeriya normalê.
-
-Kesî nizanî li cihên din ê cîhanê di heman demê de ev çêdibe an na.
-
-Dibe ku nedibû.
-
-Dibe ku “heman kêlî” bi xwe pirsek şaş bû.
-
-Ji ber ku hin bang di demê de neçin pêş.
-
-Dema mirov ji wan re amade bin dîsa derdikevin.
-
-Şev dîsa li ser Xerabreşkê daket.
-
-Göbekli Tepe di tarîtiyê de winda bû.
-
-Kevir bêdeng bûn.
-
-Gund bêdeng bû.
-
-Cîhan berdewam kir bizivire.
-
-Û li cihêkî di nav tarîtiyê de ihtîmalek nedîtbar vekirî ma.
-
-**04:17**
-
-Ne wek dîroka felaketekê.
-
-Ne wek bersiv.
-
-Ne wek pêxemberî.
-
-Lê wek pirsek ku mirovahiyê ji nav tarîtiyê ji xwe re hiştibû:
-
-**Çi din dikare mumkin be?**
+**Tiştekî din çi gengaz e?**
