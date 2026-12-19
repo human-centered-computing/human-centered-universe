@@ -1044,14 +1044,10 @@
       "nextshield"
     ],
     "WRK-0002": [
-      "nextorg",
-      "nextrole",
-      "nextvoice"
+      "nextflow"
     ],
     "WRK-0003": [
-      "nextvoice",
-      "nextmessage",
-      "nextagora"
+      "nextvoice"
     ],
     "WRK-0004": [
       "nextdocs",
@@ -1172,8 +1168,7 @@
     ],
     "WRK-0023": [
       "nextcontribution",
-      "nextledger",
-      "nextaudit"
+      "nextledger"
     ],
     "WRK-0024": [
       "nexttask",

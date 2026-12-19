@@ -155,5 +155,17 @@
       "zh-CN": "2fdfd7047bcfc9c43640f9fbbf577153744217a8f0a198839dcf7269e99a32fc",
       "ru": "6b292f80bb1850f08243a656f2d0a8809a01a7cacf741a6ce50474c062505533"
     }
-  }
+  },
+  "projects": [
+    {
+      "name": "NextVoice",
+      "github_url": "https://github.com/human-centered-computing/nextvoice",
+      "description": {
+        "tr": "Kişinin kendi sözünü, geri bildirimini veya itirazını kaydetmesi ve izleyebilmesi için tasarlanan NextLife modülü. Kişinin yerine konuşma yetkisi vermez.",
+        "en": "A NextLife module designed to let people record and track their own words, feedback or objections. It does not authorize speaking on their behalf.",
+        "de": "NextLife-Modul, das es Menschen ermöglichen soll, ihre eigenen Worte, Rückmeldungen oder Einwände festzuhalten und zu verfolgen. Es berechtigt nicht dazu, für sie zu sprechen.",
+        "ar": "وحدة من NextLife صُممت لتسجيل كلام الشخص وملاحظاته أو اعتراضاته بنفسه ومتابعتها. لا تمنح إذنًا بالتحدث نيابة عنه."
+      }
+    }
+  ]
 }
