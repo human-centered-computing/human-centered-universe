@@ -1,27 +1,15 @@
 # Sayı
 
-Sayı basitti.
+Sabahları ekranda ilk görünen şey sayıydı. Bir önceki güne göre artmışsa yanında yukarı bakan bir ok çıkardı. Azalmışsa ok aşağı dönerdi. Bunu anlamak için kimsenin açıklamaya ihtiyacı yoktu.
 
-Herkes onu anlayabiliyordu.
+Sayının yanında bir insanın gerçekten yardım görüp görmediğini gösteren bir işaret yoktu. Bir sorunun bittiğiyle yarın aynı kişinin yeniden kapıya geleceği ihtimali arasında da ekranda bir fark yoktu. İkisine de bir çizgi sığardı.
 
-Çok daha iyiydi. Az daha kötüydü.
+Genç bir adam her sabah paltosunu çıkarmadan kendi sayısına bakardı. Arttığı sabahlarda ekranı bana da çevirirdi. Bir sabah artmadı. Önündeki dosyayı açtı, ilk satırı okudu, sonra kapattı.
 
-Sayı, bir insana gerçekten yardım edilip edilmediğini, bir sorunun gerçekten bitip bitmediğini ya da aynı sorunun yarın geri dönüp dönmeyeceğini bilmiyordu.
+Eskiden, “Bu işin bir faydası olacak mı?” diye sorardı. O sabah dosyanın üzerine elini koyup, “Peki bu sayılır mı?” diye sordu. İkisi de kısa sorulardı. İkincisine cevap vermek daha kolaydı.
 
-Yalnızca bir şeyin sayıldığını biliyordu.
+Akşama doğru benim ekranıma da bir yukarı ok geldi. Bir insanı dinlemiştim; neye ihtiyacı olduğunu tam anlayamamıştım. O sırada işin kapandığını gösteren kutu işaretliydi.
 
-Genç bir adam sayısıyla gurur duymaya başladı. Her sabah başka hiçbir şeye bakmadan önce sayısını kontrol etti.
+Okun kaybolmasını istemediğimi fark ettim. Dosyayı yeniden açıp sormam gereken şeyi sorsaydım sayı değişecek miydi? O güne kadar soruyu yalnızca genç adamın sorduğunu sanmıştım.
 
-Kısa süre sonra yaptığı işin önemli olup olmadığını sormayı bıraktı.
-
-Sayısını artırıp artırmayacağını sormaya başladı.
-
-Bir sorunun kaybolup yerine başka bir sorunun geldiğini izledim.
-
-İlki insandı.
-
-İkincisi ölçülebilirdi.
-
-Ev ikincisini tercih ediyordu.
-
-Sonunda biz de.
+Kapının önünde biri daha bekliyordu. Ekrana baktım. Ev ikinci soruyu seçmişti. Ne zaman olduğunu bilmiyorum ama artık ben de önce onu soruyordum.
