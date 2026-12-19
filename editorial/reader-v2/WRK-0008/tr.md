@@ -1,0 +1,15 @@
+# Fikir
+
+Üstünde «Sonuçlandırıldı» yazan bir dosya açıyorsun. Son sayfada «Sonuç beklenmektedir.» İlk teslimin, ikinci kontrolün, üçüncü gönderimin tarihleri var. İnsanın hayatında neyin değiştiğini gösteren bir satır yok. Dosyayı getiren kişi işlemin bittiğini söylüyor. «Başvuru da mı?» diye soruyorsun. Adam bir daha kapağa bakıyor. Sen sayfayı açık bırakıyorsun.
+
+Bir kâğıda üç sütun çiziyorsun: Nerede? Kimde? Ne oldu? İlk ikisinin altını doldurmak kolay. Masa, tarih, isim. Üçüncüsüne geçince kalem kâğıdın üzerinde duruyor. Yanındaki kişi dosyayı tamamlanmış sayabileceğinizi söylüyor. «Bu aynı şey mi?» diye sorunca «Bilmiyorum» diyor. O akşam tabloyu eve götürüyorsun. Eski kayıtlardan birinin sonrasını aramakla ne kadar vakit geçtiğini ancak masadaki çayın soğuduğunu fark edince anlıyorsun. Bunu yapmanı kimse istemedi. Ne zaman bitirmen gerektiğini de kimse söylemedi.
+
+Toplantıda dosyaların nerede olduğunu gördüğünüzü, ama sonunda ne olduğunu her zaman bilmediğinizi söylüyorsun. «Sonuçları sisteme koymak kolay değil,» diyor biri. «Hepsi aynı şekilde ölçülmez.» Haklı olabileceğini düşünüyorsun; kâğıdına bir tane daha kutu çizmekten vazgeçiyorsun. Ama önünüzdeki dosyada değişen şey hâlâ yazmıyor. «Bu dosyadan başlayabilir miyiz?» diye soruyorsun. O gün cevap çıkmıyor.
+
+Ertesi sabah aynı dosyanın yanında bir not var: «Öneri: Sonuç alanı eklensin.» Senin kâğıdın değil. Cümle, dediğine benziyor. «Bunu sen mi söyledin?» diye soran birine «Böyle bir şey önermiştim,» diyorsun. «Notu kim yazdı?» diye sorduğunda ikiniz de satırı çevirip arkasına bakıyorsunuz. Orada da ad yok. Sonradan bazı dosyalarda «Beklenen sonuç», bazılarında «Ne olacak?», birinde yalnız «Ne değişecek?» yazıyor. Her dosyaya girmiyor.
+
+Bir kadın eski bir dosyadan tablo çıkarıp «Bu fikri daha önce söylemiştim,» diyor. Kendi adı tabloda yok. Kimin hazırladığını sorduğunda «Birileri» diyor. «İşin yapılmış olması güzel. Ben yalnızca fikrin kaybolmasını istemiyorum.» Dosyasını senden önce bulmuş olsaydı aynı üç çizgiyi çizip çizmeyeceğini düşünüyorsun. Onun dediğini not ediyorsun; altına kimin ilk düşündüğünü yazmıyorsun.
+
+Sonraki toplantıda masanın öte yanındaki biri benzer bir öneriyi anlatıyor. Bazı sözleri senin kâğıdındakilerle aynı, bazıları değil. Kimse sana bakmıyor. Çıkarken senin de bir şey eklemek isteyip istemediğini soruyor. «Bunun daha önce konuşulduğu da kayıtta kalsa.» «Nasıl?» Bir süre düşünüp «Bilmiyorum,» diyorsun. Alt tarafta «Fikir» diye küçük bir yer açıyorsunuz. Karşısı bir süre boş kalıyor.
+
+Amir sonunda, kenarları kıvrılmış ilk kâğıdını gösterip «Bunu kullanıyoruz» diyor. Arka yüzünde kime ait olduğunu bilmediğin yazılar var. «İşe yarıyor mu?» «Bazı dosyalarda.» Hangi dosyalarda, sormadan anlayamıyorsun. Kâğıdı geri alıp ilk dosyayı açıyorsun. Sertleşmiş kat izi, çizdiğin sütunlardan birini ortadan kesiyor. Üçüncü sütunu yeniden önüne getirip «Ne değişecek?» satırına bakıyorsun. Başkasının yazdığı bir cevabı beklemek yerine, dosyayı getiren kişinin adını aramak için ilk sayfaya dönüyorsun.

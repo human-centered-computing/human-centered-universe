@@ -1,0 +1,33 @@
+{
+  "story_id": "WRK-0022",
+  "language": "tr",
+  "status": "unreviewed_transformation_draft",
+  "human_reviewed": false,
+  "method": "AI-assisted editorial adaptation from the identified canon source; not a publication.",
+  "edition_variant": "reader-v2",
+  "source": {
+    "commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "path": "stories/work/WRK-0022/content/tr.md",
+    "git_blob": "187378e82430377fab0709fcc94ff8019a1f62f3"
+  },
+  "draft_sha256": "a1644b52e76b11205bc849cdba5bf16241ea13d83301f225691459fc812cbd62",
+  "scope": "Inactive Turkish reader-v2 draft plus nine full translations from the exact Turkish draft; no publication, audio or live story metadata changes.",
+  "translations": {
+    "source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "source_path": "editorial/reader-v2/WRK-0022/tr.md",
+    "source_git_blob": "0203e2cd3ac26d1cf1d7b48072d9b02026182558",
+    "status": "unreviewed_ai_translation_drafts",
+    "human_reviewed": false,
+    "locales": [
+      "en",
+      "de",
+      "ar",
+      "ku",
+      "es",
+      "ja",
+      "zh-CN",
+      "fr",
+      "ru"
+    ]
+  }
+}

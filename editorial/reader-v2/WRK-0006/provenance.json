@@ -1,0 +1,15 @@
+{
+  "story_id": "WRK-0006",
+  "language": "tr",
+  "status": "unreviewed_transformation_draft",
+  "human_reviewed": false,
+  "method": "AI-assisted editorial adaptation from the identified canon source; not a publication.",
+  "edition_variant": "reader-v2",
+  "source": {
+    "commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "path": "stories/work/WRK-0006/content/tr.md",
+    "git_blob": "216503f6e2d3523e7f1f88791978ca3de739963d"
+  },
+  "draft_sha256": "29a08a1f9d248bcbee87a112777dbc48a6a3b3cb64b0717bfb67f9c8848260d8",
+  "scope": "Turkish manuscript only; no publication, translation, audio or live story metadata changes."
+}

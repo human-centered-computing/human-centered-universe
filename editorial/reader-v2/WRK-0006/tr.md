@@ -1,0 +1,15 @@
+# İmza
+
+«Yalnızca usul gereği.» Adam belgenin altına parmağını koyuyor. Adın için yer açılmış. Üstünde, bir kişiye bilgi verildiği yazıyor. Metni sen hazırlamadın; o konuşmada da yoktun. Kalemi alıyorsun. Yıllar sonra bu satırı açıp baktığında, imzanı tanıdığın için cümleyi de doğru sanabileceğin geliyor aklına. Kalemi bırakıp görüşme kaydını istiyorsun. Adam parmağını çekiyor; odada bir süre kimse konuşmuyor.
+
+İlk imzanda metni birkaç kere okumuştun. Yanındaki kişi «Buraya» demişti. Ne yaptığını sorduğunda «İmzaladın» demiş, dosyayı kapatmıştı. Sonra aynı çizginin üstünde başka başka cümleler gördün: Onaylıyorum. Bilgim dâhilindedir. Teslim aldım. Gereğini yaptım. Biri belgeyi önüne iterken «İmza aynı» diyor. Onay yetkisinin başkasında olduğunu ikiniz de biliyorsunuz. «Bilmekle kabul etmek aynı şey mi?» diye sorunca belgeyi bu kez o geri çekiyor. «Sonra gel.»
+
+Bir kadın çantasından aynı belgenin iki hâlini çıkarıyor. İkisinde de kendi imzası var. Cümlelerden biri değişmiş. «İmzamı tanıyorum,» diyor. «Bunu tanımıyorum.» Hangisini kabul etmiş sayıldığını soruyor. İki sayfayı birbirine değmeyecek biçimde masada tutuyorsun. Ona birini seçip gösteremiyorsun. Başka bir gün yaşlı bir adamın ağır ağır imza atmasına şaşırıyorsun. Son harfi bitirince kâğıdı hemen vermiyor. «Adımı unutmamak için,» diyor. Bir süre sonra neyi kastettiğini, imzanı taşıyan bir dosyada «Gereği yapılmıştır»ı okuyup gereğin ne olduğunu hatırlayamadığında anlıyorsun.
+
+Bir başka sayfada adın doğru, imza senin değil. «Senin adına,» diyorlar. Yeni bir belge hazırlanabileceğini öğreniyorsun. Eski belgenin ne olacağını sorduğunda sayfa dosyaya geri konuyor. Bu arada dört ayrı yer açtığın bir belgeyi deniyorsun: hazırlayan, kontrol eden, onaylayan, teslim alan. Dördüne de bir ad yazılabiliyor. Dosyayı açınca cümleyi düzeltenin, tabloya satır ekleyenin ve son sayfayı yeniden hazırlayanın eli hâlâ bu dört çizginin dışında kalabiliyor.
+
+«Teslim aldım» yazan bir sayfayı imzalamanı istiyorlar. «Dosyayı görmekle içindekini kabul etmek aynı imzaya mı gidiyor?» Bu kez teslimi doğruladığını, metni onaylamadığını söylüyorlar. Yine de ne teslim aldığını sayfalarına bakmadan doğrulamak istemiyorsun. İmzayı sonraya bıraktığında dosya senden alınıyor. Geri geldiğinde teslim kaydında başka bir ad var. Sayfalardan bazıları değişmiş; bir köşede kendi düzeltme işaretini tanıyorsun. Orada imzan yok.
+
+Bir gün belgenin üstü boş, alt çizgisi hazır. «Sonra doldurulur,» diyor adam. Kalemi alıyorsun ama imza atmıyorsun. «Önce doldurulsun.» «İmza atmak zorundasın.» «Ne için?» Adam bir süre sayfayı tutuyor, sonra sandalyeyi çekiyor. «Önce yazalım.» Cümleleri, ekleri, tarihi bitirince metni baştan sona iki kere okuyorsun. Bu kez imzayı ağır ağır atıyorsun. Sayfanın kenarındaki «Kim yaptı?» sorusu yine cevapsız. Sonucun nereye yazılacağını sorduğunda adam dosyaya bakıyor ama cevap vermiyor.
+
+Sonraki kişi kalemi alıp boş çizgiye yöneliyor. «Buraya mı?» diye soruyor. Parmağını çizginin üzerine koymak yerine belgeyi onun önüne çeviriyorsun. «Bir dakika. Önce ne yazdığını görelim.» Okumaya başlıyor. Kalemi hâlâ elinde. Onun yerine ne okuyor ne de imzalıyorsun.
