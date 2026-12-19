@@ -1,0 +1,15 @@
+# Aplausos
+
+Justo antes de entrar en la sala, una mujer te había enseñado un papel arrugado. Allí estaba, escrita a mano, la manera de hacerlo que había propuesto tiempo atrás. Cuando se enciende la pantalla, vuelves a ver algunas líneas del papel. El título es otro; debajo hay un nombre. Se enciende la luz verde. Alguien dice: «Ya está». Los primeros aplausos llegan del fondo, y tú también juntas las manos.
+
+Tu jefe te pone una mano en el hombro. «Lo conseguimos entre todos». Sabes que, sin el trabajo de los demás, la tabla no funcionaría. Pero también ves que, al preguntar de dónde salió, la pantalla solo muestra un nombre. Entre los aplausos, el de tus propias manos suena más cerca. Estás a punto de bajarlas; cuando la persona de al lado vuelve la cabeza, aplaudes dos veces más. Luego dejas las manos sobre las rodillas.
+
+Cuántos, en cuánto tiempo, qué porcentaje más que antes. Cada pregunta encuentra su respuesta en la pantalla. Durante el almuerzo alguien dice: «El presidente está contento». Se mencionan varios nombres; ninguno de los nombrados está en la mesa. Los papeles se quedan ahí. Entre oír a quién se agradece el trabajo y saber lo que hizo esa persona queda una distancia.
+
+Otro día estás en el despacho de un médico. En la lista delante de ti hay setenta y dos personas hoy; ayer eran sesenta y ocho. A quien toma el aumento por una buena noticia, el médico le pregunta: «¿Buena?». Luego vuelve al expediente. La paciente que está dentro empieza a contar algo, para y vuelve a intentarlo. Llaman a la puerta. «Cuénteme un poco más», dice el médico, sin levantarse. En el pasillo alguien mira el reloj; luego otra persona. La cifra de la lista no avanza. Tú tampoco sabes adónde va a llegar tarde uno de los que esperan.
+
+En la reunión siguiente quieren poner en el informe la línea ascendente. Buscas en la misma línea el tiempo que el médico hizo para la persona que tenía delante y los minutos que perdieron quienes estaban en el pasillo. No se ve ninguno de los dos. Que algo haya aumentado muestra algo. Es más fácil cerrar el informe sin preguntar qué.
+
+Cuando vuelves a tu mesa encuentras un expediente con un campo de «Contribución». Junto a la idea hay un nombre, en la aplicación dos y frente a la corrección nada. Quien trae el expediente dice que lo completarán después. No sabe quién. Al atardecer te cruzas con la mujer del papel arrugado. «¿Aplaudieron?». «Sí». Sonríe. «Bien». Entonces abre la hoja. «También guardé esto. Porque ya existía antes de que hubiera un resultado». Cuando señalas una de sus notas al margen, dice que no recuerda que fuera tuya. Los dos os quedáis un rato mirando la fecha de la nota.
+
+Al día siguiente los nombres de la pantalla no cambian. Alguien dice que la lista no lo muestra todo; nadie objeta. En tu expediente sigue la línea «No se ha podido verificar la fuente». No añades el papel de la mujer sin su permiso. Escribes al margen de la página nueva: «¿Quién lo oyó?». En el pasillo vuelven a aplaudir; dura poco. No cierras la página. Esperas a que deje de oírse el roce de los papeles para preguntarle a la mujer qué podéis mostrar juntos.

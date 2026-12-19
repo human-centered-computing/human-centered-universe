@@ -42,23 +42,79 @@
       "status": "machine_draft",
       "human_reviewed": false,
       "source_language": "tr"
+    },
+    "ar": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ku": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "es": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "fr": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ja": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "zh-CN": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
+    },
+    "ru": {
+      "status": "machine_draft",
+      "human_reviewed": false,
+      "source_language": "tr"
     }
   },
   "links": [],
   "localized": {
     "tr": {
       "title": "Bekleyen",
-      "summary": "Koridorda bekleyenlerin dosya numarası birbirini izliyordu; neden geldikleri ise ayrı ayrı hikâyelerdi. Numara çağrıldığında bir kişinin kendisini duyulmuş sayıp saymayacağını hiçbir çizelge göstermiyordu.",
+      "summary": "Kapıda bekleyenlere bir dosyanın kapandığını söylemek kolaydır; bekleyişin kimin için bittiğini söylemek başka şeydir.",
       "link_notes": {},
       "subtitle": "Sürekli bekletilen çalışan, zamanını değil, yaşamından parçaları kaybeder."
     },
     "en": {
-      "title": "The Waiting One",
-      "summary": "A standalone memory of work, institutional power, and the waiting one.",
+      "title": "The One Waiting",
+      "summary": "It is easy to tell the people at the counter that a file is closed. It is harder to tell whose wait has ended.",
       "subtitle": "A worker kept waiting loses more than time; they lose pieces of their life."
     },
     "de": {
-      "title": "Warten"
+      "title": "Wer wartet"
+    },
+    "ar": {
+      "title": "المنتظِر"
+    },
+    "ku": {
+      "title": "Bendewar"
+    },
+    "es": {
+      "title": "Quien espera"
+    },
+    "fr": {
+      "title": "Qui attend"
+    },
+    "ja": {
+      "title": "待っている人"
+    },
+    "zh-CN": {
+      "title": "等待的人"
+    },
+    "ru": {
+      "title": "Тот, кто ждёт"
     }
   },
   "hero_image": {
@@ -73,6 +129,33 @@
     "title": {
       "tr": "İşyerinden Anılar",
       "en": "Memories from the Workplace"
+    }
+  },
+  "editorial_revision": {
+    "status": "awaiting_human_editorial_review",
+    "method": "AI-assisted reader-led revision from prior Turkish source; nine machine-draft translations follow this exact Turkish working text. No claim of human review.",
+    "working_source_language": "tr",
+    "human_reviewed": false,
+    "previous_revision_commit": "65addd45ed074d16e0a528ae934e2ec702d777ac",
+    "previous_content_blobs": {
+      "tr": "7f507a65e7fb4426fa8f204cdd0b3ea2429e394c",
+      "en": "f6431c987f08b103abce499673c592a84840fced",
+      "de": "7886ae07ac190af5b966d371a908f5ef4eabbbcc"
+    },
+    "editorial_source_commit": "c1a1f0652f471c17f4c149efd8e4a9b597fcb6b1",
+    "editorial_source_git_blob": "1b974dded4cc77b7e61ead732255bcbabcd1b9fd",
+    "draft_turkish_sha256": "592451ee4030040982b2115a4cd42354a2a2bbd0d6b5b96789c82fed73b11e35",
+    "draft_content_sha256": {
+      "tr": "592451ee4030040982b2115a4cd42354a2a2bbd0d6b5b96789c82fed73b11e35",
+      "en": "5586f506f7fe2aacecdcc55146b277d3bd70701e1854587f85a0f2427950f62e",
+      "de": "df02cde114e5f401f67db50dcca72cd4204a8f769be188915792dc1acaad52cd",
+      "ar": "9f175b742cc932e8980006a61c537ff89d37cdef0fbb6d8614bc9f237d32283b",
+      "ku": "1003e8bacd4aa74d9d1cfdfe89970d2ebfb79dac3876159a8bb44481754c2f15",
+      "es": "13fb78e69cf5c1cee72d3d00a9b58c22b2cc4325474a7b03a85bea174aac3d46",
+      "fr": "e9f35f991c3aba7330452e24cc08ba05265a4bdd39b2afe352b1cea8a876a28b",
+      "ja": "eb9abe06c7bbc63787e257b2aecb2cd232714383cb6cda295b42528730461eb3",
+      "zh-CN": "4af18de54eb1ca2d48c8b671ff6f560d0a56fb69293ba4412968b6ce71e66ba2",
+      "ru": "387791cb314f57f1591671770cf9b551addfdcd503e28eb56b9c4bf8c07f08a0"
     }
   }
 }
