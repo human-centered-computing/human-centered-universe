@@ -1,0 +1,111 @@
+{
+  "story_id": "HUM-0007",
+  "title": "İnsan Kalmayı Öğrenmek",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0007/content/tr.md",
+  "source_blob": "d7dc68ac1da45518b87e36caba67ddb3b5ab7c04",
+  "source_sha256": "a697165667e2a8512eef96d92f6eea37fbacad2d6e3539061daa48632926646f",
+  "draft_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+  "scene_breaks": 11,
+  "section_headings": 1,
+  "canonical_center_weights": {
+    "HUMAN": 55,
+    "LIGHT": 25,
+    "DARK": 20
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "preserve_meaningful_agency",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 3,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "delegate_when_verifiable",
+      "effects": {
+        "HUMAN": 3,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "redesign_lifelong_learning",
+      "effects": {
+        "HUMAN": 7,
+        "LIGHT": 4,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0006",
+    "HUM-0004",
+    "BRG-0015",
+    "BRG-0017"
+  ],
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. No independent human or native-language review; Kurmancî especially needs a native editorial pass. Not canonical publication.",
+  "license": "CC-BY-SA-4.0",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "233d7217cd4aa570ddfadd17269395302d543993",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "cba082594d0b2831c58705b646e12036a6216174",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "2d6bd5f611bfda4b7629806af571f053d08f85fb",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "5a1afe95f66e5b98b8da65a9dc962e6e84f719bf",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "c94ea186fd92ebe5437cfa2f0d142289603691de",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "19f33814dd942b721ea39667a3cf4cf6a37147c6",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "e2d203d09cef1eb026c3572030b2795dee49a2c9",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "a66077aec58d466a5f35a41e5c4191fd69c64add",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "bba49efe1569d02422d7708b307f434f6f1708cdec8d27bd09c76486fce1f145",
+      "source_blob": "6762d83f35c75fb68370a5052658dd4106a8db0e",
+      "git_blob": "5a1574a426aa90ecb4b18b127840fc42331a7e94",
+      "human_reviewed": false
+    }
+  }
+}

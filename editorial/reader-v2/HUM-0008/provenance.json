@@ -1,0 +1,109 @@
+{
+  "story_id": "HUM-0008",
+  "title": "On Üçüncü Çentik",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0008/content/tr.md",
+  "source_blob": "205791e80c325a9d2a16708f1e6a028585de8901",
+  "source_sha256": "1a7f2769ea95a7156a38589385f123ac6846bb6cb951ace5f5c814460f4ba0db",
+  "draft_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+  "scene_breaks": 0,
+  "section_headings": 6,
+  "canonical_center_weights": {
+    "HUMAN": 40,
+    "LIGHT": 35,
+    "DARK": 25
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "see_the_person_first",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 2,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "make_the_failure_traceable",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "protect_the_right_not_to_be_measured",
+      "effects": {
+        "HUMAN": 2,
+        "LIGHT": 2,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "BRG-0002",
+    "HUM-0007",
+    "HUM-0004"
+  ],
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. No independent human or native-language review; Kurmancî especially needs a native editorial pass. Not canonical publication. The original author remains unverified.",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "c8705a2e2a169d61078004b8a77fe46530882a56",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "540c7881dae0929676ae533ae93b84192f48a08e",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "9980c30fd84e8f6c826491f1d0bf8775d242956e",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "f549b784d40351075f732d64927da26ee91dbad8",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "9eb24a9a2112583be897041f3a8df78167c2d610",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "829ca61c788221e16cfc2a44c0cdf8377395dc1f",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "7b6568836a6d423f5041ca9cf5400c6f594e21b0",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "88f110966b61e0a8ca5fc35971f2e5aeb21adfdb",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "e2a2673260ed0c5f3a76efb840fe58dfc668e4710de2aa226975bfb7805cd7d5",
+      "source_blob": "4e5ef7a7b6478ae7412bd2644d2d877a308aad3f",
+      "git_blob": "2f6f490a35beafafa4c4550ee820598886d3f180",
+      "human_reviewed": false
+    }
+  }
+}

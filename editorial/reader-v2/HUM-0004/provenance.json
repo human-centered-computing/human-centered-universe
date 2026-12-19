@@ -1,0 +1,102 @@
+{
+  "story_id": "HUM-0004",
+  "title": "Altıncı Duyu: Kararı İnsan Verir",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0004/content/tr.md",
+  "source_blob": "740483a5f9e7041edf7c1584d73bb22326ffd40b",
+  "source_sha256": "2dc6e784e25bf203be18538c252e072fafe1a393f7d2a9974ec93b47345b9af0",
+  "draft_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+  "scene_breaks": 0,
+  "section_headings": 1,
+  "canonical_center_weights": {
+    "HUMAN": 45,
+    "LIGHT": 40,
+    "DARK": 15
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "keep_final_decision_human",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "demand_explainable_evidence",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "investigate_beyond_five_senses",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 3,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0001",
+    "BRG-0013",
+    "BRG-0017",
+    "BRG-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. Not independently reviewed; no medical claims or canonical publication.",
+  "license": "CC-BY-SA-4.0",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "00722e763ec866ab62d2b1ca31ee50d3de2b7abc31c1df420f1279354a73105e",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "d934bbf69d312e7553158e4efbdecbc12ad9c0195cd42cd73b65430a1fb2d137",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "f05e23a3f4db51c0ca524c352e63fb196e9b8c820d62aa698a4e509023b01439",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "3341ae06a874857b20bbccfc63033684fb5afce8d2b77f7a124fcfa8725eb4a3",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "e90e447a149291c2ed95eddf0c19a93e439c0d53fee3a99b2dbf4824d6bab1da",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "40dc80a3b52c710570dabeec10065fa50d8126340b2b6c7b640a2047cec87df8",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "7e8f9b2fbd5e4d4c8fddb4076fd88c531fba0fa27f633b55f5defce7e5bb7e7c",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "f755cf9c9b7fcaf4621609d030a4441aaf9c8753a7add964197015eb57e614f0",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "25493907f2401e72c58933a9a0921623484186db6b4b8254730287294fa4f0b3",
+      "sha256": "8d1127df8383735a208e4dbc6bab32c7df8bd602848651df4e07f2865c85ca7c",
+      "human_reviewed": false
+    }
+  }
+}

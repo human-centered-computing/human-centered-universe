@@ -1,0 +1,112 @@
+{
+  "story_id": "HUM-0009",
+  "title": "Alkış Sustuktan Sonra",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": null,
+  "byline_status": "unverified; no author assigned",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0009/content/tr.md",
+  "source_blob": "f1712e25edd8c25ca6420d58146bf74991dd4cd0",
+  "source_sha256": "f1edc67a4fc3eab6b64b95da546d464e9836b1970cfba3a4dfc3e78b684012f6",
+  "draft_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+  "scene_breaks": 0,
+  "section_headings": 11,
+  "canonical_center_weights": {
+    "HUMAN": 35,
+    "LIGHT": 33,
+    "DARK": 32
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "accept_joy_share_credit",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0008"
+    },
+    {
+      "key": "let_success_be_corrected",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      },
+      "connected_story": "HUM-0007"
+    },
+    {
+      "key": "leave_the_fourth_line_open",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 2,
+        "DARK": 10
+      },
+      "connected_story": "BRG-0002"
+    }
+  ],
+  "canonical_link_targets": [
+    "BRG-0002",
+    "HUM-0008",
+    "HUM-0007"
+  ],
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. Not canonical publication; no independent human or native-language review. The original author remains unverified. The characters speak from their own experience, not as representatives or a factual authority for any tradition. Kurmancî especially needs a native editorial pass.",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "3f43d09a6d312a8ee3edbf4db317cd2270bbdbcd",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "c44030259246ecdb7f2ae64aacaf7d74f2b04b03",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "c1d42dba686b7852668812c19930e6b3cf46ed75",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "cb93eb2bf5539f8cf776b6dc3d0afea7cf4ace70",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "ec39478e258f9bf492e95e6b6f6ffe647607a887",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "f87318253b9e8658407a634d798b28845d4f0e6d",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "31fcf0c603285fa85fb08fbf7a9bb8ac0ecde712",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "0f074a5362fec4328a9934486a9a1db1fecbbe46",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "7cb4ba7e3f75604d626880f6d8489f7c926b8df656eb39aa551b851700186d3d",
+      "source_blob": "d5d32b8e2ad379e8fc5f5668155816648b74d338",
+      "git_blob": "917d8733ec160f73d7a763528fe753ff157532d0",
+      "human_reviewed": false
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "story_id": "HUM-0005",
+  "title": "Emeğin Altıncı Duyusu",
+  "language": "tr",
+  "status": "unpublished_editorial_candidate",
+  "human_reviewed": false,
+  "original_author": "Murat Delen",
+  "byline_status": "verified in canonical authorship register",
+  "source_commit": "ccd13ae18312daa50b39a0bab8e920dae27124f0",
+  "source_path": "stories/human/HUM-0005/content/tr.md",
+  "source_blob": "739f82da880c8297c57277b2755ce92f047c4132",
+  "source_sha256": "0d90bfcbd87e6fd5a5482b2b307611c0ed0d7e94878b6a076e19a86d949195b3",
+  "draft_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+  "scene_breaks": 7,
+  "section_headings": 0,
+  "canonical_center_weights": {
+    "HUMAN": 40,
+    "LIGHT": 32,
+    "DARK": 28
+  },
+  "canonical_observer_choices": [
+    {
+      "key": "leave_final_judgment_human",
+      "effects": {
+        "HUMAN": 10,
+        "LIGHT": 4,
+        "DARK": 3
+      }
+    },
+    {
+      "key": "make_contribution_visible",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 10,
+        "DARK": 2
+      }
+    },
+    {
+      "key": "protect_private_incubation",
+      "effects": {
+        "HUMAN": 4,
+        "LIGHT": 2,
+        "DARK": 10
+      }
+    }
+  ],
+  "canonical_link_targets": [
+    "HUM-0004",
+    "BRG-0017",
+    "COM-0005",
+    "HUM-0002"
+  ],
+  "editorial_note": "AI-assisted reader-led Turkish draft and nine source-aligned translation drafts. No independent human or native-language review; Kurmancî especially needs a native editorial pass. Not canonical publication.",
+  "license": "CC-BY-SA-4.0",
+  "translation_drafts": {
+    "ar": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "ce863e62366f8b2fcbae58f091ad2aefe83a65e5",
+      "human_reviewed": false
+    },
+    "de": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "b9ed7c638983a14d4c066cc2e9f82e5c61f54cd7",
+      "human_reviewed": false
+    },
+    "en": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "eb2938fc725976e338890e0940a92a3d7eb3d67b",
+      "human_reviewed": false
+    },
+    "es": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "c148a56d24da500c399a1dcf3a05b3f6f1a2b2c1",
+      "human_reviewed": false
+    },
+    "fr": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "a9bc8312187e00df0d3b40aaa697c518681013bc",
+      "human_reviewed": false
+    },
+    "ja": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "ece6b4ddbc90d34661f35b0ff9a6aee395e5dd21",
+      "human_reviewed": false
+    },
+    "ku": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "8ebf341087fb6579b52974080991ffeab07f4bdb",
+      "human_reviewed": false
+    },
+    "ru": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "18b360272216850010f1344fbe1b44544d25b8bc",
+      "human_reviewed": false
+    },
+    "zh-CN": {
+      "source_sha256": "4007739c84f1b8fffb626fe8559bfff52ec0f343cc80f9c07b16ebcae61dd425",
+      "source_blob": "c35b74534a6536cee77983b5df6d9dfbf2c1d35a",
+      "git_blob": "89897ff3f26c17163373e7f19c7d9df4b2998424",
+      "human_reviewed": false
+    }
+  }
+}
