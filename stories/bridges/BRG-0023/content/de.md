@@ -1,25 +1,11 @@
 # Das Formular
 
-Das Formular umfasste nur eine Seite.
+Das Formular war nur eine Seite lang. Es verlangte meinen Namen, das Datum, den Grund, die Genehmigung und die Unterschrift. Ich schlug das letzte Blatt der Akte um. Mein Name stand dort. Das Datum auch. Als ich fragte, warum wir dieselben Angaben noch einmal eintragen mussten, sagte man auf der anderen Seite des Tisches: »Weil es das Formular ist.«
 
-Es wurde nach meinem Namen, Datum, Grund, Genehmigung und Unterschrift gefragt.
+In das erste freie Feld schrieb ich meinen Namen. Beim nächsten Mal fragte ich nicht mehr. Niemand sagte, das Formular sei nützlich, aber alle füllten es aus. Mittlerweile hätte ich sogar bei einem auf dem Kopf stehenden Formular zeigen können, wo man unterschreiben musste.
 
-Ich fragte, warum dieselben Informationen, die bereits an anderer Stelle gespeichert waren, erneut geschrieben werden mussten.
+Eines Tages war die Arbeit getan und das Ergebnis lag vor. Ich reichte die Akte ein. Als sie zurückkam, zog man ein einziges Blatt heraus. Eine Fingerspitze blieb auf der Unterschriftszeile liegen. Das fertige Ergebnis blieb in der Akte; die Leute gingen auf ihre Plätze zurück.
 
-„Weil das die Form ist“, sagten sie.
+Am Abend fragte ich einen älteren Mitarbeiter: »Ist dieses Blatt wirklich wichtig?« Ohne mit dem Zählen der Akten aufzuhören, sagte er: »Es ist wichtig, weil es wichtig ist.« Ich schrieb den Satz in mein Heft.
 
-Das Merkwürdige war, dass niemand glaubte, dass die Form nützlich sei. Sie haben es abgeschlossen, weil alle anderen es abgeschlossen haben.
-
-Eines Tages stoppte eine fehlende Unterschrift einen gesamten Prozess. Die Arbeit war beendet. Das Ergebnis war fertig. Lediglich die Unterschrift fehlte.
-
-Die Leute warteten.
-
-Ich habe gesehen, wie eine fertige Sache unvollendet wurde, weil eine Zeile auf einer Seite leer war.
-
-An diesem Abend fragte ich einen älteren Arbeiter, ob ihm die Form wichtig sei.
-
-Er sagte: „Es ist wichtig, weil es wichtig ist.“
-
-Ich habe diesen Satz aufgeschrieben.
-
-Jahre später wurde mir klar, dass dies die kürzeste Definition von institutioneller Zirkularität war, die ich je gehört hatte.
+Jahre später fand ich die Worte wieder. Nachdem ich nach einem Grund gesucht hatte, kehrte ich zum Satzanfang zurück. Unter meinem Finger stand wieder dasselbe Wort.

@@ -1,25 +1,11 @@
 # Form
 
-Form yalnızca bir sayfaydı.
+Form yalnızca bir sayfaydı. Adımı, tarihi, nedeni, onayı ve imzayı istiyordu. Dosyanın arkasındaki sayfayı çevirdim. Adım oradaydı. Tarih de. Neden aynı bilgiyi bir daha yazdığımızı sorduğumda masanın öte yanından, “Çünkü bu form,” dediler.
 
-Adımı, tarihi, nedeni, onayı ve imzayı soruyordu.
+İlk boşluğa adımı yazdım. Bir sonraki sefer soru sormadım. Kimse formun işe yaradığını söylemiyordu ama herkes dolduruyordu. Artık ben de nereye imza atılacağını, formu baş aşağı tutsam bile gösterebilirdim.
 
-Başka bir yerde zaten bulunan bilgilerin neden yeniden yazılması gerektiğini sordum.
+Bir gün iş bitti, sonuç hazırdı. Dosyayı teslim ettim. Geri geldiğinde içinden tek bir kâğıt çıkardılar. Parmağın ucu imza çizgisinde durdu. Hazır sonuç dosyanın içinde kaldı, insanlar sandalyelerine döndü.
 
-“Çünkü bu form,” dediler.
+Akşam yaşlı bir çalışana, “O kâğıt gerçekten önemli mi?” diye sordum. Dosyaları saymayı bırakmadan, “Önemli çünkü önemli,” dedi. Söylediğini defterime geçirdim.
 
-Garip olan, kimsenin formun gerçekten yararlı olduğuna inanmamasıydı. Herkes yaptığı için yapıyorlardı.
-
-Bir gün eksik bir imza bütün süreci durdurdu. İş bitmişti. Sonuç hazırdı. Yalnızca imza yoktu.
-
-Herkes bekledi.
-
-Bitmiş bir şeyin, bir sayfadaki boş satır yüzünden nasıl bitmemiş hâle geldiğini izledim.
-
-Akşam yaşlı bir çalışana formun önemli olup olmadığını sordum.
-
-“Önemli çünkü önemli,” dedi.
-
-Bu cümleyi yazdım.
-
-Yıllar sonra bunun kurumsal döngüselliğin duyduğum en kısa tanımı olduğunu anladım.
+Yıllar sonra defterde bu sözü yeniden buldum. Bir sebep aradıktan sonra cümlenin başına döndüm. Parmağımın altında yeniden aynı sözcük duruyordu.

@@ -1,25 +1,11 @@
 # The Form
 
-The form was only one page.
+The form was just one page. It asked for my name, the date, the reason, the approval and the signature. I turned over the page at the back of the file. My name was there. So was the date. When I asked why we had to write the same information again, they said from across the desk, “Because it's the form.”
 
-It asked for my name, date, reason, approval, and signature.
+I wrote my name in the first blank. The next time I didn't ask. Nobody said the form was useful, but everyone filled it in. By then I could show where to sign even if I held it upside down.
 
-I asked why the same information already stored elsewhere had to be written again.
+One day the work was done and the result ready. I handed in the file. When it came back, they pulled one sheet out. A fingertip stopped on the signature line. The finished result stayed in the file; people returned to their chairs.
 
-“Because this is the form,” they said.
+That evening I asked an older worker, “Does that paper really matter?” Without stopping his count of the files, he said, “It matters because it matters.” I copied his words into my notebook.
 
-The strange thing was that nobody believed the form was useful. They completed it because everyone else completed it.
-
-One day a missing signature stopped an entire process. The work was finished. The result was ready. Only the signature was absent.
-
-People waited.
-
-I watched a finished thing become unfinished because a line on a page was empty.
-
-That evening I asked an older worker whether he thought the form mattered.
-
-He said, “It matters because it matters.”
-
-I wrote that sentence down.
-
-Years later, I realized it was the shortest definition I had ever heard of institutional circularity.
+Years later I found those words in the notebook again. After looking for a reason, I went back to the beginning of the sentence. Under my finger was the same word again.
